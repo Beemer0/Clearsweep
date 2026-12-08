@@ -1,5 +1,5 @@
-import { ZONE_IDS, type Powertrain, type VoidCategory, type ZoneId } from "@/schemas/enums";
-import { hasSafetyAlert } from "./hazards";
+import { ZONE_IDS, type Powertrain, type SafetyHazard, type VoidCategory, type ZoneId } from "@/schemas/enums";
+import { hasSafetyAlert, orderHazards } from "./hazards";
 import type { ResolvedVoid } from "./resolve";
 
 export interface VoidFilters {
@@ -44,4 +44,12 @@ export function countByZone(voids: readonly ResolvedVoid[], filters: VoidFilters
   return Object.fromEntries(
     ZONE_IDS.map((zone) => [zone, visible.filter((entry) => entry.zone === zone).length]),
   ) as Record<ZoneId, number>;
+}
+
+/** Each zone's most severe hazard among the cards the non-zone filters show; null for an empty zone. */
+export function topHazardByZone(voids: readonly ResolvedVoid[], filters: VoidFilters): Record<ZoneId, SafetyHazard | null> {
+  const visible = voids.filter((entry) => matchesContent(entry, filters));
+  return Object.fromEntries(
+    ZONE_IDS.map((zone) => [zone, orderHazards(visible.filter((entry) => entry.zone === zone).flatMap((entry) => entry.safetyHazards))[0] ?? null]),
+  ) as Record<ZoneId, SafetyHazard | null>;
 }

@@ -10,5 +10,7 @@ export function baselineHref(id: BaselineId): string {
   return `/baselines/${id}/`;
 }
 
+export const ABOUT_HREF = "/about/";
+
 /** For plain URLs outside next/link (service worker, manifest). */
 export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";

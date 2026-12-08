@@ -38,20 +38,22 @@ These hold even when a request casually asks for the opposite. Decline, and poin
 Next.js (App Router, static export) · TypeScript `strict: true` · Tailwind CSS · Zod · MiniSearch · Vitest + React Testing Library · Playwright (dev-only E2E). Exact versions are pinned in `package.json`.
 
 - TypeScript stays below 6.1 and ESLint on 9.x until `eslint-config-next` (via `typescript-eslint` and its React/import plugins) supports newer versions. Check peer ranges before bumping.
-- MiniSearch, React Testing Library and Playwright are added in the milestone that first uses them (M3, M2, M5).
+- Component tests use React Testing Library on jsdom (`// @vitest-environment jsdom` per `*.test.tsx` file, setup in `tests/support/dom.ts`). E2E uses Playwright's Chromium (`npx playwright install chromium` once).
 
-## Commands (planned)
+## Commands
 
 | Script | Purpose |
 |---|---|
 | `npm run dev` | Local dev server |
-| `npm run build` | Static export to `out/`; `prebuild` runs `validate:content`, `postbuild` fixes Windows segment files |
+| `npm run build` | Static export to `out/`; `prebuild` runs `validate:content`, `postbuild` fixes Windows segment files, writes each page's CSP, then writes the offline precache list into `sw.js` |
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run lint` | ESLint |
 | `npm run validate:content` | Zod + cross-file validation of everything under `content/` |
 | `npm test` | Vitest (unit, component, content validation) |
 | `npm run test:coverage` | Vitest with coverage (≥ 80% required) |
-| `npm run test:e2e` | Playwright against a locally served `out/` (added in M5) |
+| `npm run check:csp` | Checks every page in `out/` has a complete CSP; run before any deploy |
+| `npm run check:offline` | Checks `out/sw.js` precaches exactly the exported files; run before any deploy |
+| `npm run test:e2e` | Playwright (desktop + phone) against `out/` served by `scripts/serve-export.ts`; run after `build` |
 
 ## Layout
 
@@ -63,7 +65,7 @@ content/
   platforms/<platformId>.json    # shared platform voids
   vehicles/<make>/<model>/<yearStart>-<yearEnd|present>-<gen>.json
 src/
-  app/                           # routes: /, /baselines/[bodyType]/, /vehicles/[make]/[model]/[gen]/ (docs/SCHEMA.md §9)
+  app/                           # routes: /, /about/, /baselines/[bodyType]/, /vehicles/[make]/[model]/[gen]/ (docs/SCHEMA.md §9)
   app/globals.css                # theme tokens (dark default, light opt-in) + print field-sheet styles
   components/                    # Omnibox, VehiclePicker, VehicleDiagram, VoidCard, ZoneFilters, InspectionView, …
   schemas/                       # Zod schemas, one module per entity; catalog.ts re-exports all
@@ -73,9 +75,12 @@ src/
   lib/search.ts, search-dataset.ts, normalize.ts   # client search (MiniSearch), dataset builder, compact()
   lib/filters.ts, diagram.ts     # card filters; schematic geometry
   lib/hazards.ts, labels.ts      # hazard severity/tone/caution copy; officer-facing labels
-public/sw.js, manifest.webmanifest   # hand-written offline service worker + PWA manifest
-scripts/                         # validate-content (prebuild), flatten-export-segments (postbuild)
-tests/                           # schema, content validation, search/merge/filters/diagram suites
+  lib/coverage.ts                # About page counts: profiles, voids by level, due for re-review
+  lib/build/                     # postbuild steps: flatten-segments, csp, precache
+public/sw.js, manifest.webmanifest   # hand-written service worker (precaches the whole export, never caches on view) + PWA manifest
+scripts/                         # validate-content (prebuild); flatten-export-segments, inject-csp, write-precache (postbuild); serve-export (E2E)
+tests/                           # schema, content, search/merge/filters/diagram, build (CSP, precache, sw.js) suites;
+                                 # components/ (RTL, *.test.tsx); e2e/ (Playwright, *.spec.ts)
 docs/                            # PRD.md, SCHEMA.md, migrations/
 ```
 
@@ -85,7 +90,7 @@ docs/                            # PRD.md, SCHEMA.md, migrations/
 - Content loaders use `node:fs` with `import "server-only"` and run at build time only. Client components receive plain, already-validated props.
 - Never use `next/headers`, `cookies()`, server actions, middleware, `revalidate`, or `next/image` optimization.
 - Respect `NEXT_PUBLIC_BASE_PATH` in every hand-built URL, the service worker scope, and the search-index fetch.
-- No external fonts, CDNs, or scripts. System font stack. CSP via `<meta>` with `default-src 'self'`; the inline theme script is allowed by hash.
+- No external fonts, CDNs, or scripts. System font stack. CSP via `<meta>` with `default-src 'self'`, written into every exported page by `postbuild` (`src/lib/build/csp.ts`). Inline scripts (the theme script and Next's per-page RSC payload) are allowed only by SHA-256 hash, and any other inline script fails the build. No `'unsafe-inline'`, no inline `style` attributes or `<style>` tags. Deploy only the output of `npm run build`.
 
 ## Coding conventions
 
@@ -123,7 +128,7 @@ docs/                            # PRD.md, SCHEMA.md, migrations/
 
 ## Definition of done
 
-- [ ] `typecheck`, `lint`, `validate:content`, `test:coverage` (≥ 80%), `build`, and (from M5) `test:e2e` pass
+- [ ] `typecheck`, `lint`, `validate:content`, `test:coverage` (≥ 80%), `build`, and `test:e2e` pass
 - [ ] No new runtime network origin, device permission, persisted state, or form
 - [ ] Hazards render first; targets ≥ 44 px; verified in dark, light, print, phone, and MDT widths
 - [ ] Every new void has `source`, `verificationLevel`, `safetyHazards`; no vehicle facts from memory

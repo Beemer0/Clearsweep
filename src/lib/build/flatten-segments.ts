@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { listFiles } from "@/lib/build/files";
 
 /**
  * Works around a Next.js static-export bug on Windows: per-segment prefetch files are written
@@ -10,13 +11,6 @@ import path from "node:path";
  */
 
 const SEGMENT_DIR_PREFIX = "__next.";
-
-function listFiles(dir: string): string[] {
-  return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
-    const full = path.join(dir, entry.name);
-    return entry.isDirectory() ? listFiles(full) : [full];
-  });
-}
 
 function findSegmentDirs(dir: string): string[] {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {

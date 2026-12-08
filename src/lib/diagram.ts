@@ -18,12 +18,19 @@ export interface Point {
   readonly y: number;
 }
 
+/** Where a zone's label is centered, and which side of that point the text extends from. */
+export interface LabelPlacement extends Point {
+  readonly anchor: "middle" | "end";
+}
+
 export interface DiagramLayout {
   readonly width: number;
   readonly height: number;
   readonly outline: Rect;
   readonly zones: Readonly<Record<ZoneId, readonly Rect[]>>;
   readonly badges: Readonly<Record<ZoneId, Point>>;
+  /** Zone labels: below the badge inside large zones, outside the body for the door strips and underbody. */
+  readonly labels: Readonly<Record<ZoneId, LabelPlacement>>;
   /** High-voltage battery band, drawn for the EV/Hybrid overlay (decorative). */
   readonly highVoltage: Rect | null;
 }
@@ -45,6 +52,10 @@ const BODY_LENGTH = 880;
 const BUMPER = 40;
 const STRIP_SHARE = 0.2;
 const WHEEL = { w: 130, h: 46 };
+/** Label centers: below a badge, above the body (doors), and below the body at the rear (underbody). */
+const LABEL_BELOW_BADGE = 52;
+const LABEL_OUTSIDE_BODY = 32;
+const LABEL_EDGE_MARGIN = 10;
 
 const SPECS: Readonly<Record<BodyType, BodySpec>> = {
   sedan: { hood: 0.26, dash: 0.08, cabin: 0.38, gap: 0, cargo: 0.28, width: 300 },
@@ -96,12 +107,22 @@ export function diagramLayout(bodyType: BodyType, highVoltage = false): DiagramL
   const badges = Object.fromEntries(
     ZONE_IDS.map((zone) => [zone, zone === "undercarriage_bumpers" ? center(rearBumper) : center(zones[zone][0] ?? engine)]),
   ) as Record<ZoneId, Point>;
+  const below = (point: Point): LabelPlacement => ({ x: point.x, y: point.y + LABEL_BELOW_BADGE, anchor: "middle" });
+  const labels: Record<ZoneId, LabelPlacement> = {
+    engine_bay_firewall: below(badges.engine_bay_firewall),
+    dash_console: below(badges.dash_console),
+    cabin_seats_floor: below(badges.cabin_seats_floor),
+    cargo_trunk_quarters: below(badges.cargo_trunk_quarters),
+    doors_pillars_rockers: { x: badges.doors_pillars_rockers.x, y: top - LABEL_OUTSIDE_BODY, anchor: "middle" },
+    undercarriage_bumpers: { x: DIAGRAM_WIDTH - LABEL_EDGE_MARGIN, y: top + spec.width + LABEL_OUTSIDE_BODY + 4, anchor: "end" },
+  };
   return {
     width: DIAGRAM_WIDTH,
     height: DIAGRAM_HEIGHT,
     outline: { x: BODY_START, y: top, w: BODY_LENGTH, h: spec.width, rx: 44 },
     zones,
     badges,
+    labels,
     highVoltage: highVoltage
       ? { x: cabinX + 12, y: top + spec.width * 0.3, w: len(spec.cabin) * 0.85, h: spec.width * 0.4, rx: 10 }
       : null,

@@ -618,12 +618,13 @@
         "Compare with the opposite side or a matching panel for differences in fit, fasteners or finish."
       ],
       "normalIndicators": [
-        "Spare and tools sit in their molded positions"
+        "Uniform road grime on the spare, its carrier and the underbody around it"
       ],
       "anomalyIndicators": [
-        "Floor cover sits higher than normal",
+        "Spare hangs lower than normal, or sits unevenly on its carrier",
+        "Clean or shiny spots on an otherwise dirty spare or carrier",
         "Non-factory screws, rivets or brackets",
-        "Tool marks or bent clips around the edges",
+        "Tool marks on the carrier or its mounting hardware",
         "Fresh sealant, adhesive or tape"
       ],
       "tools": [

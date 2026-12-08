@@ -13,7 +13,10 @@ export default defineConfig({
   },
   test: {
     environment: "node",
-    include: ["tests/**/*.test.ts", "src/**/*.test.ts"],
+    // next/link reads trailingSlash from this build-time variable; match next.config.ts.
+    env: { __NEXT_TRAILING_SLASH: "true" },
+    // Component tests (*.test.tsx) opt into jsdom with a @vitest-environment docblock.
+    include: ["tests/**/*.test.{ts,tsx}", "src/**/*.test.{ts,tsx}"],
     coverage: {
       provider: "v8",
       include: ["src/lib/**/*.ts"],

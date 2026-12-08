@@ -1,14 +1,13 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
-import Script from "next/script";
 import type { ReactNode } from "react";
 import { ServiceWorkerRegistration } from "@/components/ServiceWorkerRegistration";
-import { THEME_INIT_SCRIPT, ThemeToggle } from "@/components/ThemeToggle";
+import { ThemeToggle } from "@/components/ThemeToggle";
+import { DATA_VERSION } from "@/lib/data-version";
 import { DISCLAIMER } from "@/lib/disclaimer";
-import { BASE_PATH } from "@/lib/routes";
+import { ABOUT_HREF, BASE_PATH } from "@/lib/routes";
+import { THEME_INIT_SCRIPT } from "@/lib/theme";
 import "./globals.css";
-
-const DATA_VERSION = process.env.NEXT_PUBLIC_DATA_VERSION ?? "dev";
 
 export const metadata: Metadata = {
   title: { default: "ClearSweep", template: "%s · ClearSweep" },
@@ -26,10 +25,11 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
   return (
     <html lang="en" className="dark" suppressHydrationWarning>
+      <head>
+        {/* Runs while the page is parsed, before first paint. Allowed by its hash in the CSP (src/lib/build/csp.ts). */}
+        <script id="theme-init">{THEME_INIT_SCRIPT}</script>
+      </head>
       <body className="flex min-h-dvh flex-col bg-bg font-sans text-ink antialiased">
-        <Script id="theme-init" strategy="beforeInteractive">
-          {THEME_INIT_SCRIPT}
-        </Script>
         <a
           href="#main"
           className="no-print sr-only rounded-lg bg-accent px-4 py-3 font-semibold text-accent-ink focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50"
@@ -41,7 +41,12 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
             <Link href="/" className="inline-flex min-h-11 items-center text-xl font-bold tracking-tight text-ink">
               ClearSweep
             </Link>
-            <ThemeToggle />
+            <nav aria-label="Site" className="flex items-center gap-2">
+              <Link href={ABOUT_HREF} className="inline-flex min-h-11 items-center rounded-lg px-3 font-semibold text-accent underline">
+                About
+              </Link>
+              <ThemeToggle />
+            </nav>
           </div>
         </header>
         <div id="main" className="flex-1">
@@ -51,11 +56,14 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
           <div className="mx-auto max-w-6xl space-y-2">
             <p>{DISCLAIMER}</p>
             <p>
-              Data as of {DATA_VERSION}. Code MIT; content CC BY-SA 4.0. Read-only: no accounts, no tracking.
+              Data as of {DATA_VERSION}. Code MIT; content CC BY-SA 4.0. Read-only: no accounts, no tracking.{" "}
+              <Link href={ABOUT_HREF} className="no-print inline-flex min-h-11 items-center font-semibold text-accent underline">
+                About, sources and privacy
+              </Link>
             </p>
           </div>
         </footer>
-        <ServiceWorkerRegistration basePath={BASE_PATH} dataVersion={DATA_VERSION} />
+        <ServiceWorkerRegistration basePath={BASE_PATH} />
       </body>
     </html>
   );

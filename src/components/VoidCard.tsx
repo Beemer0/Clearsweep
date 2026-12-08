@@ -1,18 +1,9 @@
 import type { ReactNode } from "react";
 import { ACCESS_LABELS, CATEGORY_LABELS, ORIGIN_LABELS, TOOL_LABELS, VERIFICATION_LABELS } from "@/lib/labels";
 import type { ResolvedVoid } from "@/lib/resolve";
+import { Badge, NEUTRAL_BADGE_CLASS, ORIGIN_BADGE_CLASS } from "./Badge";
 import { HazardBanner } from "./HazardBanner";
 import { SourceCitation } from "./SourceCitation";
-
-const ORIGIN_CLASS = {
-  vehicle: "border-accent bg-accent text-accent-ink",
-  platform: "border-accent text-accent",
-  baseline: "border-line text-muted",
-} as const;
-
-function Badge({ className, children }: { readonly className: string; readonly children: string }) {
-  return <span className={`rounded-md border px-2 py-0.5 text-xs font-bold uppercase tracking-wide ${className}`}>{children}</span>;
-}
 
 function appliesToText(entry: ResolvedVoid): string | null {
   const parts = [
@@ -73,9 +64,9 @@ export function VoidCard({ entry, hidden }: { readonly entry: ResolvedVoid; read
           </div>
           <p className="mt-1 font-semibold text-muted">{entry.locationPath.join(" › ")}</p>
           <div className="mt-2 flex flex-wrap gap-2">
-            <Badge className={ORIGIN_CLASS[entry.origin]}>{ORIGIN_LABELS[entry.origin]}</Badge>
-            <Badge className="border-line text-muted">{CATEGORY_LABELS[entry.category]}</Badge>
-            <Badge className="border-line text-muted">{VERIFICATION_LABELS[entry.verificationLevel]}</Badge>
+            <Badge className={ORIGIN_BADGE_CLASS[entry.origin]}>{ORIGIN_LABELS[entry.origin]}</Badge>
+            <Badge className={NEUTRAL_BADGE_CLASS}>{CATEGORY_LABELS[entry.category]}</Badge>
+            <Badge className={NEUTRAL_BADGE_CLASS}>{VERIFICATION_LABELS[entry.verificationLevel]}</Badge>
           </div>
         </header>
         <p className="text-ink">{entry.summary}</p>

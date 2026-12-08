@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { DIAGRAM_HEIGHT, DIAGRAM_WIDTH, DRAW_ORDER, diagramLayout } from "@/lib/diagram";
-import { DEFAULT_FILTERS, countByZone, matchesFilters } from "@/lib/filters";
+import { DEFAULT_FILTERS, countByZone, matchesFilters, topHazardByZone } from "@/lib/filters";
 import type { ResolvedVoid } from "@/lib/resolve";
 import { BODY_TYPES, ZONE_IDS } from "@/schemas/enums";
 import { makeVoid } from "../support/factories";
@@ -37,6 +37,19 @@ describe("diagramLayout", () => {
     expect(diagramLayout("sedan", true).highVoltage).not.toBeNull();
   });
 
+  it.each(BODY_TYPES)("places a %s label for every zone inside the view box", (bodyType) => {
+    const { labels } = diagramLayout(bodyType);
+
+    expect(Object.keys(labels).sort()).toEqual([...ZONE_IDS].sort());
+    for (const zone of ZONE_IDS) {
+      const { x, y } = labels[zone];
+      expect(x).toBeGreaterThan(0);
+      expect(x).toBeLessThan(DIAGRAM_WIDTH);
+      expect(y).toBeGreaterThan(20);
+      expect(y).toBeLessThan(DIAGRAM_HEIGHT);
+    }
+  });
+
   it("draws every zone once", () => {
     expect([...DRAW_ORDER].sort()).toEqual([...ZONE_IDS].sort());
   });
@@ -69,6 +82,15 @@ describe("filters", () => {
     [{ powertrain: "Hybrid" as const }, ["a", "b", "c", "d"]],
   ])("%j shows %j", (filters, expected) => {
     expect(visible(filters)).toEqual(expected);
+  });
+
+  it("finds each zone's most severe hazard among the cards the filters show", () => {
+    const top = topHazardByZone(voids, DEFAULT_FILTERS);
+
+    expect(top.dash_console).toBe("srs_airbag_wiring");
+    expect(top.cargo_trunk_quarters).toBe("blind_reach_sharps");
+    expect(top.engine_bay_firewall).toBeNull();
+    expect(topHazardByZone(voids, { ...DEFAULT_FILTERS, showBaseline: false }).cargo_trunk_quarters).toBe("none_noted");
   });
 
   it("counts cards per zone under every filter except the zone", () => {

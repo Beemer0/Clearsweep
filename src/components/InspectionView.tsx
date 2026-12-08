@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
-import { DEFAULT_FILTERS, countByZone, matchesFilters, type VoidFilters } from "@/lib/filters";
+import { DEFAULT_FILTERS, countByZone, matchesFilters, topHazardByZone, type VoidFilters } from "@/lib/filters";
 import { orderVoids, type ResolvedVoid } from "@/lib/resolve";
 import { ZONE_IDS, type BodyType, type Powertrain, type ZoneId } from "@/schemas/enums";
 import { VehicleDiagram } from "./VehicleDiagram";
@@ -37,6 +37,7 @@ function filtersForHash(hash: string, voids: readonly ResolvedVoid[], current: V
 export function InspectionView({ bodyType, highVoltage, voids, zoneLabels, zoneOverviews, isVehiclePage, powertrains }: Props) {
   const [filters, setFilters] = useState<VoidFilters>(DEFAULT_FILTERS);
   const counts = useMemo(() => countByZone(voids, filters), [voids, filters]);
+  const topHazards = useMemo(() => topHazardByZone(voids, filters), [voids, filters]);
   const ordered = useMemo(() => orderVoids(voids), [voids]);
 
   useEffect(() => {
@@ -66,6 +67,7 @@ export function InspectionView({ bodyType, highVoltage, voids, zoneLabels, zoneO
           bodyType={bodyType}
           highVoltage={highVoltage}
           counts={counts}
+          topHazards={topHazards}
           labels={zoneLabels}
           activeZone={filters.zone}
           onSelect={(zone) => setFilters((current) => ({ ...current, zone }))}

@@ -22,7 +22,7 @@ export function SourceCitation({ source }: { readonly source: Source }) {
         <>
           {" "}
           <a href={source.url} className="print-url break-all text-accent underline" rel="noopener noreferrer" target="_blank">
-            Open source
+            Open source<span className="sr-only"> (opens in a new tab)</span>
           </a>
         </>
       )}

@@ -13,7 +13,7 @@ function readBasePath(): string {
   return value;
 }
 
-/** "YYYY-MM-DD+<short commit>" (date only outside git). Shown as "Data as of" and keys the offline cache. */
+/** "YYYY-MM-DD+<short commit>" (date only outside git). Shown as "Data as of" in the footer. */
 function readDataVersion(): string {
   const preset = process.env.NEXT_PUBLIC_DATA_VERSION;
   if (preset !== undefined && preset !== "") return preset;

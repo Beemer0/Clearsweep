@@ -1,11 +1,7 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
-
-export const THEME_STORAGE_KEY = "clearsweep-theme";
-
-/** Runs before paint (see layout) so the saved theme never flashes. Dark is the default. */
-export const THEME_INIT_SCRIPT = `(function(){try{if(localStorage.getItem("${THEME_STORAGE_KEY}")==="light"){document.documentElement.classList.remove("dark")}}catch(e){}})();`;
+import { THEME_STORAGE_KEY } from "@/lib/theme";
 
 function subscribe(onChange: () => void): () => void {
   const observer = new MutationObserver(onChange);
@@ -28,11 +24,13 @@ export function ThemeToggle() {
     }
   }
 
+  // The label names the action (WCAG 2.5.3: it contains the visible text); no aria-pressed, which
+  // would contradict a label that changes with the state.
   return (
     <button
       type="button"
       onClick={toggle}
-      aria-pressed={!dark}
+      aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
       className="inline-flex min-h-11 min-w-11 items-center gap-2 rounded-lg border border-line bg-raised px-3 text-sm font-semibold text-ink hover:border-accent"
     >
       <span aria-hidden="true">{dark ? "☀" : "☾"}</span>

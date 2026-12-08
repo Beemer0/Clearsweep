@@ -6,6 +6,7 @@ import { BODY_TYPE_LABELS } from "@/lib/labels";
 import { baselineHref } from "@/lib/routes";
 import { createCatalogSearch, type SearchHit } from "@/lib/search";
 import type { SearchDataset } from "@/lib/search-dataset";
+import { EvHybridReminder } from "./EvHybridReminder";
 
 export const NO_PROFILE_MESSAGE =
   "No model-specific profile yet — choose the matching body type below for a standard OEM void checklist";
@@ -24,13 +25,17 @@ function isTypingTarget(target: EventTarget | null): boolean {
 function HitDetail({ hit }: { readonly hit: SearchHit }) {
   const { doc } = hit;
   if (doc.kind === "model" && doc.bodyType !== null) {
+    // docs/PRD.md §8: a registry model with no profile, or with none for the year searched.
+    const noProfile = doc.profileRanges.length === 0;
+    const note = noProfile ? `No verified profile for ${doc.title} yet.` : (hit.yearNote ?? "Choose a year in the picker.");
     return (
-      <p className="mt-1 text-muted">
-        {hit.yearNote ?? (doc.profileRanges.length === 0 ? "No model-specific profile yet." : "Choose a year in the picker.")}{" "}
-        <Link href={baselineHref(doc.bodyType)} className="font-semibold text-accent underline">
+      <div className="mt-1 text-muted">
+        <p>{note}</p>
+        <Link href={baselineHref(doc.bodyType)} className="inline-flex min-h-11 items-center font-semibold text-accent underline">
           Open the {BODY_TYPE_LABELS[doc.bodyType]} guide
         </Link>
-      </p>
+        {noProfile && <EvHybridReminder className="text-ink" />}
+      </div>
     );
   }
   if (doc.kind === "make") {

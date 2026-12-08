@@ -4,14 +4,14 @@ import { useEffect, useState } from "react";
 
 interface Props {
   readonly basePath: string;
-  readonly dataVersion: string;
 }
 
 /**
- * Registers the offline service worker in production builds and offers a reload
- * when a newer data version is waiting. The first install never reloads the page.
+ * Registers the offline service worker in production builds and offers a reload when a newer
+ * build is waiting. Each build changes sw.js itself (its precache manifest), which is how the
+ * browser finds updates. The first install never reloads the page.
  */
-export function ServiceWorkerRegistration({ basePath, dataVersion }: Props) {
+export function ServiceWorkerRegistration({ basePath }: Props) {
   const [waiting, setWaiting] = useState<ServiceWorker | null>(null);
 
   useEffect(() => {
@@ -24,7 +24,7 @@ export function ServiceWorkerRegistration({ basePath, dataVersion }: Props) {
       window.location.reload();
     };
     navigator.serviceWorker.addEventListener("controllerchange", onControllerChange);
-    const url = `${basePath}/sw.js?v=${encodeURIComponent(dataVersion)}`;
+    const url = `${basePath}/sw.js`;
     navigator.serviceWorker
       .register(url, { scope: `${basePath}/` })
       .then((registration) => {
@@ -40,7 +40,7 @@ export function ServiceWorkerRegistration({ basePath, dataVersion }: Props) {
         // Offline support is an enhancement: the site works without it.
       });
     return () => navigator.serviceWorker.removeEventListener("controllerchange", onControllerChange);
-  }, [basePath, dataVersion]);
+  }, [basePath]);
 
   return (
     <div role="status" className="no-print">

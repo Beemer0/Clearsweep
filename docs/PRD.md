@@ -139,7 +139,7 @@ Each requirement lists its acceptance criteria (AC).
 - AC: One reusable top-down schematic per body type (sedan, SUV, pickup, minivan, cargo van). `ev_hybrid` uses the vehicle's body schematic plus a high-voltage overlay band.
 - AC: Exactly six regions, one per zone. Each is focusable, has an accessible name, toggles with Enter/Space, and shows its selected state with outline + fill + text, not color alone.
 - AC: Hit areas are ≥ 44 px at every supported width. The schematic is labeled "Schematic — not to scale".
-- AC: Each zone shows a card count and the icon of its most severe hazard.
+- AC: Each zone shows a card count, a one-word label, and a marker for its most severe hazard: a solid triangle for a danger hazard (high voltage, airbag/SRS, fuel), an outline triangle for a caution. The zone's accessible name names the hazard and contains the visible label.
 
 ### FR-6 Void cards and hazard display
 - AC: Card order: **hazard banner** → title, zone, verification badge → location summary → access level → inspection steps → tamper indicators → source citation.
@@ -170,6 +170,7 @@ Each requirement lists its acceptance criteria (AC).
 
 ### FR-12 Offline (installable PWA)
 - AC: Web app manifest + hand-written service worker. After one online visit, every exported page, the search index, and static assets work offline.
+- AC: The worker saves the whole export when it installs and never caches a page because it was opened, so the offline copy is identical on every device and records nothing about which vehicles were viewed.
 - AC: The footer shows "Data as of <date>" from the build. When a newer build is available, a non-blocking "Update available — reload" prompt appears.
 - AC: No background sync, push notifications, or other permissions.
 
@@ -186,7 +187,7 @@ Each requirement lists its acceptance criteria (AC).
 | Performance | Lighthouse mobile ≥ 95 for Performance, Accessibility and Best Practices. First-load JS ≤ ~150 KB gzipped per route. Search data embedded in the home page |
 | Accessibility | WCAG 2.2 AA minimum; AAA contrast for body text in dark mode |
 | Privacy | Zero third-party requests, cookies, analytics or fingerprinting. Only the theme is stored, in `localStorage` |
-| Security | CSP via `<meta>` (`default-src 'self'`, theme script allowed by hash). No `dangerouslySetInnerHTML`; all content renders as text |
+| Security | CSP via `<meta>`, written into every exported page after the build: `default-src 'self'`, inline scripts allowed only by per-page SHA-256 hash, `object-src 'none'`, `frame-src 'none'`, `base-uri 'self'`, `form-action 'none'`. Hosts that can send headers should add `frame-ancestors 'none'`. No `dangerouslySetInnerHTML`; all content renders as text |
 | Browsers | Chrome and Edge (last 2 versions), Safari and iOS Safari 16+, Firefox ESR |
 | Reliability | The build fails on any invalid content, so invalid content can never reach the site |
 | Localization | US English and US terminology. Imperial units, with metric alongside when the OEM source gives it |

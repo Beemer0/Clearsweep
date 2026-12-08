@@ -6,7 +6,7 @@ A free, open-source, read-only field reference of vehicle OEM voids, factory hid
 - Hazards first: every entry leads with its safety hazards.
 - Verified or absent: every vehicle-specific fact cites its source and verification level.
 
-**Status:** M1 (foundation). No guidance content has been published yet.
+**Status:** pre-release (0.1). In place: the six body-type guides, search and the make/model/year picker, the first verified vehicle profile, the About page, and offline use after one visit (M1–M4, M6). In progress: M5 field polish (print field sheet, accessibility pass, Playwright end-to-end suite). Not yet deployed.
 
 ## Docs
 
@@ -24,7 +24,11 @@ npm run dev               # local dev server
 npm run validate:content  # validate content/
 npm test                  # unit + content validation tests
 npm run test:coverage     # tests with the 80% coverage gate
-npm run build             # validate content, then static export to out/
+npm run build             # validate content, static export to out/, then CSP and offline precache
+npm run check:csp         # verify every page's Content-Security-Policy (run before deploying)
+npm run check:offline     # verify the offline precache list (run before deploying)
+npx playwright install chromium   # once, for the end-to-end tests
+npm run test:e2e          # Playwright against the built out/ (run after npm run build)
 ```
 
 Set `NEXT_PUBLIC_BASE_PATH` (for example `/clearsweep`) when hosting under a sub-path.

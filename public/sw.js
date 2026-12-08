@@ -1,35 +1,83 @@
 /*
- * ClearSweep offline service worker (read-only, static).
- * - App shell (home page, manifest, icon) is cached on install.
- * - Pages and other files: network first with a timeout, falling back to the cached copy,
- *   so any page loaded once works offline and a weak signal does not stall it.
- * - Hashed build assets (/_next/static/): cache first; their file names change every build.
- * - An uncached page while offline gets an honest "not saved for offline use" page.
- * The cache name carries the data version (?v=…), and old caches are removed on activate.
+ * ClearSweep offline service worker (read-only, static). Tested in tests/build/service-worker.test.ts.
+ * - On install it saves every file of this build: the precache manifest below, which `postbuild`
+ *   writes (src/lib/build/precache.ts). After one online visit the whole app works offline.
+ *   Each download must match its SHA-256 integrity and must not redirect, so a truncated, altered
+ *   or other-version file fails the install instead of being kept. A failed install stops its
+ *   downloads; the next visit's update check retries and keeps what was already saved.
+ * - It never saves anything because it was opened. The offline copy is the same on every device,
+ *   so it records nothing about which vehicles were viewed (CLAUDE.md, non-negotiable 2).
+ * - GET and HEAD requests are answered from this build's copy (one consistent version, instant on
+ *   a weak signal). Anything else goes to the network and is not stored.
+ * - The cache is named after the manifest's revision. A new build changes this file; the browser
+ *   installs the new worker in the background, and the page offers "Reload". The first install
+ *   takes over at once. Old caches are deleted on activate, including those of earlier workers
+ *   that cached pages as they were opened.
  * No background sync, push or other permissions.
  */
-const VERSION = new URL(self.location.href).searchParams.get("v") || "dev";
-const CACHE = `clearsweep-${VERSION}`;
+const PRECACHE = /* @precache-manifest */ null;
 const SCOPE = self.registration.scope;
-const SHELL = [SCOPE, `${SCOPE}manifest.webmanifest`, `${SCOPE}icon.svg`];
-const NETWORK_TIMEOUT_MS = 4000;
+const CACHE_PREFIX = "clearsweep-";
+const CACHE = PRECACHE ? `${CACHE_PREFIX}${PRECACHE.revision}` : null;
+// A static host ignores query strings (such as Next's ?_rsc=), and the copy has one version per URL.
+const MATCH_OPTIONS = { ignoreSearch: true, ignoreVary: true };
+// Next.js link prefetching sends HEAD requests for page URLs; they are answered from the copy too.
+const ANSWERED_METHODS = ["GET", "HEAD"];
+// Downloads at a time during install: quick on a good link, gentle on a weak one.
+const PRECACHE_CONCURRENCY = 6;
 
-const OFFLINE_PAGE = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Offline · ClearSweep</title></head>
-<body style="font-family:system-ui,sans-serif;background:#0a0c10;color:#f3f6fa;padding:2rem;line-height:1.5">
-<h1>This page is not saved for offline use yet</h1>
-<p>You are offline, and this page has not been opened on this device before. Pages you have opened while online are available offline.</p>
-<p><a href="${SCOPE}" style="color:#7cc0ff;font-weight:600">Go to the home page</a></p>
-</body></html>`;
+const OFFLINE_PAGE = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Not available offline · ClearSweep</title></head>
+<body><h1>This page is not available offline</h1>
+<p>ClearSweep cannot be reached right now, and this address is not in the copy saved on this device.</p>
+<p><a href="${SCOPE}">Go to the home page</a></p></body></html>`;
+
+const OFFLINE_HEADERS = {
+  "Content-Type": "text/html; charset=utf-8",
+  "Content-Security-Policy": "default-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+  "Referrer-Policy": "no-referrer",
+  "X-Content-Type-Options": "nosniff",
+};
+
+/** Saves one file, unless an earlier, interrupted install of this revision already did. */
+async function precacheFile(cache, file) {
+  const url = `${SCOPE}${file.url}`;
+  if (await cache.match(url)) return;
+  const response = await fetch(url, { cache: "reload", integrity: file.integrity, redirect: "error" });
+  if (!response.ok) throw new Error(`precache failed for ${url}: HTTP ${response.status}`);
+  await cache.put(url, response);
+}
+
+async function precacheBuild() {
+  if (!PRECACHE) throw new Error("sw.js has no precache manifest: deploy only the output of npm run build");
+  const cache = await caches.open(CACHE);
+  let next = 0;
+  let failed = false;
+  async function downloader() {
+    while (!failed && next < PRECACHE.files.length) {
+      const file = PRECACHE.files[next];
+      next += 1;
+      try {
+        await precacheFile(cache, file);
+      } catch (error) {
+        failed = true;
+        throw error;
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: PRECACHE_CONCURRENCY }, downloader));
+}
 
 self.addEventListener("install", (event) => {
-  event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)));
+  // Nothing to replace on the first install, so take over at once. Updates wait for "Reload".
+  if (!self.registration.active) self.skipWaiting();
+  event.waitUntil(precacheBuild());
 });
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches
       .keys()
-      .then((keys) => Promise.all(keys.filter((key) => key.startsWith("clearsweep-") && key !== CACHE).map((key) => caches.delete(key))))
+      .then((keys) => Promise.all(keys.filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE).map((key) => caches.delete(key))))
       .then(() => self.clients.claim()),
   );
 });
@@ -38,42 +86,38 @@ self.addEventListener("message", (event) => {
   if (event.data && event.data.type === "SKIP_WAITING") self.skipWaiting();
 });
 
-async function cacheFirst(request) {
-  const cached = await caches.match(request);
-  if (cached) return cached;
-  const response = await fetch(request);
-  if (response.ok) (await caches.open(CACHE)).put(request, response.clone());
-  return response;
+function headersOnly(response) {
+  return new Response(null, { status: response.status, statusText: response.statusText, headers: response.headers });
 }
 
-function fetchWithTimeout(request) {
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), NETWORK_TIMEOUT_MS);
-  return fetch(request, { signal: controller.signal }).finally(() => clearTimeout(timer));
+async function fromCopy(url) {
+  return CACHE ? (await caches.open(CACHE)).match(url, MATCH_OPTIONS) : undefined;
 }
 
-async function networkFirst(request, isNavigation) {
+/** A page address typed without its trailing slash ("/about"): the copy holds "/about/". */
+function withTrailingSlash(href) {
+  const url = new URL(href);
+  const last = url.pathname.split("/").pop() || "";
+  if (last === "" || last.includes(".")) return null;
+  url.pathname += "/";
+  return url.href;
+}
+
+async function respond(request) {
+  const cached = await fromCopy(request.url);
+  if (cached) return request.method === "HEAD" ? headersOnly(cached) : cached;
+  const slashed = request.mode === "navigate" ? withTrailingSlash(request.url) : null;
+  if (slashed && (await fromCopy(slashed))) return Response.redirect(slashed, 301);
   try {
-    const response = await fetchWithTimeout(request);
-    if (response.ok) (await caches.open(CACHE)).put(request, response.clone());
-    return response;
+    return await fetch(request);
   } catch (error) {
-    const cached = (await caches.match(request)) || (await caches.match(request, { ignoreSearch: true }));
-    if (cached) return cached;
-    if (isNavigation) {
-      return new Response(OFFLINE_PAGE, { status: 503, headers: { "Content-Type": "text/html; charset=utf-8" } });
-    }
+    if (request.mode === "navigate") return new Response(OFFLINE_PAGE, { status: 503, headers: OFFLINE_HEADERS });
     throw error;
   }
 }
 
 self.addEventListener("fetch", (event) => {
   const { request } = event;
-  const url = new URL(request.url);
-  if (request.method !== "GET" || url.origin !== self.location.origin || !request.url.startsWith(SCOPE)) return;
-  if (url.pathname.includes("/_next/static/")) {
-    event.respondWith(cacheFirst(request));
-  } else {
-    event.respondWith(networkFirst(request, request.mode === "navigate"));
-  }
+  if (!ANSWERED_METHODS.includes(request.method) || !request.url.startsWith(SCOPE)) return;
+  event.respondWith(respond(request));
 });

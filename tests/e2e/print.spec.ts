@@ -1,0 +1,51 @@
+import { expect, test } from "@playwright/test";
+import { PROFILE_PATH } from "./paths";
+
+const CHECKLIST_ITEM = /Secure the vehicle and the scene/;
+
+test("print shows the whole field sheet, even what is collapsed or filtered on screen", async ({ page }) => {
+  await page.goto(PROFILE_PATH);
+  const briefing = page.getByRole("button", { name: "Before you start" });
+  await briefing.click();
+  await expect(briefing).toHaveAttribute("aria-expanded", "false");
+  await expect(page.getByText(CHECKLIST_ITEM)).toBeHidden();
+  await page.locator("svg [role=button]").first().click();
+  const cards = page.locator("article");
+  const total = await cards.count();
+  expect(total).toBeGreaterThan(1);
+  await expect(cards.filter({ visible: true })).not.toHaveCount(total);
+
+  await page.emulateMedia({ media: "print" });
+
+  await expect(page.getByText(CHECKLIST_ITEM)).toBeVisible();
+  await expect(cards.filter({ visible: true })).toHaveCount(total);
+  await expect(page.locator("figure.print-diagram svg")).toBeVisible();
+  await expect(page.locator("figure.print-diagram svg")).toContainText("Underbody");
+  await expect(page.getByRole("button", { name: "Print field sheet" })).toBeHidden();
+  await expect(page.getByRole("navigation", { name: "Site" })).toBeHidden();
+});
+
+test("every card in print still leads with its hazard banner", async ({ page }) => {
+  await page.goto(PROFILE_PATH);
+  await page.emulateMedia({ media: "print" });
+
+  const firstLines = await page.locator("article").evaluateAll((cards) =>
+    cards.map((card) => card.firstElementChild?.textContent?.trim().split(/\s+/).slice(0, 2).join(" ") ?? ""),
+  );
+  expect(firstLines.length).toBeGreaterThan(0);
+  for (const line of firstLines) expect(line).toMatch(/^(Safety hazard|Caution|No hazard)/);
+});
+
+test("a hidden checklist stays hidden on the next page of the visit, and returns on reload", async ({ page }) => {
+  await page.goto(PROFILE_PATH);
+  await page.getByRole("button", { name: "Before you start" }).click();
+  await expect(page.getByText(CHECKLIST_ITEM)).toBeHidden();
+
+  await page.getByRole("link", { name: /All vehicles and guides/ }).click();
+  await page.getByRole("link", { name: /^Sedan/ }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Sedan");
+  await expect(page.getByRole("button", { name: "Before you start" })).toHaveAttribute("aria-expanded", "false");
+
+  await page.reload();
+  await expect(page.getByText(CHECKLIST_ITEM)).toBeVisible();
+});

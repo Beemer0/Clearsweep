@@ -27,6 +27,16 @@ export const ZONE_SHORT_LABELS: Readonly<Record<ZoneId, string>> = {
   undercarriage_bumpers: "Under / bumpers",
 };
 
+/** One-word zone labels drawn on the schematic, where space is tight. */
+export const ZONE_DIAGRAM_LABELS: Readonly<Record<ZoneId, string>> = {
+  engine_bay_firewall: "Engine",
+  dash_console: "Dash",
+  cabin_seats_floor: "Cabin",
+  doors_pillars_rockers: "Doors",
+  cargo_trunk_quarters: "Cargo",
+  undercarriage_bumpers: "Underbody",
+};
+
 export const CATEGORY_LABELS: Readonly<Record<VoidCategory, string>> = {
   oem_storage: "OEM Storage",
   oem_cavity: "OEM Cavity",
