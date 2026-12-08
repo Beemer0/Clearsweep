@@ -1,0 +1,800 @@
+{
+  "schemaVersion": 1,
+  "id": "sedan",
+  "name": "Sedan",
+  "description": "General anatomy for sedans, coupes and hatchbacks: an engine compartment in front, a passenger cabin, and a trunk or hatch area at the rear.",
+  "silhouette": "sedan",
+  "zones": {
+    "engine_bay_firewall": {
+      "label": "Engine bay & firewall",
+      "overview": "Under-hood area, firewall and cowl. Expect hot parts after operation."
+    },
+    "dash_console": {
+      "label": "Dash & console",
+      "overview": "Instrument panel, glove compartment, center console and the space under the dash. Airbags are mounted here."
+    },
+    "cabin_seats_floor": {
+      "label": "Cabin, seats & floor",
+      "overview": "Seats and seat bases, floor and headliner. Side and curtain airbags are mounted around the seats and roof edge."
+    },
+    "doors_pillars_rockers": {
+      "label": "Doors, pillars & rockers",
+      "overview": "Door interiors, window pillars and the rocker panels below the door openings."
+    },
+    "undercarriage_bumpers": {
+      "label": "Undercarriage & bumpers",
+      "overview": "Underbody, fuel system, exhaust and the cavities behind the bumper covers. Inspect from the ground."
+    },
+    "cargo_trunk_quarters": {
+      "label": "Trunk & quarters",
+      "overview": "The trunk is the main storage compartment, closed by a trunk lid. It usually holds the spare tire well."
+    }
+  },
+  "voids": [
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-engine-compartment-firewall",
+      "title": "Engine compartment and firewall",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Firewall and cowl"
+      ],
+      "summary": "The firewall separates the engine compartment from the passenger compartment; the cowl is the area at the base of the windshield.",
+      "safetyHazards": [
+        "hot_components",
+        "sharp_sheet_metal"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Let the engine compartment cool before reaching near the engine or exhaust parts.",
+        "Open the hood with the interior release and the safety catch.",
+        "Light the firewall, cowl and inner fender areas; look without removing components.",
+        "Compare with the opposite side or a matching panel for differences in fit, fasteners or finish."
+      ],
+      "normalIndicators": [
+        "Even gaps and matching factory fasteners",
+        "Uniform dust and wear compared with nearby panels"
+      ],
+      "anomalyIndicators": [
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges",
+        "Fresh sealant, adhesive or tape",
+        "Wiring that does not match factory harnesses"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Firewall (engine)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Firewall_(engine)",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "general_reference",
+          "title": "Glossary of automotive design",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Glossary_of_automotive_design",
+          "reference": "C: Cowl",
+          "accessedDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Dashboard",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "summary": "A storage compartment built into the dashboard over the front passenger's footwell.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Passenger frontal airbags are commonly mounted in the upper part of the passenger-side instrument panel, above this compartment.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the compartment by its handle and light the interior.",
+        "Look at the back wall, ceiling and floor of the compartment for panels that do not match.",
+        "Do not pry, strike or unplug airbag modules, sensors or yellow-sleeved SRS wiring."
+      ],
+      "normalIndicators": [
+        "Molded compartment walls with factory clips"
+      ],
+      "anomalyIndicators": [
+        "Cut or re-glued compartment walls",
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Glove compartment",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Glove_compartment",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide (Toyota and Lexus vehicles)",
+          "publisher": "Toyota Motor Corporation",
+          "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/Toyota_Rettungsleitfaden_2018_engl_tcm-17-21658.pdf",
+          "reference": "SRS Airbags: passenger airbag, p. 10",
+          "accessedDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between front seats",
+        "Center console"
+      ],
+      "summary": "The center console runs between the front seats over the transmission tunnel and often includes storage compartments and cupholders.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open each lid and tray by hand.",
+        "Light the space and look before reaching in; use a mirror or borescope for spaces you cannot see.",
+        "Check whether trays or liners lift out by hand and look beneath them.",
+        "Compare with the opposite side or a matching panel for differences in fit, fasteners or finish."
+      ],
+      "normalIndicators": [
+        "Liners and trays seat flat in the console"
+      ],
+      "anomalyIndicators": [
+        "Console floor sits higher than the liner allows",
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges",
+        "Fresh sealant, adhesive or tape"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Center console (automobile)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Center_console_(automobile)",
+        "accessedDate": "2026-12-07"
+      }
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-lower-instrument-panel",
+      "title": "Lower instrument panel (under-dash)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Dashboard",
+        "Driver side",
+        "Lower instrument panel"
+      ],
+      "summary": "Space behind and below the lower instrument panel. Many vehicles mount a driver knee airbag in the lower instrument panel on the driver side.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the space and look before reaching in; use a mirror or borescope for spaces you cannot see.",
+        "Do not pry, strike or unplug airbag modules, sensors or yellow-sleeved SRS wiring.",
+        "Compare with the opposite side or a matching panel for differences in fit, fasteners or finish."
+      ],
+      "normalIndicators": [
+        "Factory wiring clipped and taped in harnesses"
+      ],
+      "anomalyIndicators": [
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges",
+        "Fresh sealant, adhesive or tape",
+        "Wiring that does not match factory harnesses"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide (Toyota and Lexus vehicles)",
+        "publisher": "Toyota Motor Corporation",
+        "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/Toyota_Rettungsleitfaden_2018_engl_tcm-17-21658.pdf",
+        "reference": "SRS Airbags: knee airbag, p. 10",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "general_reference",
+          "title": "Honda/Acura Restraints Wiring",
+          "publisher": "I-CAR",
+          "url": "https://rts.i-car.com/crn-311.html",
+          "accessedDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-seats-and-bases",
+      "title": "Seats and seat bases",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Seats",
+        "Under and around seat bases"
+      ],
+      "summary": "Spaces under and around the seats. Front side airbags are commonly mounted in the seat frames of the driver and front passenger seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the space and look before reaching in; use a mirror or borescope for spaces you cannot see.",
+        "Do not pry, strike or unplug airbag modules, sensors or yellow-sleeved SRS wiring.",
+        "Check seat-back pockets and seat-cushion seams without cutting them.",
+        "Compare with the opposite side or a matching panel for differences in fit, fasteners or finish."
+      ],
+      "normalIndicators": [
+        "Factory upholstery seams and plastic seat trim"
+      ],
+      "anomalyIndicators": [
+        "Re-stitched or glued upholstery seams",
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges",
+        "Fresh sealant, adhesive or tape"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide (Toyota and Lexus vehicles)",
+        "publisher": "Toyota Motor Corporation",
+        "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/Toyota_Rettungsleitfaden_2018_engl_tcm-17-21658.pdf",
+        "reference": "SRS Airbags: side airbag, p. 11",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "general_reference",
+          "title": "Honda/Acura Restraints Wiring",
+          "publisher": "I-CAR",
+          "url": "https://rts.i-car.com/crn-311.html",
+          "accessedDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-headliner-roof-rails",
+      "title": "Headliner and roof rails",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Roof",
+        "Headliner and roof rails"
+      ],
+      "summary": "The headliner is a composite covering adhered to the inside of the roof. Curtain airbags are commonly mounted along the roof edge between the front and rear pillars.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry headliner edges along the roof rails: that is the curtain airbag deployment path.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look for sagging, uneven edges or a lowered section of headliner.",
+        "Compare the roof-rail trim on both sides of the vehicle.",
+        "Do not pry, strike or unplug airbag modules, sensors or yellow-sleeved SRS wiring."
+      ],
+      "normalIndicators": [
+        "Headliner flat and evenly tucked into trim"
+      ],
+      "anomalyIndicators": [
+        "Sagging or bulging headliner",
+        "Headliner edges pulled out of trim",
+        "Fresh sealant, adhesive or tape"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Headliner (material)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Headliner_(material)",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide (Toyota and Lexus vehicles)",
+          "publisher": "Toyota Motor Corporation",
+          "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/Toyota_Rettungsleitfaden_2018_engl_tcm-17-21658.pdf",
+          "reference": "SRS Airbags: curtain shield airbag, p. 12",
+          "accessedDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-door-interiors",
+      "title": "Door interiors behind the trim panel",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Doors",
+        "Inside each door",
+        "Behind the door trim panel"
+      ],
+      "summary": "A trim panel (door card) covers the inside of each door. The door body holds the retracting window and the latch, and many doors have an anti-intrusion beam spanning their length.",
+      "safetyHazards": [
+        "sharp_sheet_metal",
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Check trim-panel fit, gaps and fasteners from the cabin side.",
+        "Run each window fully down and up and listen for obstructions.",
+        "Compare with the opposite side or a matching panel for differences in fit, fasteners or finish.",
+        "Removing panels goes beyond a visual check: do it only with lawful authority and per agency policy."
+      ],
+      "normalIndicators": [
+        "Window travels fully and smoothly",
+        "Trim panel clips evenly around its edge"
+      ],
+      "anomalyIndicators": [
+        "Window will not fully retract",
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges",
+        "Fresh sealant, adhesive or tape",
+        "Wiring that does not match factory harnesses"
+      ],
+      "tools": [
+        "flashlight",
+        "trim_panel_tool",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Car door",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Car_door",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "general_reference",
+          "title": "Anti-intrusion bar",
+          "publisher": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Anti-intrusion_bar",
+          "accessedDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-pillars",
+      "title": "Pillars (A, B, C and D)",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Body",
+        "Window pillars",
+        "A / B / C / D pillar trim"
+      ],
+      "summary": "Pillars are the near-vertical roof supports around the window area: the A pillar at the windshield, the B pillar between front and rear side glass, and C and D pillars toward the rear.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Curtain airbags are commonly mounted between the front and rear pillars; do not pry pillar trim.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Check pillar trim fit and fasteners on both sides.",
+        "Do not pry, strike or unplug airbag modules, sensors or yellow-sleeved SRS wiring.",
+        "Compare with the opposite side or a matching panel for differences in fit, fasteners or finish."
+      ],
+      "normalIndicators": [
+        "Even gaps and matching factory fasteners",
+        "Uniform dust and wear compared with nearby panels"
+      ],
+      "anomalyIndicators": [
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges",
+        "Fresh sealant, adhesive or tape",
+        "Wiring that does not match factory harnesses"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Pillar (car)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Pillar_(car)",
+        "reference": "Nomenclature",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide (Toyota and Lexus vehicles)",
+          "publisher": "Toyota Motor Corporation",
+          "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/Toyota_Rettungsleitfaden_2018_engl_tcm-17-21658.pdf",
+          "reference": "SRS Airbags: curtain shield airbag, p. 12",
+          "accessedDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-rocker-panels",
+      "title": "Rocker panels (sills)",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Body",
+        "Below the door openings",
+        "Rocker panels"
+      ],
+      "summary": "The rocker is the body section below the base of the door openings.",
+      "safetyHazards": [
+        "sharp_sheet_metal",
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Check sill plates and rocker covers from the door openings.",
+        "Look along the underside of each rocker from the ground with a light.",
+        "Compare with the opposite side or a matching panel for differences in fit, fasteners or finish."
+      ],
+      "normalIndicators": [
+        "Even gaps and matching factory fasteners",
+        "Uniform dust and wear compared with nearby panels"
+      ],
+      "anomalyIndicators": [
+        "Fresh undercoating or seam sealer in one spot",
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Glossary of automotive design",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Glossary_of_automotive_design",
+        "reference": "R: Rocker",
+        "accessedDate": "2026-12-07"
+      }
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-trunk-compartment",
+      "title": "Trunk compartment",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Trunk",
+        "Main compartment"
+      ],
+      "summary": "The trunk is the vehicle's main storage compartment, closed by the trunk lid.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk lid and light the full compartment.",
+        "Light the space and look before reaching in; use a mirror or borescope for spaces you cannot see.",
+        "Check the trunk floor, side trim and the back of the rear seat for fit.",
+        "Compare with the opposite side or a matching panel for differences in fit, fasteners or finish."
+      ],
+      "normalIndicators": [
+        "Floor and side trim sit flat with factory clips"
+      ],
+      "anomalyIndicators": [
+        "Trunk floor shallower than expected",
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges",
+        "Fresh sealant, adhesive or tape"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Trunk (car)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Trunk_(car)",
+        "accessedDate": "2026-12-07"
+      }
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-spare-tire",
+      "title": "Spare tire storage",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the floor cover",
+        "Spare tire well"
+      ],
+      "summary": "The spare tire is often stored in a spare tire well, a recessed area in the trunk floor.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the floor cover by its handle or edge.",
+        "Light the space and look before reaching in; use a mirror or borescope for spaces you cannot see.",
+        "Check under and around the spare and any tool tray."
+      ],
+      "normalIndicators": [
+        "Spare and tools sit in their molded positions"
+      ],
+      "anomalyIndicators": [
+        "Floor cover sits higher than normal",
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges",
+        "Fresh sealant, adhesive or tape"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Spare tire",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Spare_tire",
+        "reference": "Storage",
+        "accessedDate": "2026-12-07"
+      }
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-quarter-panels",
+      "title": "Quarter panels and side trim",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Trunk",
+        "Sides",
+        "Quarter panels and side trim"
+      ],
+      "summary": "The quarter panel is the body panel between the rear door and the trunk or rear opening; it typically wraps around the rear wheel well. Interior side trim covers it.",
+      "safetyHazards": [
+        "sharp_sheet_metal",
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Check the interior side trim for fit and fasteners.",
+        "Open any access doors that open by hand and look inside with a light.",
+        "Compare with the opposite side or a matching panel for differences in fit, fasteners or finish."
+      ],
+      "normalIndicators": [
+        "Even gaps and matching factory fasteners",
+        "Uniform dust and wear compared with nearby panels"
+      ],
+      "anomalyIndicators": [
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges",
+        "Fresh sealant, adhesive or tape",
+        "Wiring that does not match factory harnesses"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Quarter panel",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Quarter_panel",
+        "accessedDate": "2026-12-07"
+      }
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-bumpers",
+      "title": "Bumper covers",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Exterior",
+        "Front and rear",
+        "Behind the bumper covers"
+      ],
+      "summary": "Modern bumpers are a plastic outer cover (fascia) over a reinforcement bar and an energy-absorbing core.",
+      "safetyHazards": [
+        "sharp_sheet_metal",
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look behind the lower edge of each bumper cover from the ground with a light.",
+        "Check cover fit and fasteners at the wheel openings and lower edge.",
+        "Compare with the opposite side or a matching panel for differences in fit, fasteners or finish."
+      ],
+      "normalIndicators": [
+        "Cover sits evenly with factory clips at the wheel openings"
+      ],
+      "anomalyIndicators": [
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges",
+        "Fresh sealant, adhesive or tape",
+        "Wiring that does not match factory harnesses"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Bumper (car)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bumper_(car)",
+        "accessedDate": "2026-12-07"
+      }
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-underbody-fuel-system",
+      "title": "Underbody: fuel tank and fuel lines",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Fuel tank and fuel lines"
+      ],
+      "summary": "The fuel tank and fuel lines are under the vehicle. Tank location varies by model; fuel lines run along the underbody.",
+      "safetyHazards": [
+        "fuel_lines",
+        "hot_components",
+        "sharp_sheet_metal"
+      ],
+      "safetyNote": "No cutting, prying or spark sources near the fuel system. Stop if you smell fuel or see a leak.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Inspect from the ground with a light and mirror; do not go under a vehicle that is not secured.",
+        "Let the exhaust cool before reaching near it.",
+        "Look for tank straps, shields and lines that do not match factory fit.",
+        "Compare with the opposite side or a matching panel for differences in fit, fasteners or finish."
+      ],
+      "normalIndicators": [
+        "Uniform road grime across the tank and shields"
+      ],
+      "anomalyIndicators": [
+        "Clean or shiny spots on an otherwise dirty tank or straps",
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges",
+        "Fresh sealant, adhesive or tape"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Federal Motor Vehicle Safety Standards; Fuel Systems Integrity (final rule, 68 FR 67068)",
+        "publisher": "NHTSA, Federal Register",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2003-12-01/html/03-29805.htm",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "general_reference",
+          "title": "University of Extrication: Vehicle-Fluid Management",
+          "publisher": "Firehouse",
+          "url": "https://firehouse.com/rescue/vehicle-extrication/article/21162308/ronmoore",
+          "accessedDate": "2026-12-07"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Prius 5 doors 2026- Rescue Sheet (PRIUSHV60)",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-Prius-2026.pdf",
+          "reference": "p. 2: cribbing warning for the exhaust and fuel systems",
+          "accessedDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "id": "sedan-exhaust-system",
+      "title": "Exhaust system",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Exhaust system"
+      ],
+      "summary": "The exhaust system runs under the vehicle. Its components can reach about 400 °C and stay hot for minutes after the vehicle stops.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "Even with the engine off, the exhaust system remains very hot: do not touch it.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the exhaust and heat shields from the ground with a light.",
+        "Check heat shields for fit; do not touch them until cool.",
+        "Compare with the opposite side or a matching panel for differences in fit, fasteners or finish."
+      ],
+      "normalIndicators": [
+        "Heat shields attached at factory points"
+      ],
+      "anomalyIndicators": [
+        "Heat shield bent away or re-attached with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Vehicle Fires Resulting from Hot Surface Ignition of Grass and Leaves (SAE 2017-01-1354)",
+        "publisher": "SAE International",
+        "url": "https://saemobilus.sae.org/papers/vehicle-fires-resulting-hot-surface-ignition-grass-leaves-2017-01-1354",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-5 Owner's Manual: Fuel and Emission",
+          "publisher": "Mazda North American Operations",
+          "url": "https://www.mazdausa.com/static/manuals/2025/cx-5/contents/04040106.html",
+          "accessedDate": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "lastReviewed": "2026-12-07"
+}

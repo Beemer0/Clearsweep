@@ -1,0 +1,42 @@
+{
+  "name": "clearsweep",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free, open-source, read-only field reference of vehicle OEM voids and safety-aware inspection guides for law enforcement.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "validate:content": "tsx scripts/validate-content.ts",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "prebuild": "npm run validate:content",
+    "postbuild": "tsx scripts/flatten-export-segments.ts"
+  },
+  "dependencies": {
+    "minisearch": "7.2.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.4",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.1",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "vitest": "5.1.2"
+  }
+}

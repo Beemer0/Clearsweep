@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "aliases": [
+    { "alias": "chevy", "make": "chevrolet" },
+    { "alias": "vw", "make": "volkswagen" },
+    { "alias": "vdub", "make": "volkswagen" },
+    { "alias": "subie", "make": "subaru" },
+    { "alias": "merc", "make": "mercedes-benz" },
+    { "alias": "benz", "make": "mercedes-benz" },
+    { "alias": "bimmer", "make": "bmw" },
+    { "alias": "beemer", "make": "bmw" },
+    { "alias": "caddy", "make": "cadillac" },
+
+    { "alias": "f150", "make": "ford", "model": "f-150" },
+    { "alias": "crv", "make": "honda", "model": "cr-v" },
+    { "alias": "rav 4", "make": "toyota", "model": "rav4" },
+    { "alias": "4 runner", "make": "toyota", "model": "4runner" },
+    { "alias": "caravan", "make": "dodge", "model": "grand-caravan" },
+    { "alias": "ram 1500", "make": "ram", "model": "1500" },
+
+    { "alias": "truck", "baseline": "pickup" },
+    { "alias": "crossover", "baseline": "suv" },
+    { "alias": "cuv", "baseline": "suv" },
+    { "alias": "wagon", "baseline": "suv" },
+    { "alias": "coupe", "baseline": "sedan" },
+    { "alias": "hatchback", "baseline": "sedan" },
+    { "alias": "work van", "baseline": "cargo_van" },
+    { "alias": "panel van", "baseline": "cargo_van" },
+    { "alias": "ev", "baseline": "ev_hybrid" },
+    { "alias": "electric", "baseline": "ev_hybrid" },
+    { "alias": "hybrid", "baseline": "ev_hybrid" },
+    { "alias": "phev", "baseline": "ev_hybrid" },
+    { "alias": "plug-in hybrid", "baseline": "ev_hybrid" }
+  ]
+}

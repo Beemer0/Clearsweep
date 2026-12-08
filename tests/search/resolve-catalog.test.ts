@@ -1,0 +1,106 @@
+import { describe, expect, it } from "vitest";
+import { buildCatalog, findBaselineEntry, findProfile, getCatalog } from "@/lib/catalog";
+import { orderVoids, resolveProfileVoids, type ResolvedVoid } from "@/lib/resolve";
+import { validateContent } from "@/lib/content/validate";
+import type { ContentSet } from "@/lib/content/types";
+import { VEHICLE_PATH, makeValidTree, makeVehicle, makeVoid, withFile } from "../support/factories";
+
+function contentWith(profile = makeVehicle()): ContentSet {
+  const result = validateContent(withFile(makeValidTree(), VEHICLE_PATH, profile));
+  if (result.content === null) throw new Error(`fixture invalid: ${JSON.stringify(result.errors)}`);
+  return result.content;
+}
+
+const originsOf = (voids: readonly ResolvedVoid[]) => voids.map((entry) => `${entry.origin}:${entry.id}`);
+
+describe("resolveProfileVoids (merge precedence)", () => {
+  it("lists vehicle voids, then platform voids, then body baseline, then the EV/Hybrid overlay", () => {
+    const content = contentWith();
+    const profile = content.vehicles[0]?.data;
+    if (profile === undefined) throw new Error("fixture has no profile");
+
+    const origins = originsOf(resolveProfileVoids(profile, content, "Example Make Example Model")).map(
+      (entry) => entry.split(":")[0],
+    );
+
+    const firstPlatform = origins.indexOf("platform");
+    const firstBaseline = origins.indexOf("baseline");
+    expect(origins[0]).toBe("vehicle");
+    expect(firstPlatform).toBeGreaterThan(origins.lastIndexOf("vehicle"));
+    expect(firstBaseline).toBeGreaterThan(origins.lastIndexOf("platform"));
+    expect(origins.filter((origin) => origin === "baseline")).toHaveLength(12); // suv (6) + ev_hybrid (6)
+  });
+
+  it("tags each void with its origin and origin name", () => {
+    const content = contentWith();
+    const profile = content.vehicles[0]?.data;
+    if (profile === undefined) throw new Error("fixture has no profile");
+
+    const voids = resolveProfileVoids(profile, content, "Example Make Example Model");
+
+    expect(voids[0]).toMatchObject({ origin: "vehicle", originName: "Example Make Example Model" });
+    expect(voids.find((entry) => entry.origin === "platform")?.originName).toBe("Example Platform");
+    expect(voids.find((entry) => entry.origin === "baseline")?.originName).toBe("Baseline suv");
+  });
+
+  it("leaves out excluded platform voids", () => {
+    const content = contentWith(makeVehicle({ excludedPlatformVoids: ["platform-rocker-cavity"] }));
+    const profile = content.vehicles[0]?.data;
+    if (profile === undefined) throw new Error("fixture has no profile");
+
+    expect(resolveProfileVoids(profile, content, "x").some((entry) => entry.origin === "platform")).toBe(false);
+  });
+
+  it("adds the EV/Hybrid overlay only for Hybrid or EV profiles", () => {
+    const content = contentWith(makeVehicle({ powertrains: ["ICE"] }));
+    const profile = content.vehicles[0]?.data;
+    if (profile === undefined) throw new Error("fixture has no profile");
+
+    const baselineIds = resolveProfileVoids(profile, content, "x").filter((entry) => entry.origin === "baseline");
+    expect(baselineIds.every((entry) => entry.id.startsWith("suv-"))).toBe(true);
+  });
+});
+
+describe("orderVoids", () => {
+  it("orders by origin, then least intrusive access, then title", () => {
+    const base = { originName: "x" };
+    const voids: ResolvedVoid[] = [
+      { ...makeVoid({ id: "b-trim", title: "B", accessLevel: "trim_removal" }), origin: "baseline", ...base },
+      { ...makeVoid({ id: "v-trim", title: "Z", accessLevel: "trim_removal" }), origin: "vehicle", ...base },
+      { ...makeVoid({ id: "v-visual-b", title: "B", accessLevel: "visual_only" }), origin: "vehicle", ...base },
+      { ...makeVoid({ id: "v-visual-a", title: "A", accessLevel: "visual_only" }), origin: "vehicle", ...base },
+      { ...makeVoid({ id: "p-visual", title: "A", accessLevel: "visual_only" }), origin: "platform", ...base },
+    ];
+
+    expect(orderVoids(voids).map((entry) => entry.id)).toEqual(["v-visual-a", "v-visual-b", "v-trim", "p-visual", "b-trim"]);
+  });
+});
+
+describe("getCatalog (committed content)", () => {
+  it("is built once and finds profiles and baselines by route params", () => {
+    expect(getCatalog()).toBe(getCatalog());
+    expect(findProfile("dodge", "grand-caravan", "2011-2020-gen5")).toMatchObject({ makeName: "Dodge", modelName: "Grand Caravan" });
+    expect(findProfile("dodge", "grand-caravan", "1999-2000-gen1")).toBeUndefined();
+    expect(findBaselineEntry("minivan")?.baseline.name).toBe("Minivan");
+    expect(findBaselineEntry("boat")).toBeUndefined();
+  });
+});
+
+describe("buildCatalog", () => {
+  it("builds profiles, all six baselines in order, the picker and the search dataset", () => {
+    const catalog = buildCatalog(contentWith());
+
+    expect(catalog.profiles.map((entry) => entry.profile.id)).toEqual(["example-make/example-model/2019-2024-gen3"]);
+    expect(catalog.profiles[0]).toMatchObject({ makeName: "Example Make", modelName: "Example Model", platformName: "Example Platform" });
+    expect(catalog.baselines.map((entry) => entry.baseline.id)).toEqual(["sedan", "suv", "pickup", "minivan", "cargo_van", "ev_hybrid"]);
+    expect(catalog.picker[0]?.models[0]?.profiles[0]).toEqual({
+      id: "example-make/example-model/2019-2024-gen3",
+      label: "3rd generation",
+      yearStart: 2019,
+      yearEnd: 2024,
+    });
+    expect(catalog.search.docs.map((doc) => doc.kind).sort()).toEqual(
+      ["baseline", "baseline", "baseline", "baseline", "baseline", "baseline", "make", "model", "vehicle"],
+    );
+  });
+});

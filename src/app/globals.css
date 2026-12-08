@@ -1,0 +1,148 @@
+@import "tailwindcss";
+
+/* Class-based dark mode: dark is the default (set on <html>), light is opt-in. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --color-bg: var(--cs-bg);
+  --color-surface: var(--cs-surface);
+  --color-raised: var(--cs-raised);
+  --color-ink: var(--cs-ink);
+  --color-muted: var(--cs-muted);
+  --color-line: var(--cs-line);
+  --color-accent: var(--cs-accent);
+  --color-accent-ink: var(--cs-accent-ink);
+  --color-danger: var(--cs-danger);
+  --color-danger-bg: var(--cs-danger-bg);
+  --color-danger-ink: var(--cs-danger-ink);
+  --color-warn: var(--cs-warn);
+  --color-warn-bg: var(--cs-warn-bg);
+  --color-warn-ink: var(--cs-warn-ink);
+  --color-zone: var(--cs-zone);
+  --color-zone-active: var(--cs-zone-active);
+}
+
+/* Light palette (opt-in). Body text contrast ≥ 7:1. */
+:root {
+  color-scheme: light;
+  --cs-bg: #f6f7f9;
+  --cs-surface: #ffffff;
+  --cs-raised: #eef1f5;
+  --cs-ink: #0d1117;
+  --cs-muted: #3b4453;
+  --cs-line: #b8c1cd;
+  --cs-accent: #0a58b8;
+  --cs-accent-ink: #ffffff;
+  --cs-focus: #0a58b8;
+  --cs-danger: #b3121b;
+  --cs-danger-bg: #fde7e8;
+  --cs-danger-ink: #5c070b;
+  --cs-warn: #8f5a00;
+  --cs-warn-bg: #fff3d6;
+  --cs-warn-ink: #3f2900;
+  --cs-zone: #dde4ee;
+  --cs-zone-active: #0a58b8;
+}
+
+/* Dark palette (default): high contrast for night shifts. */
+.dark {
+  color-scheme: dark;
+  --cs-bg: #0a0c10;
+  --cs-surface: #12161d;
+  --cs-raised: #1b212b;
+  --cs-ink: #f3f6fa;
+  --cs-muted: #c2cad6;
+  --cs-line: #3d4756;
+  --cs-accent: #7cc0ff;
+  --cs-accent-ink: #04121f;
+  --cs-focus: #ffd166;
+  --cs-danger: #ff6b6b;
+  --cs-danger-bg: #3a0d10;
+  --cs-danger-ink: #ffe3e3;
+  --cs-warn: #ffbf3c;
+  --cs-warn-bg: #30240a;
+  --cs-warn-ink: #ffedc4;
+  --cs-zone: #232b37;
+  --cs-zone-active: #7cc0ff;
+}
+
+:focus-visible {
+  outline: 3px solid var(--cs-focus);
+  outline-offset: 2px;
+}
+
+/* SVG zone buttons: outlines do not render on <g>, so ring the shapes instead. */
+.zone-button:focus-visible rect {
+  stroke: var(--cs-focus);
+  stroke-width: 12;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}
+
+html {
+  scroll-padding-top: 1rem;
+}
+
+/* Print field sheet: black on white, every card, no controls. */
+@media print {
+  :root,
+  .dark {
+    color-scheme: light;
+    --cs-bg: #ffffff;
+    --cs-surface: #ffffff;
+    --cs-raised: #ffffff;
+    --cs-ink: #000000;
+    --cs-muted: #222222;
+    --cs-line: #666666;
+    --cs-accent: #000000;
+    --cs-accent-ink: #ffffff;
+    --cs-danger: #000000;
+    --cs-danger-bg: #ffffff;
+    --cs-danger-ink: #000000;
+    --cs-warn: #000000;
+    --cs-warn-bg: #ffffff;
+    --cs-warn-ink: #000000;
+    --cs-zone: #eeeeee;
+    --cs-zone-active: #9a9a9a;
+  }
+
+  @page {
+    margin: 12mm;
+  }
+
+  body {
+    font-size: 11pt;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+  }
+
+  .print-diagram svg {
+    filter: grayscale(1);
+    max-height: 70mm;
+  }
+
+  a {
+    color: #000000;
+    text-decoration: underline;
+  }
+
+  .print-url[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+    word-break: break-all;
+  }
+}

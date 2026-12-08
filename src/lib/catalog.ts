@@ -1,0 +1,111 @@
+import "server-only";
+import { BASELINE_IDS, type BaselineId } from "@/schemas/enums";
+import type { Baseline } from "@/schemas/baseline";
+import type { VehicleProfile } from "@/schemas/vehicle";
+import { getContent } from "./content/repository";
+import type { ContentSet } from "./content/types";
+import { resolveBaselineVoids, resolveProfileVoids, type ResolvedVoid } from "./resolve";
+import { buildSearchDataset, type SearchDataset } from "./search-dataset";
+
+/**
+ * Build-time catalog: loads validated content once and merges it for pages
+ * (vehicle → platform → baseline voids) plus the static client search dataset.
+ */
+
+export interface ProfileEntry {
+  readonly profile: VehicleProfile;
+  readonly makeName: string;
+  readonly modelName: string;
+  readonly platformName: string | null;
+  readonly voids: readonly ResolvedVoid[];
+}
+
+export interface BaselineEntry {
+  readonly baseline: Baseline;
+  readonly voids: readonly ResolvedVoid[];
+}
+
+export interface PickerModel {
+  readonly id: string;
+  readonly name: string;
+  readonly bodyType: BaselineId;
+  readonly profiles: ReadonlyArray<{ readonly id: string; readonly label: string; readonly yearStart: number; readonly yearEnd: number | null }>;
+}
+
+export interface PickerMake {
+  readonly id: string;
+  readonly name: string;
+  readonly models: readonly PickerModel[];
+}
+
+export interface Catalog {
+  readonly profiles: readonly ProfileEntry[];
+  readonly baselines: readonly BaselineEntry[];
+  readonly picker: readonly PickerMake[];
+  readonly search: SearchDataset;
+}
+
+function names(content: ContentSet, profile: VehicleProfile): { makeName: string; modelName: string } {
+  const make = content.registry?.data.makes.find((entry) => entry.id === profile.make);
+  const model = make?.models.find((entry) => entry.id === profile.model);
+  return { makeName: make?.name ?? profile.make, modelName: model?.name ?? profile.model };
+}
+
+function profileEntry(content: ContentSet, profile: VehicleProfile): ProfileEntry {
+  const { makeName, modelName } = names(content, profile);
+  const platform = content.platforms.find((file) => file.data.id === profile.platformId)?.data;
+  return {
+    profile,
+    makeName,
+    modelName,
+    platformName: platform?.name ?? null,
+    voids: resolveProfileVoids(profile, content, `${makeName} ${modelName}`),
+  };
+}
+
+function pickerMakes(content: ContentSet): PickerMake[] {
+  return (content.registry?.data.makes ?? []).map((make) => ({
+    id: make.id,
+    name: make.name,
+    models: make.models.map((model) => ({
+      id: model.id,
+      name: model.name,
+      bodyType: model.bodyType,
+      profiles: content.vehicles
+        .map((file) => file.data)
+        .filter((profile) => profile.make === make.id && profile.model === model.id)
+        .map((profile) => ({ id: profile.id, label: profile.generation.label, yearStart: profile.generation.yearStart, yearEnd: profile.generation.yearEnd })),
+    })),
+  }));
+}
+
+export function buildCatalog(content: ContentSet): Catalog {
+  const byId = new Map(content.baselines.map((file) => [file.data.id, file.data]));
+  const baselines = BASELINE_IDS.flatMap((id) => {
+    const baseline = byId.get(id);
+    return baseline === undefined ? [] : [{ baseline, voids: resolveBaselineVoids(baseline) }];
+  });
+  return {
+    profiles: content.vehicles
+      .map((file) => profileEntry(content, file.data))
+      .sort((a, b) => `${a.makeName} ${a.modelName}`.localeCompare(`${b.makeName} ${b.modelName}`)),
+    baselines,
+    picker: pickerMakes(content),
+    search: buildSearchDataset(content),
+  };
+}
+
+let cached: Catalog | undefined;
+
+export function getCatalog(): Catalog {
+  cached ??= buildCatalog(getContent());
+  return cached;
+}
+
+export function findProfile(make: string, model: string, gen: string): ProfileEntry | undefined {
+  return getCatalog().profiles.find((entry) => entry.profile.id === `${make}/${model}/${gen}`);
+}
+
+export function findBaselineEntry(id: string): BaselineEntry | undefined {
+  return getCatalog().baselines.find((entry) => entry.baseline.id === id);
+}

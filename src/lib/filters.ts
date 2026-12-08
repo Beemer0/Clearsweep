@@ -1,0 +1,47 @@
+import { ZONE_IDS, type Powertrain, type VoidCategory, type ZoneId } from "@/schemas/enums";
+import { hasSafetyAlert } from "./hazards";
+import type { ResolvedVoid } from "./resolve";
+
+export interface VoidFilters {
+  readonly zone: ZoneId | null;
+  readonly category: VoidCategory | null;
+  readonly noToolsOnly: boolean;
+  readonly safetyOnly: boolean;
+  /** Vehicle pages: include inherited body-type baseline voids. */
+  readonly showBaseline: boolean;
+  /** Vehicle pages with more than one powertrain: hide voids for the others. */
+  readonly powertrain: Powertrain | null;
+}
+
+export const DEFAULT_FILTERS: VoidFilters = {
+  zone: null,
+  category: null,
+  noToolsOnly: false,
+  safetyOnly: false,
+  showBaseline: true,
+  powertrain: null,
+};
+
+const NO_TOOL_ACCESS = new Set(["visual_only", "no_tools"]);
+
+/** Every filter except the zone, so zone badges can count what each zone would show. */
+function matchesContent(entry: ResolvedVoid, filters: VoidFilters): boolean {
+  if (filters.category !== null && entry.category !== filters.category) return false;
+  if (filters.noToolsOnly && !NO_TOOL_ACCESS.has(entry.accessLevel)) return false;
+  if (filters.safetyOnly && !hasSafetyAlert(entry.safetyHazards)) return false;
+  if (!filters.showBaseline && entry.origin === "baseline") return false;
+  const powertrains = entry.appliesTo?.powertrains;
+  return filters.powertrain === null || powertrains === undefined || powertrains.includes(filters.powertrain);
+}
+
+export function matchesFilters(entry: ResolvedVoid, filters: VoidFilters): boolean {
+  return (filters.zone === null || entry.zone === filters.zone) && matchesContent(entry, filters);
+}
+
+/** Cards per zone under the current non-zone filters. */
+export function countByZone(voids: readonly ResolvedVoid[], filters: VoidFilters): Record<ZoneId, number> {
+  const visible = voids.filter((entry) => matchesContent(entry, filters));
+  return Object.fromEntries(
+    ZONE_IDS.map((zone) => [zone, visible.filter((entry) => entry.zone === zone).length]),
+  ) as Record<ZoneId, number>;
+}

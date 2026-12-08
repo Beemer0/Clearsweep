@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "makes": [
+    { "id": "bmw", "name": "BMW", "models": [] },
+    { "id": "cadillac", "name": "Cadillac", "models": [] },
+    { "id": "chevrolet", "name": "Chevrolet", "models": [] },
+    {
+      "id": "dodge",
+      "name": "Dodge",
+      "models": [{ "id": "grand-caravan", "name": "Grand Caravan", "bodyType": "minivan" }]
+    },
+    {
+      "id": "ford",
+      "name": "Ford",
+      "models": [{ "id": "f-150", "name": "F-150", "bodyType": "pickup" }]
+    },
+    {
+      "id": "honda",
+      "name": "Honda",
+      "models": [{ "id": "cr-v", "name": "CR-V", "bodyType": "suv" }]
+    },
+    { "id": "mercedes-benz", "name": "Mercedes-Benz", "models": [] },
+    {
+      "id": "ram",
+      "name": "Ram",
+      "models": [{ "id": "1500", "name": "1500", "bodyType": "pickup" }]
+    },
+    { "id": "subaru", "name": "Subaru", "models": [] },
+    {
+      "id": "toyota",
+      "name": "Toyota",
+      "models": [
+        { "id": "4runner", "name": "4Runner", "bodyType": "suv" },
+        { "id": "rav4", "name": "RAV4", "bodyType": "suv" }
+      ]
+    },
+    { "id": "volkswagen", "name": "Volkswagen", "models": [] }
+  ]
+}

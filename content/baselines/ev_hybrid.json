@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "id": "ev_hybrid",
+  "name": "EV / Hybrid",
+  "description": "High-voltage overlay for hybrid, plug-in hybrid and electric vehicles. Use it together with the body-type baseline: it adds where high-voltage parts typically sit.",
+  "silhouette": "sedan",
+  "overlay": "high_voltage",
+  "zones": {
+    "engine_bay_firewall": {
+      "label": "Front compartment & firewall",
+      "overview": "Under-hood power electronics and orange high-voltage cables; a front trunk (frunk) on some EVs."
+    },
+    "dash_console": {
+      "label": "Dash & console",
+      "overview": "On some models the high-voltage battery sits under the center console."
+    },
+    "cabin_seats_floor": {
+      "label": "Cabin, seats & floor",
+      "overview": "On many models the high-voltage battery sits under the rear seat or under the floor."
+    },
+    "doors_pillars_rockers": {
+      "label": "Doors, pillars & rockers",
+      "overview": "The cited responder guides list no high-voltage parts here: use the body-type baseline, and treat any orange cable as high voltage."
+    },
+    "undercarriage_bumpers": {
+      "label": "Undercarriage & bumpers",
+      "overview": "Battery packs and orange high-voltage cables can run under the vehicle."
+    },
+    "cargo_trunk_quarters": {
+      "label": "Cargo, trunk & quarters",
+      "overview": "On some models the high-voltage battery sits in the luggage compartment."
+    }
+  },
+  "voids": [
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "accessLevel": "visual_only",
+      "tools": [
+        "flashlight"
+      ],
+      "anomalyIndicators": [
+        "Orange cables re-routed, cut or spliced",
+        "Battery covers or shields with tool marks or non-factory fasteners"
+      ],
+      "normalIndicators": [
+        "Orange cables in factory clips and conduits"
+      ],
+      "id": "hv-under-hood-cables",
+      "title": "High-voltage cables and components under the hood",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front compartment",
+        "Power electronics and cabling"
+      ],
+      "summary": "High-voltage power cables are identified by an orange outer covering.",
+      "safetyNote": "A silent vehicle may still be on: confirm it is off and secured per the OEM emergency response guide before inspecting.",
+      "inspectionSteps": [
+        "A silent vehicle may still be on: confirm it is off and secured per the OEM emergency response guide before inspecting.",
+        "Identify orange cables before looking closer.",
+        "Do not touch, cut or breach orange high-voltage cables or battery covers. Treat the system as live unless the OEM emergency response guide says otherwise."
+      ],
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide (Toyota and Lexus vehicles)",
+        "publisher": "Toyota Motor Corporation",
+        "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/Toyota_Rettungsleitfaden_2018_engl_tcm-17-21658.pdf",
+        "reference": "High voltage power cables, p. 23",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "general_reference",
+          "title": "FMVSS No. 305: Electric-powered vehicles: electrolyte spillage and electrical shock protection",
+          "publisher": "NHTSA, 49 CFR 571.305",
+          "reference": "49 CFR 571.305, S5.4.1.2 High voltage cables",
+          "accessedDate": "2026-12-07"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Prius 5 doors 2026- Rescue Sheet (PRIUSHV60)",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-Prius-2026.pdf",
+          "reference": "p. 1: lack of engine noise",
+          "accessedDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "tools": [
+        "flashlight"
+      ],
+      "anomalyIndicators": [
+        "Liner floor shallower than expected",
+        "Non-factory screws, rivets or brackets",
+        "Tool marks or bent clips around the edges"
+      ],
+      "normalIndicators": [
+        "Molded liner seats flat"
+      ],
+      "id": "hv-frunk",
+      "title": "Front trunk (frunk)",
+      "zone": "engine_bay_firewall",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front compartment",
+        "Front trunk"
+      ],
+      "summary": "Some electric vehicles have a front storage compartment, occasionally called a frunk.",
+      "inspectionSteps": [
+        "Open the front lid per the owner's manual.",
+        "Light the space and look before reaching in; use a mirror or borescope for spaces you cannot see.",
+        "Do not remove compartment liners that hide high-voltage parts."
+      ],
+      "source": {
+        "type": "general_reference",
+        "title": "Trunk (car)",
+        "publisher": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Trunk_(car)",
+        "reference": "Designs",
+        "accessedDate": "2026-12-07"
+      }
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "accessLevel": "visual_only",
+      "tools": [
+        "flashlight"
+      ],
+      "anomalyIndicators": [
+        "Orange cables re-routed, cut or spliced",
+        "Battery covers or shields with tool marks or non-factory fasteners"
+      ],
+      "normalIndicators": [
+        "Orange cables in factory clips and conduits"
+      ],
+      "id": "hv-battery-center-console",
+      "title": "High-voltage battery under the center console",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Beneath (some models)"
+      ],
+      "summary": "On some models the high-voltage battery is under the center console.",
+      "inspectionSteps": [
+        "A silent vehicle may still be on: confirm it is off and secured per the OEM emergency response guide before inspecting.",
+        "Inspect console storage visually only.",
+        "Do not touch, cut or breach orange high-voltage cables or battery covers. Treat the system as live unless the OEM emergency response guide says otherwise."
+      ],
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide (Toyota and Lexus vehicles)",
+        "publisher": "Toyota Motor Corporation",
+        "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/Toyota_Rettungsleitfaden_2018_engl_tcm-17-21658.pdf",
+        "reference": "High Voltage Battery, p. 26",
+        "accessedDate": "2026-12-07"
+      }
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "accessLevel": "visual_only",
+      "tools": [
+        "flashlight"
+      ],
+      "anomalyIndicators": [
+        "Orange cables re-routed, cut or spliced",
+        "Battery covers or shields with tool marks or non-factory fasteners"
+      ],
+      "normalIndicators": [
+        "Orange cables in factory clips and conduits"
+      ],
+      "id": "hv-battery-rear-seat-floor",
+      "title": "High-voltage battery under the rear seat or floor",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Under the rear seat or floor"
+      ],
+      "summary": "High-voltage batteries are commonly mounted under the rear seats or under the floor.",
+      "inspectionSteps": [
+        "A silent vehicle may still be on: confirm it is off and secured per the OEM emergency response guide before inspecting.",
+        "Inspect around seats visually only; do not lift battery covers.",
+        "Do not touch, cut or breach orange high-voltage cables or battery covers. Treat the system as live unless the OEM emergency response guide says otherwise."
+      ],
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide (Toyota and Lexus vehicles)",
+        "publisher": "Toyota Motor Corporation",
+        "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/Toyota_Rettungsleitfaden_2018_engl_tcm-17-21658.pdf",
+        "reference": "High Voltage Battery, p. 26",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Prius 5 doors 2026- Rescue Sheet (PRIUSHV60)",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-Prius-2026.pdf",
+          "reference": "p. 4: never breach the battery assembly cover",
+          "accessedDate": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "accessLevel": "visual_only",
+      "tools": [
+        "flashlight"
+      ],
+      "anomalyIndicators": [
+        "Orange cables re-routed, cut or spliced",
+        "Battery covers or shields with tool marks or non-factory fasteners"
+      ],
+      "normalIndicators": [
+        "Orange cables in factory clips and conduits"
+      ],
+      "id": "hv-battery-luggage",
+      "title": "High-voltage battery in the luggage compartment",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Luggage compartment",
+        "Under or behind the floor or rear seat (some models)"
+      ],
+      "summary": "On some models the high-voltage battery is in the luggage compartment.",
+      "inspectionSteps": [
+        "A silent vehicle may still be on: confirm it is off and secured per the OEM emergency response guide before inspecting.",
+        "Lift only floor covers that open by hand; do not open battery covers.",
+        "Do not touch, cut or breach orange high-voltage cables or battery covers. Treat the system as live unless the OEM emergency response guide says otherwise."
+      ],
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide (Toyota and Lexus vehicles)",
+        "publisher": "Toyota Motor Corporation",
+        "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/Toyota_Rettungsleitfaden_2018_engl_tcm-17-21658.pdf",
+        "reference": "High Voltage Battery, p. 26",
+        "accessedDate": "2026-12-07"
+      }
+    },
+    {
+      "verificationLevel": "general_anatomy",
+      "lastVerified": "2026-12-07",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "accessLevel": "visual_only",
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "anomalyIndicators": [
+        "Orange cables re-routed, cut or spliced",
+        "Battery covers or shields with tool marks or non-factory fasteners"
+      ],
+      "normalIndicators": [
+        "Orange cables in factory clips and conduits"
+      ],
+      "id": "hv-underbody-battery-cables",
+      "title": "Underbody battery pack and high-voltage cables",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Battery pack and cable runs"
+      ],
+      "summary": "High-voltage batteries can be mounted in the undercarriage, and orange high-voltage cables run under the vehicle.",
+      "inspectionSteps": [
+        "A silent vehicle may still be on: confirm it is off and secured per the OEM emergency response guide before inspecting.",
+        "Inspect from the ground only; do not place jacks or cribbing under high-voltage cables or the battery.",
+        "Do not touch, cut or breach orange high-voltage cables or battery covers. Treat the system as live unless the OEM emergency response guide says otherwise."
+      ],
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide (Toyota and Lexus vehicles)",
+        "publisher": "Toyota Motor Corporation",
+        "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/Toyota_Rettungsleitfaden_2018_engl_tcm-17-21658.pdf",
+        "reference": "High Voltage Battery, p. 26",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Prius 5 doors 2026- Rescue Sheet (PRIUSHV60)",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-Prius-2026.pdf",
+          "reference": "p. 2: cribbing warning for high-voltage cables",
+          "accessedDate": "2026-12-07"
+        }
+      ]
+    }
+  ],
+  "lastReviewed": "2026-12-07"
+}

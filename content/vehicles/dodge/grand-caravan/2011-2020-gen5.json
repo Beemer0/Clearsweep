@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "id": "dodge/grand-caravan/2011-2020-gen5",
+  "make": "dodge",
+  "model": "grand-caravan",
+  "generation": {
+    "label": "5th generation, 2011–2020 (post-refresh)",
+    "yearStart": 2011,
+    "yearEnd": 2020
+  },
+  "bodyType": "minivan",
+  "powertrains": ["ICE"],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2008 Dodge Grand Caravan and Chrysler Town & Country Minivans Raise the Bar for the Minivan Segment",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=6492",
+      "reference": "Fifth generation begins with the 2008 model year",
+      "accessedDate": "2026-12-07"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "The Originator is Back with an All-new Attitude — The 2011 Dodge Grand Caravan: New Heart, New Moves, New Soul",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=10224",
+      "reference": "2011 refresh: new interior and 3.6-liter Pentastar V-6",
+      "accessedDate": "2026-12-07"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "FCA Canada: 2020 Dodge Grand Caravan Fact Sheet",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=21029",
+      "reference": "2020 model: 3.6-litre Pentastar V-6",
+      "accessedDate": "2026-12-07"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Windsor Assembly Plant",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=344",
+      "reference": "Dodge Grand Caravan production ended August 21, 2020",
+      "accessedDate": "2026-12-07"
+    }
+  ],
+  "voids": [
+    {
+      "id": "gc-glove-compartments",
+      "title": "Upper and lower glove compartments",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": ["Instrument panel", "Passenger side", "Upper and lower glove compartments"],
+      "summary": "Two glove compartments on the passenger side of the instrument panel. The upper door opens with the release button on its left side; the lower opens with its release handle, which includes the lock.",
+      "safetyHazards": ["srs_airbag_wiring"],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment. The manual says to place no objects over or near it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the upper compartment with the release button on the left side of its door.",
+        "Open the lower compartment with its release handle (it may be locked).",
+        "Light both compartments and look at their back walls and floors.",
+        "Do not pry the instrument panel above the compartments: that is the air bag area."
+      ],
+      "normalIndicators": ["Molded compartment walls with factory clips"],
+      "anomalyIndicators": ["Cut or re-glued compartment walls", "Non-factory screws or tool marks"],
+      "tools": ["flashlight"],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Dodge Grand Caravan Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Grand_Caravan/P136127_20_RT_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Getting To Know Your Vehicle: Upper And Lower Glove Compartments, p. 57; Safety: SRS, p. 106",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Caravan Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://web.archive.org/web/20120916162716id_/http://www.dodge.com/download/pdf/manuals/2011-Grand_Caravan-OM-4th.pdf",
+          "reference": "Storage: Glove Compartments, pp. 217–218; SRS, p. 75",
+          "accessedDate": "2026-12-07"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "gc-super-console",
+      "title": "Super Console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": ["Cabin", "Between the front seats", "Super Console"],
+      "summary": "Optional front console with a front lower pass-through, top forward and rearward bins behind sliding tambour doors, and a rear pull-out drawer.",
+      "safetyHazards": ["blind_reach_sharps"],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Slide open the tambour doors over the top forward and rearward bins.",
+        "Pull out the rear drawer and check the front lower pass-through.",
+        "Light each space and look before reaching in.",
+        "Lift the front bin liner: the spare-tire winch drive nut sits beneath it on Super Console models."
+      ],
+      "normalIndicators": ["Bin liners seat flat; drawer slides its full travel"],
+      "anomalyIndicators": ["Drawer stops short of full travel", "Bin floor higher than the liner allows"],
+      "tools": ["flashlight", "inspection_mirror"],
+      "appliesTo": { "trimNote": "If equipped (Super Console)" },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Dodge Grand Caravan Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Grand_Caravan/P136127_20_RT_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Getting To Know Your Vehicle: Super Console – If Equipped, pp. 58–59; spare tire winch access, pp. 158–160",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Caravan Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://web.archive.org/web/20120916162716id_/http://www.dodge.com/download/pdf/manuals/2011-Grand_Caravan-OM-4th.pdf",
+          "reference": "Super Console – If Equipped, pp. 229–231",
+          "accessedDate": "2026-12-07"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "gc-second-row-floor-bins",
+      "title": "2nd-row Stow 'n Go floor storage bins",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": ["Cabin", "Floor in front of the 2nd-row seats", "Stow 'n Go storage bins"],
+      "summary": "Storage bins in the floor in front of the second-row seats. The second-row Stow 'n Go seats fold into them; with the seats upright the bins are open storage.",
+      "safetyHazards": ["blind_reach_sharps"],
+      "safetyNote": "Each bin has a glow-in-the-dark emergency release lever inside. The manual warns that a person trapped in a bin can suffocate.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Make sure the second-row seats are upright.",
+        "Pull up the storage bin latch to open each cover.",
+        "Light the bin and look before reaching in.",
+        "Compare the depth and lining of the left and right bins."
+      ],
+      "normalIndicators": ["Left and right bins of matching depth and lining"],
+      "anomalyIndicators": ["One bin shallower than the other", "Fresh adhesive or non-factory fasteners in the bin"],
+      "tools": ["flashlight", "inspection_mirror"],
+      "appliesTo": { "trimNote": "If equipped (Stow 'n Go seating)" },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Dodge Grand Caravan Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Grand_Caravan/P136127_20_RT_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Getting To Know Your Vehicle: Second Row Stow 'n Go, pp. 18–20; Second Row Seat Storage Bins, pp. 60–61",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Caravan Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://web.archive.org/web/20120916162716id_/http://www.dodge.com/download/pdf/manuals/2011-Grand_Caravan-OM-4th.pdf",
+          "reference": "Stow 'n Go Seating, pp. 139–143; Second Row Seat Storage Bins, pp. 220–223",
+          "accessedDate": "2026-12-07"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "gc-rear-storage-bin",
+      "title": "Rear storage bin behind the 3rd row",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": ["Rear cargo area", "Behind the 3rd row", "Storage bin"],
+      "summary": "A storage bin in the rear cargo floor behind the third row. The third-row seats tumble rearward into it when folded; with the seats up it is open storage.",
+      "safetyHazards": ["blind_reach_sharps"],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and make sure the third-row seats are upright.",
+        "Light the storage bin and look before reaching in.",
+        "Check the bin floor and side walls for fit and fasteners."
+      ],
+      "normalIndicators": ["Bin floor and walls of uniform molded lining"],
+      "anomalyIndicators": ["Bin floor higher than expected", "Fresh adhesive, tape or non-factory fasteners"],
+      "tools": ["flashlight", "inspection_mirror"],
+      "appliesTo": { "trimNote": "If equipped (third-row Stow 'n Go)" },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Dodge Grand Caravan Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Grand_Caravan/P136127_20_RT_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Getting To Know Your Vehicle: Manually Folding Third Row Seats, pp. 22–23",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Caravan Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://web.archive.org/web/20120916162716id_/http://www.dodge.com/download/pdf/manuals/2011-Grand_Caravan-OM-4th.pdf",
+          "reference": "Manually Folding Third Row Seats, pp. 156–158",
+          "accessedDate": "2026-12-07"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "gc-jack-stowage",
+      "title": "Jack and tool stowage (rear left trim panel)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": ["Rear cargo area", "Left side", "Behind the rear left side trim panel"],
+      "summary": "The jack and its tools are stowed behind the rear left side trim panel in the rear cargo area. The cover releases by turning its two latches.",
+      "safetyHazards": ["blind_reach_sharps"],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Turn the two cover latches to release the cover.",
+        "Light the space and look before reaching in.",
+        "Check that the jack and tools sit in their factory positions.",
+        "Compare the panel fit with the right side trim."
+      ],
+      "normalIndicators": ["Jack and tools held in their molded positions"],
+      "anomalyIndicators": ["Jack or tools missing with the space filled", "Non-factory fasteners on the cover"],
+      "tools": ["flashlight"],
+      "appliesTo": { "trimNote": "If equipped" },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Dodge Grand Caravan Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Grand_Caravan/P136127_20_RT_OM_EN_USC_DIGITAL.pdf",
+        "reference": "In Case Of Emergency: Jack Location, p. 157",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Caravan Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://web.archive.org/web/20120916162716id_/http://www.dodge.com/download/pdf/manuals/2011-Grand_Caravan-OM-4th.pdf",
+          "reference": "Jack Location, p. 440",
+          "accessedDate": "2026-12-07"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    },
+    {
+      "id": "gc-underbody-spare-winch",
+      "title": "Spare tire on the underbody winch",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": ["Underbody", "Center, between the front doors", "Spare tire winch carrier"],
+      "summary": "The spare tire is stowed under the center of the vehicle, between the front doors, on a cable winch. The winch drive nut is on the floor under a plastic cap at the front of the floor console (under the front bin liner on Super Console models).",
+      "safetyHazards": ["sharp_sheet_metal"],
+      "safetyNote": "The manual says to lower the spare only with the winch T-handle (not power tools), and warns that a spare not properly stowed can be thrown forward in a crash.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and the winch cable from the ground with a light.",
+        "Find the winch drive nut under the plastic cap at the front of the floor console.",
+        "Lowering the spare uses the vehicle's own winch tool per the owner's manual; do not use power tools.",
+        "Check that the spare sits flat against the underbody with the cable taut."
+      ],
+      "normalIndicators": ["Spare held flat and tight against the underbody"],
+      "anomalyIndicators": ["Spare hanging low or tilted", "Non-factory straps, brackets or fasteners at the carrier"],
+      "tools": ["flashlight", "inspection_mirror", "creeper_or_mat"],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Dodge Grand Caravan Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Grand_Caravan/P136127_20_RT_OM_EN_USC_DIGITAL.pdf",
+        "reference": "In Case Of Emergency: Spare Tire Removal, pp. 158–160; Spare Tire Stowing, pp. 163–164",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Caravan Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://web.archive.org/web/20120916162716id_/http://www.dodge.com/download/pdf/manuals/2011-Grand_Caravan-OM-4th.pdf",
+          "reference": "Spare Tire, pp. 441–446",
+          "accessedDate": "2026-12-07"
+        }
+      ],
+      "lastVerified": "2026-12-07"
+    }
+  ],
+  "lastReviewed": "2026-12-07"
+}
