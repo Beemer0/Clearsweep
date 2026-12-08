@@ -6,7 +6,7 @@ A free, open-source, read-only field reference of vehicle OEM voids, factory hid
 - Hazards first: every entry leads with its safety hazards.
 - Verified or absent: every vehicle-specific fact cites its source and verification level.
 
-**Status:** pre-release (0.1). In place: the six body-type guides, search and the make/model/year picker, the first verified vehicle profile, the About page, and offline use after one visit (M1–M4, M6). In progress: M5 field polish (print field sheet, accessibility pass, Playwright end-to-end suite). Not yet deployed.
+**Status:** pre-release (0.1). In place: the six body-type guides, search and the make/model/year picker, the first verified vehicle profile, the About page, the print field sheet, offline use after one visit, and the Playwright end-to-end suite (M1–M4, M6, most of M5). In progress: the rest of the M5 accessibility pass. Not yet deployed.
 
 ## Docs
 
