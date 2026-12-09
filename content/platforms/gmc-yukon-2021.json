@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 1,
+  "id": "gmc-yukon-2021",
+  "name": "GMC Yukon and Yukon XL (2021–present)",
+  "description": "Voids common to the GMC Yukon and Yukon XL from the 2021 model year. GM publishes one combined Yukon/Yukon XL/Denali owner's manual per model year; each void is documented in the manuals for the years it applies to.",
+  "bodyTypes": [
+    "suv"
+  ],
+  "voids": [
+    {
+      "id": "gmcyk-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "Lockable glove box in the instrument panel. It opens by lifting its handle and locks with the mechanical key from the remote key.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger frontal airbag is in the passenger-side instrument panel. The manuals say not to open or break airbag coverings.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the glove box handle to open it; if it is locked, use the mechanical key from the remote key.",
+        "Light the compartment and look before reaching in.",
+        "Check the floor and back wall of the bin by sight.",
+        "Do not pry the instrument panel or open any airbag covering."
+      ],
+      "normalIndicators": [
+        "Bin sits evenly in its opening; lid and lock work by hand",
+        "2027 with a front passenger display: an HDMI port and a USB-C charge port inside (factory)"
+      ],
+      "anomalyIndicators": [
+        "Tool marks, cut or re-glued bin walls",
+        "Non-factory fasteners in or around the bin"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 GMC Yukon/Yukon XL/Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_84266976D_2025MAY13_4P.pdf",
+        "reference": "Glove Box, p. 91; Keys, p. 8; Where Are the Airbags?, p. 63; Airbag System Check, p. 71",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Yukon/Yukon XL/Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/yukon-yukon-xl/27_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_85836476A_2026JUL15.pdf",
+          "reference": "Instrument Panel Overview callout 13, p. 6; Glove Box, p. 98; Infotainment System: Consumer Ports, p. 158",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Yukon/Yukon XL/Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/yukon-yukon-xl/27_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_85836476A_2026JUL15.pdf",
+          "reference": "Where Are the Airbags?, p. 68; Airbag System Check, p. 76",
+          "accessedDate": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "gmcyk-instrument-panel-storage",
+      "title": "Instrument panel storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Storage compartment"
+      ],
+      "summary": "A storage space on the instrument panel. Where it is covered, the 2021 and 2024 manuals say to press the button and slide the cover open until it locks (pressing the button again lets the door close on its own); the 2025 and 2027 manuals say the cover lifts open when the button is pressed and latches with a click when pulled down.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "If the storage is covered, press the button: depending on the year the cover slides open until it locks, or lifts open.",
+        "Light the space and look before reaching in.",
+        "Close the cover as found: press the button to release a sliding cover, or pull a lift cover down until it clicks.",
+        "Do not pry the instrument panel around the opening."
+      ],
+      "normalIndicators": [
+        "Cover opens and closes smoothly by hand"
+      ],
+      "anomalyIndicators": [
+        "Cover that will not close",
+        "Tool marks or non-factory fasteners around the opening"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09",
+      "appliesTo": {
+        "trimNote": "If equipped (2021 and 2024 manuals)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 GMC Yukon/Yukon XL/Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_84266976D_2025MAY13_4P.pdf",
+        "reference": "Instrument Panel Overview callout 12, p. 5; Instrument Panel Storage, p. 91",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 GMC Yukon/Yukon XL/Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_GMC_Yukon_Yukon_Denali_XL_OM_en_US_U_17746371D_2025JUN26_4P.pdf",
+          "reference": "Instrument Panel Overview callout 12, p. 5; Instrument Panel Storage, p. 92",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 GMC Yukon/Yukon XL/Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/gmc/yukon/25_GMC_Yukon_Yukon_Denali_XL_OM_en_US_U_17942154C_2025FEB06_3P.pdf",
+          "reference": "Instrument Panel Overview callout 10, p. 5; Instrument Panel Storage, p. 96",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Yukon/Yukon XL/Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/yukon-yukon-xl/27_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_85836476A_2026JUL15.pdf",
+          "reference": "Instrument Panel Overview callout 10, p. 6; Instrument Panel Storage, p. 98",
+          "accessedDate": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "gmcyk-center-console",
+      "title": "Center console (bucket seats), incl. power-sliding console bin",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front bucket seats",
+        "Center console"
+      ],
+      "summary": "Center console between the front bucket seats. The lid opens with a latch; inside there may be a removable storage tray, an SD card holder (the manuals say the navigation SD card should not be removed), an auxiliary jack and USB ports. With the power-sliding console, a control on the overhead console moves it forward and rearward; fully rearward, a storage bin under the armrest opens with a handle.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "If equipped, the front center airbag is in the inboard side of the driver seatback. The manuals say not to use console accessories that block its inflation path, or to lean on the console.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the latch and lift the lid; lift out the removable tray if there is one.",
+        "Light the console bin and look before reaching in.",
+        "If the console slides, hold the rearward control on the overhead console to move it fully back.",
+        "Pull the handle to open the storage bin under the armrest; light it and look before reaching in.",
+        "Do not strike or pry near the inboard side of the driver seatback (front center airbag, if equipped).",
+        "Return the console and bin as found; the 2027 manual says the bin should be fully back and latched with no gap."
+      ],
+      "normalIndicators": [
+        "Tray and bin liners seat flat",
+        "Console slides its full travel",
+        "SD card in its holder (used for navigation)"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners in a bin"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09",
+      "appliesTo": {
+        "trimNote": "Bucket seats; power-sliding console and front center airbag if equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 GMC Yukon/Yukon XL/Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_84266976D_2025MAY13_4P.pdf",
+        "reference": "Center Console Storage, pp. 93–95; Airbag System, pp. 61–62; Where Are the Airbags?, pp. 63–64",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Yukon/Yukon XL/Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/yukon-yukon-xl/27_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_85836476A_2026JUL15.pdf",
+          "reference": "Center Console Storage, pp. 100–102; Airbag System, pp. 66–67; Where Are the Airbags?, pp. 68–69",
+          "accessedDate": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "gmcyk-console-hidden-drawer",
+      "title": "Hidden drawer under the power-sliding console bin (2021 launch release)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Power Sliding Center Console",
+        "Under the main storage bin"
+      ],
+      "summary": "GMC's 2021 launch release says that when the available Power Sliding Center Console (Denali, AT4 and SLT) slides back, it opens a space for a purse or bag and an additional hidden drawer underneath the console's main storage bin, for secure storage. The owner's manuals do not describe the drawer or how it opens.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Move the power-sliding console fully rearward with its control on the overhead console (see the center console card).",
+        "Light the space this opens and look for the drawer under the main storage bin.",
+        "The release does not say how the drawer opens: look only, and do not force or pry it."
+      ],
+      "anomalyIndicators": [
+        "Tool marks or damage around the drawer",
+        "Non-factory fasteners, tape or adhesive under the console"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2021
+        },
+        "trimNote": "Power Sliding Center Console (Denali, AT4, SLT) per the launch release"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "GMC Reveals the Next-Generation Yukon and Yukon XL",
+        "publisher": "General Motors (GMC Pressroom)",
+        "url": "https://pressroom.gmc.com/content/Pages/vehicle/us/en/gmc/yukon-denali-yukon-xl-denali/2021/jcr%3acontent/iconrow/wordfile/file.res/2021%20GMC%20Yukon%20Announcement%20-%20UPDATE.docx",
+        "reference": "Jan. 14, 2020 release (Word file): Class-Leading Power Sliding Center Console",
+        "accessedDate": "2026-12-09"
+      },
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gmcyk-front-bench-storage",
+      "title": "Front center seat storage (bench seat)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front bench seat, center position",
+        "Armrest and floor console storage"
+      ],
+      "summary": "With a front bench seat, the front center armrest folds down to reveal a storage area with cupholders; its lid opens with a button and may hold a removable divider. The manuals also describe front center seat (floor console) storage that opens with a latch and locks with the mechanical key.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the front center armrest down.",
+        "Press the button and lift the lid; lift out the divider if there is one.",
+        "For the floor console storage, press the latch and lift; if it is locked, use the mechanical key from the remote key.",
+        "Light each space and look before reaching in."
+      ],
+      "normalIndicators": [
+        "Divider and liner seat flat"
+      ],
+      "anomalyIndicators": [
+        "Storage floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09",
+      "appliesTo": {
+        "trimNote": "If equipped (front bench seat)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 GMC Yukon/Yukon XL/Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_84266976D_2025MAY13_4P.pdf",
+        "reference": "Center Console Storage (Bench Seat), p. 93; Floor Console Storage, p. 95",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Yukon/Yukon XL/Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/yukon-yukon-xl/27_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_85836476A_2026JUL15.pdf",
+          "reference": "Center Console Storage (Bench Seat), p. 100; Floor Console Storage, p. 102",
+          "accessedDate": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "gmcyk-cabin-air-filter-access",
+      "title": "Cabin air filter access through the glove box bin",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box bin removed",
+        "Passenger compartment air filter door"
+      ],
+      "summary": "The passenger compartment air filter sits behind a filter door that is reached by lowering and removing the glove box bin by hand.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger frontal airbag is in the passenger-side instrument panel. Do not probe or unplug anything behind the bin.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the lower glove box door fully.",
+        "Press the sides of the bin inward past the stoppers and rotate it down.",
+        "Unsnap the dampener to lift the bin out.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "To see the filter, pull the lever on the left side of the filter door and slide the door left.",
+        "Reinstall the filter door and glove box bin in reverse order."
+      ],
+      "normalIndicators": [
+        "Filter door closed and seated"
+      ],
+      "anomalyIndicators": [
+        "Filter door missing or forced",
+        "Objects in the filter housing or behind the bin"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 GMC Yukon/Yukon XL/Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_84266976D_2025MAY13_4P.pdf",
+        "reference": "Passenger Compartment Air Filter, pp. 214–215; Where Are the Airbags?, p. 63",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Yukon/Yukon XL/Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/yukon-yukon-xl/27_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_85836476A_2026JUL15.pdf",
+          "reference": "Passenger Compartment Air Filter, pp. 183–184; Where Are the Airbags?, p. 68",
+          "accessedDate": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "gmcyk-rear-underfloor-storage",
+      "title": "Rear cargo underfloor storage and jacking tools",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Floor",
+        "Under the load floor"
+      ],
+      "summary": "Storage in the rear cargo floor, under a load floor that lifts by its handle. The manuals also keep the jacking tools (jack handle, extensions and wheel wrench) under the load floor in a tool bag held by hook-and-loop straps.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "From the rear cargo area, lift the load floor by its handle.",
+        "Light the whole space and look before reaching in.",
+        "Check that the tool bag holds only the jacking tools and is held by its straps.",
+        "Lower the load floor and check that it sits flat."
+      ],
+      "normalIndicators": [
+        "Tool bag strapped in place under the load floor"
+      ],
+      "anomalyIndicators": [
+        "Load floor sits higher than normal",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 GMC Yukon/Yukon XL/Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_84266976D_2025MAY13_4P.pdf",
+        "reference": "Rear Storage, p. 93; Removing the Spare Tire and Tools, p. 368; Storing the Tools, p. 377",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Yukon/Yukon XL/Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/yukon-yukon-xl/27_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_85836476A_2026JUL15.pdf",
+          "reference": "Rear Storage, p. 100; Removing the Spare Tire and Tools, p. 387; Storing the Tools, p. 397",
+          "accessedDate": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "gmcyk-jack-trim-panel",
+      "title": "Jack stowage behind the driver-side cargo trim panel door",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Driver side, over the wheelhouse",
+        "Trim panel door"
+      ],
+      "summary": "The jack, and the wheel blocks if equipped, sit in a bracket behind a door in the driver-side trim panel over the wheelhouse, clamped by the jack knob. The third-row driver-side seat may need folding to reach the door.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Fold the third-row driver-side seat if it blocks the door.",
+        "Pull the trim panel door open.",
+        "Light the space and look before reaching in.",
+        "Check that only the jack and wheel blocks are in the bracket; leave them clamped unless needed.",
+        "Close the trim panel door."
+      ],
+      "normalIndicators": [
+        "Jack held tight in its bracket by the knob"
+      ],
+      "anomalyIndicators": [
+        "Jack missing with the space filled",
+        "Door that does not close flush; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 GMC Yukon/Yukon XL/Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_84266976D_2025MAY13_4P.pdf",
+        "reference": "Removing the Spare Tire and Tools, p. 368; Storing the Tools, p. 377",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Yukon/Yukon XL/Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/yukon-yukon-xl/27_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_85836476A_2026JUL15.pdf",
+          "reference": "Removing the Spare Tire and Tools, pp. 387–388; Storing the Tools, p. 397",
+          "accessedDate": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "gmcyk-underbody-spare-hoist",
+      "title": "Spare tire on the rear underbody hoist",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire hoist"
+      ],
+      "summary": "The spare tire is carried under the rear of the vehicle on a cable hoist, valve stem up. It is lowered with the vehicle's jack-handle extensions and wheel wrench through the hoist shaft access hole in the rear bumper, behind a cover (the 2027 manual calls it the spare tire lock cover), after the spare tire lock is removed with the mechanical key. The 2027 manual says a flat tire must be stored inside the vehicle with the hoist raised without a tire; earlier manuals say so for certain tire sizes.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to use power tools on the hoist, do not recommend an air wrench, and say to use only the supplied tools.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and hoist cable from behind the vehicle with a light.",
+        "Find the cover on the rear bumper; the spare tire lock is behind it.",
+        "Lowering the spare uses the vehicle's own extensions and wheel wrench per the owner's manual; do not use power tools.",
+        "A correctly stowed spare sits fully against the underside and does not move when pushed."
+      ],
+      "normalIndicators": [
+        "Spare held fully against the underside, valve stem up"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the hoist"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 GMC Yukon/Yukon XL/Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_84266976D_2025MAY13_4P.pdf",
+        "reference": "Removing the Spare Tire and Tools, pp. 369–370; Storing a Flat or Spare Tire and Tools, pp. 374–377",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Yukon/Yukon XL/Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/yukon-yukon-xl/27_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_85836476A_2026JUL15.pdf",
+          "reference": "Removing the Spare Tire and Tools, pp. 389–390; Storing a Flat or Spare Tire and Tools, pp. 395–398",
+          "accessedDate": "2026-12-09"
+        }
+      ]
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}

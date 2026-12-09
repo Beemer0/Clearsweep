@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "gmc/yukon/2021-present-my2021",
+  "make": "gmc",
+  "model": "yukon",
+  "generation": {
+    "label": "2021–present (next generation for 2021; refreshed for 2025)",
+    "yearStart": 2021,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "platformId": "gmc-yukon-2021",
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "GMC Reveals the Next-Generation Yukon and Yukon XL",
+      "publisher": "General Motors (GMC Pressroom)",
+      "url": "https://pressroom.gmc.com/content/Pages/vehicle/us/en/gmc/yukon-denali-yukon-xl-denali/2021/jcr%3acontent/iconrow/wordfile/file.res/2021%20GMC%20Yukon%20Announcement%20-%20UPDATE.docx",
+      "reference": "Jan. 14, 2020 release (Word file): next-generation 2021 Yukon and Yukon XL; 5.3L, 6.2L V8, 3.0L turbo-diesel",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2021 Yukon Denali (fact sheet)",
+      "publisher": "General Motors (GMC Pressroom)",
+      "url": "https://pressroom.gmc.com/content/dam/Media/images/US/Vehicles/GMC/YukonAndYukonDenali/2021/2021%20GMC%20Yukon%20Denali%20-%20060321.pdf",
+      "reference": "\"All-new\" for 2021; new chassis design",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Made to reign: the new 2025 GMC Yukon",
+      "publisher": "General Motors (GM News)",
+      "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/aug/0819-yukon.html",
+      "reference": "Aug. 19, 2024: refreshed 2025 Yukon and Yukon XL; 5.3L and 6.2L V8, 3.0L Duramax turbo-diesel",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "New 2025 GMC Yukon is Coming, the Next Step in the Brand's Reimagined SUV Lineup",
+      "publisher": "General Motors of Canada",
+      "url": "https://news.gm.ca/en/home.detail.html/Pages/news/ca/en/2024/apr/0411_gmc-yukon.html",
+      "reference": "Apr. 11, 2024 (Canada): the refreshed 2025 GMC Yukon",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "GMC Yukon/Yukon XL - 2027",
+      "publisher": "General Motors (GMC Pressroom)",
+      "url": "https://pressroom.gmc.com/gmbx/us/en/gmc/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/gmc/yukon-yukon-xl/2027.html",
+      "reference": "What's New in 2027: package, wheels, Super Cruise on Denali, new color; no new generation named",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2021 GMC Yukon/Yukon XL/Denali Owner's Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_84266976D_2025MAY13_4P.pdf",
+      "reference": "One manual for Yukon, Yukon XL and Denali; Engine Specifications (5.3L, 6.2L V8), p. 414",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 GMC Yukon/Yukon XL/Denali Owner's Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/yukon-yukon-xl/27_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_85836476A_2026JUL15.pdf",
+      "reference": "One manual for Yukon, Yukon XL and Denali; Engine Specifications (gas V8s, 3.0L diesel), p. 426",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [],
+  "lastReviewed": "2026-12-09"
+}

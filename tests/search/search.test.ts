@@ -21,6 +21,8 @@ const CAMRY_GEN8 = "vehicle:toyota/camry/2018-2024-gen8";
 const PROMASTER = "vehicle:ram/promaster/2014-present-gen1";
 const TAHOE_2021 = "vehicle:chevrolet/tahoe/2021-present-my2021";
 const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
+const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
+const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -361,6 +363,15 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2020 tahoe");
     expect(earlier.hits[0]?.doc.id).toBe("model:chevrolet/tahoe");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
+  });
+
+  it("resolves Yukon and Yukon XL years to their 2021–present profiles, each to its own model", () => {
+    expect(topId("gmc yukon")).toBe(YUKON_2021);
+    expect(topId("2024 yukon xl")).toBe(YUKON_XL_2021);
+    expect(topId("2027 gmc yukon xl denali")).toBe(YUKON_XL_2021);
+    const earlier = catalog.search("2019 yukon");
+    expect(earlier.hits[0]?.doc.id).toBe("model:gmc/yukon");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2021–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
