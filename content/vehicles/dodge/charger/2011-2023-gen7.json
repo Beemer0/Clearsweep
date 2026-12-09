@@ -1,0 +1,649 @@
+{
+  "schemaVersion": 1,
+  "id": "dodge/charger/2011-2023-gen7",
+  "make": "dodge",
+  "model": "charger",
+  "generation": {
+    "label": "7th generation, 2011–2023 (updated for 2015)",
+    "yearStart": 2011,
+    "yearEnd": 2023
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-new 2011 Dodge Charger: World-class Performance, Precision And Technology With An Iconic Soul",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=10294",
+      "reference": "Nov. 14, 2010: all-new 2011 Charger, the seventh generation; 3.6L V-6 and 5.7L HEMI V-8; built in Brampton",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2015 Dodge Charger: The World’s Only Four-Door Muscle Car Gets New Exterior, 300 Horsepower V-6 …",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=15535",
+      "reference": "Apr. 17, 2014: 2015 full-body makeover of the Charger four-door sedan; 3.6L V-6, 5.7L HEMI V-8",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Canada Last Call: Dodge Teases 2023 Dodge Charger and Dodge Challenger Lineup, Including Seven New Models",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24079",
+      "reference": "Aug. 15, 2022: Charger in current form is coming to an end; 2023 plaque reads Assembled in Brampton",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Last Call for Dodge ‘Last Call,’ Drive Begins for Final Orders of HEMI®-powered 2023 Dodge Challenger and Charger …",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25043",
+      "reference": "July 17, 2023: production of 2023 Charger ends no later than Dec. 31, 2023",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Dodge Delivers World’s First and Only Electric Muscle Car, Announces All-new Dodge Charger Multi-energy Lineup",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25742",
+      "reference": "Mar. 5, 2024: next-generation Charger on the STLA Large platform, built at Windsor Assembly",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Dodge Charger Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Charger/5735565_23_LD_OM_EN_USC_DIGITAL_E3.pdf",
+      "reference": "Back cover code 23_LD_OM_EN_USC; 3.6L, 5.7L, 6.4L and 6.2L Supercharged engines, pp. 100, 247",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2011 Charger User Guide",
+      "publisher": "Chrysler Group LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Charger/881.pdf",
+      "reference": "Vehicles Sold In Canada, p. 3; Fourth Edition on the back cover; 3.6L and 5.7L engines, Fluids And Capacities, p. 81",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [
+    {
+      "id": "chg-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "summary": "Glove compartment on the passenger side of the instrument panel. It opens with its release handle. The 2011 and 2014 documents say the key fob's emergency key is used to lock it, and the 2014 manual says it also unlocks it.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment. The manual says to place nothing over or near it, and not to drill, cut or tamper with the knee impact bolsters.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the release handle to open the compartment. If it is locked, it opens with the key fob's emergency key.",
+        "Light the compartment and look at its back wall and floor before reaching in.",
+        "Do not pry the instrument panel above the compartment: that is the passenger air bag area.",
+        "Close the compartment before the vehicle is driven."
+      ],
+      "normalIndicators": [
+        "Molded compartment walls seated in the instrument panel"
+      ],
+      "anomalyIndicators": [
+        "Cut or re-glued compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Dodge Charger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Charger/5735565_23_LD_OM_EN_USC_DIGITAL_E3.pdf",
+        "reference": "Interior Storage And Equipment: Glove Compartment, p. 50; Safety: SRS, Front Air Bags, pp. 169–170",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Charger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Charger/263.pdf",
+          "reference": "Key Fob (emergency key), p. 13; SRS – Air Bags, p. 59; Glove Compartment, p. 303",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Charger User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Charger/881.pdf",
+          "reference": "Key Fob: Emergency Key, p. 8",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "chg-center-console",
+      "title": "Center console armrest storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console armrest"
+      ],
+      "summary": "Two storage compartments under the center console armrest: a removable upper tray that slides forward and rearward on rails, and a larger lower compartment that also holds a 12V power outlet and USB and AUX ports. The 2014 manual also lists an open cubby bin forward of the shift lever.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The console power outlet may be powered at all times. The manual says to insert only accessory plugs in it, and not to drive with the console lid open.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the armrest lid.",
+        "Slide the upper tray forward or rearward on its rails to reach the lower compartment; the tray is removable.",
+        "Light both compartments and look before reaching in.",
+        "Check the open cubby bin forward of the shift lever, where present.",
+        "Do not put anything but an accessory plug into the power outlet."
+      ],
+      "normalIndicators": [
+        "Upper tray slides freely on its rails"
+      ],
+      "anomalyIndicators": [
+        "Lower compartment floor higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Dodge Charger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Charger/5735565_23_LD_OM_EN_USC_DIGITAL_E3.pdf",
+        "reference": "Interior Storage And Equipment: Console Features, Center Console, pp. 50–51; Power Outlets, p. 52",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Charger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Charger/263.pdf",
+          "reference": "Storage: Console Features, p. 304",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Charger User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Charger/881.pdf",
+          "reference": "Power Outlet, p. 60",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "chg-console-bin-park-release",
+      "title": "Console storage bin by the shifter (transmission release access)",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Center console",
+        "Next to the gear selector",
+        "Storage bin and cover below"
+      ],
+      "summary": "A removable storage bin in the center console. On 8-speed models a plastic cover under the bin covers the Manual Park Release lever, which sits next to the gear selector. On 5-speed models the shift lever override access port beside the shifter is reached by removing the bin liner.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual warns that activating the Manual Park Release lets the vehicle roll away unless the parking brake is fully applied.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Make sure the parking brake is fully applied.",
+        "Lift out the console storage bin, or its liner on 5-speed models.",
+        "Light the space and look at the cover or access port beneath before reaching in.",
+        "Do not touch the Manual Park Release lever, its tether strap or the override tab.",
+        "Refit the cover and the bin."
+      ],
+      "normalIndicators": [
+        "8-speed (2016 and later manuals): plastic cover in place under the bin"
+      ],
+      "anomalyIndicators": [
+        "8-speed (2016 and later manuals): cover missing or will not seat",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Dodge Charger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Charger/5735565_23_LD_OM_EN_USC_DIGITAL_E3.pdf",
+        "reference": "In Case Of Emergency: Manual Park Release – 8-Speed Transmission, pp. 203–204",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Charger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Charger/263.pdf",
+          "reference": "Shift Lever Override – 5 Speed Transmission, p. 522; Manual Park Release – 8 Speed Transmission, p. 523",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Charger User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Charger/881.pdf",
+          "reference": "Shift Lever Override, p. 72",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Charger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2016/Charger/46.pdf",
+          "reference": "In Case Of Emergency: Manual Park Release, p. 556",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "chg-door-storage",
+      "title": "Door panel storage",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Doors",
+        "Inner door panels",
+        "Storage areas"
+      ],
+      "summary": "Storage areas built into the inner door panels.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light each door storage area and look before reaching in.",
+        "Check that the door trim around the storage area is seated; do not pry it."
+      ],
+      "anomalyIndicators": [
+        "Door trim loose, gapped or with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Dodge Charger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Charger/5735565_23_LD_OM_EN_USC_DIGITAL_E3.pdf",
+        "reference": "Interior Storage And Equipment: Door Storage, p. 50",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Charger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Charger/263.pdf",
+          "reference": "Storage: Door Storage, p. 305",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "chg-rear-seatback-fold",
+      "title": "Rear seatback fold-down opening to the trunk",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear seat",
+        "60/40 split seatbacks",
+        "Opening to the trunk"
+      ],
+      "summary": "The 60/40 split rear seatbacks fold forward to extend the trunk load floor into the cabin. Each side releases with a pull loop on the upper seatback (nylon tabs in the 2014 manual).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual says to check that a raised seatback is latched by pulling firmly on its top; an unlatched seatback does not hold passengers or child seats properly.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the loop on the upper seatback to release each side, then fold it forward.",
+        "Light the opening and the space behind the seatbacks and look before reaching in.",
+        "Check the seatback rear panels and the trunk side of the opening for fit and fasteners.",
+        "Raise each seatback and pull firmly on its top to confirm it has latched."
+      ],
+      "normalIndicators": [
+        "Each seatback latches firmly when raised"
+      ],
+      "anomalyIndicators": [
+        "Seatback that will not latch",
+        "Seatback rear panel loose or with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Vehicles with the 60/40 split-folding rear seat"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Dodge Charger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Charger/5735565_23_LD_OM_EN_USC_DIGITAL_E3.pdf",
+        "reference": "Getting To Know Your Vehicle: Manual Adjustment (Rear Seats), Folding Rear Seat, p. 29",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Charger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Charger/263.pdf",
+          "reference": "Cargo Area – Vehicles Equipped With 60/40 Split-Folding Rear Seat, pp. 305–306",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Charger User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Charger/881.pdf",
+          "reference": "Rear Seat: Folding Rear Seatback, p. 18",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "chg-trunk-underfloor",
+      "title": "Trunk under-floor: spare tire area and rear fuse center",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the load floor",
+        "Spare tire area"
+      ],
+      "summary": "Under the trunk load floor, lifted with a pull strap. On vehicles with a spare it holds the spare tire, with the jack, wheel chocks and lug wrench beneath it. Vehicles equipped with a Tire Service Kit carry it in the trunk. The emergency refueling funnel and the rear power distribution center (fuses and relays) are also in the spare tire area.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual warns that a loose tire, jack or Tire Service Kit can be thrown forward in a collision or hard stop: restow each in its place. Refit the power distribution center cover fully latched.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk and lift the load floor with its pull strap.",
+        "Light the well and look before reaching in.",
+        "If a spare is fitted, its fastener turns counterclockwise; the jack, chocks and lug wrench sit under the spare.",
+        "Look at the rear power distribution center cover; do not remove fuses or relays.",
+        "Restow the spare, jack and tools in their places and lower the load floor."
+      ],
+      "normalIndicators": [
+        "Spare held down by its fastener with the jack beneath it",
+        "Jack base facing the front of the vehicle"
+      ],
+      "anomalyIndicators": [
+        "Spare, jack or kit missing with the space filled",
+        "Non-factory fasteners, adhesive or tool marks in the well"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Dodge Charger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Charger/5735565_23_LD_OM_EN_USC_DIGITAL_E3.pdf",
+        "reference": "Jack Location/Spare Tire Stowage, pp. 188–191; Tire Service Kit, pp. 191–192; Refueling, p. 201; Fuses, p. 222",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Charger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Charger/263.pdf",
+          "reference": "Jack Location/Spare Tire Stowage, pp. 507–508; Rear Power Distribution Center (Fuses), p. 576",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Charger User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Charger/881.pdf",
+          "reference": "Emergency Refueling, p. 78; Fuses – Rear Power Distribution Center, p. 88",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "chg-trunk-battery",
+      "title": "12V battery under a trunk access cover",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Trunk",
+        "Access cover",
+        "12V battery"
+      ],
+      "summary": "The 12V battery is stored under an access cover in the trunk. The remote posts used for jump starting are in the engine compartment instead.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual warns that battery fluid is a corrosive acid and battery gas is flammable and explosive: keep flames and sparks away, and do not disconnect the battery vent hose. The air bag controller has a backup power supply and may deploy the air bags even if the battery is disconnected.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the trunk and find the battery access cover.",
+        "The manuals do not describe how the cover opens: look only, and do not open or force it.",
+        "Light the area around the cover and look for anything non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the access cover",
+        "Tool marks or fresh adhesive on the access cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Dodge Charger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Charger/5735565_23_LD_OM_EN_USC_DIGITAL_E3.pdf",
+        "reference": "Safety: SRS, p. 168; Jump Starting, p. 200; Maintenance-Free Battery, pp. 212–213",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Charger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Charger/263.pdf",
+          "reference": "Jump-Starting Procedures, p. 516; Maintenance-Free Battery, p. 543",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Charger User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Charger/881.pdf",
+          "reference": "Jump-Starting: Preparations for Jump-Start, p. 70",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "chg-fuel-door-release-cover",
+      "title": "Fuel door emergency release cover (trunk, left side)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Trunk",
+        "Left side inner trim panel",
+        "Access cover"
+      ],
+      "summary": "An access cover on the left side inner trim panel of the trunk hides the fuel filler door emergency release cable.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk and remove the access cover on the left side inner trim panel.",
+        "Light the opening and look before reaching in; leave the release cable in place.",
+        "Refit the access cover."
+      ],
+      "normalIndicators": [
+        "Release cable visible behind the access cover"
+      ],
+      "anomalyIndicators": [
+        "Access cover missing, loose or held with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2011,
+          "end": 2019
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Charger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2019/Charger/P123851_19_LD_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Starting And Operating: Emergency Fuel Filler Door Release, p. 290",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Charger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2016/Charger/46.pdf",
+          "reference": "Starting And Operating: Emergency Fuel Filler Door Release, pp. 508–509",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Charger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Charger/263.pdf",
+          "reference": "Starting And Operating: Emergency Fuel Filler Door Release, pp. 484–485",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Charger User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Charger/881.pdf",
+          "reference": "Fuel Door Release: Fuel Door Emergency Release, p. 77",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "chg-overhead-sunglasses-bin",
+      "title": "Sunglasses bin",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Console (overhead in the 2014 and 2016 manuals)",
+        "Sunglasses bin"
+      ],
+      "summary": "A sunglasses compartment at the front of the console with a push/push door: push the chrome pad to open it and again to close it. The 2014 and 2016 manuals describe it under Overhead Console; the 2019 and 2023 manuals print the same description without saying which console.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the chrome pad on the door to open the bin.",
+        "Light the bin and look inside.",
+        "Do not pry the console trim or the headliner."
+      ],
+      "normalIndicators": [
+        "Door opens and closes with the push/push pad"
+      ],
+      "anomalyIndicators": [
+        "Bin shallower than expected",
+        "Loose console trim or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2014,
+          "end": 2023
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Charger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2016/Charger/46.pdf",
+        "reference": "Understanding The Features Of Your Vehicle: Overhead Console, p. 231; Sunglasses Bin Door, p. 233",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Charger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Charger/263.pdf",
+          "reference": "Overhead Console, p. 280; Sunglasses Bin Door, p. 282",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Charger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2019/Charger/P123851_19_LD_OM_EN_USC_DIGITAL.pdf",
+          "reference": "Sunglasses Bin Door, p. 119",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Dodge Charger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Charger/5735565_23_LD_OM_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Sunglasses Bin Door, p. 51",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}

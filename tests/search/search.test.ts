@@ -11,6 +11,7 @@ const CRV_GEN6 = "vehicle:honda/cr-v/2023-2027-gen6";
 const WRANGLER_JL = "vehicle:jeep/wrangler/2018-present-jl";
 const MODEL_Y_GEN1 = "vehicle:tesla/model-y/2020-2024-gen1";
 const MODEL_3_GEN1 = "vehicle:tesla/model-3/2017-2023-gen1";
+const CHARGER_GEN7 = "vehicle:dodge/charger/2011-2023-gen7";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -170,7 +171,6 @@ describe("multi-word queries match every word", () => {
   const ids = (query: string) => catalog.search(query).hits.map((hit) => hit.doc.id);
 
   it.each([
-    ["dodge charger", "model:dodge/charger"],
     ["2016 dodge durango", "model:dodge/durango"],
     ["dodge challenger", "model:dodge/challenger"],
     ["dodge journey", "model:dodge/journey"],
@@ -180,6 +180,11 @@ describe("multi-word queries match every word", () => {
     expect(response.hits[0]?.doc.id).toBe(id);
     expect(ids(query).filter((hit) => GRAND_CARAVAN_IDS.includes(hit))).toEqual([]);
     expect(response.hasProfileMatch).toBe(false);
+  });
+
+  it("finds the Charger profile, not the Grand Caravan, for \"dodge charger\"", () => {
+    expect(topId("dodge charger")).toBe(CHARGER_GEN7);
+    expect(ids("dodge charger").filter((hit) => GRAND_CARAVAN_IDS.includes(hit))).toEqual([]);
   });
 
   it.each([
@@ -208,7 +213,7 @@ describe("multi-word queries match every word", () => {
     ["ford f150 xlt", "model:ford/f-150"],
     ["2019 ford f150 xlt", "model:ford/f-150"],
     ["crown vic blue", "model:ford/crown-victoria"],
-    ["dodge charger blue", "model:dodge/charger"],
+    ["dodge charger blue", CHARGER_GEN7],
     ["dodge ram 1500", RAM_1500_DT],
   ])("%j: words the catalog does not know (trims, colors) never hide the model the rest names", (query, id) => {
     expect(topId(query)).toBe(id);
@@ -220,7 +225,10 @@ describe("multi-word queries match every word", () => {
 
   it.each(["dodge blue", "dodge charger blue"])("%j never reaches the Grand Caravan through the make word alone", (query) => {
     expect(ids(query).filter((hit) => GRAND_CARAVAN_IDS.includes(hit))).toEqual([]);
-    expect(catalog.search(query).hasProfileMatch).toBe(false);
+  });
+
+  it("reports no profile match when only the make word is known", () => {
+    expect(catalog.search("dodge blue").hasProfileMatch).toBe(false);
   });
 
   it("does not turn a body-type phrase into a near-miss model: \"cargo van\" is not the Caravan", () => {
@@ -281,6 +289,13 @@ describe("vehicle profiles", () => {
     const later = catalog.search("2024 model 3");
     expect(later.hits[0]?.doc.id).toBe("model:tesla/model-3");
     expect(later.hits[0]?.yearNote).toBe("No verified profile for 2024. Profiles cover 2017–2023.");
+  });
+
+  it("resolves a Charger year to the 2011–2023 profile and explains a later year", () => {
+    expect(topId("2016 dodge charger")).toBe(CHARGER_GEN7);
+    const later = catalog.search("2024 charger");
+    expect(later.hits[0]?.doc.id).toBe("model:dodge/charger");
+    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2024. Profiles cover 2011–2023.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
