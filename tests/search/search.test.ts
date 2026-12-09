@@ -13,6 +13,7 @@ const MODEL_Y_GEN1 = "vehicle:tesla/model-y/2020-2024-gen1";
 const MODEL_3_GEN1 = "vehicle:tesla/model-3/2017-2023-gen1";
 const CHARGER_GEN7 = "vehicle:dodge/charger/2011-2023-gen7";
 const RAV4_GEN5 = "vehicle:toyota/rav4/2019-2025-gen5";
+const F150_2021 = "vehicle:ford/f-150/2021-present-2021-platform";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -64,7 +65,7 @@ describe("alias search", () => {
     ["subie", "make:subaru"],
     ["bimmer", "make:bmw"],
     ["merc", "make:mercedes-benz"],
-    ["f150", "model:ford/f-150"],
+    ["f150", F150_2021],
     ["crv", CRV_GEN6],
     ["rav 4", RAV4_GEN5],
     ["4runner", "model:toyota/4runner"],
@@ -211,7 +212,7 @@ describe("multi-word queries match every word", () => {
   it.each([
     ["grand caravan sxt", GRAND_CARAVAN],
     ["dodge grand caravan sxt", GRAND_CARAVAN],
-    ["ford f150 xlt", "model:ford/f-150"],
+    ["ford f150 xlt", F150_2021],
     ["2019 ford f150 xlt", "model:ford/f-150"],
     ["crown vic blue", "model:ford/crown-victoria"],
     ["dodge charger blue", CHARGER_GEN7],
@@ -321,8 +322,8 @@ describe("messy queries", () => {
     ["  dodge   grand caravan ", GRAND_CARAVAN],
     ["dodge grnad caravan", GRAND_CARAVAN],
     ["grandcaravan", GRAND_CARAVAN],
-    ["F-150", "model:ford/f-150"],
-    ["f 150", "model:ford/f-150"],
+    ["F-150", F150_2021],
+    ["f 150", F150_2021],
     ["cr-v", CRV_GEN6],
     ["Mercedes Benz", "make:mercedes-benz"],
     ["minivn", "baseline:minivan"],
@@ -363,10 +364,18 @@ describe("year-to-generation matching", () => {
   });
 
   it("notes when a model has no profile at all", () => {
+    const hit = catalog.search("2019 ranger").hits[0];
+
+    expect(hit?.doc.id).toBe("model:ford/ranger");
+    expect(hit?.yearNote).toBe("No model-specific profile yet.");
+  });
+
+  it("explains an F-150 year before the 2021–present profile", () => {
     const hit = catalog.search("2019 f150").hits[0];
 
     expect(hit?.doc.id).toBe("model:ford/f-150");
-    expect(hit?.yearNote).toBe("No model-specific profile yet.");
+    expect(hit?.yearNote).toBe("No verified profile for 2019. Profiles cover 2021–present.");
+    expect(topId("2023 ford f-150")).toBe(F150_2021);
   });
 
   it("reports no profile match for a model without profiles", () => {

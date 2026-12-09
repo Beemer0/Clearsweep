@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "id": "ford/f-150/2021-present-2021-platform",
+  "make": "ford",
+  "model": "f-150",
+  "generation": {
+    "label": "2021–present (platform introduced for 2021)",
+    "yearStart": 2021,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2021 Ford F-150 Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2021/specs/2021-F-150-Technical-Specs.pdf",
+      "reference": "PDF pp. 1–2: Regular Cab, SuperCab, SuperCrew; 3.5L PowerBoost Full Hybrid V6 among engines",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "The New 2024 Ford F-150: A Built Ford Tough Truck That is Smart and Powerful to Conquer Life's Challenges",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2023/the-new-2024-ford-f-150--a-built-ford-tough-truck-that-is-smart",
+      "reference": "Sept. 12, 2023: platform underpinning the truck introduced in 2021",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Ford F-150 Pickup Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Ford_F150_Specs.pdf",
+      "reference": "03/31/26 V1.1, PDF pp. 1–2: three cabs; 3.5L PowerBoost Full Hybrid V6 listed",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Ford F-150 and New F-150 Carhartt: Specs, Features, and Everything You Need to Know",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/2027-ford-f-150-specs-features",
+      "reference": "Sept. 15, 2026: Ford is upgrading the 2027 F-150 lineup; PowerBoost Hybrid in the lineup",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Ford F-150 Pickup Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2027/specs/2027_Ford_F-150_Tech_Specs.pdf",
+      "reference": "09/15/26 V1.0, PDF pp. 1–2: three cabs; 3.5L PowerBoost Full Hybrid V6 listed",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2021 F-150 Supplemental Owner's Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-F-150-Supplemental-Owners-Guide-version-1_su_EN-US_09_2020.pdf",
+      "reference": "Edition 202008, page footer: F-150 (TFD), Canada/United States of America",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [
+    {
+      "id": "f150-glove-compartments",
+      "title": "Upper and lower glove compartments",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Upper and lower glove compartments"
+      ],
+      "summary": "Glove compartments on the instrument panel. The standard upper one opens with a push button on the instrument panel; some trucks instead have an upper glove compartment (if equipped) that the manual places only on the instrument panel. The lower one opens by pulling its latch to the left and locks with the key.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The 2026 manual places the driver and passenger knee airbags under or within the instrument panel, and the 2021 supplemental guide warns against placing objects in an airbag's deployment path.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Standard upper compartment: press the button on the instrument panel to open it.",
+        "Unlock the lower compartment with the key if it is locked, then pull its latch to the left.",
+        "Light both compartments and look at the back walls and floors before reaching in.",
+        "Do not pry at the instrument panel around the compartments: the knee airbags are under or within it.",
+        "Close the compartments, and lock the lower one if it was locked."
+      ],
+      "normalIndicators": [
+        "Molded compartment walls with factory fit"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 F-150 Owner's Manual (online edition)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?variantid=10802&languageCode=en&countryCode=USA&userMarket=usa&div=f&vFilteringEnabled=False&buildtype=web",
+        "reference": "Online, no page numbers: Glove Compartment (Opening; Locking); How Do the Knee Airbags Work",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 F-150 Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?variantid=7320&languageCode=en&countryCode=USA&userMarket=usa&div=f&vFilteringEnabled=False&buildtype=web",
+          "reference": "Online, no page numbers: Glove Compartment (Opening; Locking)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 F-150 Supplemental Owner's Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-F-150-Supplemental-Owners-Guide-version-1_su_EN-US_09_2020.pdf",
+          "reference": "Airbags: Knee Airbags, p. 30 (PDF p. 33); Airbag Precautions, p. 31 (PDF p. 34)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "f150-front-center-seat-storage",
+      "title": "Locking storage under the front center seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front bench, center seat",
+        "Under the seat cushion"
+      ],
+      "summary": "Locking storage under the center (20%) seat of a 40/20/40 front bench, on trucks that have it. The 2021 manual unlocks it with the key in the remote control, then a latch releases the cushion and it lifts for access; the 2026 manual does not describe it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "If it is locked, unlock it with the key in the remote control (2021 manual).",
+        "Press the latch to release the cushion and lift it.",
+        "Light the compartment and look before reaching in.",
+        "Check the compartment floor and walls for fit and fasteners.",
+        "Lower the cushion, and lock it if it was locked."
+      ],
+      "normalIndicators": [
+        "Molded compartment with factory fit"
+      ],
+      "anomalyIndicators": [
+        "Compartment shallower than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped: 2024 SuperCab/SuperCrew XLT standard; 2026 in an XLT equipment group"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 F-150 Owner's Manual (online edition)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?variantid=7320&languageCode=en&countryCode=USA&userMarket=usa&div=f&vFilteringEnabled=False&buildtype=web",
+        "reference": "Online, no page numbers: Under Seat Storage (If Equipped) – Front Under Seat Storage",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2024 F-150 Order Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/order-guides/2024_Ford_F-150_Order_Guide.pdf",
+          "reference": "SuperCab/SuperCrew XLT standard: locking storage under 20% seat, p. 9",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 F-150 Order Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_F-150_Order_Guide.pdf",
+          "reference": "XLT equipment group (not standard): locking storage under 20% seat, p. 12",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "f150-rear-under-seat-storage",
+      "title": "Storage bin under the rear seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat cushion"
+      ],
+      "summary": "A storage bin under the rear seat, reached by lifting the seat. Its front and side panels expand and lock open, and fold back down to stow. The 2021 and 2026 manuals note a cushion lock that uses the key in the remote control.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "PowerBoost hybrids: Ford's 2021-on Hybrid emergency response guide places an auxiliary 12-volt battery (if equipped) under a cover beneath the right-hand rear seat cushion; the 2026 rescue sheet points to the same cushion and cover. Look only; leave the cover in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock the seat cushion with the key from the remote control if it is locked.",
+        "Lift the rear seat to reach the storage bin.",
+        "Light the bin and look before reaching in.",
+        "On PowerBoost hybrids, leave the right-hand battery cover in place.",
+        "Compare the bin floor and panels with factory fit, then fold and lower everything as found."
+      ],
+      "normalIndicators": [
+        "Bin panels expand, lock open and fold flat as designed"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners",
+        "Panels that will not fold or lock as designed"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (SuperCab, SuperCrew); Pro Power Onboard 2 kW (Tremor) removes it (2026 order guide)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 F-150 Owner's Manual (online edition)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?variantid=10802&languageCode=en&countryCode=USA&userMarket=usa&div=f&vFilteringEnabled=False&buildtype=web",
+        "reference": "Online, no page numbers: Under Seat Storage – Locating the Under Seat Storage Compartment",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 F-150 Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?variantid=7320&languageCode=en&countryCode=USA&userMarket=usa&div=f&vFilteringEnabled=False&buildtype=web",
+          "reference": "Online, no page numbers: Under Seat Storage (If Equipped) – Rear Under Seat Storage",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "F-150 Hybrid Emergency Response Guide (2021 ->, dated 11/2024)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/service_tip_files/20212025F150HybridEmergencyResponseGuide112624MCS7275.pdf",
+          "reference": "Sec. 3: auxiliary 12-volt battery location under the RH rear seat cushion, pp. 9–10, 14",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford F-150 Hybrid 2026 Rescue Sheet",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/RescueSheet-Ford-F-150Hybrid-2026.pdf",
+          "reference": "Sec. 3: RH rear seat cushion and cover location, p. 3",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 F-150 Order Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_F-150_Order_Guide.pdf",
+          "reference": "Rear Under-seat Storage, p. 11; removed with Pro Power Onboard 2 kW (Tremor), p. 29",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "f150-jack-tool-bag",
+      "title": "Jack and tool bag behind the passenger seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear passenger side",
+        "Behind the passenger seat"
+      ],
+      "summary": "The jack and tool bag sit on the rear passenger side, behind the passenger seat, on a jack bracket held by a wing bolt. The tools are in a strapped bag that slides through the jack's load rest.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Turn the wing bolt on the jack bracket counterclockwise to free the jack and tool bag.",
+        "Lift out the jack and tool bag, then release the bag straps.",
+        "Light the bracket area and look before reaching in.",
+        "Check that the jack and tools are the factory items and that nothing else is in the space.",
+        "Refit the jack and bag on the bracket and tighten the wing bolt as found."
+      ],
+      "normalIndicators": [
+        "Jack and tool bag held on the bracket by the wing bolt"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing and the space filled",
+        "Non-factory fasteners at the bracket"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Non-Raptor trucks (Raptor procedure not reviewed)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 F-150 Owner's Manual (online edition)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?variantid=10802&languageCode=en&countryCode=USA&userMarket=usa&div=f&vFilteringEnabled=False&buildtype=web",
+        "reference": "Online, no page numbers: Changing a Flat Tire - Excluding: Raptor, jack and tool bag",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 F-150 Supplemental Owner's Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-F-150-Supplemental-Owners-Guide-version-1_su_EN-US_09_2020.pdf",
+          "reference": "Changing a Road Wheel: Removing the Vehicle Jack and Tool Bag, pp. 122–123 (PDF pp. 125–126)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "f150-underbody-spare",
+      "title": "Spare tire under the rear of the truck",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Just forward of the rear bumper",
+        "Spare tire carrier"
+      ],
+      "summary": "The spare tire is stowed under the truck just forward of the rear bumper, on a cable carrier. It is lowered by passing the assembled jack handle through the access hole in the rear bumper into the guide tube and turning it counterclockwise.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "The manual says not to use impact or power tools above 200 RPM on the spare tire carrier, and to stow only the factory tire and wheel on it.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and the carrier cable from the ground with a light.",
+        "Check the access hole in the rear bumper. On 2021 trucks the manual first removes a lock cylinder there with the key.",
+        "Lowering uses the truck's own jack handle through the bumper access hole, turned counterclockwise. Do not use impact tools or power tools above 200 RPM.",
+        "Check that the spare lies flat against the frame and is tight."
+      ],
+      "normalIndicators": [
+        "Spare lies flat against the frame and is tight"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier",
+        "Damaged access-hole lock"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "trimNote": "Non-Raptor trucks (Raptor procedure not reviewed)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 F-150 Owner's Manual (online edition)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?variantid=10802&languageCode=en&countryCode=USA&userMarket=usa&div=f&vFilteringEnabled=False&buildtype=web",
+        "reference": "Online, no page numbers: Changing a Flat Tire - Excluding: Raptor; Stowing the Flat or Spare Tire",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 F-150 Supplemental Owner's Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-F-150-Supplemental-Owners-Guide-version-1_su_EN-US_09_2020.pdf",
+          "reference": "Changing a Road Wheel: carrier notes p. 122; Removing the Spare Tire p. 123 (PDF pp. 125–126)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "f150-hybrid-hv-battery-underbody",
+      "title": "PowerBoost high-voltage battery and orange cables (underbody)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Left-hand side",
+        "High-voltage battery behind an air shield"
+      ],
+      "summary": "On PowerBoost hybrids, Ford's emergency response guide places the high-voltage battery under the left-hand side of the truck, behind an underbody air shield. Orange high-voltage cables run underneath from the battery to the under-hood area.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Ford's guide says to assume high-voltage cables and components are always powered up, that depowering does not discharge the battery, and not to lift or stabilize the truck on the battery.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from the side with a light. Do not touch the air shield or any orange cable.",
+        "Do not cut, pry or probe near the battery or the orange cables.",
+        "Note any non-factory brackets, straps or objects near the shield, and follow the OEM emergency response guide."
+      ],
+      "normalIndicators": [
+        "Air shield intact and seated",
+        "Orange cables secured and undamaged"
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or packages near the shield",
+        "Damaged or disturbed orange cables"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2021,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "F-150 Hybrid Emergency Response Guide (2021 ->, dated 11/2024)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/service_tip_files/20212025F150HybridEmergencyResponseGuide112624MCS7275.pdf",
+        "reference": "Sec. 2 Stabilization/lifting, p. 5; Sec. 3 warnings, p. 7; Sec. 4 Access to the occupants, p. 16",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 F-150 Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?variantid=10802&languageCode=en&countryCode=USA&userMarket=usa&div=f&vFilteringEnabled=False&buildtype=web",
+          "reference": "Online, no page numbers: High Voltage Battery Vehicle Precautions - Full Hybrid Electric Vehicle (FHEV)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}

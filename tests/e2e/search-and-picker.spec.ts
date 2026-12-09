@@ -26,10 +26,10 @@ test("the make, model and year picker leads to the same profile", async ({ page 
 test("a model with no profile says so and leads to its body-type guide", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("combobox", { name: "Make" }).selectOption("ford");
-  await expect(page.getByRole("option", { name: "F-150 (no profile yet)" })).toBeAttached();
-  await page.getByRole("combobox", { name: "Model" }).selectOption("f-150");
+  await expect(page.getByRole("option", { name: "Ranger (no profile yet)" })).toBeAttached();
+  await page.getByRole("combobox", { name: "Model" }).selectOption("ranger");
 
-  await expect(page.getByText("No verified profile for Ford F-150 yet.")).toBeVisible();
+  await expect(page.getByText("No verified profile for Ford Ranger yet.")).toBeVisible();
   await expect(page.getByRole("combobox", { name: "Year / generation" })).toHaveCount(0);
   await expect(page.getByRole("link", { name: "Open the EV / Hybrid guide" })).toBeVisible();
   await page.getByRole("link", { name: "Use the Pickup Truck guide" }).click();
