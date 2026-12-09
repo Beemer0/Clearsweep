@@ -24,6 +24,7 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const FOURRUNNER_GEN5 = "vehicle:toyota/4runner/2010-2024-gen5";
 const GLADIATOR_2020 = "vehicle:jeep/gladiator/2020-present-my2020";
 const DURANGO_GEN3 = "vehicle:dodge/durango/2011-present-gen3";
 
@@ -80,7 +81,7 @@ describe("alias search", () => {
     ["f150", F150_2021],
     ["crv", CRV_GEN6],
     ["rav 4", RAV4_GEN5],
-    ["4runner", "model:toyota/4runner"],
+    ["4runner", FOURRUNNER_GEN5],
     ["ram 1500", RAM_1500_DT],
     ["caravan", GRAND_CARAVAN],
     ["truck", "baseline:pickup"],
@@ -406,6 +407,15 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2019 gladiator");
     expect(earlier.hits[0]?.doc.id).toBe("model:jeep/gladiator");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2020–present.");
+  });
+
+
+  it("resolves 4Runner years to the fifth-generation profile and notes later years", () => {
+    expect(topId("toyota 4runner")).toBe(FOURRUNNER_GEN5);
+    expect(topId("2016 4runner")).toBe(FOURRUNNER_GEN5);
+    const later = catalog.search("2025 4runner");
+    expect(later.hits[0]?.doc.id).toBe("model:toyota/4runner");
+    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2025. Profiles cover 2010–2024.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {

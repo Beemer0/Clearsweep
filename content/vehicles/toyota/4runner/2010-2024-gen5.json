@@ -1,0 +1,396 @@
+{
+  "schemaVersion": 1,
+  "id": "toyota/4runner/2010-2024-gen5",
+  "make": "toyota",
+  "model": "4runner",
+  "generation": {
+    "label": "5th generation, 2010–2024 (refreshed for 2014)",
+    "yearStart": 2010,
+    "yearEnd": 2024
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2010 Toyota 4Runner Add to Rich Heritage With More Power, Better MPG",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/2010-toyota-4runner-add-to-rich-heritage-with-more-power-better-mpg/",
+      "reference": "Sept. 24, 2009: all-new fifth-generation 4Runner; 2.7-liter four-cylinder and 4.0-liter V6; optional third row",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "New 2014 4Runner Features Rugged Exterior Design Matches Its Authentic Off-Road Heritage",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/2014-4runner-rugged-exterior-off-road-heritage/",
+      "reference": "Aug. 2, 2013: fifth-generation 4Runner, redesigned and refreshed for 2014; 4.0-liter V6",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2024 Toyota 4Runner: Rugged Capability",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2024-toyota-4runner-rugged-capability/",
+      "reference": "Oct. 3, 2023: the fifth-generation 4Runner; 4.0-liter V6",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Toyota 4Runner Refines Adventure Ready Heritage",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2025-toyota-4runner-refines-adventure-ready-heritage/",
+      "reference": "Apr. 9, 2024: the all-new sixth generation 4Runner for 2025",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "Toyota 2010 4Runner Owners Manual (OM35A36U)",
+      "publisher": "Toyota",
+      "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35A36U/pdf/OM35A36U.pdf",
+      "reference": "Specifications: 2.7 L 4-cylinder (2TR-FE) and 4.0 L V6 (1GR-FE), p. 273",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "Toyota 2024 4Runner Owner's Manual USA and Canada Only (OM35C03U)",
+      "publisher": "Toyota",
+      "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C03U/pdf/OM35C03U.pdf",
+      "reference": "Specifications: 4.0 L V6 (1GR-FE), p. 526",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "4r-slide-deck",
+      "title": "Slide deck (if equipped) and the space between its rails",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Luggage compartment",
+        "Floor",
+        "Slide deck"
+      ],
+      "summary": "If equipped, the slide deck slides out to half-slide and full-slide locked positions while its lock release lever is turned. The manuals warn not to stow any objects in the space between the slide deck rails, and give a 440 lb (200 kg) load limit.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Turn the lock release lever and slide the deck out to its full-slide locked position.",
+        "Light the space between the slide deck rails and look before reaching in; the manuals say nothing should be stowed there.",
+        "Slide the deck back and check that it locks."
+      ],
+      "normalIndicators": [
+        "Deck slides and locks at its half- and full-slide positions"
+      ],
+      "anomalyIndicators": [
+        "Objects stowed between the slide deck rails",
+        "Deck that does not slide or lock; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2010 4Runner Owners Manual (OM35A36U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35A36U/pdf/OM35A36U.pdf",
+        "reference": "Slide deck, p. 459; Slide deck operating precaution, p. 460; Slide deck weight capacity, p. 461",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 4Runner Owner's Manual USA and Canada Only (OM35C03U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C03U/pdf/OM35C03U.pdf",
+          "reference": "Slide deck, p. 373; Slide deck operating precaution and weight capacity, p. 374",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "4r-luggage-storage-compartments",
+      "title": "Luggage compartment storage compartments, Type A and Type B (if equipped)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Storage compartment"
+      ],
+      "summary": "The manuals list luggage compartment storage compartments Type A and Type B (if equipped), opened as shown in their drawings; where each sits is shown only in the drawings and pictorial index. Toyota's 2010 launch release says models with the sliding deck have a 6.4-liter storage box behind the rear seat.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find each storage compartment lid using the manual's pictorial index for the luggage compartment.",
+        "Open the lid, light the compartment and look before reaching in.",
+        "Compare the compartment's depth with the surrounding panels."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory fasteners, tape or adhesive at the lid"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2010 4Runner Owners Manual (OM35A36U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35A36U/pdf/OM35A36U.pdf",
+        "reference": "Pictorial index: Luggage compartment, pp. 20, 23; Storage compartment, p. 458",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 4Runner Owner's Manual USA and Canada Only (OM35C03U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C03U/pdf/OM35C03U.pdf",
+          "reference": "Pictorial index, p. 25; Storage compartment, p. 372",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2010 Toyota 4Runner Add to Rich Heritage With More Power, Better MPG",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://pressroom.toyota.com/2010-toyota-4runner-add-to-rich-heritage-with-more-power-better-mpg/",
+          "reference": "Sept. 24, 2009: 6.4-liter storage box behind the rear seat on sliding-deck models",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "4r-jack-tool-bag",
+      "title": "Jack and tool bag behind a luggage-compartment cover",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Side trim",
+        "Cover"
+      ],
+      "summary": "The manuals take out the jack and tool bag by first removing a cover; their drawings place it in the luggage compartment side trim (drawing only).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Find the cover using the manual's Location of the spare tire, jack and tools drawing.",
+        "Remove the cover by hand as the manual shows, light the space and look before reaching in.",
+        "Check that only the jack and tool bag are stowed, then refit the cover."
+      ],
+      "normalIndicators": [
+        "Jack and tool bag secured behind the cover"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing with the space filled",
+        "Cover that does not fit flush; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2010 4Runner Owners Manual (OM35A36U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35A36U/pdf/OM35A36U.pdf",
+        "reference": "Location of the spare tire, jack and tools, p. 578; Taking out the jack and tool bag, p. 579",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 4Runner Owner's Manual USA and Canada Only (OM35C03U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C03U/pdf/OM35C03U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 494; Taking out the jack and tool bag, p. 496",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "4r-console-box",
+      "title": "Console box, coin holder, tissue pocket and pen holder",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console box"
+      ],
+      "summary": "The console box opens by lifting the lid while pulling up the knob to release the lock; the 2010 manual also lists a power outlet inside it. The coin holder, tissue pocket and pen holder open the same way.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the knob and lift the console box lid; light the box and look before reaching in.",
+        "Open the coin holder, tissue pocket and pen holder the same way and look inside each.",
+        "Compare the box's depth with the outside of the console."
+      ],
+      "normalIndicators": [
+        "Each lid opens on its knob and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2010 4Runner Owners Manual (OM35A36U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35A36U/pdf/OM35A36U.pdf",
+        "reference": "List of storage features, p. 416; Console box, p. 418; Coin holder, Tissue pocket, Pen holder, pp. 419–421",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2010 4Runner Owners Manual (OM35A36U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35A36U/pdf/OM35A36U.pdf",
+          "reference": "Power outlets (120V AC), p. 439",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 4Runner Owner's Manual USA and Canada Only (OM35C03U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C03U/pdf/OM35C03U.pdf",
+          "reference": "List of storage features, p. 363; Console box, p. 364; Coin holder/tissue pocket/pen holder, p. 368",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "4r-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "The glove box opens by pressing its lock release button and locks with the master or mechanical key (2024: the mechanical key). The manuals say to lock it as circumstances demand when leaving the key with a parking attendant.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag and a front passenger knee airbag, and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the lock release button; if it is locked, use the master or mechanical key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Door opens on its release button and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2010 4Runner Owners Manual (OM35A36U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35A36U/pdf/OM35A36U.pdf",
+        "reference": "Glove box, p. 417; Keys, p. 31; SRS airbags, pp. 114, 120, 124; occupant classification, p. 130",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 4Runner Owner's Manual USA and Canada Only (OM35C03U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C03U/pdf/OM35C03U.pdf",
+          "reference": "Glove box, p. 364; Using the mechanical key, p. 103; SRS airbags, p. 37",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "4r-underbody-spare",
+      "title": "Spare tire under the vehicle",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire"
+      ],
+      "summary": "The vehicle carries a spare tire under the vehicle: the manuals lower it completely to the ground before removing it from under the vehicle, then remove its holding bracket. Their drawing shows it under the rear.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its carrier from behind and beneath the vehicle with a light.",
+        "A correctly stowed spare sits tight in its carrier and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight in its carrier"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 4Runner Owner's Manual USA and Canada Only (OM35C03U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C03U/pdf/OM35C03U.pdf",
+        "reference": "If you have a flat tire, p. 493; Location of the spare tire, jack and tools, p. 494; Taking out the spare tire, p. 499",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2010 4Runner Owners Manual (OM35A36U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35A36U/pdf/OM35A36U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 578; Taking out the spare tire, p. 581; Replacing a flat tire, p. 588",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
