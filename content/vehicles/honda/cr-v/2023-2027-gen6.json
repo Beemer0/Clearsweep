@@ -1,0 +1,674 @@
+{
+  "schemaVersion": 1,
+  "id": "honda/cr-v/2023-2027-gen6",
+  "make": "honda",
+  "model": "cr-v",
+  "generation": {
+    "label": "6th generation",
+    "yearStart": 2023,
+    "yearEnd": 2027
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Honda CR-V Timeline and Milestones",
+      "publisher": "Honda News (hondanews.com)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f710057d45-honda-cr-v-timeline-and-milestones",
+      "reference": "Sixth-Generation CR-V: 2023 (release dated June 12, 2023)",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "America's Favorite SUV Gets Even Better: All-New Honda CR-V Gets a Sophisticated and Rugged Design…",
+      "publisher": "Honda News (hondanews.com)",
+      "url": "https://hondanews.com/en-US/releases/release-db2492147c55da663fd32edfea17c772-americas-favorite-suv-gets-even-better-all-new-honda-cr-v-gets-a-sophisticated-and-rugged-design-and-more-advanced-sporty-hybrid-system",
+      "reference": "July 12, 2022: 6th generation; 1.5-liter turbo (EX, EX-L) and two-motor hybrid (Sport, Sport Touring)",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2023 Honda CR-V Specifications & Features",
+      "publisher": "Honda News (hondanews.com)",
+      "url": "https://hondanews.com/en-US/releases/release-74895511bca6e7abc42504d7581990ac-2023-honda-cr-v-specifications-features",
+      "reference": "Engine Type: 1.5L DI VTEC Turbo / 2.0L DI Atkinson; Two-Motor Hybrid System",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "All-New, Built in Canada, 2023 Honda CR-V and CR-V Hybrid Set to Arrive this Fall",
+      "publisher": "Honda Canada (hondanews.ca)",
+      "url": "https://hondanews.ca/en-CA/hci-automobiles/releases/all-new-built-in-canada-2023-honda-cr-v-and-cr-v-hybrid-set-to-arrive-this-fall",
+      "reference": "Sept 21, 2022: 6th generation; 1.5 litre turbo and 2.0-litre Atkinson-cycle hybrid (Canada)",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Honda CR-V Specifications & Features",
+      "publisher": "Honda News (hondanews.com)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-2a30447979673882e0608a518f089aa6-2027-honda-cr-v-specifications-features",
+      "reference": "Aug 25, 2026: In-Line 4-Cylinder with Turbocharger; Two-Motor Hybrid System",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "All-New Honda CR-V to Go 100% Hybrid Next Year; America's Best-Selling SUV to Debut New Platform, Powertrain and Design",
+      "publisher": "Honda News (hondanews.com)",
+      "url": "https://hondanews.com/en-US/releases/release-b26ae02ff5dca50cb32a1f4783161ef6-all-new-honda-cr-v-to-go-100-hybrid-next-year-americas-best-selling-suv-to-debut-new-platform-powertrain-and-design",
+      "reference": "Nov 12, 2026: 2028 CR-V is the 7th generation",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Emergency Response Guide: 2023-2027 Honda CR-V Hybrid (Version 9)",
+      "publisher": "American Honda Motor Co., Inc.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG20404.pdf",
+      "reference": "Cover, p. 1; 1. Identification / Recognition, p. 4",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [
+    {
+      "id": "crv-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Front passenger side",
+        "Glove box"
+      ],
+      "summary": "Glove box on the front passenger side of the dashboard. It opens with its handle and can be locked with the built-in key. The front passenger airbag is in the dashboard, and the passenger knee airbag is stored under the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The owner's manual places the front passenger airbag in the dashboard and the passenger knee airbag under the glove box. Do not pry the dashboard or the panel below the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box; if it is locked, use the built-in key.",
+        "Light the inside and look before reaching in.",
+        "Check the floor and back wall of the box.",
+        "Do not pry or remove the panel below the glove box: the passenger knee airbag is stored there."
+      ],
+      "normalIndicators": [
+        "Box opens by its handle"
+      ],
+      "anomalyIndicators": [
+        "Non-factory screws or tool marks",
+        "Cut or re-glued box walls"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "CR-V 2023 Owner's Manual (online edition)",
+        "publisher": "Honda (techinfo.honda.com)",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02323iom/enu/details/131240047-376081.html",
+        "reference": "Controls: Storage Items, Glove Box (unpaginated online edition)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02323iom/enu/details/131240047-2625.html",
+          "reference": "Safe Driving: Airbag System Components (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V Hybrid 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3d42323iom/enu/details/131229047-7768.html",
+          "reference": "Controls: Storage Items, Glove Box (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V Hybrid 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3d42323iom/enu/details/131241047-2625.html",
+          "reference": "Safe Driving: Airbag System Components (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "crv-console-compartment",
+      "title": "Center console compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Center console",
+        "Between the front seats",
+        "Console compartment"
+      ],
+      "summary": "Console compartment between the front seats, opened with its handle. Some models have a removable tray that can be stored on the underside of the armrest.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the console compartment.",
+        "If a removable tray is fitted, lift it out by hand.",
+        "Light the compartment and look before reaching in.",
+        "Check the compartment floor and walls."
+      ],
+      "normalIndicators": [
+        "Removable tray (if fitted) lifts out by hand"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "CR-V 2023 Owner's Manual (online edition)",
+        "publisher": "Honda (techinfo.honda.com)",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02323iom/enu/details/131240047-376081.html",
+        "reference": "Controls: Storage Items, Console Compartment (unpaginated online edition)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V Hybrid 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3d42323iom/enu/details/131229047-7768.html",
+          "reference": "Controls: Storage Items, Console Compartment (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "America's Favorite SUV Gets Even Better: All-New Honda CR-V Gets a Sophisticated and Rugged Design…",
+          "publisher": "Honda News (hondanews.com)",
+          "url": "https://hondanews.com/en-US/releases/release-db2492147c55da663fd32edfea17c772-americas-favorite-suv-gets-even-better-all-new-honda-cr-v-gets-a-sophisticated-and-rugged-design-and-more-advanced-sporty-hybrid-system",
+          "reference": "Interior: center console bin between the front seats",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "crv-door-pockets",
+      "title": "Door side pockets",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Doors",
+        "Front and rear doors",
+        "Door side pockets"
+      ],
+      "summary": "Side pockets with beverage holders on the front and rear doors. Each front door also contains a pressure sensor that controls side airbag deployment.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The owner's manual says a pressure sensor inside each front door controls side airbag deployment. Inspect the pockets only; do not remove or pry the front door trim.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light each door pocket and look before reaching in.",
+        "Check the pocket floor and the beverage holder recess.",
+        "Do not pry the front door trim: side airbag pressure sensors are inside the front doors."
+      ],
+      "anomalyIndicators": [
+        "Non-factory fasteners or tool marks on the trim"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "CR-V 2023 Owner's Manual (online edition)",
+        "publisher": "Honda (techinfo.honda.com)",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02323iom/enu/details/131240047-376081.html",
+        "reference": "Controls: Storage Items, Door beverage holders (unpaginated online edition)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02323iom/enu/details/131240047-2829.html",
+          "reference": "Safe Driving: Side Airbags (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V Hybrid 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3d42323iom/enu/details/131241047-2625.html",
+          "reference": "Safe Driving: Airbag System Components (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "crv-cargo-floor-spare-well",
+      "title": "Cargo floor lid and spare tire well (gas models)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the cargo floor lid",
+        "Spare tire well"
+      ],
+      "summary": "On gas models the cargo floor lid lifts by its strap and can also be set in a lower position for tall items. Beneath it is the spare tire well with the compact spare, held by a wing bolt and spacer cone. The jack sits in its holder in the spare tire area, and the tool bag is kept in the cargo area.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the tailgate, pull the strap on the cargo floor lid and lift it.",
+        "Note whether the lid sits in its upper or lowered position.",
+        "Light the spare tire well and look before reaching in, including under and around the spare.",
+        "Check that the jack is in its holder with its end bracket locked, and that the tool bag in the cargo area holds the wheel nut wrench and jack handle bar.",
+        "Check that the spare is held by the wing bolt and spacer cone; unscrew the wing bolt only if the spare must be lifted."
+      ],
+      "normalIndicators": [
+        "Jack locked in its holder by its end bracket",
+        "Spare held by the wing bolt and spacer cone",
+        "Tool bag with wheel nut wrench and jack handle bar"
+      ],
+      "anomalyIndicators": [
+        "Spare missing with the well filled",
+        "Non-factory fasteners, tape or adhesive in the well",
+        "Floor lid that does not sit level"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "Gas (1.5L turbo) models; hybrids carry a tire repair kit instead"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "CR-V 2023 Owner's Manual (online edition)",
+        "publisher": "Honda (techinfo.honda.com)",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02323iom/enu/details/131240047-15363.html",
+        "reference": "Handling the Unexpected: If a Tire Goes Flat (unpaginated online edition)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02323iom/enu/details/131240047-376081.html",
+          "reference": "Controls: Storage Items, Cargo Storage Area (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02323iom/enu/details/131240047-15337.html",
+          "reference": "Handling the Unexpected: Tools (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V 2026 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02626iom/enu/details/131287047-15363.html",
+          "reference": "Handling the Unexpected: If a Tire Goes Flat (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Honda CR-V Specifications & Features",
+          "publisher": "Honda News (hondanews.com)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-2a30447979673882e0608a518f089aa6-2027-honda-cr-v-specifications-features",
+          "reference": "Compact Spare Tire: LX, EX, EX-L; Tire Repair Kit: hybrid trims",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "crv-hybrid-tire-repair-kit-bay",
+      "title": "Tire repair kit compartment, left cargo side (Hybrid)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Left side trim",
+        "Tire repair kit compartment"
+      ],
+      "summary": "On the CR-V Hybrid the tire repair kit, held by a strap, sits behind a removable cover on the left side of the cargo area. The hybrid manual describes no spare tire. Honda's ERG places the high-voltage battery behind the rear seats in the rear cargo compartment.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Per the ERG, the high-voltage battery is behind the rear seats in the rear cargo compartment, reached by removing the cargo area floor lid (ERG pp. 22–23). The owner's manual says not to touch the high-voltage battery and orange wiring.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull and remove the cover on the left side of the cargo area.",
+        "Light the compartment and look before reaching in.",
+        "Check that the tire repair kit is held by its strap; unfasten the strap only if the kit must be lifted out.",
+        "Do not reach past the compartment into the floor area; stow the kit and refit the cover."
+      ],
+      "normalIndicators": [
+        "Tire repair kit held by its strap behind the cover"
+      ],
+      "anomalyIndicators": [
+        "Kit missing with the space filled",
+        "Cover held by non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "CR-V Hybrid 2023 Owner's Manual (online edition)",
+        "publisher": "Honda (techinfo.honda.com)",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3d42323iom/enu/details/131241047-15363.html",
+        "reference": "Handling the Unexpected: If a Tire Goes Flat (unpaginated online edition)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V Hybrid 2026 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3d42626iom/enu/details/131288047-15363.html",
+          "reference": "Handling the Unexpected: If a Tire Goes Flat (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide: 2023-2027 Honda CR-V Hybrid (Version 9)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG20404.pdf",
+          "reference": "High-Voltage Battery - Location, p. 9; In Case of Fire, pp. 22–23",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V Hybrid 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3d42323iom/enu/details/131241047-12517.html",
+          "reference": "Maintenance: Safety When Performing Maintenance (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Honda CR-V Specifications & Features",
+          "publisher": "Honda News (hondanews.com)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-2a30447979673882e0608a518f089aa6-2027-honda-cr-v-specifications-features",
+          "reference": "Tire Repair Kit: Sport, TrailSport, Sport-L, Sport Touring",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "crv-hybrid-cargo-floor-hv-battery",
+      "title": "Cargo floor over the high-voltage battery (Hybrid)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Under the cargo floor lid",
+        "High-voltage battery"
+      ],
+      "summary": "On the CR-V Hybrid the high-voltage battery sits behind the rear seats in the rear cargo compartment. Honda's ERG reaches it by removing the cargo area floor lid, which it says is screwed down at the front cargo hooks. The hybrid owner's manual lists no storage under the cargo floor.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "High-voltage battery directly below. The owner's manual says not to touch the high-voltage battery and orange wiring. Do not remove the floor lid; follow Honda's emergency response guide.",
+      "accessLevel": "specialist",
+      "inspectionSteps": [
+        "Inspect the cargo floor surface only; do not remove the floor lid.",
+        "Check that the floor lid sits flat with both screws at the front cargo hooks in place.",
+        "If the lid is loose, damaged or lifted, stop, treat the area as high voltage and follow Honda's emergency response guide."
+      ],
+      "normalIndicators": [
+        "Floor lid flat, screwed down at the front cargo hooks"
+      ],
+      "anomalyIndicators": [
+        "Floor lid screws missing or non-factory",
+        "Floor lid raised, warped or uneven"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "fastenerNotes": "Honda's ERG states the cargo area floor lid is secured with two (JIS) screws at the front cargo hooks.",
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide: 2023-2027 Honda CR-V Hybrid (Version 9)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG20404.pdf",
+        "reference": "High-Voltage Battery - Location, p. 9; In Case of Fire, pp. 22–23",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V Hybrid 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3d42323iom/enu/details/131241047-12517.html",
+          "reference": "Maintenance: Safety When Performing Maintenance (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V Hybrid 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3d42323iom/enu/details/131229047-7768.html",
+          "reference": "Controls: Storage Items (no cargo floor storage listed; unpaginated)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "crv-hybrid-rear-seat-battery-inlet",
+      "title": "HV battery cooling air inlet under the rear seat (Hybrid)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Rear seat",
+        "Passenger side",
+        "Under the seat cushion"
+      ],
+      "summary": "On the CR-V Hybrid, Honda's emergency response guide places the high-voltage battery cooling air inlet underneath the passenger-side rear seat, reached from the passenger rear door. It is part of the high-voltage battery system, not storage.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "This inlet leads to the high-voltage battery (ERG). Do not insert tools, probes or objects into it.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the passenger-side rear door.",
+        "Light the area under the rear seat cushion and look; do not reach into the inlet.",
+        "Check the inlet opening for objects or material placed in or over it."
+      ],
+      "anomalyIndicators": [
+        "Objects or material placed in or over the inlet"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide: 2023-2027 Honda CR-V Hybrid (Version 9)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG20404.pdf",
+        "reference": "6. In Case of Fire: Fire Extinguishing Methods (continued), p. 24",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Honda CR-V Hybrid 2023-2027 Rescue Sheet (Version 2)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/web/ARS29942.pdf",
+          "reference": "6. In Case of Fire, p. 4",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "crv-hybrid-engine-compartment-hv",
+      "title": "Hybrid engine compartment (orange high-voltage cables)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Engine compartment"
+      ],
+      "summary": "On the CR-V Hybrid, Honda's emergency response guide says orange high-voltage cables run throughout the engine compartment. The owner's manual has the power system turned off before the hood is opened.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "Orange cables in this compartment are high voltage (ERG). The owner's manual says not to touch the high-voltage battery and orange wiring, and warns that hot parts can burn you.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Turn off the power system, then open the hood as the owner's manual describes.",
+        "Let the engine and exhaust cool before touching anything.",
+        "Look with a light only; do not touch orange cables or the 12-volt battery terminals."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring, tape or containers in the engine bay"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide: 2023-2027 Honda CR-V Hybrid (Version 9)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG20404.pdf",
+        "reference": "1. Identification / Recognition, p. 4",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V Hybrid 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3d42323iom/enu/details/131241047-12517.html",
+          "reference": "Maintenance: Safety When Performing Maintenance (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V Hybrid 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3d42323iom/enu/details/131241047-15743.html",
+          "reference": "Handling the Unexpected: If the 12-Volt Battery Is Dead (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "crv-tailgate-access-cover",
+      "title": "Tailgate inner access cover (release lever)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Tailgate",
+        "Inner panel",
+        "Access cover"
+      ],
+      "summary": "A small cover on the inner side of the tailgate gives access to the tailgate release lever. The manual removes it with a cloth-wrapped flat-tip screwdriver when the tailgate cannot be opened.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "With the tailgate open, find the cover on the inner side of the tailgate.",
+        "Wrap a flat-tip screwdriver in cloth and lift the cover out, as the manual describes.",
+        "Light the opening and look; do not reach into the latch mechanism.",
+        "Refit the cover."
+      ],
+      "anomalyIndicators": [
+        "Cover missing, damaged or held by non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "screwdriver_set"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "CR-V 2023 Owner's Manual (online edition)",
+        "publisher": "Honda (techinfo.honda.com)",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3a02323iom/enu/details/131240047-27696.html",
+        "reference": "Handling the Unexpected: If You Cannot Open the Tailgate (unpaginated online edition)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "CR-V Hybrid 2023 Owner's Manual (online edition)",
+          "publisher": "Honda (techinfo.honda.com)",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/om/ah/a3d42323iom/enu/details/131241047-27696.html",
+          "reference": "Handling the Unexpected: If You Cannot Open the Tailgate (unpaginated online edition)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide: 2023-2027 Honda CR-V Hybrid (Version 9)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG20404.pdf",
+          "reference": "4. Access to Occupants: Opening the Tailgate, p. 19",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}

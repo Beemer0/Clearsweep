@@ -7,6 +7,7 @@ import { buildSearchDataset } from "@/lib/search-dataset";
 
 const GRAND_CARAVAN = "vehicle:dodge/grand-caravan/2011-2020-gen5";
 const RAM_1500_DT = "vehicle:ram/1500/2019-present-dt";
+const CRV_GEN6 = "vehicle:honda/cr-v/2023-2027-gen6";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -59,7 +60,7 @@ describe("alias search", () => {
     ["bimmer", "make:bmw"],
     ["merc", "make:mercedes-benz"],
     ["f150", "model:ford/f-150"],
-    ["crv", "model:honda/cr-v"],
+    ["crv", CRV_GEN6],
     ["rav 4", "model:toyota/rav4"],
     ["4runner", "model:toyota/4runner"],
     ["ram 1500", RAM_1500_DT],
@@ -243,6 +244,14 @@ describe("vehicle profiles", () => {
     expect(response.hasProfileMatch).toBe(true);
   });
 
+  it("resolves a CR-V model year to the 6th-generation profile, and explains a year it does not cover", () => {
+    expect(topId("2024 honda cr-v")).toBe(CRV_GEN6);
+    const later = catalog.search("2028 cr-v");
+    expect(later.hits[0]?.doc.id).toBe("model:honda/cr-v");
+    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2028. Profiles cover 2023–2027.");
+    expect(later.hasProfileMatch).toBe(false);
+  });
+
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
     const response = catalog.search("ram 1500 classic");
 
@@ -260,7 +269,7 @@ describe("messy queries", () => {
     ["grandcaravan", GRAND_CARAVAN],
     ["F-150", "model:ford/f-150"],
     ["f 150", "model:ford/f-150"],
-    ["cr-v", "model:honda/cr-v"],
+    ["cr-v", CRV_GEN6],
     ["Mercedes Benz", "make:mercedes-benz"],
     ["minivn", "baseline:minivan"],
   ])("%j → %s", (query, expected) => {
@@ -307,6 +316,6 @@ describe("year-to-generation matching", () => {
   });
 
   it("reports no profile match for a model without profiles", () => {
-    expect(catalog.search("crv").hasProfileMatch).toBe(false);
+    expect(catalog.search("hrv").hasProfileMatch).toBe(false);
   });
 });
