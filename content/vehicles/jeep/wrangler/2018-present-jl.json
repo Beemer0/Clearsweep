@@ -1,0 +1,524 @@
+{
+  "schemaVersion": 1,
+  "id": "jeep/wrangler/2018-present-jl",
+  "make": "jeep",
+  "model": "wrangler",
+  "generation": {
+    "label": "JL, 2018–present",
+    "code": "JL",
+    "yearStart": 2018,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-new 2018 Jeep® Wrangler: The Most Capable SUV Ever",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18667",
+      "reference": "Nov 28, 2017: all-new 2018 Wrangler; 2-door and 4-door; 2.0L I-4 eTorque, 3.6L V-6; 3.0L EcoDiesel for 2019",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2018 All-New Wrangler Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JL/9510.pdf",
+      "reference": "Cover; back cover publication code 18JL-126-AC",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2018 Jeep Wrangler JK User Guide",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JK/9515.pdf",
+      "reference": "Cover: 2018 Jeep Wrangler JK User Guide (back cover 18JK-926-AA)",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "New Jeep® Wrangler 4xe Joins Renegade and Compass 4xe Models in Brand's Global Electric Vehicle Lineup",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=22016",
+      "reference": "Sep 3, 2020: plug-in hybrid; 400-volt battery pack under the second-row seat",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2021 Jeep® Wrangler 4xe Joins Toledo Assembly Family",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=22383",
+      "reference": "Dec 11, 2020: production of the 2021 Wrangler 4xe plug-in hybrid begins",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Jeep® Brand Introduces New 2024 Wrangler",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=24783",
+      "reference": "Apr 5, 2023: 4xe PHEV, 2.0L I-4, 3.6L V-6, 6.4L V-8; side curtain air bags standard for 2024",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "What's New for 2027: Jeep® Wrangler",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=28094",
+      "reference": "2027 model year: 2.0L I-4, 3.6L V-6, 6.4L V-8; two- and four-door trims",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Jeep Wrangler Owner Handbook",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Wrangler/104722_27_JL_OH_EN_USC_DIGITAL_E1.pdf",
+      "reference": "Back cover publication code 27_JL_OH_EN_USC",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Emergency Response Guide: 2024-2026 Jeep Wrangler 4Xe Plug-in Hybrid",
+      "publisher": "FCA US LLC",
+      "url": "https://static.nhtsa.gov/erg/FCA-US-LLC/EmergencyResponseGuide-Jeep-Wrangler-4Xe-Hybrid-2024-2026_PHEV_1.pdf",
+      "reference": "Cover, p. 1: 400V Li-ion gasoline-electric hybrid; version 26JL29-2025-12-09-V1",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [
+    {
+      "id": "jl-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "summary": "Glove compartment on the passenger side of the instrument panel. It opens with its release handle, and the vehicle's mechanical key locks and unlocks it.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment, and the manual's air bag figure marks the lower passenger-side panel as a knee impact bolster. The manual says to place nothing over or near the air bag.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the release handle to open the compartment. If it is locked, the vehicle's mechanical key unlocks it.",
+        "Light the compartment and look at its walls, floor and door.",
+        "Do not pry the instrument panel above the compartment or the panel around it: air bag and knee bolster area."
+      ],
+      "normalIndicators": [
+        "Damped glove box door",
+        "Wheel lock key may be kept here (if equipped)"
+      ],
+      "anomalyIndicators": [
+        "Non-factory screws, tool marks or re-glued seams",
+        "Compartment shallower than the door opening suggests"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Jeep Wrangler Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2024/Wrangler/5538906_24_JL_OM_EN_USC_DIGITAL_E2.pdf",
+        "reference": "Glove Compartment, p. 78; Manual Door Locks, p. 41; Front Air Bags, p. 246; Spare Tire Removal, p. 272",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 All-New Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JL/9510.pdf",
+          "reference": "Internal Equipment: Glove Compartment, p. 174; mechanical key, p. 31; Front Air Bags, p. 258",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-new 2018 Jeep® Wrangler: The Most Capable SUV Ever",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18667",
+          "reference": "Interior: glove box is damped and lockable, like the center console",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "jl-center-console",
+      "title": "Two-level center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console upper and lower compartments"
+      ],
+      "summary": "Center console between the front seats with an upper and a lower storage compartment, each opened by its own latch. If equipped, the console storage has a lock, and the vehicle's mechanical key locks and unlocks it. The provided tool kit (a ratchet with Torx head drivers and a socket) is kept in the center console.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2024–2026 Wrangler 4xe rescue sheet places the air bag (SRS) controller between the front seats at the console, and the 4xe emergency response guide shows orange high-voltage cables running beneath the cabin to the engine bay. Inspect the bins only; do not remove the console or pry at the floor.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the top latch to open the upper compartment.",
+        "Lift the bottom latch to open the lower compartment. If the console is locked, the vehicle's mechanical key opens it.",
+        "Light each compartment and look before reaching in.",
+        "Check whether the factory tool kit is in the console.",
+        "Do not remove the console or its trim: see the safety note."
+      ],
+      "normalIndicators": [
+        "Factory tool kit (ratchet, Torx drivers, socket) in the console",
+        "Upper and lower compartments open on their latches"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory fasteners, tape or fresh adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Console lock if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Jeep Wrangler Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2024/Wrangler/5538906_24_JL_OM_EN_USC_DIGITAL_E2.pdf",
+        "reference": "Console Storage Compartment, p. 78; Manual Door Locks, p. 41; Provided Tools, p. 83",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 All-New Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JL/9510.pdf",
+          "reference": "Console Storage Compartment, pp. 174–175; Provided Tools, pp. 86–87",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-new 2018 Jeep® Wrangler: The Most Capable SUV Ever",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18667",
+          "reference": "Interior: center console can be locked",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rescue Sheet: 2024-2026 Wrangler 4xe Plug-in Hybrid",
+          "publisher": "FCA US LLC",
+          "url": "https://static.nhtsa.gov/erg/FCA-US-LLC/RescueSheet-Jeep-Wrangler-4Xe-Hybrid-2024-2026_PHEV_1.pdf",
+          "reference": "Vehicle diagram and legend, p. 1: SRS controller, high-voltage cables",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide: 2024-2026 Jeep Wrangler 4Xe Plug-in Hybrid",
+          "publisher": "FCA US LLC",
+          "url": "https://static.nhtsa.gov/erg/FCA-US-LLC/EmergencyResponseGuide-Jeep-Wrangler-4Xe-Hybrid-2024-2026_PHEV_1.pdf",
+          "reference": "Access to the occupants, high-voltage systems figure, p. 12",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "jl-4xe-rear-seat-hv-battery",
+      "title": "4xe: area over the high-voltage battery under the rear seat cushion",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the flip-up seat cushion (4xe)"
+      ],
+      "summary": "On the Wrangler 4xe the high-voltage lithium-ion battery is mounted under the rear seat, and the rear seat cushion flips forward for access (Jeep press material, 2020). The 2024 owner's manual says nothing should be stored on top of the battery and places the battery's service disconnect under an access panel beneath the left side of the rear seat.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "High voltage. The manual says only a qualified technician may access the service disconnect and warns never to open, penetrate or tamper with the battery, its case, cables or connectors; the system can be hot during and after starting, after shut-off and while charging. OEM emergency documents mark the high-voltage cables orange. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the rear seat cushion by its outer edges and flip it up and forward, the way the owner's manual describes for 4xe models.",
+        "Light the area and look only. Nothing should be resting on top of the battery.",
+        "Do not open the access panel under the left side of the rear seat, and do not touch, pry or cut the battery case, orange cables or connectors.",
+        "Lower the cushion fully when finished; the manual warns that an obstructed cushion may not lock."
+      ],
+      "normalIndicators": [
+        "Nothing stored on top of the battery",
+        "Access panel under the left rear seat closed"
+      ],
+      "anomalyIndicators": [
+        "Items or packages placed on top of the battery",
+        "Seat cushion that will not lower and lock fully",
+        "Tool marks or damage near orange cables or the access panel"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "Wrangler 4xe plug-in hybrid only"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Jeep Wrangler Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2024/Wrangler/5538906_24_JL_OM_EN_USC_DIGITAL_E2.pdf",
+        "reference": "High Voltage Battery, p. 15; Flip And Fold Rear Seat – PHEV Only, pp. 60–61",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide: 2024-2026 Jeep Wrangler 4Xe Plug-in Hybrid",
+          "publisher": "FCA US LLC",
+          "url": "https://static.nhtsa.gov/erg/FCA-US-LLC/EmergencyResponseGuide-Jeep-Wrangler-4Xe-Hybrid-2024-2026_PHEV_1.pdf",
+          "reference": "High-voltage systems figure, p. 12",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rescue Sheet: 2024-2026 Wrangler 4xe Plug-in Hybrid",
+          "publisher": "FCA US LLC",
+          "url": "https://static.nhtsa.gov/erg/FCA-US-LLC/RescueSheet-Jeep-Wrangler-4Xe-Hybrid-2024-2026_PHEV_1.pdf",
+          "reference": "Vehicle diagram and legend, p. 1: 400V Li-ion battery under the rear seat",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "New Jeep® Wrangler 4xe Joins Renegade and Compass 4xe Models in Brand's Global Electric Vehicle Lineup",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=22016",
+          "reference": "Battery pack under the second-row seat; cushion flips forward for access",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "jl-cargo-underfloor-storage",
+      "title": "Rear cargo underfloor storage and jack bin",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the load floor",
+        "Storage compartment and jack bin"
+      ],
+      "summary": "Storage compartment under the rear cargo load floor, which lifts at the rear of the cargo area (a strap or handle in the 2024 manual, a cover cutout in the 2018 manual) and can be pulled straight out rearward. The jack sits in a storage bin under a hardware storage cover that releases with a latch on its left side; the lug wrench and tool kit are also kept in the rear cargo area. The manual says door hinge pin screws and nuts can be kept in this rear cargo tray, and on the 4xe the portable charging cordset is stored here in its bag.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "On the 4xe the high-voltage battery sits under the rear seat, just ahead of the cargo area (OEM rescue sheet). Inspect the bin only and do not pry forward toward the rear seat.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the load floor at the rear of the cargo area (by its strap or handle, or the cover cutout on early trucks); it can be pulled straight rearward to remove it.",
+        "Light the compartment and look before reaching in.",
+        "Pinch the latch on the left side of the hardware storage cover and lift the cover to see the jack and tools.",
+        "Check that the jack, tools and any charging cordset bag sit in their factory places.",
+        "Compare the floor's fit and height across the cargo area."
+      ],
+      "normalIndicators": [
+        "Jack held in its bin by a plastic wing nut",
+        "Lug wrench and tool kit in the rear cargo area",
+        "4xe: charging cordset in its storage bag in the bin"
+      ],
+      "anomalyIndicators": [
+        "Load floor sits higher than normal",
+        "Jack or tools missing with the space filled",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped; storage cover shape differs on 2-door and 4-door models"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Jeep Wrangler Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2024/Wrangler/5538906_24_JL_OM_EN_USC_DIGITAL_E2.pdf",
+        "reference": "Rear Storage Compartment, p. 78; Jack Location, p. 271; Door Removal, pp. 45, 48; Charging Cordset, p. 21",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 All-New Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JL/9510.pdf",
+          "reference": "Rear Storage Compartment, p. 175; Jack Location, pp. 409–410; Door Removal notes, pp. 39, 43",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Wrangler Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Wrangler/104722_27_JL_OH_EN_USC_DIGITAL_E1.pdf",
+          "reference": "Jack Location, p. 37",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-new 2018 Jeep® Wrangler: The Most Capable SUV Ever",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18667",
+          "reference": "Interior: under-floor storage area behind the rear seat",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rescue Sheet: 2024-2026 Wrangler 4xe Plug-in Hybrid",
+          "publisher": "FCA US LLC",
+          "url": "https://static.nhtsa.gov/erg/FCA-US-LLC/RescueSheet-Jeep-Wrangler-4Xe-Hybrid-2024-2026_PHEV_1.pdf",
+          "reference": "Vehicle diagram, p. 1: high-voltage battery under the rear seat",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "jl-hardtop-wiring-compartment",
+      "title": "Hard top wiring and washer hose compartment (left rear corner)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear cargo area",
+        "Left rear inside corner",
+        "Compartment below the trim cover"
+      ],
+      "summary": "On hard top models, the hard top's wire harness and washer hose connect at the left rear inside corner of the vehicle. When the hard top is off, the manual has the owner store them in a compartment below the trim there, opened by lifting the trim cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the swing gate and find the trim cover at the left rear inside corner.",
+        "Lift the trim cover to open the compartment.",
+        "Light the compartment and look before reaching in; with the hard top removed it holds the stowed wire harness and washer hose.",
+        "Do not unplug or pull the harness."
+      ],
+      "normalIndicators": [
+        "Hard top removed: harness plugged into its receptacle, washer hose clipped beside it"
+      ],
+      "anomalyIndicators": [
+        "Items other than the harness and hose in the compartment",
+        "Trim cover that does not sit flush"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2024,
+          "end": 2024
+        },
+        "trimNote": "Hard top models"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Jeep Wrangler Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2024/Wrangler/5538906_24_JL_OM_EN_USC_DIGITAL_E2.pdf",
+        "reference": "Removing The Hard Top, pp. 103–105",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 All-New Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JL/9510.pdf",
+          "reference": "Rear Hard Top Removal, pp. 98–100 (harness location only)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "jl-swing-gate-spare",
+      "title": "Spare tire on the swing gate carrier",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear exterior",
+        "Swing gate",
+        "Spare tire carrier"
+      ],
+      "summary": "The spare tire is mounted on a carrier on the outside of the rear swing gate, under a tire cover if equipped. The rear camera sits at the center of the spare behind a camera cover held by a lock bolt. The manual's removal steps use the supplied tool kit and lug wrench; a wheel lock key, if equipped, is kept in the glove box.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "From behind the vehicle, light and look at the spare, the tire cover and the carrier.",
+        "Check that the rear camera cover is seated and its lock bolt is in place.",
+        "Removing the spare uses the vehicle's tool kit and lug wrench as the owner's manual describes; do not force the camera cover.",
+        "Compare the tire cover and carrier fit with factory appearance."
+      ],
+      "normalIndicators": [
+        "Spare tight on the carrier with all lug nuts fitted",
+        "Camera cover seated at the center of the spare"
+      ],
+      "anomalyIndicators": [
+        "Non-factory fasteners on the carrier or covers",
+        "Tire cover or camera cover that does not seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "fastenerNotes": "The rear camera cover lock bolt turns with the #T40 Torx head driver and ratchet from the supplied tool kit.",
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Jeep Wrangler Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2024/Wrangler/5538906_24_JL_OM_EN_USC_DIGITAL_E2.pdf",
+        "reference": "Spare Tire Removal, p. 272; ParkView Rear Back Up Camera, p. 182; CHMSL, p. 320",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Wrangler Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Wrangler/104722_27_JL_OH_EN_USC_DIGITAL_E1.pdf",
+          "reference": "Spare Tire Removal, p. 38",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2021/Wrangler_4xe/5690670_21_JL_OM_EN_USC_DIGITAL_E5.pdf",
+          "reference": "Spare Tire Removal, p. 286",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}

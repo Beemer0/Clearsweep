@@ -8,6 +8,7 @@ import { buildSearchDataset } from "@/lib/search-dataset";
 const GRAND_CARAVAN = "vehicle:dodge/grand-caravan/2011-2020-gen5";
 const RAM_1500_DT = "vehicle:ram/1500/2019-present-dt";
 const CRV_GEN6 = "vehicle:honda/cr-v/2023-2027-gen6";
+const WRANGLER_JL = "vehicle:jeep/wrangler/2018-present-jl";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -106,7 +107,7 @@ describe("everyday queries", () => {
     ["2019 camry", "model:toyota/camry", "sedan"],
     ["honda civic", "model:honda/civic", "sedan"],
     ["ford transit", "model:ford/transit", "cargo_van"],
-    ["jeep wrangler", "model:jeep/wrangler", "suv"],
+    ["jeep cherokee", "model:jeep/cherokee", "suv"],
     ["tesla model 3", "model:tesla/model-3", "sedan"],
     ["ram 2500", "model:ram/2500", "pickup"],
     ["prius", "model:toyota/prius", "sedan"],
@@ -250,6 +251,13 @@ describe("vehicle profiles", () => {
     expect(later.hits[0]?.doc.id).toBe("model:honda/cr-v");
     expect(later.hits[0]?.yearNote).toBe("No verified profile for 2028. Profiles cover 2023–2027.");
     expect(later.hasProfileMatch).toBe(false);
+  });
+
+  it("resolves a Wrangler model year to the JL profile and keeps the Wrangler JK apart", () => {
+    expect(topId("2020 jeep wrangler")).toBe(WRANGLER_JL);
+    const jk = catalog.search("wrangler jk");
+    expect(jk.hits[0]?.doc.id).toBe("model:jeep/wrangler-jk");
+    expect(jk.hits.map((hit) => hit.doc.id)).not.toContain(WRANGLER_JL);
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {

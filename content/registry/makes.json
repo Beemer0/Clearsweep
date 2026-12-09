@@ -175,7 +175,8 @@
         { "id": "compass", "name": "Compass", "bodyType": "suv" },
         { "id": "gladiator", "name": "Gladiator", "bodyType": "pickup" },
         { "id": "grand-cherokee", "name": "Grand Cherokee", "bodyType": "suv" },
-        { "id": "wrangler", "name": "Wrangler", "bodyType": "suv" }
+        { "id": "wrangler", "name": "Wrangler", "bodyType": "suv" },
+        { "id": "wrangler-jk", "name": "Wrangler JK", "bodyType": "suv" }
       ]
     },
     {
