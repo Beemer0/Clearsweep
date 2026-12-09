@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "id": "toyota/tacoma/2016-2023-gen3",
+  "make": "toyota",
+  "model": "tacoma",
+  "generation": {
+    "label": "3rd generation, 2016–2023 (Access Cab and Double Cab; updated for 2020)",
+    "yearStart": 2016,
+    "yearEnd": 2023
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Dominate Dirt…or Rocks…or Pavement in the All-New 2016 Toyota Tacoma",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/2015-naias-2016-toyota-tacoma-dominates/",
+      "reference": "Jan. 12, 2015: all-new 2016 Tacoma; 2.7-liter four-cylinder and 3.5-liter V6",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "The All-New 2016 Toyota Tacoma Mid-Size Pickup is Ready to Rock on … and Off-Road",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/2016-toyota-tacoma-debut-aug17/",
+      "reference": "Aug. 17, 2015: two cab types, Access Cab and Double Cab",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2020 Toyota Tacoma Positioned to Continue Segment Leadership with Host of New Upgrades",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2020-toyota-tacoma-positioned-to-continue-segment-leadership-with-host-of-new-upgrades/",
+      "reference": "Feb. 7, 2019: the third-generation Tacoma, updated for 2020",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2023 Toyota Tacoma Adds New SR5 SX and Chrome Packages",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2023-toyota-tacoma-adds-new-sr5-sx-and-chrome-packages/",
+      "reference": "May 17, 2022: the third-generation Tacoma into the 2023 model year; 2.7-liter and 3.5-liter",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2024 Toyota Tacoma is the Ultimate Adventure Machine",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2024-toyota-tacoma-is-the-ultimate-adventure-machine/",
+      "reference": "May 18, 2023: the 2024 Tacoma is its fourth generation",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "tac-under-rear-seat-boxes",
+      "title": "Storage boxes under the rear seat (jack and tool bag)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the bottom cushion"
+      ],
+      "summary": "Lidded storage boxes sit under the rear seats. Access Cab with rear seats: pull up the lever and raise the bottom cushion. Double Cab: swing the cushion up with the lock release strap (2016) or lift it (2023). Then turn the knob counterclockwise and open the lid. Access Cab trucks without rear seats have a rear storage box opened the same way. The manuals take the jack and tool bag out of this under-seat storage in both cab styles, and say to keep the storage boxes closed and locked.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Raise the rear bottom cushion: lever (Access Cab), lock release strap or lift (Double Cab).",
+        "Turn each box's knob counterclockwise and open the lid.",
+        "Light each box and look before reaching in; check that the jack and tool bag hold only their tools.",
+        "Close and lock the lids and lower the cushion."
+      ],
+      "normalIndicators": [
+        "Jack and tool bag held by the rubber band in the box"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Non-factory fasteners, tape or adhesive at the box or lid"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Access Cab and Double Cab; opening differs by cab and year"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2016 Tacoma Owners Manual (OM04005U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04005U/pdf/OM04005U.pdf",
+        "reference": "Storage boxes, pp. 393–395; Rear seats, p. 131; Taking out the jack and tool bag, pp. 539–541",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Tacoma Owner's Manual (OM04047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
+          "reference": "Storage boxes, pp. 361–363; Taking out the jack and tool bag, pp. 514–516",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "The All-New 2016 Toyota Tacoma Mid-Size Pickup is Ready to Rock on … and Off-Road",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://pressroom.toyota.com/2016-toyota-tacoma-debut-aug17/",
+          "reference": "Aug. 17, 2015: under-seat storage in Access Cab and Double Cab models",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tac-behind-rear-seat-boxes",
+      "title": "Storage boxes behind the rear seat (Double Cab only)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Behind the rear seatback",
+        "Storage boxes"
+      ],
+      "summary": "Double Cab models have grocery bag hooks and storage boxes behind the rear seat; the manuals say the storage box is designed for things like bottles. Their drawings show left and right boxes (right side on vehicles without a subwoofer).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Fold the rear seatback forward as the manual describes for Double Cab models.",
+        "Light each storage box behind the seat and look before reaching in.",
+        "Return the seatback and check that it latches."
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Non-factory fasteners, tape or adhesive behind the seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Double Cab only"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2016 Tacoma Owners Manual (OM04005U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04005U/pdf/OM04005U.pdf",
+        "reference": "Folding down the rear seats, p. 131; Behind the rear seat, pp. 404–405",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Tacoma Owner's Manual (OM04047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
+          "reference": "Behind the rear seat, pp. 372–373",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tac-bed-auxiliary-boxes",
+      "title": "Auxiliary boxes in the bed sides (deck)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Bed (deck)",
+        "Side wall",
+        "Auxiliary box"
+      ],
+      "summary": "The bed (deck) has auxiliary boxes opened by turning the knob and opening the lid; the manuals say to keep them closed and locked. The 2016 drawings show a box on each side and the 2023 drawings on the right side only. Toyota's Trail Edition releases describe lockable bed storage whose driver's side box is insulated and can double as a cooler.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Turn the knob and open each lid.",
+        "Light the box and look before reaching in; check the box floor and drain area.",
+        "Close and lock each lid."
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Non-factory fasteners, sealant or wiring in the box"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2016 Tacoma Owners Manual (OM04005U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04005U/pdf/OM04005U.pdf",
+        "reference": "Luggage compartment features: Deck, p. 396; Auxiliary boxes, p. 397",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Tacoma Owner's Manual (OM04047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
+          "reference": "Luggage compartment features: Deck, p. 364; Auxiliary box, p. 365",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Toyota Tacoma Adds New SR5 SX and Chrome Packages",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/2023-toyota-tacoma-adds-new-sr5-sx-and-chrome-packages/",
+          "reference": "May 17, 2022: Trail Edition lockable bed storage; driver's side insulated, doubles as a cooler",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tac-front-console-box",
+      "title": "Front console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Front console box"
+      ],
+      "summary": "The front console box opens by lifting the lid while pulling up the knob to release the lock.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the knob and lift the lid.",
+        "Light the box and look at its floor and walls before reaching in."
+      ],
+      "normalIndicators": [
+        "Lid opens on its knob and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2016 Tacoma Owners Manual (OM04005U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04005U/pdf/OM04005U.pdf",
+        "reference": "List of storage features, p. 388; Front console box, p. 390",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Tacoma Owner's Manual (OM04047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
+          "reference": "List of storage features, p. 356; Front console box, p. 358",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tac-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "The glove box opens by pulling its lever up and has a lock (Lock and Unlock positions in the manuals' drawing). The manuals say to lock it as circumstances demand when leaving the key with a parking attendant.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag and knee airbags for the driver and front passenger, and warn that items on the dashboard or lower portion of the instrument panel can become projectiles when the airbags deploy.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever up to open; if it is locked, unlock it with the key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2016 Tacoma Owners Manual (OM04005U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04005U/pdf/OM04005U.pdf",
+        "reference": "Glove box, p. 389; Key information, p. 105; SRS airbags, pp. 35–44",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Tacoma Owner's Manual (OM04047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
+          "reference": "Glove box, p. 357; Key information, p. 115; SRS airbags, pp. 37–46",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tac-underbody-spare",
+      "title": "Spare tire under the rear of the truck",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire carrier"
+      ],
+      "summary": "The truck carries a spare tire under the vehicle: the manuals lower it completely to the ground before removing it from under the vehicle, then remove the holding bracket. Their drawing shows it under the rear.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its carrier from behind the truck with a light.",
+        "A correctly stowed spare sits tight in its carrier and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight in its carrier"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2016 Tacoma Owners Manual (OM04005U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04005U/pdf/OM04005U.pdf",
+        "reference": "If you have a flat tire, pp. 536–547",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Tacoma Owner's Manual (OM04047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
+          "reference": "If you have a flat tire, pp. 511–522",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
