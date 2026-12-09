@@ -39,6 +39,7 @@
     { "alias": "cx5", "make": "mazda", "model": "cx-5" },
     { "alias": "cx9", "make": "mazda", "model": "cx-9" },
     { "alias": "sprinter van", "make": "mercedes-benz", "model": "sprinter" },
+    { "alias": "titan xd", "make": "nissan", "model": "titan" },
     { "alias": "ram 2500", "make": "ram", "model": "2500" },
     { "alias": "ram 3500", "make": "ram", "model": "3500" },
     { "alias": "promaster van", "make": "ram", "model": "promaster" },

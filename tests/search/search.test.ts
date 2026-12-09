@@ -92,6 +92,7 @@ describe("alias search", () => {
     ["models", "model:tesla/model-s"],
     ["modelx", "model:tesla/model-x"],
     ["modely", "model:tesla/model-y"],
+    ["titan xd", "model:nissan/titan"],
   ])("%s → %s", (query, expected) => {
     expect(topId(query)).toBe(expected);
   });
@@ -107,6 +108,21 @@ describe("everyday patrol queries", () => {
     ["tesla model 3", "model:tesla/model-3", "sedan"],
     ["ram 2500", "model:ram/2500", "pickup"],
     ["prius", "model:toyota/prius", "sedan"],
+    // Discontinued models still common on patrol.
+    ["impala", "model:chevrolet/impala", "sedan"],
+    ["chevy malibu", "model:chevrolet/malibu", "sedan"],
+    // Bare names: "dodge …" also lists the Grand Caravan profile, so hasProfileMatch would be true.
+    ["challenger", "model:dodge/challenger", "sedan"],
+    ["journey", "model:dodge/journey", "suv"],
+    ["ford edge", "model:ford/edge", "suv"],
+    ["ford escape", "model:ford/escape", "suv"],
+    ["ford focus", "model:ford/focus", "sedan"],
+    ["fusion", "model:ford/fusion", "sedan"],
+    ["ford taurus", "model:ford/taurus", "sedan"],
+    ["transit connect", "model:ford/transit-connect", "cargo_van"],
+    ["kia sedona", "model:kia/sedona", "minivan"],
+    ["nissan titan", "model:nissan/titan", "pickup"],
+    ["subaru legacy", "model:subaru/legacy", "sedan"],
   ])("%j → %s and the %s guide, with no profile", (query, id, bodyType) => {
     const response = catalog.search(query);
 
