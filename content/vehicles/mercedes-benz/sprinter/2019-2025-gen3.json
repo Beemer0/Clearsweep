@@ -1,0 +1,562 @@
+{
+  "schemaVersion": 1,
+  "id": "mercedes-benz/sprinter/2019-2025-gen3",
+  "make": "mercedes-benz",
+  "model": "sprinter",
+  "generation": {
+    "label": "3rd generation, 2019–2025",
+    "code": "VS30",
+    "yearStart": 2019,
+    "yearEnd": 2025
+  },
+  "bodyType": "cargo_van",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2019 Sprinter Quick Reference Guide",
+      "publisher": "Mercedes-Benz USA",
+      "url": "https://media.mbusa.com/news/quick-reference-guide-new-sprinter-vs30",
+      "reference": "Sept 5, 2018; PDF headed New Sprinter (VS30); 3.0 L 6-cyl diesel, 2.0 L 4-cyl gasoline",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Mercedes-Benz Vans opens new Sprinter plant in North Charleston - Amazon becomes the world's largest Sprinter customer",
+      "publisher": "Mercedes-Benz USA",
+      "url": "https://media.mbusa.com/news/mercedes-benz-vans-opens-new-sprinter-plant-in-north-charleston-amazon-becomes-the-worlds-largest-sprinter-customer",
+      "reference": "Sept 5, 2018: third generation; 2018 marks the U.S. market launch",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Mercedes-Benz Vans Introduces 4-Cylinder Diesel Cargo Sprinter for the U.S. Market",
+      "publisher": "Mercedes-Benz USA",
+      "url": "https://media.mbusa.com/news/mercedes-benz-vans-introduces-4-cylinder-diesel-cargo-sprinter-for-the-us-market",
+      "reference": "June 29, 2020: new 2.0 L 4-cylinder diesel Cargo Van",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Sprinter Quick Reference Guide",
+      "publisher": "Mercedes-Benz USA",
+      "url": "https://media.mbusa.com/news/2025-sprinter-quick-reference-guide",
+      "reference": "Apr 16, 2024: MY25 2.0 L 4-cyl turbo diesel; RWD or all-wheel drive",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "30 Years of the Mercedes-Benz Sprinter: A Legacy of Innovation and Excellence",
+      "publisher": "Mercedes-Benz USA",
+      "url": "https://media.mbusa.com/news/30-years-of-the-mercedes-benz-sprinter-a-legacy-of-innovation-and-excellence",
+      "reference": "Jan 31, 2025: third-generation Sprinter launched in Europe in 2018",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "Sprinter Operating Instructions (edition C-2019)",
+      "publisher": "Daimler VANS USA, LLC",
+      "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2019/OM_907_MB_noMMS_C2019_en_USx.pdf",
+      "reference": "Technical data: model series 907.657 (Cargo Van), p. 245",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [
+    {
+      "id": "spr-instrument-panel-stowage",
+      "title": "Instrument panel stowage compartments",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Front stowage compartments",
+        "Windshield, center console and front-passenger compartments"
+      ],
+      "summary": "Front stowage compartments: windshield stowage compartments with cup holders and an ashtray space, compartments with covers depending on specification, a center console stowage compartment with USB, charging interface and 12-V socket, and a front-passenger stowage compartment with a maximum load of 11 lb (5 kg).",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual says restraint system parts can be installed in the cockpit, instrument cluster and center console, that each airbag's location is marked with the label AIRBAG, and warns against placing accessories in an airbag deployment area such as the cockpit; never alter restraint system parts.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Covered compartments: press the button and the cover folds upward (the manual's example is the center console compartment).",
+        "Light each compartment and look before reaching in.",
+        "Check the front-passenger stowage compartment.",
+        "Do not pry instrument panel trim: restraint system parts can be installed in the cockpit."
+      ],
+      "normalIndicators": [
+        "Covers fold up when the button is pressed"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory screws or tool marks on dash trim"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2020
+        },
+        "trimNote": "Compartment covers depend on specification"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Sprinter Operating Instructions (edition C-2019)",
+        "publisher": "Daimler VANS USA, LLC",
+        "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2019/OM_907_MB_noMMS_C2019_en_USx.pdf",
+        "reference": "Front stowage compartments, p. 73; restraint parts in the cockpit, p. 18; Restraint system, p. 28; Airbags, pp. 32–33",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Sprinter Operating Instructions (edition B-2020)",
+          "publisher": "Daimler VANS USA, LLC",
+          "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2020/Manual-MY2020-with-no-MMS.pdf",
+          "reference": "Seats and stowage: Overview of the front stowage compartments, p. 77",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "spr-overhead-compartments",
+      "title": "Compartments above the windshield",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cab",
+        "Above the windshield",
+        "Overhead stowage compartments"
+      ],
+      "summary": "Two compartments above the windshield: a lockable compartment and a stowage compartment with a maximum load of 5 lb (2.5 kg); the 2020 manual gives the lockable compartment a 4 lb (2 kg) limit. Vehicles with overhead control panel version 1 also have a glasses compartment in that panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual lists the roof frames among the places restraint system parts can be installed, and fits window curtain airbags if equipped; the 2019 Quick Reference Guide lists window airbags as standard. Do not pry headliner trim.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lockable compartment: turn the emergency key clockwise to unlock, slide the handle up and swivel the cover up.",
+        "Light the other compartment above the windshield and look before reaching in.",
+        "Glasses compartment (if fitted): press its button to open.",
+        "Close the covers and turn the emergency key counter-clockwise to relock."
+      ],
+      "normalIndicators": [
+        "Lockable compartment locks and unlocks with the emergency key"
+      ],
+      "anomalyIndicators": [
+        "Damaged lock or handle",
+        "Headliner trim loose at the compartment ends"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2020
+        },
+        "trimNote": "Glasses compartment with overhead control panel version 1"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Sprinter Operating Instructions (edition C-2019)",
+        "publisher": "Daimler VANS USA, LLC",
+        "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2019/OM_907_MB_noMMS_C2019_en_USx.pdf",
+        "reference": "Stowage areas, pp. 72–74; Overhead control panel, p. 10; restraint parts, p. 18; Airbags, pp. 29, 32",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Sprinter Operating Instructions (edition B-2020)",
+          "publisher": "Daimler VANS USA, LLC",
+          "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2020/Manual-MY2020-with-no-MMS.pdf",
+          "reference": "Seats and stowage, pp. 77–78",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2019 Sprinter Quick Reference Guide",
+          "publisher": "Mercedes-Benz USA",
+          "url": "https://media.mbusa.com/news/quick-reference-guide-new-sprinter-vs30",
+          "reference": "Standard safety: Front, Side Thorax-Pelvis and Window Airbags",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "spr-door-stowage",
+      "title": "Door stowage compartments",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Doors",
+        "Front doors and rear doors",
+        "Door stowage compartments"
+      ],
+      "summary": "Stowage compartments in the doors, with bottle holders in the front doors. The manual places the safety vest in the driver's door and the first-aid kit and warning lamp in the front-passenger door; safety vests can also be kept in the rear-door compartments.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manual says sensors that control the airbags are located in the doors, and that work on doors or door paneling belongs at a qualified specialist workshop.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light each door compartment and bottle holder and look before reaching in.",
+        "Where carried, the manual places the safety vest in the driver's door and the first-aid kit and warning lamp in the front-passenger door.",
+        "Check the rear-door compartments as well.",
+        "Do not remove or pry door paneling: airbag sensors are in the doors."
+      ],
+      "normalIndicators": [
+        "Emergency items in the doors the manual names, where carried"
+      ],
+      "anomalyIndicators": [
+        "Door paneling loose or misaligned",
+        "Non-factory screws in door paneling"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2020
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Sprinter Operating Instructions (edition C-2019)",
+        "publisher": "Daimler VANS USA, LLC",
+        "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2019/OM_907_MB_noMMS_C2019_en_USx.pdf",
+        "reference": "Stowage areas, pp. 73–74; Emergency, p. 187; Airbags, p. 33",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Sprinter Operating Instructions (edition B-2020)",
+          "publisher": "Daimler VANS USA, LLC",
+          "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2020/Manual-MY2020-with-no-MMS.pdf",
+          "reference": "Breakdown assistance: Emergency, p. 199",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "spr-codriver-step-jack-compartment",
+      "title": "Jack compartment above the co-driver door step",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Co-driver door opening",
+        "Door step",
+        "Side compartment with jack holder"
+      ],
+      "summary": "On rear-wheel-drive vehicles the hydraulic jack and the tire-change tool kit are stowed in a side compartment above the co-driver door step, in a pull-out holder behind a cover that clips into the door sill. The manual does not give a storage place for the all-wheel-drive vans' spindle jack.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual recommends wearing gloves to remove the jack, which weighs up to 16.5 lb (7.5 kg).",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the co-driver door.",
+        "Press down and unclip the cover fasteners, then remove the cover.",
+        "Pull the holder out fully and rest it on the step.",
+        "Light the compartment and look before reaching in; wear gloves.",
+        "Press the cover firmly into the door sill until the fasteners engage."
+      ],
+      "normalIndicators": [
+        "Jack and pump lever rod in the pull-out holder"
+      ],
+      "anomalyIndicators": [
+        "Jack missing and the space filled",
+        "Cover that does not clip flush into the sill"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2020
+        },
+        "trimNote": "Rear-wheel-drive vehicles (jack and tire-change tool kit)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Sprinter Operating Instructions (edition C-2019)",
+        "publisher": "Daimler VANS USA, LLC",
+        "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2019/OM_907_MB_noMMS_C2019_en_USx.pdf",
+        "reference": "Hydraulic jack, p. 201; tire-change tool kit, pp. 220–221; AWD spindle jack, pp. 223, 225; At a glance, p. 16",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Sprinter Operating Instructions (edition B-2020)",
+          "publisher": "Daimler VANS USA, LLC",
+          "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2020/Manual-MY2020-with-no-MMS.pdf",
+          "reference": "At a glance – Emergencies and breakdowns, p. 18; Hydraulic jack, p. 213",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "spr-passenger-footwell-tool-kit",
+      "title": "Tool kit compartment in the front-passenger footwell",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cab floor",
+        "Front-passenger footwell",
+        "Stowage compartment under the rubber mat"
+      ],
+      "summary": "A stowage compartment in the front-passenger footwell holds the vehicle tool kit: a towing eye and a screwdriver with Torx, Phillips and slotted bits, and possibly an open-end wrench and a wheel wrench. Its cover sits under the rubber mat and locks with a quick-release fastener. The front-passenger fuse box is reached by lifting out the tool kit insert.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front-passenger fuse box is reached through this compartment. The manual says to keep moisture out of an open fuse box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the rubber mat from the front-passenger footwell.",
+        "Turn the quick-release fastener counter-clockwise to position 1, then raise and pull out the cover.",
+        "Light the compartment and look before reaching in.",
+        "Check that the tool kit insert is seated; do not lift it out: the front-passenger fuse box is beneath it.",
+        "Refit the cover, press the fastener down until it engages, and turn it clockwise to position 2."
+      ],
+      "normalIndicators": [
+        "Tool kit insert seated with towing eye and screwdriver"
+      ],
+      "anomalyIndicators": [
+        "Insert missing or not seated",
+        "Objects or added wiring around the fuse box"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2020
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Sprinter Operating Instructions (edition C-2019)",
+        "publisher": "Daimler VANS USA, LLC",
+        "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2019/OM_907_MB_noMMS_C2019_en_USx.pdf",
+        "reference": "Breakdown assistance: Electrical fuses, p. 199; Vehicle tool kit, p. 200",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Sprinter Operating Instructions (edition B-2020)",
+          "publisher": "Daimler VANS USA, LLC",
+          "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2020/Manual-MY2020-with-no-MMS.pdf",
+          "reference": "Breakdown assistance: Vehicle tool kit, pp. 212–213",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "spr-left-footwell-starter-battery",
+      "title": "Starter battery case in the left footwell",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cab floor",
+        "Driver's (left) footwell",
+        "Battery case under the floor covering"
+      ],
+      "summary": "The starter battery sits in a battery case in the left footwell, under the floor covering and a battery cover. The manual's floor covering procedure is for rear-wheel-drive vehicles.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual warns that battery acid is caustic, that sparks can ignite battery gas, and never to place metal objects or tools on a battery; battery work belongs at a qualified specialist workshop.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the left footwell floor covering and its trim with a light.",
+        "Do not remove the trim, floor covering or battery cover: the starter battery case is beneath them.",
+        "Note missing trim screws or a floor covering out of line at the driver's seat base or door sill."
+      ],
+      "normalIndicators": [
+        "Floor covering aligned at the driver's seat base and door sill"
+      ],
+      "anomalyIndicators": [
+        "Trim screws missing or floor covering misaligned",
+        "Objects or added wiring in the battery case"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2020
+        },
+        "trimNote": "Floor-covering access is the manual's rear-wheel-drive procedure"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Sprinter Operating Instructions (edition C-2019)",
+        "publisher": "Daimler VANS USA, LLC",
+        "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2019/OM_907_MB_noMMS_C2019_en_USx.pdf",
+        "reference": "Battery warnings and workshop note, pp. 189–190; floor covering, p. 192; battery case location, p. 193",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Sprinter Operating Instructions (edition B-2020)",
+          "publisher": "Daimler VANS USA, LLC",
+          "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2020/Manual-MY2020-with-no-MMS.pdf",
+          "reference": "Breakdown assistance: floor covering and battery case location, pp. 204–205",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "spr-front-seat-bases",
+      "title": "Front seat bases: fuse box and auxiliary battery",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cab",
+        "Front seat bases",
+        "Driver's fuse box; co-driver's auxiliary battery"
+      ],
+      "summary": "The driver's seat base holds a fuse box behind a clip-in cover. The manual places an auxiliary battery, if equipped, in the engine compartment or in the base of the co-driver's seat.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual says airbags are integrated into the seats, and that with a front passenger bench seat its Emergency Tensioning Device can fire whether or not the belt is buckled. Do not pry seat trim or pull wiring.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Driver's seat base: check that the fuse box cover is clipped flush; do not unclip it.",
+        "Light the seat bases and look at visible gaps and trim fit; do not pull fuses, wiring or trim.",
+        "Co-driver's seat base: the manual gives no opening procedure; treat any battery there as live."
+      ],
+      "normalIndicators": [
+        "Fuse box cover clipped flush in the driver's seat base"
+      ],
+      "anomalyIndicators": [
+        "Cover loose or fasteners broken",
+        "Objects or added wiring in a seat base"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2020
+        },
+        "trimNote": "Auxiliary battery if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Sprinter Operating Instructions (edition C-2019)",
+        "publisher": "Daimler VANS USA, LLC",
+        "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2019/OM_907_MB_noMMS_C2019_en_USx.pdf",
+        "reference": "Electrical fuses, p. 199; auxiliary battery location, p. 114; Occupant safety, pp. 28, 33",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Sprinter Operating Instructions (edition B-2020)",
+          "publisher": "Daimler VANS USA, LLC",
+          "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2020/Manual-MY2020-with-no-MMS.pdf",
+          "reference": "Battery main switch, p. 120; Electrical fuses, p. 212",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "spr-rear-spare-wheel-carrier",
+      "title": "Spare wheel carrier (rear-wheel-drive vans)",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear, below the rear-end doors",
+        "Spare wheel carrier"
+      ],
+      "summary": "On rear-wheel-drive Cargo and Passenger Vans the spare wheel rides in a carrier that the manual lowers to the ground, working from the open rear-end doors: covers are pried off to reach the bolts of the carrier's left-hand and right-hand safety hooks. The manual gives separate procedures for lowered-chassis and chassis versions.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "The manual warns that the spare wheel is heavy and may slip or tip, and not to lie underneath a raised vehicle.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and carrier from behind the vehicle with a light; do not go under a raised vehicle.",
+        "Open the rear-end doors and find the covers over the safety-hook bolts.",
+        "Check that both covers are seated.",
+        "Lowering the carrier uses the vehicle's lug wrench and jack pump lever, per the manual; the wheel is heavy and may slip or tip."
+      ],
+      "normalIndicators": [
+        "Both safety-hook bolt covers seated"
+      ],
+      "anomalyIndicators": [
+        "Carrier hanging low or on one hook",
+        "Missing bolt covers or non-factory fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2020
+        },
+        "trimNote": "Rear-wheel-drive Cargo Van/Passenger Van; chassis versions differ"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Sprinter Operating Instructions (edition C-2019)",
+        "publisher": "Daimler VANS USA, LLC",
+        "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2019/OM_907_MB_noMMS_C2019_en_USx.pdf",
+        "reference": "Wheels and tires: Installing/removing the spare wheel, pp. 226–229; jack safety, p. 222",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Sprinter Operating Instructions (edition B-2020)",
+          "publisher": "Daimler VANS USA, LLC",
+          "url": "https://www.mbvans.com/content/dam/mb-vans/us/cloudinary/mercedes-benz-vans/manuals/2020/Manual-MY2020-with-no-MMS.pdf",
+          "reference": "At a glance – Emergencies and breakdowns, p. 19; Spare wheel, pp. 240–241",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}

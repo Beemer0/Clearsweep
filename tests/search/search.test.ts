@@ -16,6 +16,7 @@ const RAV4_GEN5 = "vehicle:toyota/rav4/2019-2025-gen5";
 const F150_2021 = "vehicle:ford/f-150/2021-present-2021-platform";
 const CIVIC_GEN11 = "vehicle:honda/civic/2022-present-gen11";
 const TRANSIT_NA = "vehicle:ford/transit/2015-present-north-america";
+const SPRINTER_GEN3 = "vehicle:mercedes-benz/sprinter/2019-2025-gen3";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -95,7 +96,7 @@ describe("alias search", () => {
     ["hrv", "model:honda/hr-v"],
     ["cx5", "model:mazda/cx-5"],
     ["cx-9", "model:mazda/cx-9"],
-    ["sprinter van", "model:mercedes-benz/sprinter"],
+    ["sprinter van", SPRINTER_GEN3],
     ["ram 3500", "model:ram/3500"],
     ["promaster van", "model:ram/promaster"],
     ["model3", MODEL_3_GEN1],
@@ -324,6 +325,13 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2014 transit");
     expect(earlier.hits[0]?.doc.id).toBe("model:ford/transit");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2014. Profiles cover 2015–present.");
+  });
+
+  it("resolves a Sprinter year to the 2019–2025 profile and explains a later year", () => {
+    expect(topId("2020 mercedes sprinter")).toBe(SPRINTER_GEN3);
+    const later = catalog.search("2026 sprinter");
+    expect(later.hits[0]?.doc.id).toBe("model:mercedes-benz/sprinter");
+    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2026. Profiles cover 2019–2025.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
