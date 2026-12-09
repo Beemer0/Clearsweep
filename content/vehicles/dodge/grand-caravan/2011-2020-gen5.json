@@ -52,7 +52,7 @@
       "category": "oem_storage",
       "locationPath": ["Instrument panel", "Passenger side", "Upper and lower glove compartments"],
       "summary": "Two glove compartments on the passenger side of the instrument panel. The upper door opens with the release button on its left side; the lower opens with its release handle, which includes the lock.",
-      "safetyHazards": ["srs_airbag_wiring"],
+      "safetyHazards": ["srs_airbag_wiring", "blind_reach_sharps"],
       "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment. The manual says to place no objects over or near it.",
       "accessLevel": "no_tools",
       "inspectionSteps": [

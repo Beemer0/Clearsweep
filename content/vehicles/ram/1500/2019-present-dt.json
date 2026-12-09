@@ -92,7 +92,8 @@
       ],
       "summary": "The glove compartment on the passenger side of the instrument panel has an upper and a lower storage area. Not every truck has a door on the upper area; where fitted, it opens with a release button. The lower area opens with its release handle.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment. The manual says not to put anything on or around the air bag covers or try to open them.",
       "accessLevel": "no_tools",

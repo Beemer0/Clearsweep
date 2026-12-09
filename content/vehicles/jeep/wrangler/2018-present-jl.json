@@ -101,7 +101,8 @@
       ],
       "summary": "Glove compartment on the passenger side of the instrument panel. It opens with its release handle, and the vehicle's mechanical key locks and unlocks it.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment, and the manual's air bag figure marks the lower passenger-side panel as a knee impact bolster. The manual says to place nothing over or near the air bag.",
       "accessLevel": "no_tools",

@@ -128,7 +128,8 @@
       ],
       "summary": "Glove compartment on the passenger side of the instrument panel, opened with its release handle and lockable with the emergency key from the key fob. The cabin air filter sits in the fresh-air inlet behind it; the manual's filter procedure lowers the door past its travel stops to reach that space.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "The passenger front air bag is in the instrument panel above the glove compartment and the passenger knee air bag is below it. The manual says to keep objects off and away from air bag covers and not to drill, cut or tamper with the knee bolsters. The air bag controller has backup power and may deploy air bags even if the battery loses power.",
       "accessLevel": "no_tools",

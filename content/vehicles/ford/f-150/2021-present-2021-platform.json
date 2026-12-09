@@ -75,7 +75,8 @@
       ],
       "summary": "Glove compartments on the instrument panel. The standard upper one opens with a push button on the instrument panel; some trucks instead have an upper glove compartment (if equipped) that the manual places only on the instrument panel. The lower one opens by pulling its latch to the left and locks with the key.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "The 2026 manual places the driver and passenger knee airbags under or within the instrument panel, and the 2021 supplemental guide warns against placing objects in an airbag's deployment path.",
       "accessLevel": "no_tools",

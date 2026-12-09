@@ -83,7 +83,8 @@
       ],
       "summary": "Glove compartment on the passenger side of the instrument panel. It opens with its release handle. The 2011 and 2014 documents say the key fob's emergency key is used to lock it, and the 2014 manual says it also unlocks it.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment. The manual says to place nothing over or near it, and not to drill, cut or tamper with the knee impact bolsters.",
       "accessLevel": "no_tools",

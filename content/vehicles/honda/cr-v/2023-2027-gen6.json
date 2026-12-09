@@ -84,7 +84,8 @@
       ],
       "summary": "Glove box on the front passenger side of the dashboard. It opens with its handle and can be locked with the built-in key. The front passenger airbag is in the dashboard, and the passenger knee airbag is stored under the glove box.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "The owner's manual places the front passenger airbag in the dashboard and the passenger knee airbag under the glove box. Do not pry the dashboard or the panel below the glove box.",
       "accessLevel": "no_tools",

@@ -184,7 +184,8 @@
       ],
       "summary": "Glovebox on the passenger side of the instrument panel (shown in the manual's interior illustration). It opens from the touchscreen (Controls > Glovebox) and its light turns on. The owner can set a 4-digit Glovebox PIN. It locks when closed if the car was locked with the app or key card, when the owner walks away carrying a phone key with Walk-Away Door Lock on, or in Valet mode; it does not lock when the car is locked from the touchscreen.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "The owner's manual airbag illustration shows front and knee airbags in the instrument panel, and Tesla warns not to place objects on or near the front airbags. Do not pry the dash around the glovebox.",
       "accessLevel": "no_tools",

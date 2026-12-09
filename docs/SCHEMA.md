@@ -112,7 +112,7 @@ export const SourceType = z.enum([
 | `sharp_sheet_metal` | 6 | Sharp sheet metal |
 | `none_noted` | 7 | No hazard documented |
 
-`none_noted` must be the only value when present.
+`none_noted` must be the only value when present. Enclosed or recessed reach-in spaces (glove boxes, bins, wells) get `blind_reach_sharps`; `none_noted` is only for open, unobstructed areas.
 
 ### 3.3 `VerificationLevel`
 
@@ -558,7 +558,7 @@ Besides the rule codes below, reports use:
       "category": "oem_storage",
       "locationPath": ["Cargo area", "Floor", "Underfloor bin"],
       "summary": "OEM storage bin under the rear cargo floor panel.",
-      "safetyHazards": ["none_noted"],
+      "safetyHazards": ["blind_reach_sharps"],
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "Lift the cargo floor panel.",

@@ -280,7 +280,8 @@
       ],
       "summary": "Glovebox in the passenger side of the instrument panel. It opens from the touchscreen (Controls > Glovebox) and closes by pushing it up until it clicks. An optional 4-digit Glovebox PIN can protect it, and it locks when the car is locked with the app, key card or Walk-Away Door Lock, or in Valet mode. Depending on build date it has a USB port with a pre-formatted flash drive.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "The manual's airbag diagram shows the passenger front airbag and a knee airbag in the passenger side of the instrument panel, where the glovebox is. Do not place objects on or near airbag covers.",
       "accessLevel": "no_tools",

@@ -76,7 +76,8 @@
       ],
       "summary": "Glove box on the front passenger side (location shown in the manual's storage diagram). It opens by pulling up its lever. The 2025 RAV4 manual shows a lock worked with the mechanical key.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "The front passenger airbag is in the dashboard. The manual says not to attach anything to or lean anything against the dashboard, and not to strike the area of SRS components.",
       "accessLevel": "no_tools",

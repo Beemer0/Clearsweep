@@ -74,7 +74,8 @@
       ],
       "summary": "Lockable glove box in the instrument panel. It opens with its lever and locks with the built-in key. The trunk main switch, which disables the release button on the In-Bed Trunk lid, is inside it.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "The front passenger's airbag is housed in the dashboard. The manual says not to place objects on the airbag covers or any cover over the passenger-side dashboard.",
       "accessLevel": "no_tools",

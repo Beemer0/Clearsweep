@@ -76,7 +76,8 @@
       ],
       "summary": "Glove box, opened by pulling its handle. The manuals store the front passenger's knee airbag under the glove box and the passenger front airbag in the dashboard.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "The front passenger's knee airbag is stored under the glove box and the passenger front airbag in the dashboard. The manual says not to attach accessories on or near a knee airbag and to keep the glove box closed while driving.",
       "accessLevel": "no_tools",

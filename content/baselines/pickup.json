@@ -107,7 +107,8 @@
       ],
       "summary": "A storage compartment built into the dashboard over the front passenger's footwell.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "Passenger frontal airbags are commonly mounted in the upper part of the passenger-side instrument panel, above this compartment.",
       "accessLevel": "no_tools",

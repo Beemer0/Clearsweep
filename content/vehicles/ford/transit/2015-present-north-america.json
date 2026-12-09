@@ -124,7 +124,8 @@
       ],
       "summary": "Glove compartment in the instrument panel. The 2020 and 2025-edition manuals name it, with the front right-hand stepwell compartment, as the place for the fuel filler funnel and the locking wheel nut key; the 2025 edition adds the wheel chock on battery electric models and puts the passenger airbag on/off switch, if fitted, inside it. The 2020 manual places the cabin air filter behind it.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "The 2025-edition manual puts the passenger airbag on/off switch, if fitted, inside the glovebox. It warns that a wrong switch position raises the risk of injury and that the airbag system must not be serviced or modified.",
       "accessLevel": "no_tools",

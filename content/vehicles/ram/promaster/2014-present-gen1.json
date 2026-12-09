@@ -92,7 +92,8 @@
       ],
       "summary": "Two glove compartments, an upper and a lower, on the passenger (right) side of the instrument panel.",
       "safetyHazards": [
-        "srs_airbag_wiring"
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
       ],
       "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment (the 2026 manual lists it as if equipped). The manual says to place no objects over or near it.",
       "accessLevel": "no_tools",
