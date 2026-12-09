@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { PROFILE_PATH } from "./paths";
 
-const CHECKLIST_ITEM = /Secure the vehicle and the scene/;
+const CHECKLIST_ITEM = /Identify the powertrain/;
 
 test("print shows the whole field sheet, even what is collapsed or filtered on screen", async ({ page }) => {
   await page.goto(PROFILE_PATH);

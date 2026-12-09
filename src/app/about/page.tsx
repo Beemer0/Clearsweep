@@ -46,7 +46,7 @@ const BUILD_CHECKS: readonly string[] = [
 const REVIEW_RULES: readonly string[] = [
   "Sources are real and support the claim. Vehicle-specific facts come only from public OEM documentation or field notes, never from memory or guesswork. A fact that cannot be verified is left out.",
   "Sources are summarized in our own words. OEM documents are cited, never copied.",
-  "Field notes are scrubbed before submission: no names, agencies, case or incident numbers, locations, plates, VINs or incident dates. Raw notes never enter the project.",
+  "Field notes are scrubbed before submission: no names, emails, phone numbers, locations, plates, VINs or dates. Raw notes never enter the project.",
   "No wait times are ever given for airbag (SRS) or high-voltage systems. Follow the OEM emergency response guide; without one, treat the system as live.",
 ];
 
@@ -219,7 +219,7 @@ function LicensesAndContributing() {
       <p className="text-ink">
         Corrections and new sources are welcome as GitHub pull requests that edit the content files. Each pull request covers one
         vehicle generation or platform, lists every source and how it was checked, and must pass the same validation as the build.
-        Never include personal or case information: names, agencies, case numbers, locations, plates or VINs.
+        Never include personal information: names, emails, phone numbers, locations, plates or VINs.
       </p>
     </Section>
   );

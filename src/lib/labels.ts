@@ -7,7 +7,7 @@ import type {
   ZoneId,
 } from "@/schemas/enums";
 
-/** Officer-facing labels for content enums (docs/SCHEMA.md §3). */
+/** User-facing labels for content enums (docs/SCHEMA.md §3). */
 
 export const ZONE_LABELS: Readonly<Record<ZoneId, string>> = {
   engine_bay_firewall: "Engine bay & firewall",
@@ -47,7 +47,7 @@ export const ACCESS_LABELS: Readonly<Record<AccessLevel, string>> = {
   visual_only: "Visual only",
   no_tools: "No tools (opens by hand)",
   trim_removal: "Trim removal (hand tools)",
-  specialist: "Specialist / lift: not roadside",
+  specialist: "Specialist / lift required",
 };
 
 export const TOOL_LABELS: Readonly<Record<GenericTool, string>> = {

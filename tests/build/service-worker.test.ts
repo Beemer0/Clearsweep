@@ -178,7 +178,7 @@ describe("service worker install", () => {
     expect(worker.fetch).toHaveBeenCalledTimes(6);
   });
 
-  it("takes over only when the page sends SKIP_WAITING (the officer pressed Reload)", () => {
+  it("takes over only when the page sends SKIP_WAITING (the user pressed Reload)", () => {
     const update = loadWorker({ active: true });
 
     update.message({ type: "something-else" });

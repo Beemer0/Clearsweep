@@ -49,7 +49,7 @@ content/
 
 ## 3. Enums
 
-Values are exact and case-sensitive. Officer-facing labels live in code (`src/lib/zones.ts`, `src/lib/hazards.ts`), not in content, except the per-baseline zone label override in §4.5.
+Values are exact and case-sensitive. User-facing labels live in code (`src/lib/zones.ts`, `src/lib/hazards.ts`), not in content, except the per-baseline zone label override in §4.5.
 
 ```ts
 // src/schemas/enums.ts
@@ -138,7 +138,7 @@ export const SourceType = z.enum([
 | `visual_only` | Look only: light, mirror or borescope through existing openings | 1 |
 | `no_tools` | Opens by hand through OEM-intended means (lids, covers, seat releases) | 2 |
 | `trim_removal` | Needs trim panels or fasteners removed with hand tools | 3 |
-| `specialist` | Needs a lift, technician or facility; not for the roadside | 4 |
+| `specialist` | Needs a lift, technician or workshop | 4 |
 
 ### 3.8 `GenericTool`
 Generic tools only, never sizes. Sizes belong in `fastenerNotes`, which only `oem_documented` voids may have.
@@ -313,7 +313,7 @@ The registry holds names and default body types only: no years, generations, pow
 
 ```ts
 export const AliasEntry = z.object({
-  alias: ShortText,                    // what officers type: "chevy", "subie", "ram 1500", "truck"
+  alias: ShortText,                    // what people type: "chevy", "subie", "ram 1500", "truck"
   make: Slug.optional(),               // target: a make,
   model: Slug.optional(),              //   a make + model,
   baseline: BaselineId.optional(),     //   or a body-type baseline (exactly one; V11)
@@ -415,7 +415,7 @@ export const compact = (s: string) =>
 
 - Names are indexed in compact form, so `F-150`, `f 150` and `f150` all hit `f150`, and `CR-V`, `cr v` and `crv` all hit `crv`. No alias is needed for these.
 - Aliases come from `content/aliases.json` (§4.9). They are mainly for slang and abbreviations that normalization cannot produce: make `chevrolet` ← `chevy`; baseline `pickup` ← `truck`; baseline `ev_hybrid` ← `electric`, `phev`. Common spellings that normalization already covers (`f150`, `crv`) may be listed as documentation, but an alias identical to its target's name is rejected (X8).
-- **Query processing** (`parseQuery` in `src/lib/search.ts`): the query is lowercased, accents and punctuation are stripped, and it is split into words. A word matching `^(19|20)\d{2}$` within the model-year range becomes the year filter. A word of 4+ letters without digits that is not, and does not begin, any indexed word is corrected when swapping one pair of neighboring letters gives an indexed word ("grnad" → "grand"; `correctSwap`). An entry then matches when it matches **every** word, or the words joined into one compacted string (in `keys` or `names`, exact or as a prefix, never fuzzy: "f 150", "rav 4", "town and country"), or, when the first one or two words are a make name or make alias, the rest joined up within that make ("chevy silverado 1500"). So "dodge charger" never lists another Dodge's profile. When nothing matches, the longest runs of neighboring words that do match are used, so words the catalog does not know (trims, "police") never hide a model ("grand caravan sxt", "dodge ram 1500"); a run naming only a make never counts. Failing that ("dodge dart", a model not in the registry), the query falls back to make and body-type guide entries only, never to a vehicle profile. With a year, `vehicle` entries whose range does not contain it are dropped; a matching model then carries a note ("No verified profile for 2009. Profiles cover 2011–2020.").
+- **Query processing** (`parseQuery` in `src/lib/search.ts`): the query is lowercased, accents and punctuation are stripped, and it is split into words. A word matching `^(19|20)\d{2}$` within the model-year range becomes the year filter. A word of 4+ letters without digits that is not, and does not begin, any indexed word is corrected when swapping one pair of neighboring letters gives an indexed word ("grnad" → "grand"; `correctSwap`). An entry then matches when it matches **every** word, or the words joined into one compacted string (in `keys` or `names`, exact or as a prefix, never fuzzy: "f 150", "rav 4", "town and country"), or, when the first one or two words are a make name or make alias, the rest joined up within that make ("chevy silverado 1500"). So "dodge charger" never lists another Dodge's profile. When nothing matches, the longest runs of neighboring words that do match are used, so words the catalog does not know (trims, colors) never hide a model ("grand caravan sxt", "dodge ram 1500"); a run naming only a make never counts. Failing that ("dodge dart", a model not in the registry), the query falls back to make and body-type guide entries only, never to a vehicle profile. With a year, `vehicle` entries whose range does not contain it are dropped; a matching model then carries a note ("No verified profile for 2009. Profiles cover 2011–2020.").
 
 ### 8.3 MiniSearch options
 

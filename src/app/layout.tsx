@@ -12,7 +12,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: { default: "ClearSweep", template: "%s · ClearSweep" },
   description:
-    "Free, read-only field reference of vehicle OEM voids, factory storage and safety-aware inspection guides.",
+    "Free, read-only technical training reference of factory vehicle voids, OEM storage compartments and safety-aware inspection guides.",
   manifest: `${BASE_PATH}/manifest.webmanifest`,
   icons: { icon: `${BASE_PATH}/icon.svg` },
 };

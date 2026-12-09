@@ -174,7 +174,7 @@ const namesOnlyAMake = (catalog: Catalog, run: readonly string[]) =>
 
 /**
  * When the whole query matches nothing: the longest runs of neighboring words that do, so words
- * the catalog does not know (trims, "police") never hide the model the rest names ("grand caravan
+ * the catalog does not know (trims, colors) never hide the model the rest names ("grand caravan
  * sxt", "dodge ram 1500"). A run naming only a make never counts, so "dodge dart" cannot reach
  * another Dodge's profile.
  */

@@ -3,14 +3,13 @@
 import { useId, useState } from "react";
 
 const CHECKLIST: readonly string[] = [
-  "Secure the vehicle and the scene per agency policy, and confirm you have lawful authority to search.",
   "Identify the powertrain: orange high-voltage cabling means a hybrid or electric vehicle.",
   "Treat airbag (SRS) and high-voltage systems as live unless the OEM emergency response guide says otherwise.",
   "Wear cut-resistant gloves, and look before you reach into any space you cannot see.",
 ];
 
 /**
- * Whether the officer hid the checklist during this visit. Module memory only (CLAUDE.md,
+ * Whether the reader hid the checklist during this visit. Module memory only (CLAUDE.md,
  * non-negotiable 2): it carries across pages opened in the app and is gone on reload.
  */
 let hiddenThisVisit = false;

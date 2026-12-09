@@ -54,7 +54,7 @@ export function findPii(value: unknown, path: readonly PropertyKey[] = []): PiiF
 }
 
 export function piiIssue(file: string, finding: PiiFinding): ContentIssue {
-  return contentIssue(file, "X9", `possible ${finding.kind}: remove personal or case data`, finding.path);
+  return contentIssue(file, "X9", `possible ${finding.kind}: remove personal data`, finding.path);
 }
 
 /** X9 for text that is not valid JSON, so PII is caught even when parsing fails. */

@@ -8,15 +8,15 @@
 
 ## 1. Summary
 
-ClearSweep is a free, open-source, read-only web app. It gives law enforcement officers a fast, safety-first field reference for vehicle OEM voids and factory hidden storage compartments: where they are, how to inspect them without damage, and what can hurt you while doing it.
+ClearSweep is a free, open-source, read-only web app: a technical training reference of factory vehicle voids, OEM storage compartments, and safety-aware inspection guides. It shows where voids and compartments are, how to inspect them without damage, and what can hurt you while doing it.
 
-It is a 100% static site with no server, no accounts and no tracking. Officers find a vehicle with fuzzy search or a Make → Model → Year picker. They then see an interactive SVG zone schematic and scannable cards that lead with safety hazards. When ClearSweep has no verified profile for a vehicle, it says so and falls back to a Universal Body-Type Baseline, so every search is useful from day one.
+It is a 100% static site with no server, no accounts and no tracking. Users find a vehicle with fuzzy search or a Make → Model → Year picker. They then see an interactive SVG zone schematic and scannable cards that lead with safety hazards. When ClearSweep has no verified profile for a vehicle, it says so and falls back to a Universal Body-Type Baseline, so every search is useful from day one.
 
 ## 2. Problem
 
-- Vehicle anatomy knowledge for inspections is scattered across paid courses, PDFs, slide decks and individual officers' experience.
+- Vehicle anatomy knowledge for inspections is scattered across paid courses, PDFs, slide decks and individual experience.
 - Modern vehicles hide serious hazards behind trim: airbag (SRS) wiring and modules, high-voltage EV and hybrid systems, fuel lines, unfinished sheet metal, and blind spaces where sharps may be hidden.
-- Inspections often happen at night, at the roadside, on a phone or an in-car MDT laptop, with gloves on and a weak signal.
+- Inspections often happen in poor light, on a phone or a laptop, with gloves on and a weak signal.
 - Unverified tips spread easily. A wrong location wastes time; a wrong or missing hazard note can injure someone.
 
 ## 3. Goals
@@ -25,7 +25,7 @@ It is a 100% static site with no server, no accounts and no tracking. Officers f
 2. Show safety hazards before any inspection instruction, every time.
 3. Make every vehicle-specific fact traceable to a cited source, with a visible verification level.
 4. Be useful on day one with zero vehicle profiles, through six Universal Body-Type Baselines.
-5. Work in the field: dark by default, glove-friendly, MDT and phone layouts, printable, offline.
+5. Work in the field: dark by default, glove-friendly, laptop and phone layouts, printable, offline.
 6. Stay free, open and private: no accounts, no tracking, no data leaving the device.
 
 ## 4. Non-goals
@@ -35,25 +35,24 @@ It is a 100% static site with no server, no accounts and no tracking. Officers f
 - Accounts, logins, submission forms, comments, ratings, or in-app contribution. Contributions happen through GitHub pull requests.
 - Analytics, telemetry, or tracking of any kind.
 - Content on building, installing or activating aftermarket compartments ("traps"), concealment techniques, or defeating locks and security systems.
-- Legal advice on search authority.
 - Vehicles outside the US & Canada market (v1).
-- Case management, evidence logging, or report writing.
+- Record-keeping or report writing for real inspections.
 
 ## 5. Users and context
 
 | Persona | Need | Context |
 |---|---|---|
-| Patrol officer | Quick, safe orientation on an unfamiliar vehicle during a lawful search | Night, roadside, phone or MDT, gloves |
-| Interdiction / K9 handler | Per-zone detail, tamper indicators, platform knowledge | MDT laptop, longer inspections |
-| Academy instructor / FTO | Baselines and printable field sheets for teaching | Classroom, printer |
+| Vehicle technician or inspector | Quick, safe orientation on an unfamiliar vehicle | Poor light, phone or laptop, gloves |
+| Inspection specialist | Per-zone detail, tamper indicators, platform knowledge | Laptop, longer inspections |
+| Instructor | Baselines and printable field sheets for teaching | Classroom, printer |
 
-**Devices:** in-car MDT laptops (often touchscreen, 1366×768 and up, mounted at an angle), phones (375 px wide and up), occasionally desktops.
+**Devices:** laptops (often touchscreen, 1366×768 and up, sometimes mounted at an angle), phones (375 px wide and up), desktops.
 **Connectivity:** unreliable. The app must work offline after the first visit.
 
 ## 6. Product principles (non-negotiable)
 
 1. **Static and browser-only.** Next.js static export. No backend, database or API keys.
-2. **Open and read-only.** No login, accounts, forms, tracking, cookies, PII or CJI.
+2. **Open and read-only.** No login, accounts, forms, tracking, cookies or personal data (PII).
 3. **No VIN lookup.** Discovery by search, picker and body-type guides only.
 4. **No photos.** SVG schematics and text cards only.
 5. **Honest coverage.** Never imply a verified profile exists when it does not.
@@ -77,7 +76,7 @@ It is a 100% static site with no server, no accounts and no tracking. Officers f
 - Defeating locks, immobilizers or security systems. Destructive entry methods.
 
 **Disclaimer** (in the footer, on the About page and on every printed sheet)
-> ClearSweep is a reference aid, not legal advice and not a substitute for agency training or policy. Make sure you have lawful authority before any search and follow your agency's procedures. Check vehicle-specific details against the cited source. When in doubt, stop and consult a qualified technician.
+> ClearSweep is a technical training and vehicle anatomy reference. Verify vehicle-specific details against the cited OEM documentation, and consult a qualified technician when in doubt.
 
 ## 8. Knowledge model
 
@@ -91,9 +90,9 @@ Six baselines: `sedan`, `suv`, `pickup`, `minivan`, `cargo_van`, `ev_hybrid`. Ea
 - **Vehicle generation profiles** (`content/vehicles/<make>/<model>/<years>-<gen>.json`): one file per model generation. Each tracks `powertrains` (`ICE`, `Hybrid`, `EV`), optionally references a platform, and adds vehicle-specific voids. Only `oem_documented` and `community_verified` voids are allowed. The profile's identity facts (generation, model years, powertrains, platform) must cite OEM sources.
 
 ### Registry
-`content/registry/makes.json` lists US/Canada makes and models with a default body type and search aliases, but no years or generations. It lets search and the picker recognize a model that has no profile yet and send the officer to the right baseline.
+`content/registry/makes.json` lists US/Canada makes and models with a default body type and search aliases, but no years or generations. It lets search and the picker recognize a model that has no profile yet and send the reader to the right baseline.
 
-### What the officer sees
+### What the reader sees
 
 | Situation | Display |
 |---|---|
@@ -145,16 +144,16 @@ Each requirement lists its acceptance criteria (AC).
 - AC: Card order: **hazard banner** → title, zone, verification badge → location summary → access level → inspection steps → tamper indicators → source citation.
 - AC: The hazard banner lists every hazard by severity, each with icon + label + standard caution text. `none_noted` reads "No specific hazard documented. Use standard precautions." It never says "safe".
 - AC: The verification badge distinguishes `oem_documented`, `community_verified` and `general_anatomy` with text, not only color.
-- AC: An origin tag tells the officer where the card comes from: Vehicle, Platform, Universal (body type), or EV/Hybrid overlay.
+- AC: An origin tag tells the reader where the card comes from: Vehicle, Platform, Universal (body type), or EV/Hybrid overlay.
 - AC: The source line shows type, title, publisher, reference/section, URL (if any) and the date it was checked.
 - AC: Within a zone, cards sort by access level (least intrusive first), then by title.
 
 ### FR-7 "Before you start" safety panel
-- AC: Shown on every profile and guide page, and on print. Content: secure the vehicle and scene per agency policy; identify the powertrain (orange high-voltage cabling means EV or hybrid); treat SRS and high-voltage systems as live unless the OEM emergency response guide says otherwise; wear cut-resistant gloves; look before you reach.
+- AC: Shown on every profile and guide page, and on print. Content: identify the powertrain (orange high-voltage cabling means EV or hybrid); treat SRS and high-voltage systems as live unless the OEM emergency response guide says otherwise; wear cut-resistant gloves; look before you reach.
 - AC: Collapsible on screen after first view in a session (in-memory only, nothing persisted). Always expanded in print.
 
 ### FR-8 No-profile honesty
-- AC: Implements the "What the officer sees" table in §8 exactly. Never shows another generation's or another model's voids as if they applied.
+- AC: Implements the "What the reader sees" table in §8 exactly. Never shows another generation's or another model's voids as if they applied.
 
 ### FR-9 About and data-integrity page
 - AC: Explains the two-layer model, verification levels, sourcing policy, content scope, disclaimer, licenses (MIT for code, CC BY-SA 4.0 for `/content`), and how to contribute through a GitHub pull request.
@@ -204,7 +203,7 @@ Each requirement lists its acceptance criteria (AC).
 
 **Citation rules.** Never quote OEM documents at length; summarize in our own words. Cite type, title, publisher, reference and access date. HTTPS URLs only.
 
-**PII/CJI scrubbing.** Raw field notes never enter the repository. No names, agencies, case or incident numbers, locations, plates, VINs or incident dates.
+**Personal-data scrubbing.** Raw field notes never enter the repository. No names, emails, phone numbers, locations, plates, VINs or dates.
 
 **Review checklist (every content PR)**
 - [ ] Every void has `source`, `verificationLevel` and `safetyHazards`
@@ -212,7 +211,7 @@ Each requirement lists its acceptance criteria (AC).
 - [ ] Profile identity facts (generation, years, powertrains, platform) are backed by `identitySources`
 - [ ] No fastener or tool sizes unless `oem_documented`
 - [ ] Within content scope: no concealment, build or defeat instructions
-- [ ] No PII or CJI
+- [ ] No personal data (PII)
 - [ ] Hazards checked against the OEM emergency response guide where one exists
 - [ ] `lastVerified` and `lastReviewed` dates updated
 
@@ -244,9 +243,9 @@ ClearSweep collects no usage data, so success is measured from the repository an
 | Risk | Mitigation |
 |---|---|
 | Inaccurate vehicle facts | Verified-or-absent rule; Zod-enforced source and verification level; review checklist; visible citations |
-| Content misused to hide contraband | Scope limited to factory anatomy and detection; no concealment, build or defeat content; out-of-scope PRs rejected |
-| Officer injury | Hazards first on every card; "Before you start" panel; conservative caution copy; no invented wait times |
-| Read as legal guidance | Disclaimer in app and print; no search-authority guidance |
+| Content misused for concealment | Scope limited to factory anatomy and detection; no concealment, build or defeat content; out-of-scope PRs rejected |
+| Injury during an inspection | Hazards first on every card; "Before you start" panel; conservative caution copy; no invented wait times |
+| Guidance applied beyond its sources | Disclaimer in app and print: verify against the cited OEM documentation and consult a qualified technician |
 | Stale data, especially in offline caches | `lastReviewed`, data-version stamp, update prompt, 24-month re-review flag |
 | Schematic read as exact | Generic silhouettes labeled "not to scale"; text cards carry the precise location |
 | Accidental data collection | No forms or analytics; CSP blocks third-party origins; only the theme is stored; review checklist |

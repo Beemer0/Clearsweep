@@ -1,6 +1,6 @@
 # ClearSweep
 
-A free, open-source, read-only field reference of vehicle OEM voids, factory hidden storage compartments, and safety-aware inspection guides for law enforcement officers. US & Canada market vehicles.
+A free, open-source, read-only technical training reference of factory vehicle voids, OEM storage compartments, and safety-aware inspection guides. US & Canada market vehicles.
 
 - 100% static site: no server, no accounts, no tracking. Search runs on your device.
 - Hazards first: every entry leads with its safety hazards.

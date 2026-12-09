@@ -15,6 +15,6 @@ Before adding anything, read the data-integrity rules in [CLAUDE.md](../CLAUDE.m
 
 - Every void needs a real `source`, a `verificationLevel` and `safetyHazards`.
 - Vehicle-specific facts come only from cited OEM documents or scrubbed maintainer field notes, never from memory.
-- No personal or case data of any kind.
+- No personal data of any kind: no names, emails, phone numbers, locations, plates or VINs.
 
 Licensed CC BY-SA 4.0; see [LICENSE.md](LICENSE.md).

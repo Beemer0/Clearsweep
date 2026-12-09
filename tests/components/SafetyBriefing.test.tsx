@@ -27,8 +27,16 @@ describe("SafetyBriefing", () => {
 
     expect(screen.getByRole("heading", { name: "Before you start" })).toContainElement(toggleButton());
     expect(toggleButton()).toHaveAttribute("aria-expanded", "true");
-    expect(controlledList()).toHaveTextContent(/Secure the vehicle and the scene/);
+    expect(controlledList()).toHaveTextContent(/Identify the powertrain/);
     expect(controlledList()).not.toHaveClass("hidden");
+  });
+
+  it("lists only the three physical-safety steps", () => {
+    render(<SafetyBriefing highVoltage={false} />);
+
+    const steps = controlledList().querySelectorAll("li");
+    expect(steps).toHaveLength(3);
+    expect(steps[0]).toHaveTextContent(/^Identify the powertrain/);
   });
 
   it("collapses on screen but not in print, and remembers that only in memory", async () => {

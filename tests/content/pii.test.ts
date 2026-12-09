@@ -14,9 +14,9 @@ import {
 
 describe("X9 PII guard", () => {
   it.each([
-    ["a VIN-like token", { summary: "Seen on 1HGBH41JXMN109186 during a stop." }],
-    ["an email address", { safetyNote: "Ask officer.name@agency.example for details." }],
-    ["a phone number", { safetyNote: "Call (555) 123-4567 for the report." }],
+    ["a VIN-like token", { summary: "Seen on 1HGBH41JXMN109186 during an inspection." }],
+    ["an email address", { safetyNote: "Ask someone@example.com for details." }],
+    ["a phone number", { safetyNote: "Call (555) 123-4567 for details." }],
     ["a dotted phone number", { safetyNote: "Call 555.123.4567." }],
   ])("rejects %s anywhere in a file", (_label, overrides) => {
     const profile = makeVehicle({ voids: [makeVoid(overrides)] });
@@ -48,7 +48,7 @@ describe("X9 PII guard", () => {
   });
 
   it("flags object keys without echoing them in the path", () => {
-    const findings = findPii({ notes: { "a.person@agency.example": "x" } });
+    const findings = findPii({ notes: { "a.person@example.com": "x" } });
 
     expect(findings).toEqual([{ path: "notes.<redacted key>", kind: "email address" }]);
   });
@@ -57,13 +57,13 @@ describe("X9 PII guard", () => {
     const tree = withFile(
       makeValidTree(),
       ALIASES_PATH,
-      makeAliases({ aliases: [{ alias: "ask.me@agency.example", make: "example-make" }] }),
+      makeAliases({ aliases: [{ alias: "ask.me@example.com", make: "example-make" }] }),
     );
 
     const result = validateContent(tree);
 
     expect(result.errors.map((issue) => issue.rule)).toEqual(["X9"]);
-    expect(JSON.stringify(result.errors)).not.toContain("ask.me@agency.example");
+    expect(JSON.stringify(result.errors)).not.toContain("ask.me@example.com");
   });
 
   it.each([

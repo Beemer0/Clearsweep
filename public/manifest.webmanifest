@@ -1,7 +1,7 @@
 {
   "name": "ClearSweep: vehicle void & inspection reference",
   "short_name": "ClearSweep",
-  "description": "Read-only field reference of vehicle OEM voids and safety-aware inspection guides.",
+  "description": "Read-only technical training reference of factory vehicle voids, OEM storage compartments and safety-aware inspection guides.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

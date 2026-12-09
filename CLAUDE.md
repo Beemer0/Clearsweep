@@ -1,6 +1,6 @@
 # ClearSweep — Claude Code Guide
 
-ClearSweep is a free, open-source, **read-only, 100% static** browser app: a field reference of vehicle OEM voids, factory hidden storage compartments, and safety-aware inspection guides for law enforcement officers. Coverage: US & Canada market vehicles.
+ClearSweep is a free, open-source, **read-only, 100% static** browser app: a technical training reference of factory vehicle voids, OEM storage compartments, and safety-aware inspection guides. Coverage: US & Canada market vehicles.
 
 - Product requirements: [docs/PRD.md](docs/PRD.md)
 - Content data model and validation rules: [docs/SCHEMA.md](docs/SCHEMA.md)
@@ -12,7 +12,7 @@ If a request conflicts with this file, stop and ask. Never work around a non-neg
 These hold even when a request casually asks for the opposite. Decline, and point to this section.
 
 1. **Browser-only, 100% static.** Next.js App Router with `output: "export"`, `images: { unoptimized: true }`, `trailingSlash: true`. No backend server, database, API keys, server actions, middleware, ISR, or runtime route handlers (route handlers only with `dynamic = "force-static"`, emitted at build). No runtime requests to any third-party origin.
-2. **Open and read-only.** No login, accounts, write/submission/contact forms, comments, analytics, telemetry, error-reporting SaaS, cookies, or tracking. No PII or CJI anywhere: code, content, tests, fixtures, logs. Search runs entirely on-device. The only persisted state is the theme choice in `localStorage`. Never persist search history, viewed vehicles, or anything else.
+2. **Open and read-only.** No login, accounts, write/submission/contact forms, comments, analytics, telemetry, error-reporting SaaS, cookies, or tracking. No personal data (PII) anywhere: code, content, tests, fixtures, logs. Search runs entirely on-device. The only persisted state is the theme choice in `localStorage`. Never persist search history, viewed vehicles, or anything else.
 3. **No VIN lookup.** No VIN decoding APIs, barcode/QR scanning, or camera, microphone, geolocation, or any other device permission. Discovery = fuzzy search with aliases + cascading Make → Model → Year/Generation picker + Universal Body-Type Guides.
 4. **No photos.** No raster vehicle images, no uploads. Visuals are reusable interactive SVG zone schematics and structured text cards only.
 5. **Two-layer knowledge model.** Layer 1: six Universal Body-Type Baselines (`sedan`, `suv`, `pickup`, `minivan`, `cargo_van`, `ev_hybrid`). Layer 2: shared platforms (`content/platforms/`) + verified vehicle generation profiles (`content/vehicles/<make>/<model>/<years>-<gen>.json`) tracking `powertrains` (`ICE`, `Hybrid`, `EV`). When no profile exists, say so plainly and link the matching baseline. Never imply coverage that does not exist.
@@ -30,7 +30,7 @@ These hold even when a request casually asks for the opposite. Decline, and poin
 - `general_anatomy` is for Layer 1 baselines only and describes construction common to a body type, never a specific model.
 - `fastenerNotes` only on `oem_documented` voids. Elsewhere use the generic `tools` enum, never sizes.
 - Never invent safety wait times (SRS capacitor discharge, HV shutdown). Caution copy says: follow the OEM emergency response guide; if unknown, treat as live.
-- Raw field notes are never committed. Commit only a scrubbed summary + opaque `noteId`. Strip names, agencies, case/incident numbers, locations, plates, VINs, and incident dates.
+- Raw field notes are never committed. Commit only a scrubbed summary + opaque `noteId`. Strip names, emails, phone numbers, locations, plates, VINs, and dates.
 - Docs, tests, and fixtures use placeholders (`example-make`, `example-model`, `example-platform`, `https://example.com/...`), never real vehicles with made-up facts.
 
 ## Stack
@@ -74,7 +74,7 @@ src/
   lib/resolve.ts                 # merge precedence vehicle → platform → baseline
   lib/search.ts, search-dataset.ts, normalize.ts   # client search (MiniSearch), dataset builder, compact()
   lib/filters.ts, diagram.ts     # card filters; schematic geometry
-  lib/hazards.ts, labels.ts      # hazard severity/tone/caution copy; officer-facing labels
+  lib/hazards.ts, labels.ts      # hazard severity/tone/caution copy; user-facing labels
   lib/coverage.ts                # About page counts: profiles, voids by level, due for re-review
   lib/build/                     # postbuild steps: flatten-segments, csp, precache
 public/sw.js, manifest.webmanifest   # hand-written service worker (precaches the whole export, never caches on view) + PWA manifest
@@ -107,7 +107,7 @@ docs/                            # PRD.md, SCHEMA.md, migrations/
 
 - Dark mode by default (high contrast, night-shift friendly), light toggle, no flash of the wrong theme.
 - Touch targets ≥ 44×44 px, including SVG zone regions, chips, and picker options. No hover-only interactions.
-- Split pane (schematic + zone list | cards) at `lg` (≥ 1024 px) for MDT laptops; stacked on phones.
+- Split pane (schematic + zone list | cards) at `lg` (≥ 1024 px) for laptops; stacked on phones.
 - Void card order: hazard banner → title / zone / verification badge → location → access level → inspection steps → tamper indicators → source. Hazards never move down.
 - Never convey meaning by color alone: hazards and badges use icon + text + color.
 - WCAG 2.2 AA minimum. Schematic regions are keyboard operable (`role="button"`, `tabIndex={0}`, `aria-pressed`, Enter/Space).
@@ -131,6 +131,6 @@ docs/                            # PRD.md, SCHEMA.md, migrations/
 
 - [ ] `typecheck`, `lint`, `validate:content`, `test:coverage` (≥ 80%), `build`, and `test:e2e` pass
 - [ ] No new runtime network origin, device permission, persisted state, or form
-- [ ] Hazards render first; targets ≥ 44 px; verified in dark, light, print, phone, and MDT widths
+- [ ] Hazards render first; targets ≥ 44 px; verified in dark, light, print, phone, and laptop widths
 - [ ] Every new void has `source`, `verificationLevel`, `safetyHazards`; no vehicle facts from memory
 - [ ] docs/PRD.md and docs/SCHEMA.md updated if behavior or schema changed

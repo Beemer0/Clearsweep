@@ -33,7 +33,7 @@ function filtersForHash(hash: string, voids: readonly ResolvedVoid[], current: V
   return { ...DEFAULT_FILTERS, showBaseline: current.showBaseline || target.origin === "baseline" };
 }
 
-/** Sticky diagram and filters on the left (MDT/desktop), scrolling cards on the right; stacked on phones. */
+/** Sticky diagram and filters on the left (laptop and desktop), scrolling cards on the right; stacked on phones. */
 export function InspectionView({ bodyType, highVoltage, voids, zoneLabels, zoneOverviews, isVehiclePage, powertrains }: Props) {
   const [filters, setFilters] = useState<VoidFilters>(DEFAULT_FILTERS);
   const counts = useMemo(() => countByZone(voids, filters), [voids, filters]);

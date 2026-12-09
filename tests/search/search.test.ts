@@ -98,7 +98,7 @@ describe("alias search", () => {
   });
 });
 
-describe("everyday patrol queries", () => {
+describe("everyday queries", () => {
   it.each([
     ["chevy tahoe", "model:chevrolet/tahoe", "suv"],
     ["2019 camry", "model:toyota/camry", "sedan"],
@@ -108,7 +108,7 @@ describe("everyday patrol queries", () => {
     ["tesla model 3", "model:tesla/model-3", "sedan"],
     ["ram 2500", "model:ram/2500", "pickup"],
     ["prius", "model:toyota/prius", "sedan"],
-    // Discontinued models still common on patrol.
+    // Discontinued models still common on the road.
     ["impala", "model:chevrolet/impala", "sedan"],
     ["chevy malibu", "model:chevrolet/malibu", "sedan"],
     ["challenger", "model:dodge/challenger", "sedan"],
@@ -202,10 +202,10 @@ describe("multi-word queries match every word", () => {
     ["dodge grand caravan sxt", GRAND_CARAVAN],
     ["ford f150 xlt", "model:ford/f-150"],
     ["2019 ford f150 xlt", "model:ford/f-150"],
-    ["crown vic police", "model:ford/crown-victoria"],
-    ["dodge charger pursuit", "model:dodge/charger"],
+    ["crown vic blue", "model:ford/crown-victoria"],
+    ["dodge charger blue", "model:dodge/charger"],
     ["dodge ram 1500", "model:ram/1500"],
-  ])("%j: words the catalog does not know (trims, \"police\") never hide the model the rest names", (query, id) => {
+  ])("%j: words the catalog does not know (trims, colors) never hide the model the rest names", (query, id) => {
     expect(topId(query)).toBe(id);
   });
 
@@ -213,7 +213,7 @@ describe("multi-word queries match every word", () => {
     expect(catalog.search("dodge grand caravan sxt").hasProfileMatch).toBe(true);
   });
 
-  it.each(["dodge police", "dodge charger pursuit"])("%j never reaches the Grand Caravan through the make word alone", (query) => {
+  it.each(["dodge blue", "dodge charger blue"])("%j never reaches the Grand Caravan through the make word alone", (query) => {
     expect(ids(query).filter((hit) => GRAND_CARAVAN_IDS.includes(hit))).toEqual([]);
     expect(catalog.search(query).hasProfileMatch).toBe(false);
   });
