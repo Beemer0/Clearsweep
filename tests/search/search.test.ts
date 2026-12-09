@@ -14,6 +14,7 @@ const MODEL_3_GEN1 = "vehicle:tesla/model-3/2017-2023-gen1";
 const CHARGER_GEN7 = "vehicle:dodge/charger/2011-2023-gen7";
 const RAV4_GEN5 = "vehicle:toyota/rav4/2019-2025-gen5";
 const F150_2021 = "vehicle:ford/f-150/2021-present-2021-platform";
+const CIVIC_GEN11 = "vehicle:honda/civic/2022-present-gen11";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -110,7 +111,7 @@ describe("everyday queries", () => {
   it.each([
     ["chevy tahoe", "model:chevrolet/tahoe", "suv"],
     ["2019 camry", "model:toyota/camry", "sedan"],
-    ["honda civic", "model:honda/civic", "sedan"],
+    ["honda accord", "model:honda/accord", "sedan"],
     ["ford transit", "model:ford/transit", "cargo_van"],
     ["jeep cherokee", "model:jeep/cherokee", "suv"],
     ["tesla model s", "model:tesla/model-s", "sedan"],
@@ -305,6 +306,14 @@ describe("vehicle profiles", () => {
     const later = catalog.search("2026 rav4");
     expect(later.hits[0]?.doc.id).toBe("model:toyota/rav4");
     expect(later.hits[0]?.yearNote).toBe("No verified profile for 2026. Profiles cover 2019–2025.");
+  });
+
+  it("resolves a Civic year to the 11th-generation profile and explains an earlier year", () => {
+    expect(topId("honda civic")).toBe(CIVIC_GEN11);
+    expect(topId("2025 civic hybrid")).toBe(CIVIC_GEN11);
+    const earlier = catalog.search("2021 civic");
+    expect(earlier.hits[0]?.doc.id).toBe("model:honda/civic");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2021. Profiles cover 2022–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {

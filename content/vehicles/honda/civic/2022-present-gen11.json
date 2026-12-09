@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 1,
+  "id": "honda/civic/2022-present-gen11",
+  "make": "honda",
+  "model": "civic",
+  "generation": {
+    "label": "11th generation (2022–present)",
+    "yearStart": 2022,
+    "yearEnd": null
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New 11th Generation Civic Sedan Fully Revealed in Production Form with Sporty Design… (title shortened)",
+      "publisher": "Honda",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-32797eaea7316f1bed4bfcd279135af2-all-new-11th-generation-civic-sedan-fully-revealed-in-production-form-with-sporty-design-advanced-technology-cutting-edge-safety-features",
+      "reference": "Apr. 29, 2021: 11th-generation Civic, 2022 model; 2.0-liter or turbocharged 1.5-liter engine",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2022 Honda Civic Hatchback Press Kit",
+      "publisher": "Honda",
+      "url": "https://hondanews.com/en-US/releases/release-20c92b0d934f0bc63982bd3eee0149e9-2022-honda-civic-hatchback-press-kit",
+      "reference": "Overview: all-new for 2022, the 11th-generation Civic Hatchback; 2.0-liter and 1.5-liter turbo",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "New 2025 Honda Civic Gains Powerful Hybrid Trims, Sportier Styling and Improved Tech",
+      "publisher": "Honda",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-70527d767f112a34ec2e42bfb5036d06-new-2025-honda-civic-gains-powerful-hybrid-trims-sportier-styling-and-improved-tech",
+      "reference": "May 21, 2024: refreshed 2025 11th-gen Civic; two-motor hybrid as sedan or hatchback; LX/Sport 2.0-liter",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "New 2025 Honda Civic Gains Powerful Hybrid Trims, Sportier Styling and Improved Tech",
+      "publisher": "Honda Canada",
+      "url": "https://hondanews.ca/en-CA/releases/release-13b596316ac6e66d601e6e282b0059a9-new-2025-honda-civic-gains-powerful-hybrid-trims-sportier-styling-and-improved-tech",
+      "reference": "Canada, May 21, 2024: Civic Hybrid available as a sedan or hatchback",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Honda Civic Hatchback with Available Hybrid-Electric Power Begins Arriving at Dealers… (title shortened)",
+      "publisher": "Honda",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-008e554add341b8444085beaa2035fd2-2025-honda-civic-hatchback-with-available-hybrid-electric-power-begins-arriving-at-dealers-with-class-leading-torque-and-50-mpg-epa-city-fuel-economy-rating",
+      "reference": "Sept. 12, 2024: hybrid power on the hatchback for the first time in the U.S.",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Honda Civic Advances America’s Best-Selling Compact Car with New “Sport-L” Trim… (title shortened)",
+      "publisher": "Honda",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/2027-honda-civic-advances-americas-best-selling-compact-car-with-new-sport-l-trim-and-available-s-shift-drive-mode",
+      "reference": "Oct. 8, 2026: 2027 Civic Sedan and Hatchback, award-winning 11th-generation Civic; 2.0L and hybrid",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [
+    {
+      "id": "civic-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Front passenger side",
+        "Glove box"
+      ],
+      "summary": "Glove box, opened by pulling its handle. The manuals store the front passenger's knee airbag under the glove box and the passenger front airbag in the dashboard.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The front passenger's knee airbag is stored under the glove box and the passenger front airbag in the dashboard. The manual says not to attach accessories on or near a knee airbag and to keep the glove box closed while driving.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box.",
+        "Light the compartment and look at its walls and floor before reaching in.",
+        "Do not pry or probe the panel below the glove box: the passenger knee airbag is stored there.",
+        "Close the glove box when done."
+      ],
+      "normalIndicators": [
+        "Molded compartment walls with factory fit"
+      ],
+      "anomalyIndicators": [
+        "Non-factory screws, adhesive or tool marks",
+        "Panel below the glove box loose or out of line"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Honda Civic Sedan Owner's Manual (online edition)",
+        "publisher": "Honda",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202222IOM/enu/details/131229047-7768.html",
+        "reference": "Controls: Storage Items, Glove Box (unpaginated)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Honda Civic Sedan Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202222IOM/enu/details/131229047-2625.html",
+          "reference": "Safe Driving: Airbag System Components (knee and passenger front airbags) (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Honda Civic Sedan Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202222IOM/enu/details/131229047-288991.html",
+          "reference": "Safe Driving: Knee Airbags (no accessories on or near a knee airbag) (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Civic Sedan Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202727IOM/enu/details/131265047-7768.html",
+          "reference": "Storage Items, Glove Box (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Civic Hatchback Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT402626IOM/enu/details/131271047-2625.html",
+          "reference": "Airbag System Components (unpaginated)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "civic-console-compartment",
+      "title": "Center console compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Center console",
+        "Between the front seats",
+        "Console compartment"
+      ],
+      "summary": "Storage compartment in the console between the front seats; its lid opens with a handle and can be used as the front armrest. The 2022–2026 gas Sedan and 2026 Hatchback manuals label the removable tray for continuously variable transmission (CVT) models.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the console compartment.",
+        "If a tray is fitted, lift it out by pulling it up.",
+        "Light the compartment and look before reaching in.",
+        "Check the floor and walls of the compartment under where the tray sits."
+      ],
+      "normalIndicators": [
+        "Tray lifts out by hand and seats flat"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Tray labelled for CVT models (2022–2026 gas manuals); the 6-speed manual Hatchback's console layout differs"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Honda Civic Sedan Owner's Manual (online edition)",
+        "publisher": "Honda",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202222IOM/enu/details/131229047-7768.html",
+        "reference": "Controls: Storage Items, Console Compartment (CVT models: removable tray) (unpaginated)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Honda Civic Sedan Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202222IOM/enu/details/131229047-7656.html",
+          "reference": "Controls: Armrest (console lid used as an armrest) (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Civic Sedan Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202727IOM/enu/details/131265047-7768.html",
+          "reference": "Storage Items, Console Compartment (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Civic Sedan Hybrid Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT542525IOM/enu/details/131266047-7768.html",
+          "reference": "Storage Items, Console Compartment (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Honda Civic Hatchback Press Kit",
+          "publisher": "Honda",
+          "url": "https://hondanews.com/en-US/releases/release-20c92b0d934f0bc63982bd3eee0149e9-2022-honda-civic-hatchback-press-kit",
+          "reference": "Interior: 6-speed manual models have a different center console layout",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "civic-door-side-pockets",
+      "title": "Front and rear door side pockets",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front and rear doors",
+        "Inner door trim",
+        "Door side pockets"
+      ],
+      "summary": "Side pockets in the front and rear doors, each with a beverage holder.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light each door pocket and look before reaching in.",
+        "Check that the door trim around each pocket is seated; do not pry it."
+      ],
+      "anomalyIndicators": [
+        "Door trim loose, out of line or with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Honda Civic Sedan Owner's Manual (online edition)",
+        "publisher": "Honda",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202222IOM/enu/details/131229047-7768.html",
+        "reference": "Controls: Storage Items, Beverage Holders: Door beverage holders (unpaginated)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Civic Sedan Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202727IOM/enu/details/131265047-7768.html",
+          "reference": "Storage Items, Door beverage holders (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Civic Hatchback Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT402626IOM/enu/details/131271047-7768.html",
+          "reference": "Storage Items, Door beverage holders (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Honda Civic Hatchback Press Kit",
+          "publisher": "Honda",
+          "url": "https://hondanews.com/en-US/releases/release-20c92b0d934f0bc63982bd3eee0149e9-2022-honda-civic-hatchback-press-kit",
+          "reference": "Specifications: Door-Pocket Storage Bins (front/rear)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "civic-sedan-trunk-underfloor",
+      "title": "Trunk underfloor: spare tire well or floor box (Sedan)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the floor lid",
+        "Spare tire well or floor box"
+      ],
+      "summary": "Under the trunk floor lid, which lifts by a strap. Compact-spare models keep the spare in the spare tire well, held by a wing bolt and spacer cone; the tool case is stored in the trunk. Tire-repair-kit models keep the kit in a case under the same lid, with a floor box (Luggage Floor Box in the 2022 manual, Cargo Floor Box in the 2024 manual). The 2025 Sedan Hybrid manual describes only the repair kit; the 2027 gas Sedan manual only the compact spare.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the strap on the floor lid and lift the lid.",
+        "Light the area under the lid and look before reaching in.",
+        "Compact-spare models: take out the tool case, unscrew the wing bolt, remove the spacer cone and lift out the spare to see the well.",
+        "Repair-kit models: take the kit out of its case and check the case recess and the floor box.",
+        "Restow the spare, kit and tools securely before driving, as the manual directs."
+      ],
+      "normalIndicators": [
+        "Spare, tool case or kit seated in its molded place"
+      ],
+      "anomalyIndicators": [
+        "Floor lid sits higher than normal",
+        "Non-factory fasteners, adhesive or sealant in the well or box"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Sedan, incl. Sedan Hybrid. Compact spare or tire repair kit, by model"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Honda Civic Sedan Owner's Manual (online edition)",
+        "publisher": "Honda",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202222IOM/enu/details/131229047-15363.html",
+        "reference": "Handling the Unexpected: If a Tire Goes Flat (unpaginated)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Honda Civic Sedan Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202222IOM/enu/details/131229047-7768.html",
+          "reference": "Controls: Storage Items, Luggage Floor Box (models with tire repair kit) (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Honda Civic Sedan Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202424IOM/enu/details/131229047-7768.html",
+          "reference": "Storage Items: Cargo Floor Box, models with tire repair kit (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Civic Sedan Hybrid Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT542525IOM/enu/details/131266047-15363.html",
+          "reference": "If a Tire Goes Flat: temporary tire repair kit (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Civic Sedan Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202727IOM/enu/details/131265047-15363.html",
+          "reference": "If a Tire Goes Flat: Changing a Flat Tire, Storing the Flat Tire (unpaginated)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "civic-hatchback-cargo-underfloor",
+      "title": "Cargo area underfloor: spare tire well or repair kit (Hatchback)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the floor lid",
+        "Spare tire well or kit case"
+      ],
+      "summary": "Under the Hatchback cargo floor lid, which lifts by a strap. Compact-spare models keep the spare in the compact spare tire well, held by a wing bolt and spacer cone; the tool case is stored in the cargo area. Models with a temporary tire repair kit keep the kit in a case there instead; Hatchback Hybrid manuals list only the repair kit.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the strap on the floor lid and lift the lid.",
+        "Light the area under the lid and look before reaching in.",
+        "Compact-spare models: take out the tool case, unscrew the wing bolt, remove the spacer cone and lift out the spare to see the well.",
+        "Repair-kit models: take the kit out of its case and check the case recess.",
+        "Restow the spare, kit and tools securely before driving, as the manual directs."
+      ],
+      "normalIndicators": [
+        "Spare, tool case or kit seated in its molded place"
+      ],
+      "anomalyIndicators": [
+        "Floor lid sits higher than normal",
+        "Non-factory fasteners, adhesive or sealant in the well"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Hatchback, incl. Hatchback Hybrid. Compact spare or tire repair kit, by model",
+        "years": {
+          "start": 2025,
+          "end": 2027
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Civic Hatchback Owner's Manual (online edition)",
+        "publisher": "Honda",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT402626IOM/enu/details/131271047-15363.html",
+        "reference": "Handling the Unexpected: If a Tire Goes Flat (unpaginated)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Civic Hatchback Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT402727IOM/enu/details/131271047-15363.html",
+          "reference": "If a Tire Goes Flat: repair kit and compact spare sections (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Civic Hatchback Hybrid Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT502525IOM/enu/details/131272047-15363.html",
+          "reference": "If a Tire Goes Flat (repair kit only) (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Civic Hatchback Hybrid Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT502727IOM/enu/details/131272047-15363.html",
+          "reference": "If a Tire Goes Flat (repair kit only) (unpaginated)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "civic-sedan-rear-seatbacks",
+      "title": "Rear seat-backs and trunk opening (Sedan)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Fold-down seat-backs and trunk opening"
+      ],
+      "summary": "The rear seat-back folds down to open the trunk into the cabin. It unlocks with a release lever in the trunk. The rear side airbags are stored next to the outer rear seating positions.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The rear side airbags are stored next to the outer rear seating positions, and the outer rear seats have automatic seat belt tensioners. The manual says not to attach accessories on or near the side airbags. On Hybrid models the high-voltage battery is under the rear seats (see the Hybrid card): leave the seat cushion in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "From the trunk, pull the release lever to unlock the seat-back, then fold it down.",
+        "Light the opening and the back of the seat-back and look before reaching in.",
+        "Do not probe next to the outer rear seating positions: the rear side airbags are stored there.",
+        "Push the seat-back firmly back until it locks."
+      ],
+      "normalIndicators": [
+        "Seat-back locks firmly when pushed back"
+      ],
+      "anomalyIndicators": [
+        "Seat-back will not lock or sits out of line",
+        "Non-factory fasteners or cut material behind the seat-back"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Sedan, incl. Sedan Hybrid"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Honda Civic Sedan Owner's Manual (online edition)",
+        "publisher": "Honda",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202222IOM/enu/details/131229047-7600.html",
+        "reference": "Controls: Rear Seats, Folding Down the Rear Seats (unpaginated)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Honda Civic Sedan Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202222IOM/enu/details/131229047-2625.html",
+          "reference": "Safe Driving: Airbag System Components (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Honda Civic Sedan Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202222IOM/enu/details/131229047-2829.html",
+          "reference": "Safe Driving: Side Airbags, housing locations (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Civic Sedan Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT202727IOM/enu/details/131265047-7600.html",
+          "reference": "Rear Seats (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Civic Sedan Hybrid Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT542525IOM/enu/details/131266047-7600.html",
+          "reference": "Rear Seats (unpaginated)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "civic-hatchback-rear-seatbacks",
+      "title": "Rear seat-backs and cargo opening (Hatchback)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Fold-down seat-backs and cargo opening"
+      ],
+      "summary": "The rear seats fold down separately to open the cargo area into the cabin. Each folds with its release lever after the armrest, if equipped, is put back into the seat-back. The Hatchback manuals store the rear side airbags in the outer edges of the seat-backs (Airbag System Components) and next to the outer rear seating positions (Side Airbags).",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The rear side airbags are stored in the outer edges of the rear seat-backs and next to the outer rear seating positions, and the outer rear seats have automatic seat belt tensioners. The manual says not to attach accessories on or near the side airbags. On Hybrid models the high-voltage battery is under the rear seats (see the Hybrid card): leave the seat cushion in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove any items from the rear seat cushion and floor first, as the manual directs.",
+        "Put the armrest (if equipped) back into the seat-back, pull the release lever and fold the seat down.",
+        "Light the opening and the back of each seat-back and look before reaching in.",
+        "Do not probe the outer edges of the rear seat-backs or next to the outer rear seating positions: the rear side airbags are stored there.",
+        "Push each seat-back firmly back until it locks."
+      ],
+      "normalIndicators": [
+        "Each seat-back locks firmly when pushed back"
+      ],
+      "anomalyIndicators": [
+        "Seat-back will not lock or sits out of line",
+        "Non-factory fasteners or cut material behind a seat-back"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Hatchback, incl. Hatchback Hybrid",
+        "years": {
+          "start": 2025,
+          "end": 2027
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Civic Hatchback Owner's Manual (online edition)",
+        "publisher": "Honda",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT402626IOM/enu/details/131271047-7600.html",
+        "reference": "Controls: Rear Seats, Folding Down the Rear Seats (unpaginated)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Civic Hatchback Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT402626IOM/enu/details/131271047-2625.html",
+          "reference": "Airbag System Components: outer edges of the seat-backs (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Civic Hatchback Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT402626IOM/enu/details/131271047-2829.html",
+          "reference": "Side Airbags: housing locations (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Civic Hatchback Hybrid Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT502525IOM/enu/details/131272047-7600.html",
+          "reference": "Rear Seats, Folding Down the Rear Seats (unpaginated)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "civic-hybrid-rear-seat-hv-battery",
+      "title": "Under the rear seat cushion: high-voltage battery (Hybrid)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat cushion"
+      ],
+      "summary": "On Civic Hybrid models (4-door and 5-door) the emergency response guide places the lithium-ion high-voltage battery under the rear seats, with a battery vent under the rear seat cushion. High-voltage cables are orange. Rear side airbags: the Sedan manuals say next to the outer rear seating positions; the Hatchback manuals also say in the outer edges of the seat-backs.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Honda's owner's manual says not to touch the High Voltage system and, after a crash, not to touch its components or orange wires. The emergency response guide says to assume the high-voltage system is powered on.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Inspect the rear seat area by sight only, with a light; leave the rear seat cushion in place.",
+        "Do not touch, cut or probe orange cables or covers in or around the rear seat area.",
+        "Avoid contact with any leaking battery fluid; if the area looks damaged, stop and follow the Honda emergency response guide.",
+        "Leave any high-voltage service or repair to a Honda dealer, as the manual directs."
+      ],
+      "normalIndicators": [
+        "Rear seat cushion seated normally; no exposed wiring"
+      ],
+      "anomalyIndicators": [
+        "Rear seat cushion loose, lifted or out of line",
+        "Exposed or damaged orange cables"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2025,
+          "end": 2026
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide: 2025–26 Civic Hybrid, Version 2 (26065)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/Rjanisis/pubs/web/AEG26065.pdf",
+        "reference": "Battery Location, p. 9; battery vent, p. 23; orange cables, pp. 26, 36; assume powered on, p. 37",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Civic Sedan Hybrid Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT542525IOM/enu/details/131266047-386240.html",
+          "reference": "SPORT HYBRID i-MMD (intelligent Multi-Mode Drive): warnings and illustration (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Civic Sedan Hybrid Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT542525IOM/enu/details/131266047-2625.html",
+          "reference": "Safe Driving: Airbag System Components (unpaginated)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Civic Hatchback Hybrid Owner's Manual (online edition)",
+          "publisher": "Honda",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT502525IOM/enu/details/131272047-2625.html",
+          "reference": "Airbag System Components: outer edges of the seat-backs (unpaginated)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}
