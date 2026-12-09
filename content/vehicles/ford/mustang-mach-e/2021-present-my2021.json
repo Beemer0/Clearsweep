@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "ford/mustang-mach-e/2021-present-my2021",
+  "make": "ford",
+  "model": "mustang-mach-e",
+  "generation": {
+    "label": "2021–present (all-electric; RWD or eAWD)",
+    "yearStart": 2021,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "EV"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Five Years In, Mustang Mach-E Battery Data",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/mustang-mach-e-electric-vehicle-battery-health",
+      "reference": "Nov. 9, 2026: the first Mustang Mach-E vehicles were model year 2021",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "What's New: 2026 Ford Mustang Mach-E",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/whats-new-2026-ford-mustang-mach-e",
+      "reference": "Aug. 27, 2025: updates for the 2026 model year",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "New 2027 Ford Mustang Mach-E Trail",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/new-2027-ford-mustang-mach-e-trail-made-for-adventure",
+      "reference": "Oct. 22, 2026: updates for the 2027 Mustang Mach-E lineup",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Ford Mustang Mach-E 2021-2024 Emergency Response Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Mach-E-2021-2024.pdf",
+      "reference": "Cover 2021-2024; the 8th VIN position identifies the electric engine type",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Mustang Mach-E Owner's Manual",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_CX727_Mach-E_OM_EN-US_v1.pdf",
+      "reference": "Footer: Mustang Mach-E (CGW), as on the 2021 manual",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "mme-frunk",
+      "title": "Front luggage compartment (frunk) with interior release",
+      "zone": "engine_bay_firewall",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front",
+        "Under the front lid",
+        "Front luggage compartment (frunk)"
+      ],
+      "summary": "The front luggage compartment (2027 manual: frunk, if equipped) opens with a release lever reached from the left front door. Inside, an interior release button, ringed with glow-in-the-dark material, lets a person trapped inside open it. Covers inside the compartment hide the 12-volt booster connection points. Ford lists the frunk as drainable; from 2026 it is optional, and the 2027 manual says vehicles without it have a technical compartment that is not for storage.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Ford's guide says high-voltage cabling (orange) runs from the battery to the underhood compartments; do not remove compartment covers or probe beneath them. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the front lid with the release lever as the manual describes.",
+        "Light the compartment and look before reaching in; check the drain area and interior release button.",
+        "Do not remove the compartment covers (12-volt booster points and high-voltage parts lie beneath).",
+        "On vehicles without a frunk, look only into the technical compartment."
+      ],
+      "normalIndicators": [
+        "Interior release button glows after light exposure"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor or covers disturbed, with tool marks",
+        "Non-factory wiring or fasteners in the compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Frunk optional from 2026; technical compartment without it"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Mustang Mach-E Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Mustang-Mach-E-Owners-Manual-Job-2_version-1_om_EN-US_05_2021.pdf",
+        "reference": "Front Luggage Compartment, pp. 275–276; Jump Starting (booster points), pp. 285–286",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Mustang Mach-E Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_CX727_Mach-E_OM_EN-US_v1.pdf",
+          "reference": "Frunk, pp. 269–271; Jump Starting, pp. 282–283",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford Mustang Mach-E 2021-2024 Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Mach-E-2021-2024.pdf",
+          "reference": "p. 19: high-voltage cabling runs to the underhood compartments",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "What's New: 2026 Ford Mustang Mach-E",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/whats-new-2026-ford-mustang-mach-e",
+          "reference": "Aug. 27, 2025: frunk (76B) now optional instead of standard",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "mme-front-fascia-cover",
+      "title": "Cover below the headlight with 12-volt release terminals (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Front fascia",
+        "Below the headlight",
+        "Terminal cover"
+      ],
+      "summary": "The manuals' no-power frunk-opening procedure removes a cover at the front of the vehicle below the headlight to reach two terminals for an external 12-volt supply that releases the front lid.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Find the cover on the front fascia below the headlight.",
+        "Look only: do not remove the cover or connect anything.",
+        "Note any tool marks, missing clips or non-factory wiring at the cover."
+      ],
+      "anomalyIndicators": [
+        "Cover missing, loose or with tool marks",
+        "Non-factory wiring at the terminals"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Mustang Mach-E Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Mustang-Mach-E-Owners-Manual-Job-2_version-1_om_EN-US_05_2021.pdf",
+        "reference": "Opening the Front Luggage Compartment With No Vehicle Power, p. 285",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Mustang Mach-E Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_CX727_Mach-E_OM_EN-US_v1.pdf",
+          "reference": "Opening the Frunk With No Vehicle Power, p. 283",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "mme-rear-load-floor",
+      "title": "Adjustable rear load floor and storage underneath",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Load floor",
+        "Storage underneath"
+      ],
+      "summary": "The rear load floor has low and high positions, with storage integrated underneath. The manuals keep the tire inflator kit and the mobile charging cord under the load floor; Ford's What's New 2025 adds the front recovery hook there.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the load floor.",
+        "Light the space beneath and look before reaching in; check the inflator kit, charging cord and recovery hook.",
+        "Return the floor to its position and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Inflator kit, charging cord and recovery hook under the floor"
+      ],
+      "anomalyIndicators": [
+        "Under-floor space shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Mustang Mach-E Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Mustang-Mach-E-Owners-Manual-Job-2_version-1_om_EN-US_05_2021.pdf",
+        "reference": "Load floor, p. 278; Tire Sealant and Inflator Kit, p. 333; Mobile charger, p. 162",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Mustang Mach-E Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_CX727_Mach-E_OM_EN-US_v1.pdf",
+          "reference": "Load floor, p. 273; Tire Sealant and Inflator Kit, p. 336; Mobile charger, p. 151",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "What's New: 2025 Ford Mustang Mach-E",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/us/en/articles/2025/whats-new-2025-ford-mustang-mach-e",
+          "reference": "June 1, 2025: front recovery hook stowed under the load floor near the tire kit",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "mme-center-console",
+      "title": "Floor console storage and media bin",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Floor console storage"
+      ],
+      "summary": "The floor console storage compartment opens under the armrest (2027: lift the armrest and slide the compartment back). The 2021 manual lists USB ports inside the main center console bin and in the media bin below the instrument panel.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the armrest and open (2027: slide back) the floor console storage compartment.",
+        "Light it and look before reaching in; check the media bin below the instrument panel."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Mustang Mach-E Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Mustang-Mach-E-Owners-Manual-Job-2_version-1_om_EN-US_05_2021.pdf",
+        "reference": "USB ports, p. 151; Passive Key Backup Position, p. 156",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Mustang Mach-E Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_CX727_Mach-E_OM_EN-US_v1.pdf",
+          "reference": "Passive Key Backup Position, p. 146",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "mme-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove compartment"
+      ],
+      "summary": "Pull the latch to the left to open the glove compartment; the cabin air filter is behind it. No lock is described.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Ford's guide shows a passenger airbag in the instrument panel area, and the manuals place the driver knee airbag under or within the instrument panel. Do not pry the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the latch to the left.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the instrument panel."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Mustang Mach-E Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Mustang-Mach-E-Owners-Manual-Job-2_version-1_om_EN-US_05_2021.pdf",
+        "reference": "Glove compartment, p. 154; knee airbag, p. 55",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Mustang Mach-E Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_CX727_Mach-E_OM_EN-US_v1.pdf",
+          "reference": "Glove compartment, p. 143; knee airbag, p. 44",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford Mustang Mach-E 2021-2024 Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Mach-E-2021-2024.pdf",
+          "reference": "p. 27: airbag locations (drawing)",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "mme-hv-battery-underbody",
+      "title": "High-voltage battery behind the underbody air shield (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Behind the air shield",
+        "High-voltage battery"
+      ],
+      "summary": "Ford's emergency response guides say the high-voltage battery is located behind an underbody air shield under the vehicle, and that high-voltage cabling, all orange, runs underneath from the battery to the underhood compartments. The manuals say not to come in contact with the orange high-voltage wiring.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Ford's guides say to always assume the high-voltage system is powered up and that the battery remains live after depowering; do not contact or load high-voltage components. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the whole underbody as high voltage.",
+        "Look at the underside from a distance with a light; do not touch, pry or remove the air shield or orange cables.",
+        "Note any shield or cable that is cut, re-routed or has tool marks.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Air shield with tool marks or non-factory fasteners",
+        "Orange cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Ford Mustang Mach-E 2021-2024 Emergency Response Guide",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Mach-E-2021-2024.pdf",
+        "reference": "pp. 10–11, 19: battery behind the underbody air shield; orange cabling; assume powered up",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford Mustang Mach-E 2026 Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Mach-E-2026.pdf",
+          "reference": "pp. 9–10, 18: same statements for 2026",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Mustang Mach-E Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Mustang-Mach-E-Owners-Manual-Job-2_version-1_om_EN-US_05_2021.pdf",
+          "reference": "High voltage (orange wiring), p. 157",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Mustang Mach-E Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_CX727_Mach-E_OM_EN-US_v1.pdf",
+          "reference": "High voltage (orange wiring), p. 147",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
