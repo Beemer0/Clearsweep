@@ -24,6 +24,7 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const EXPLORER_2020 = "vehicle:ford/explorer/2020-present-my2020";
 const BRONCO_GEN6 = "vehicle:ford/bronco/2021-present-gen6";
 const SUPER_DUTY_2023 = "vehicle:ford/super-duty/2023-present-my2023";
 const COROLLA_GEN12 = "vehicle:toyota/corolla/2020-present-gen12";
@@ -508,6 +509,15 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("1996 bronco");
     expect(earlier.hits[0]?.doc.id).toBe("model:ford/bronco");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 1996. Profiles cover 2021–present.");
+  });
+
+
+  it("resolves Explorer years to the 2020–present profile", () => {
+    expect(topId("ford explorer")).toBe(EXPLORER_2020);
+    expect(topId("2021 explorer hybrid")).toBe(EXPLORER_2020);
+    const earlier = catalog.search("2019 explorer");
+    expect(earlier.hits[0]?.doc.id).toBe("model:ford/explorer");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2020–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
