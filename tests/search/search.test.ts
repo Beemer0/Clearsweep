@@ -10,6 +10,7 @@ const RAM_1500_DT = "vehicle:ram/1500/2019-present-dt";
 const CRV_GEN6 = "vehicle:honda/cr-v/2023-2027-gen6";
 const WRANGLER_JL = "vehicle:jeep/wrangler/2018-present-jl";
 const MODEL_Y_GEN1 = "vehicle:tesla/model-y/2020-2024-gen1";
+const MODEL_3_GEN1 = "vehicle:tesla/model-3/2017-2023-gen1";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -92,7 +93,7 @@ describe("alias search", () => {
     ["sprinter van", "model:mercedes-benz/sprinter"],
     ["ram 3500", "model:ram/3500"],
     ["promaster van", "model:ram/promaster"],
-    ["model3", "model:tesla/model-3"],
+    ["model3", MODEL_3_GEN1],
     ["models", "model:tesla/model-s"],
     ["modelx", "model:tesla/model-x"],
     ["modely", MODEL_Y_GEN1],
@@ -109,7 +110,7 @@ describe("everyday queries", () => {
     ["honda civic", "model:honda/civic", "sedan"],
     ["ford transit", "model:ford/transit", "cargo_van"],
     ["jeep cherokee", "model:jeep/cherokee", "suv"],
-    ["tesla model 3", "model:tesla/model-3", "sedan"],
+    ["tesla model s", "model:tesla/model-s", "sedan"],
     ["ram 2500", "model:ram/2500", "pickup"],
     ["prius", "model:toyota/prius", "sedan"],
     // Discontinued models still common on the road.
@@ -273,6 +274,13 @@ describe("vehicle profiles", () => {
     const later = catalog.search("2025 model y");
     expect(later.hits[0]?.doc.id).toBe("model:tesla/model-y");
     expect(later.hits[0]?.yearNote).toBe("No verified profile for 2025. Profiles cover 2020–2024.");
+  });
+
+  it("resolves a Model 3 year to the 2017–2023 profile and explains a later year", () => {
+    expect(topId("2019 tesla model 3")).toBe(MODEL_3_GEN1);
+    const later = catalog.search("2024 model 3");
+    expect(later.hits[0]?.doc.id).toBe("model:tesla/model-3");
+    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2024. Profiles cover 2017–2023.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {

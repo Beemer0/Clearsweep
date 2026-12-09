@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 1,
+  "id": "tesla/model-3/2017-2023-gen1",
+  "make": "tesla",
+  "model": "model-3",
+  "generation": {
+    "label": "2017–2023 Model 3 (before the Model 3 2024+)",
+    "yearStart": 2017,
+    "yearEnd": 2023
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "EV"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_owners_manual",
+      "title": "Model 3 Owner's Manual 2017–2023 (North America, software version 2026.38.3)",
+      "publisher": "Tesla, Inc.",
+      "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/",
+      "reference": "Title page: Model 3 Owner's Manual, 2017–2023, North America",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "Model 3 2017-2023 Owner's Manual: locale selector",
+      "publisher": "Tesla, Inc.",
+      "url": "https://www.tesla.com/ownersmanual/index-model-3-2017.html",
+      "reference": "North America: United States (English) and Canada (English, Français) editions",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "Model 3 Owner's Manual 2024+ (North America)",
+      "publisher": "Tesla, Inc.",
+      "url": "https://www.tesla.com/ownersmanual/model3/en_us/",
+      "reference": "Title page: separate 2024+ manual for later vehicles",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "First Responder Information for Vehicles and Charging Products",
+      "publisher": "Tesla, Inc.",
+      "url": "https://www.tesla.com/firstresponders/vehicles-charging",
+      "reference": "Model 3: separate 2017 - 2023 Model 3 Documents and 2024+ documents",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+      "publisher": "Tesla, Inc.",
+      "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+      "reference": "Specifications > Subsystems: Motor Type(s); Battery - High Voltage",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Model 3 Emergency Response Guide, Version 001",
+      "publisher": "Tesla, Inc.",
+      "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2017-2023-Model-3-Emergency-Response-Guide_en.pdf",
+      "reference": "1. Identification / recognition, p. 2 (PDF p. 4); cover shows no years, response sheet says 'From 2020—Present'",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [
+    {
+      "id": "m3-front-trunk",
+      "title": "Front trunk (frunk)",
+      "zone": "engine_bay_firewall",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Front trunk"
+      ],
+      "summary": "Storage space under the hood, where an engine would normally sit; Tesla calls it the front trunk. It opens from the touchscreen, the key fob or the mobile app, and locks when the car is locked or Valet mode is on. An illuminated release button inside lets a person shut in it get out.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The ERG's High Voltage Components diagram shows high-voltage cabling at the front of the car, and the ERG warns that not every high-voltage component is labeled. The 12V battery and the first responder loop are also reached from under the hood: see the low-voltage battery card. Tesla warns that people should never climb inside the front trunk.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Make sure the vehicle is in Park and the area around the hood is clear of people and objects.",
+        "Open it with the Open icon on the touchscreen, a double-click of the key fob's front trunk button, or the mobile app, then pull the hood open.",
+        "Light the front trunk and look before reaching in.",
+        "Keep objects off the illuminated interior release button so the hood does not open unexpectedly.",
+        "To close, lower the hood onto the latches and press down with both hands on the areas the manual shows, not on the hood's front edge; then lift the front edge to confirm it is closed. Do not slam it."
+      ],
+      "normalIndicators": [
+        "Illuminated interior release button inside the front trunk"
+      ],
+      "anomalyIndicators": [
+        "Non-factory fasteners, adhesive or tool marks on the trunk lining",
+        "Interior release button missing or covered"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-356E0168-47E5-400F-AD83-4F1B86C7D991.html",
+        "reference": "Storage Areas > Front Trunk: Opening; Closing; Interior Emergency Release",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model 3 Emergency Response Guide, Version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2017-2023-Model-3-Emergency-Response-Guide_en.pdf",
+          "reference": "Opening the Hood with Power p. 15 (PDF 17); unlabeled HV parts p. 7 (PDF 9); HV Components diagram p. 20 (PDF 22)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "m3-low-voltage-battery-panel",
+      "title": "Low-voltage (12V) battery under the hood access panel",
+      "zone": "engine_bay_firewall",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Under the hood",
+        "Next to the windshield",
+        "Access (maintenance) panel"
+      ],
+      "summary": "Under the hood, next to the windshield, the ERG shows a plastic access panel. The owner's manual reaches the 12V battery by pulling the maintenance panel upward to release its trim clips (lead-acid cars also need a cabin intake trim panel removed). Tesla: lead-acid if built before about December 2021 (Fremont) or October 2021 (Shanghai), lithium-ion after; Controls > Software > Additional Vehicle Information shows which.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The ERG's access steps and photos put the first responder loop beneath this panel; the loop is a low-voltage circuit that feeds the airbag circuit and the high-voltage contactors. The ERG also says the 12V battery operates the restraint system and airbags. Look only: do not touch battery terminals or cut, disconnect or reconnect anything. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the front trunk (see the front trunk card).",
+        "Pull the maintenance panel upward, gently but firmly, to release its trim clips. Do not remove any further panels.",
+        "Light the space and look only. Do not touch terminals, cables or the first responder loop.",
+        "Put the panel back in its original place and press down until it is secure."
+      ],
+      "normalIndicators": [
+        "Panel held in place by its trim clips"
+      ],
+      "anomalyIndicators": [
+        "Missing or broken trim clips",
+        "Non-factory items, tape or wiring under the panel"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-3567D5F4-A5F4-4323-8BE0-023D5438FFC6.html",
+        "reference": "In Case of Emergency > Jump Starting: Lead-Acid and Lithium-Ion low voltage battery",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model 3 Emergency Response Guide, Version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2017-2023-Model-3-Emergency-Response-Guide_en.pdf",
+          "reference": "Access p. 7 (PDF 9); Cable Cut p. 9 (PDF 11); Battery Low-Voltage p. 10 (PDF 12); Touchscreen p. 3 (PDF 5)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "m3-glovebox",
+      "title": "Glovebox",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glovebox"
+      ],
+      "summary": "Glovebox on the passenger side of the instrument panel (shown in the manual's interior illustration). It opens from the touchscreen (Controls > Glovebox) and its light turns on. The owner can set a 4-digit Glovebox PIN. It locks when closed if the car was locked with the app or key card, when the owner walks away carrying a phone key with Walk-Away Door Lock on, or in Valet mode; it does not lock when the car is locked from the touchscreen.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The owner's manual airbag illustration shows front and knee airbags in the instrument panel, and Tesla warns not to place objects on or near the front airbags. Do not pry the dash around the glovebox.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Touch Controls > Glovebox on the touchscreen; the glovebox opens on its own.",
+        "Light the compartment and look before reaching in.",
+        "Check the back wall and floor of the compartment.",
+        "Close it by pushing it upward until it clicks."
+      ],
+      "normalIndicators": [
+        "Glovebox opens on its own and its light turns on"
+      ],
+      "anomalyIndicators": [
+        "Cut, loose or re-glued compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-9D326633-5F44-4F41-8852-FD6A4C966267.html",
+        "reference": "Storage Areas > Interior Storage: Glovebox",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-A5F2B9D0-E7C8-40F5-9642-58F3657B123E.html",
+          "reference": "Overview > Interior: illustration, callout 18 (Glovebox)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-0943510B-B8A7-4E0E-8998-62ACB9BD4D12.html",
+          "reference": "Airbags: Location of Airbags (illustration); Airbag Warnings",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "m3-center-console",
+      "title": "Center console storage compartments",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Front and main storage compartments"
+      ],
+      "summary": "The center console has cup holders, a wireless phone charger and two storage compartments: a front compartment with a sliding cover and a main compartment with a lift-up cover. It also houses the RFID transmitter that reads key fobs and key cards.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Slide the front compartment cover forward to open it.",
+        "Pull the main compartment cover upward to open it.",
+        "Keep hands and fingers away from the opening edge and hinge.",
+        "Light each compartment and look before reaching in.",
+        "Compare the depth and floor of each compartment; do not pry the console trim."
+      ],
+      "normalIndicators": [
+        "Two storage compartments, cup holders and a wireless phone charger"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-9D326633-5F44-4F41-8852-FD6A4C966267.html",
+        "reference": "Storage Areas > Interior Storage: Center Console",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-A5F2B9D0-E7C8-40F5-9642-58F3657B123E.html",
+          "reference": "Overview > Interior: illustration, callout 17 (Center console)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "m3-rear-armrest-console",
+      "title": "Rear fold-down console (armrest)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "2nd-row seat back, center",
+        "Rear console"
+      ],
+      "summary": "A rear console built into the center of the second-row seat back. Pull it down to reach the rear cup holders or to use it as an armrest.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the rear console down from the center of the second-row seat back.",
+        "Light the console area and look before reaching in.",
+        "Fold the console back up into the seat back."
+      ],
+      "normalIndicators": [
+        "Console folds down to show the rear cup holders"
+      ],
+      "anomalyIndicators": [
+        "Console will not fold fully down or up",
+        "Non-factory fasteners or tool marks around the console"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-9D326633-5F44-4F41-8852-FD6A4C966267.html",
+        "reference": "Storage Areas > Interior Storage: Rear Console",
+        "accessedDate": "2026-12-08"
+      },
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "m3-rear-trunk",
+      "title": "Rear trunk",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear of vehicle",
+        "Rear trunk",
+        "Upper cargo area"
+      ],
+      "summary": "Rear trunk opened from the touchscreen, a double-click of the key fob's rear trunk button, the mobile app, or the switch under the exterior trunk handle (car unlocked or key detected). Some cars have a powered trunk. An illuminated mechanical release inside lets a person shut in the trunk open it from inside, including when there is no electrical power.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "On a powered trunk (if equipped), make sure the area is clear before it moves; pressing the trunk switch again or grasping the trunk stops it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Make sure the vehicle is in Park.",
+        "Open the trunk from the touchscreen, the key fob, the mobile app, or the switch under the exterior handle.",
+        "Note the illuminated emergency release inside the trunk before leaning in.",
+        "Light the cargo area and look before reaching in; check trim and floor fit.",
+        "Close the trunk and lift its bottom edge to confirm it is fully latched."
+      ],
+      "normalIndicators": [
+        "Illuminated mechanical release inside the trunk"
+      ],
+      "anomalyIndicators": [
+        "Trim panels loose, bowed or tool-marked",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-3667D28B-5B3B-49CE-A1C1-3D70AC60D9F6.html",
+        "reference": "Storage Areas > Rear Trunk: Opening; Closing; Interior Emergency Trunk Release",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model 3 Emergency Response Guide, Version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2017-2023-Model-3-Emergency-Response-Guide_en.pdf",
+          "reference": "4. Access to the occupants: Opening the Trunk Lid, p. 14 (PDF p. 16)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "m3-rear-trunk-lower-compartment",
+      "title": "Rear trunk lower compartment",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear trunk",
+        "Under the cargo cover",
+        "Lower compartment"
+      ],
+      "summary": "A lower compartment in the rear trunk, below the upper cargo area; the manual's load-limit caution refers to its cover. The manual says to pull up the cargo cover to reach the cargo area, then fold it forward or remove it, and to carry heavy cargo in the lower compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the rear trunk (see the rear trunk card).",
+        "Pull up the cargo cover, then fold it forward or lift it out.",
+        "Light the lower compartment and look before reaching in.",
+        "Check the compartment floor and walls for fit and fasteners."
+      ],
+      "normalIndicators": [
+        "Cargo cover folds forward or lifts out"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-3667D28B-5B3B-49CE-A1C1-3D70AC60D9F6.html",
+        "reference": "Storage Areas > Rear Trunk: Accessing the Cargo Area (illustration); Rear Trunk Load Limits",
+        "accessedDate": "2026-12-08"
+      },
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "m3-cabin-floor-over-battery",
+      "title": "Cabin floor above the high-voltage battery",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Floor",
+        "Floor pan over the high-voltage battery"
+      ],
+      "summary": "The high-voltage battery is directly below the cabin floor pan. Tesla's ERG warns never to push on the floor pan from inside the car, because that can breach the battery or damage high-voltage cables.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Lift loose floor mats by hand and light the floor area.",
+        "Do not push, pry, drill or cut into the floor pan.",
+        "Treat floor damage as possible battery damage and follow the OEM emergency response guide."
+      ],
+      "anomalyIndicators": [
+        "Cuts, drill holes or non-factory fasteners in the floor pan"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model 3 Emergency Response Guide, Version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2017-2023-Model-3-Emergency-Response-Guide_en.pdf",
+        "reference": "5. Stored energy: High Voltage Battery Pack; Pushing on the Floor Pan, p. 21 (PDF p. 23)",
+        "accessedDate": "2026-12-08"
+      },
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "m3-roof-rails-pillars",
+      "title": "Roof rails, B-pillars and right rear trim (airbag hazards)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin sides",
+        "Roof rails and pillars",
+        "Right rear trim by the rear fixed glass"
+      ],
+      "summary": "Curtain airbags run in the roof rail on each side, with stored gas inflators along the roof rail between the B and C pillars. Seat belt pre-tensioners are at the bottom of the B-pillars. On the right side, the ERG places a secondary first responder loop, a low-voltage circuit that feeds the airbag circuit and the high-voltage contactors, under the rear trim panel next to the rear fixed glass.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The ERG says never cut or crush inflation cylinders, and the owner's manual says not to attach objects to the headliner at the side of the vehicle. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look only: do not pry the headliner, pillar or rear trim panels.",
+        "Check headliner edges and pillar trim for fit with a light.",
+        "If trim is loose or damaged, treat airbag parts and the loop as live and follow the OEM emergency response guide."
+      ],
+      "normalIndicators": [
+        "Headliner and pillar trim seated evenly on both sides"
+      ],
+      "anomalyIndicators": [
+        "Pillar or headliner trim loose, bowed or tool-marked",
+        "Non-factory fasteners in pillar trim"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model 3 Emergency Response Guide, Version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2017-2023-Model-3-Emergency-Response-Guide_en.pdf",
+        "reference": "Airbags p. 11 (PDF 13); Stored Gas Inflator, Pre-Tensioners p. 12 (PDF 14); secondary loop note p. 8 (PDF 10)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-0943510B-B8A7-4E0E-8998-62ACB9BD4D12.html",
+          "reference": "Airbags: Location of Airbags; Types of Airbags; Airbag Warnings",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "m3-underbody-hv-battery",
+      "title": "High-voltage battery and cables under the floor",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Below the floor pan",
+        "High-voltage battery pack"
+      ],
+      "summary": "A floor-mounted high-voltage battery fills a large section of the undercarriage. High-voltage cables run along the bottom of the pack through an extrusion that protects them; the manual says high-voltage cables are typically colored orange. The rear drive unit is between the rear wheels; Dual Motor cars also have a front drive unit between the front wheels.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "ERG: treat every orange cable and the battery pack as live; never cut or breach them, and never use the battery to lift or stabilize the car. The owner's manual says not to put lift pads under the battery or side rails. Battery coolant is blue.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "A silent Model 3 may still be on: per the ERG, confirm it is in Park and chock the wheels.",
+        "Look from the ground with a light and mirror; do not touch the pack or orange cables.",
+        "Do not jack, pry, drill or cut at the battery pack or side rails.",
+        "If the pack is damaged or leaking, stop and follow the OEM emergency response guide."
+      ],
+      "normalIndicators": [
+        "Protective extrusion along the bottom of the pack"
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or containers on the battery pack",
+        "Orange cables re-routed, cut or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model 3 Emergency Response Guide, Version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2017-2023-Model-3-Emergency-Response-Guide_en.pdf",
+        "reference": "Immobilization pp. 5-6 (PDF 7-8); Cable Cut p. 9 (PDF 11); HV Battery Pack p. 21 (PDF 23); HV Cable p. 22 (PDF 24)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-9E6DD5CB-40BA-4A29-B20D-457303555037.html",
+          "reference": "Maintenance > Jacking and Lifting",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model 3 Owner's Manual 2017–2023 (North America)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2017_2023_model3/en_us/GUID-8FA15856-1720-440F-838B-ACFBA8D7D608.html",
+          "reference": "Charging and Energy Consumption > Electric Vehicle Components",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}
