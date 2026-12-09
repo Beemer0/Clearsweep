@@ -106,6 +106,7 @@
         { "id": "expedition", "name": "Expedition", "bodyType": "suv" },
         { "id": "explorer", "name": "Explorer", "bodyType": "suv" },
         { "id": "f-150", "name": "F-150", "bodyType": "pickup" },
+        { "id": "f-150-lightning", "name": "F-150 Lightning", "bodyType": "pickup" },
         { "id": "focus", "name": "Focus", "bodyType": "sedan" },
         { "id": "fusion", "name": "Fusion", "bodyType": "sedan" },
         { "id": "maverick", "name": "Maverick", "bodyType": "pickup" },

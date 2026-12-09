@@ -370,6 +370,17 @@ describe("year-to-generation matching", () => {
     expect(hit?.yearNote).toBe("No model-specific profile yet.");
   });
 
+  it.each(["f150 lightning", "ford f-150 lightning", "2024 f150 lightning"])(
+    "%j finds the F-150 Lightning, which has no profile, rather than the gas/hybrid F-150",
+    (query) => {
+      const response = catalog.search(query);
+
+      expect(response.hits[0]?.doc.id).toBe("model:ford/f-150-lightning");
+      expect(response.hits.map((hit) => hit.doc.id)).not.toContain(F150_2021);
+      expect(response.hasProfileMatch).toBe(false);
+    },
+  );
+
   it("explains an F-150 year before the 2021–present profile", () => {
     const hit = catalog.search("2019 f150").hits[0];
 
