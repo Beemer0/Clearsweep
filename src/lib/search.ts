@@ -1,4 +1,4 @@
-import MiniSearch from "minisearch";
+import MiniSearch, { type SearchOptions, type SearchResult } from "minisearch";
 import { MAX_MODEL_YEAR, MIN_MODEL_YEAR } from "@/schemas/primitives";
 import { formatYears } from "./labels";
 import type { SearchDataset, SearchDoc, SearchDocKind } from "./search-dataset";
@@ -6,6 +6,7 @@ import type { SearchDataset, SearchDoc, SearchDocKind } from "./search-dataset";
 /**
  * Client-side catalog search (docs/SCHEMA.md §8): aliases are indexed as keys, typos are
  * tolerated, and a model year in the query narrows results to the generation covering it.
+ * Every word of a query must match, so "dodge charger" never lists another Dodge's profile.
  */
 
 export interface ParsedQuery {
@@ -40,6 +41,14 @@ const YEAR_PATTERN = /^(19|20)\d{2}$/;
 const KIND_WEIGHT: Readonly<Record<SearchDocKind, number>> = { vehicle: 1.4, model: 1, make: 0.9, baseline: 0.8 };
 const YEAR_MATCH_WEIGHT = 1.5;
 const FIELD_BOOST = { keys: 3, names: 2, makeKeys: 1 };
+/** Fields holding an entry's own names and aliases, for matching a whole query joined up ("f 150" → "f150"). */
+const OWN_NAME_FIELDS = ["keys", "names"];
+/** What a multi-word query that matches nothing falls back to: never another vehicle's profile. */
+const FALLBACK_KINDS: ReadonlySet<SearchDocKind> = new Set(["make", "baseline"]);
+/** Longest make name, in words, that can lead a query ("mercedes benz sprinter van"). */
+const MAX_MAKE_WORDS = 2;
+/** Shortest word checked for two swapped letters ("grnad" → "grand"). */
+const MIN_SWAP_LENGTH = 4;
 
 function normalizeText(value: string): string {
   return value.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "");
@@ -87,29 +96,138 @@ function dropCoveredModels(hits: readonly SearchHit[]): SearchHit[] {
   return hits.filter((hit) => hit.doc.kind !== "model" || hit.yearNote !== null || !vehicleKeys.has(hit.doc.keys));
 }
 
-export function createCatalogSearch(dataset: SearchDataset): CatalogSearch {
-  const docsById = new Map(dataset.docs.map((doc) => [doc.id, doc]));
+/** Every word the catalog indexes, normalized as the index normalizes them. */
+function vocabularyOf(docs: readonly SearchDoc[]): readonly string[] {
+  const tokenize = MiniSearch.getDefault("tokenize") as (text: string) => string[];
+  const words = docs.flatMap((doc) => [doc.names, doc.keys, doc.makeKeys].flatMap((field) => tokenize(field)));
+  return [...new Set(words.map(normalizeText).filter((word) => word !== ""))];
+}
+
+/**
+ * Fixes one pair of swapped neighboring letters ("grnad" → "grand"), which is two edits and so
+ * beyond the fuzzy match. Only for a word that neither is nor begins any catalog word, without
+ * digits, when exactly the swapped form is a catalog word.
+ */
+export function correctSwap(word: string, vocabulary: readonly string[]): string {
+  if (word.length < MIN_SWAP_LENGTH || /\d/.test(word) || vocabulary.some((known) => known.startsWith(word))) return word;
+  for (let i = 0; i < word.length - 1; i += 1) {
+    const swapped = word.slice(0, i) + word.charAt(i + 1) + word.charAt(i) + word.slice(i + 2);
+    if (vocabulary.includes(swapped)) return swapped;
+  }
+  return word;
+}
+
+type Scores = ReadonlyMap<string, number>;
+
+/** Each matched entry once, with its best score from any of the searches. */
+function bestScores(results: readonly SearchResult[]): Scores {
+  return mergeBest(results.map((result) => new Map([[String(result.id), result.score]])));
+}
+
+function mergeBest(all: readonly Scores[]): Scores {
+  const merged = new Map<string, number>();
+  for (const scores of all) {
+    for (const [id, score] of scores) merged.set(id, Math.max(merged.get(id) ?? 0, score));
+  }
+  return merged;
+}
+
+interface Catalog {
+  readonly index: MiniSearch<SearchDoc>;
+  readonly docsById: ReadonlyMap<string, SearchDoc>;
+  /** Compact make names and make aliases: "chevrolet", "chevy", "mercedesbenz". */
+  readonly makeKeys: ReadonlySet<string>;
+}
+
+const MATCH_OPTIONS: SearchOptions = { prefix: (term) => term.length >= 2, fuzzy: fuzziness, boost: FIELD_BOOST };
+/**
+ * A whole query joined up is matched as typed or as the start of a name, never fuzzily: "cargo van"
+ * joined up is two edits from "caravan". Typos are still forgiven word by word.
+ */
+const JOINED_OPTIONS: SearchOptions = { ...MATCH_OPTIONS, fuzzy: false, fields: OWN_NAME_FIELDS };
+
+/**
+ * "chevy silverado 1500": leading make words, then the rest joined up and matched against the
+ * names and aliases of that make's entries only.
+ */
+function afterMake(catalog: Catalog, words: readonly string[]): SearchResult[] {
+  const leads = Array.from({ length: Math.min(MAX_MAKE_WORDS, words.length - 1) }, (_, index) => index + 1);
+  return leads.flatMap((count) => {
+    const make = words.slice(0, count).join("");
+    if (!catalog.makeKeys.has(make)) return [];
+    const ofMake = (result: SearchResult) => catalog.docsById.get(String(result.id))?.makeKeys.split(" ").includes(make) ?? false;
+    return catalog.index.search(words.slice(count).join(""), { ...JOINED_OPTIONS, filter: ofMake });
+  });
+}
+
+/** Entries that match every word, the whole query joined up, or a make then the rest. */
+function strictMatches(catalog: Catalog, words: readonly string[]): Scores {
+  return bestScores([
+    ...catalog.index.search(words.join(" "), { ...MATCH_OPTIONS, combineWith: "AND" }),
+    ...catalog.index.search(words.join(""), JOINED_OPTIONS),
+    ...afterMake(catalog, words),
+  ]);
+}
+
+const namesOnlyAMake = (catalog: Catalog, run: readonly string[]) =>
+  catalog.makeKeys.has(run.join("")) || run.every((word) => catalog.makeKeys.has(word));
+
+/**
+ * When the whole query matches nothing: the longest runs of neighboring words that do, so words
+ * the catalog does not know (trims, "police") never hide the model the rest names ("grand caravan
+ * sxt", "dodge ram 1500"). A run naming only a make never counts, so "dodge dart" cannot reach
+ * another Dodge's profile.
+ */
+function partialMatches(catalog: Catalog, words: readonly string[]): Scores {
+  for (let length = words.length - 1; length >= 1; length -= 1) {
+    const runs = Array.from({ length: words.length - length + 1 }, (_, start) => words.slice(start, start + length));
+    const found = runs.filter((run) => !namesOnlyAMake(catalog, run)).map((run) => strictMatches(catalog, run));
+    const matched = found.filter((scores) => scores.size > 0);
+    if (matched.length > 0) return mergeBest(matched);
+  }
+  return new Map();
+}
+
+/** Every word; failing that, the longest matching runs; failing that, the make or guide only. */
+function findMatches(catalog: Catalog, words: readonly string[]): Scores {
+  const strict = strictMatches(catalog, words);
+  if (strict.size > 0 || words.length === 1) return strict;
+  const partial = partialMatches(catalog, words);
+  return partial.size > 0 ? partial : fallbackMatches(catalog, words);
+}
+
+/** A multi-word query naming a model the catalog lacks ("dodge dart"): its make or guide only. */
+function fallbackMatches(catalog: Catalog, words: readonly string[]): Scores {
+  const allowed = (result: SearchResult) => {
+    const kind = catalog.docsById.get(String(result.id))?.kind;
+    return kind !== undefined && FALLBACK_KINDS.has(kind);
+  };
+  return bestScores(catalog.index.search(words.join(" "), { ...MATCH_OPTIONS, combineWith: "OR", filter: allowed }));
+}
+
+function buildCatalog(dataset: SearchDataset): Catalog {
   const index = new MiniSearch<SearchDoc>({
     idField: "id",
     fields: ["names", "keys", "makeKeys"],
     processTerm: (term) => normalizeText(term),
   });
   index.addAll([...dataset.docs]);
+  const makeKeys = dataset.docs.filter((doc) => doc.kind === "make").flatMap((doc) => doc.keys.split(" "));
+  return { index, docsById: new Map(dataset.docs.map((doc) => [doc.id, doc])), makeKeys: new Set(makeKeys) };
+}
+
+export function createCatalogSearch(dataset: SearchDataset): CatalogSearch {
+  const catalog = buildCatalog(dataset);
+  const vocabulary = vocabularyOf(dataset.docs);
 
   return {
     search(raw, limit = DEFAULT_RESULT_LIMIT) {
       const query = parseQuery(raw);
       if (query.tokens.length === 0) return { query, hits: [], hasProfileMatch: false };
-      const terms = [...new Set([...query.tokens, query.compact])].join(" ");
-      const matches = index.search(terms, {
-        prefix: (term) => term.length >= 2,
-        fuzzy: fuzziness,
-        boost: FIELD_BOOST,
-        combineWith: "OR",
-      });
-      const hits = matches.flatMap((match): SearchHit[] => {
-        const doc = docsById.get(String(match.id));
-        const score = doc === undefined ? null : rank(doc, match.score, query.year);
+      const words = query.tokens.map((word) => correctSwap(word, vocabulary));
+      const hits = [...findMatches(catalog, words)].flatMap(([id, matchScore]): SearchHit[] => {
+        const doc = catalog.docsById.get(id);
+        const score = doc === undefined ? null : rank(doc, matchScore, query.year);
         return doc === undefined || score === null ? [] : [{ doc, score, yearNote: yearNoteFor(doc, query.year) }];
       });
       const ordered = dropCoveredModels(hits).sort((a, b) => b.score - a.score).slice(0, limit);

@@ -2,7 +2,7 @@ import path from "node:path";
 import { beforeAll, describe, expect, it } from "vitest";
 import { readContentFiles } from "@/lib/content/read";
 import { validateContent } from "@/lib/content/validate";
-import { createCatalogSearch, fuzziness, parseQuery, type CatalogSearch } from "@/lib/search";
+import { correctSwap, createCatalogSearch, fuzziness, parseQuery, type CatalogSearch } from "@/lib/search";
 import { buildSearchDataset } from "@/lib/search-dataset";
 
 const GRAND_CARAVAN = "vehicle:dodge/grand-caravan/2011-2020-gen5";
@@ -111,7 +111,6 @@ describe("everyday patrol queries", () => {
     // Discontinued models still common on patrol.
     ["impala", "model:chevrolet/impala", "sedan"],
     ["chevy malibu", "model:chevrolet/malibu", "sedan"],
-    // Bare names: "dodge …" also lists the Grand Caravan profile, so hasProfileMatch would be true.
     ["challenger", "model:dodge/challenger", "sedan"],
     ["journey", "model:dodge/journey", "suv"],
     ["crown vic", "model:ford/crown-victoria", "sedan"],
@@ -124,6 +123,11 @@ describe("everyday patrol queries", () => {
     ["kia sedona", "model:kia/sedona", "minivan"],
     ["nissan titan", "model:nissan/titan", "pickup"],
     ["subaru legacy", "model:subaru/legacy", "sedan"],
+    ["chrysler 300", "model:chrysler/300", "sedan"],
+    ["chevy bolt", "model:chevrolet/bolt", "suv"],
+    ["chevy cruze", "model:chevrolet/cruze", "sedan"],
+    ["nissan versa", "model:nissan/versa", "sedan"],
+    ["kia soul", "model:kia/soul", "suv"],
   ])("%j → %s and the %s guide, with no profile", (query, id, bodyType) => {
     const response = catalog.search(query);
 
@@ -134,6 +138,92 @@ describe("everyday patrol queries", () => {
 
   it("says a model year has no profile yet rather than implying coverage", () => {
     expect(catalog.search("2019 camry").hits[0]?.yearNote).toBe("No model-specific profile yet.");
+  });
+});
+
+describe("correctSwap", () => {
+  const VOCABULARY = ["grand", "caravan", "f150", "ram"];
+
+  it("fixes one pair of swapped neighboring letters to a catalog word", () => {
+    expect(correctSwap("grnad", VOCABULARY)).toBe("grand");
+    expect(correctSwap("cararvan", VOCABULARY)).toBe("cararvan");
+  });
+
+  it.each([
+    ["grand", "a catalog word"],
+    ["cara", "the start of a catalog word, still being typed"],
+    ["rma", "a word too short to judge"],
+    ["f510", "a word with digits, which must match exactly"],
+    ["zzqx", "a word with no swap in the catalog"],
+  ])("leaves %j alone: %s", (word) => {
+    expect(correctSwap(word, VOCABULARY)).toBe(word);
+  });
+});
+
+describe("multi-word queries match every word", () => {
+  const GRAND_CARAVAN_IDS = [GRAND_CARAVAN, "model:dodge/grand-caravan"];
+  const ids = (query: string) => catalog.search(query).hits.map((hit) => hit.doc.id);
+
+  it.each([
+    ["dodge charger", "model:dodge/charger"],
+    ["2016 dodge durango", "model:dodge/durango"],
+    ["dodge challenger", "model:dodge/challenger"],
+    ["dodge journey", "model:dodge/journey"],
+  ])("%j → %s, without the Grand Caravan profile of the same make", (query, id) => {
+    const response = catalog.search(query);
+
+    expect(response.hits[0]?.doc.id).toBe(id);
+    expect(ids(query).filter((hit) => GRAND_CARAVAN_IDS.includes(hit))).toEqual([]);
+    expect(response.hasProfileMatch).toBe(false);
+  });
+
+  it.each([
+    ["silverado 1500", "model:chevrolet/silverado"],
+    ["chevy silverado 1500", "model:chevrolet/silverado"],
+    ["chevy silverado 2500", "model:chevrolet/silverado-hd"],
+  ])("%j → %s: a make, then a model alias", (query, id) => {
+    expect(topId(query)).toBe(id);
+  });
+
+  it.each(["dodge dart", "2016 dodge dart"])("%j, a model not in the registry, falls back to the make only", (query) => {
+    const response = catalog.search(query);
+
+    expect(response.hits[0]?.doc.id).toBe("make:dodge");
+    expect(response.hits.every((hit) => hit.doc.kind === "make" || hit.doc.kind === "baseline")).toBe(true);
+    expect(response.hasProfileMatch).toBe(false);
+  });
+
+  it("still lists a make's profile when the query names only the make", () => {
+    expect(ids("dodge")).toContain(GRAND_CARAVAN);
+  });
+
+  it.each([
+    ["grand caravan sxt", GRAND_CARAVAN],
+    ["dodge grand caravan sxt", GRAND_CARAVAN],
+    ["ford f150 xlt", "model:ford/f-150"],
+    ["2019 ford f150 xlt", "model:ford/f-150"],
+    ["crown vic police", "model:ford/crown-victoria"],
+    ["dodge charger pursuit", "model:dodge/charger"],
+    ["dodge ram 1500", "model:ram/1500"],
+  ])("%j: words the catalog does not know (trims, \"police\") never hide the model the rest names", (query, id) => {
+    expect(topId(query)).toBe(id);
+  });
+
+  it("keeps a profile found despite an unknown word", () => {
+    expect(catalog.search("dodge grand caravan sxt").hasProfileMatch).toBe(true);
+  });
+
+  it.each(["dodge police", "dodge charger pursuit"])("%j never reaches the Grand Caravan through the make word alone", (query) => {
+    expect(ids(query).filter((hit) => GRAND_CARAVAN_IDS.includes(hit))).toEqual([]);
+    expect(catalog.search(query).hasProfileMatch).toBe(false);
+  });
+
+  it("does not turn a body-type phrase into a near-miss model: \"cargo van\" is not the Caravan", () => {
+    const response = catalog.search("cargo van");
+
+    expect(response.hits[0]?.doc.id).toBe("baseline:cargo_van");
+    expect(ids("cargo van").filter((hit) => GRAND_CARAVAN_IDS.includes(hit))).toEqual([]);
+    expect(response.hasProfileMatch).toBe(false);
   });
 });
 

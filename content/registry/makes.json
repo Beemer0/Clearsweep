@@ -56,7 +56,9 @@
       "name": "Chevrolet",
       "models": [
         { "id": "blazer", "name": "Blazer", "bodyType": "suv" },
+        { "id": "bolt", "name": "Bolt", "bodyType": "suv" },
         { "id": "colorado", "name": "Colorado", "bodyType": "pickup" },
+        { "id": "cruze", "name": "Cruze", "bodyType": "sedan" },
         { "id": "equinox", "name": "Equinox", "bodyType": "suv" },
         { "id": "express", "name": "Express", "bodyType": "cargo_van" },
         { "id": "impala", "name": "Impala", "bodyType": "sedan" },
@@ -74,6 +76,7 @@
       "id": "chrysler",
       "name": "Chrysler",
       "models": [
+        { "id": "300", "name": "300", "bodyType": "sedan" },
         { "id": "pacifica", "name": "Pacifica", "bodyType": "minivan" },
         { "id": "town-and-country", "name": "Town & Country", "bodyType": "minivan" },
         { "id": "voyager", "name": "Voyager", "bodyType": "minivan" }
@@ -185,6 +188,7 @@
         { "id": "sedona", "name": "Sedona", "bodyType": "minivan" },
         { "id": "seltos", "name": "Seltos", "bodyType": "suv" },
         { "id": "sorento", "name": "Sorento", "bodyType": "suv" },
+        { "id": "soul", "name": "Soul", "bodyType": "suv" },
         { "id": "sportage", "name": "Sportage", "bodyType": "suv" },
         { "id": "telluride", "name": "Telluride", "bodyType": "suv" }
       ]
@@ -253,7 +257,8 @@
         { "id": "pathfinder", "name": "Pathfinder", "bodyType": "suv" },
         { "id": "rogue", "name": "Rogue", "bodyType": "suv" },
         { "id": "sentra", "name": "Sentra", "bodyType": "sedan" },
-        { "id": "titan", "name": "Titan", "bodyType": "pickup" }
+        { "id": "titan", "name": "Titan", "bodyType": "pickup" },
+        { "id": "versa", "name": "Versa", "bodyType": "sedan" }
       ]
     },
     {

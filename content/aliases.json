@@ -19,6 +19,7 @@
     { "alias": "ram 1500", "make": "ram", "model": "1500" },
     { "alias": "burban", "make": "chevrolet", "model": "suburban" },
     { "alias": "express van", "make": "chevrolet", "model": "express" },
+    { "alias": "silverado 1500", "make": "chevrolet", "model": "silverado" },
     { "alias": "silverado 2500", "make": "chevrolet", "model": "silverado-hd" },
     { "alias": "silverado 3500", "make": "chevrolet", "model": "silverado-hd" },
     { "alias": "t&c", "make": "chrysler", "model": "town-and-country" },
