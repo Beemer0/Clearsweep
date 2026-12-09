@@ -24,6 +24,8 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const TUCSON_GEN4 = "vehicle:hyundai/tucson/2022-2026-gen4";
+const SPORTAGE_GEN5 = "vehicle:kia/sportage/2023-present-gen5";
 const PALISADE_2020 = "vehicle:hyundai/palisade/2020-2025-my2020";
 const TELLURIDE_2020 = "vehicle:kia/telluride/2020-2025-my2020";
 const IONIQ5_2022 = "vehicle:hyundai/ioniq-5/2022-present-my2022";
@@ -579,6 +581,16 @@ describe("vehicle profiles", () => {
     const later = catalog.search("2026 palisade");
     expect(later.hits[0]?.doc.id).toBe("model:hyundai/palisade");
     expect(later.hits[0]?.yearNote).toBe("No verified profile for 2026. Profiles cover 2020–2025.");
+  });
+
+
+  it("resolves Tucson and Sportage years to their own profiles", () => {
+    expect(topId("hyundai tucson")).toBe(TUCSON_GEN4);
+    expect(topId("2024 tucson hybrid")).toBe(TUCSON_GEN4);
+    expect(topId("kia sportage")).toBe(SPORTAGE_GEN5);
+    const earlier = catalog.search("2022 sportage");
+    expect(earlier.hits[0]?.doc.id).toBe("model:kia/sportage");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2022. Profiles cover 2023–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {

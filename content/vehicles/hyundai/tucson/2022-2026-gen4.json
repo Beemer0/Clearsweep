@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "id": "hyundai/tucson/2022-2026-gen4",
+  "make": "hyundai",
+  "model": "tucson",
+  "generation": {
+    "label": "4th generation, 2022–2026 (gas, Hybrid and Plug-in Hybrid; refreshed for 2025)",
+    "yearStart": 2022,
+    "yearEnd": 2026
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Hyundai Reveals All-New 2022 Tucson SUV for the U.S. Market",
+      "publisher": "Hyundai Motor America (Hyundai News)",
+      "url": "https://www.hyundainews.com/releases/3189",
+      "reference": "Nov. 9, 2020: 2.5-liter gas, 1.6-liter turbo hybrid and plug-in hybrid; compact SUV",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "All-new Tucson (global release)",
+      "publisher": "Hyundai Motor Company (Hyundai News)",
+      "url": "https://www.hyundainews.com/releases/3121",
+      "reference": "Sept. 2, 2020: for its fourth generation, the all-new Tucson",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Refreshed 2025 Hyundai Tucson",
+      "publisher": "Hyundai Motor America (Hyundai News)",
+      "url": "https://www.hyundainews.com/releases/4104",
+      "reference": "Mar. 20, 2024: refreshed, redesigned 2025 Tucson",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Hyundai's Boldest Tucson SUV Ever",
+      "publisher": "Hyundai Motor America (Hyundai News)",
+      "url": "https://www.hyundainews.com/releases/hyundais-boldest-tucson-suv-ever-features-class-leading-space-next-generation-hybrid-tech-and-pleos-connect-infotainment",
+      "reference": "Nov. 24, 2026: the all-new, fifth-generation 2027 Tucson",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "tuc-luggage-tray",
+      "title": "Luggage tray under the cargo floor (jack, tools and spare on gas models)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the floor",
+        "Luggage tray"
+      ],
+      "summary": "The luggage tray (hybrid manual: if equipped) holds items such as a first aid kit, a reflector triangle (front tray) and tools; the cargo security screen stows in it. The gas manual covers only a spare tire: the jack and wheel lug wrench are under the luggage box cover and the spare is stored in the same compartment. The hybrid/plug-in hybrid manual covers only a tire mobility kit.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the luggage board and tray cover.",
+        "Light the tray and look before reaching in; on gas models check the jack, lug wrench and spare.",
+        "Lower the covers and check they sit flat."
+      ],
+      "normalIndicators": [
+        "Jack, lug wrench and spare (gas) or mobility kit (hybrid) in place"
+      ],
+      "anomalyIndicators": [
+        "Tray shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Hyundai Tucson Owner's Manual (NX4)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/NX4/2022/en_US",
+        "reference": "Luggage Tray, p. 5-125; cargo security screen, p. 5-135; Jack and Tools and spare tire, p. 8-14",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Hyundai Tucson Hybrid / Plug-in Hybrid Owner's Manual (NX4PHEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NX4PHEV/2022/en_US",
+          "reference": "Luggage Tray (if equipped), p. 5-116; cargo security screen, p. 5-126",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tuc-hybrid-hv-battery",
+      "title": "Hybrid / plug-in hybrid high-voltage battery under the seats (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Under the rear seat (Hybrid) or front seat (Plug-in Hybrid)",
+        "High-voltage battery"
+      ],
+      "summary": "The 2022 hybrid manual's high-voltage figure notes place the battery under the rear seat on the Hybrid and under the front seat on the Plug-in Hybrid; it describes a hybrid battery cooling duct and warns about liquid spills. Hyundai's 2025 Tucson Hybrid guide says the battery is located under the rear seat; the 2022 guides say under the chassis, with orange cables under the floor.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Hyundai's guides say never to touch the metal chassis wires, cables, connectors or any electric components, and to assume any Tucson is a hybrid. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the rear and front seats of a Tucson Hybrid or Plug-in Hybrid as high voltage.",
+        "Light the seat bases and footwells and look only; do not reach under the seats, probe ducts or touch orange cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Duct covers or seat-base trim with tool marks",
+        "Orange cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Hyundai Tucson Hybrid / Plug-in Hybrid Owner's Manual (NX4PHEV)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/NX4PHEV/2022/en_US",
+        "reference": "Hybrid Vehicle Components (figure notes), p. 1-57; Hybrid Battery Cooling Duct, pp. 1-59 to 1-60",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2025 Tucson Hybrid Emergency Reference Guide (2025MY+)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/erg/2025/tucson-hybrid/Emergency%20Response%20Guide%20Tucson%20Hybrid%202025MY%2B.pdf",
+          "reference": "5.1 High Voltage Battery, p. 16: located under the rear seat",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2022 Tucson Hybrid Emergency Response Guide",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/erg/2022/tucson-hybrid/Tucson-hev-erg.pdf",
+          "reference": "5.1–5.2, pp. 15–16: under the chassis; orange cables; never touch",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2022 Tucson Plug-in Hybrid Emergency Response Guide",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/erg/2022/tucson-phev/Tucson-phev-erg.pdf",
+          "reference": "5.1–5.2, pp. 15–16: under the chassis; never touch",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tuc-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console storage"
+      ],
+      "summary": "To open the center console storage, press the button.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button and open the lid.",
+        "Light the storage and look at its floor and walls before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Hyundai Tucson Owner's Manual (NX4)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/NX4/2022/en_US",
+        "reference": "Center Console Storage, p. 5-124",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Hyundai Tucson Hybrid / Plug-in Hybrid Owner's Manual (NX4PHEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NX4PHEV/2022/en_US",
+          "reference": "Center Console Storage, p. 5-116",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tuc-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "To open the glove box, pull the lever. No lock is described.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger's air bag is in the passenger's side front panel pad above the glove box. Do not place objects on the panel above it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever to open.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the panel above the glove box."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Hyundai Tucson Owner's Manual (NX4)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/NX4/2022/en_US",
+        "reference": "Glove Box, p. 5-125; air bag locations, p. 3-48",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Hyundai Tucson Hybrid / Plug-in Hybrid Owner's Manual (NX4PHEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NX4PHEV/2022/en_US",
+          "reference": "Glove Box, p. 5-116; air bag locations, p. 3-46",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}

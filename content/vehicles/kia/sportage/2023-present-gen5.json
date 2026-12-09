@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "id": "kia/sportage/2023-present-gen5",
+  "make": "kia",
+  "model": "sportage",
+  "generation": {
+    "label": "5th generation, 2023–present (gas, Hybrid and Plug-in Hybrid)",
+    "yearStart": 2023,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2023 Kia Sportage Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/sportage/2023",
+      "reference": "Apr. 22, 2022: the fifth generation is unveiled; all-new 2023 Sportage; Turbo Hybrid and Plug-in Hybrid",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2023 Kia Sportage PHEV Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/sportage-phev/2023",
+      "reference": "Feb. 8, 2022: first Plug-In Hybrid variant for the Sportage lineup",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Kia Sportage Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/sportage/2026",
+      "reference": "Aug. 20, 2025: most significant change since the fifth-generation model launched; ICE, HEV, PHEV",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Kia Sportage Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/sportage/2027",
+      "reference": "Aug. 26, 2026: 2027 Sportage gas range carryover",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "spo-cargo-floor",
+      "title": "Cargo floor storage: luggage board, side tray and spare or mobility kit",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the luggage board",
+        "Storage box and side tray"
+      ],
+      "summary": "Under the luggage board, vehicles with a tire mobility kit have a box for a first aid kit and tools; the cargo security screen stows under the luggage board and side tray cover. With a spare, the jack, jack handle and wheel lug nut wrench are stored in the luggage compartment under the luggage box cover. Kia Media lists a dual-level cargo floor on gas and hybrid (not plug-in hybrid) models; plug-in hybrids keep the charging cable in the storage box.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the luggage board and the side tray cover.",
+        "Light the storage box, side tray and spare area and look before reaching in.",
+        "Close the covers and check they sit flat."
+      ],
+      "normalIndicators": [
+        "Jack and tools, or mobility kit, in place"
+      ],
+      "anomalyIndicators": [
+        "Storage shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00623.html",
+        "reference": "Jack and tools (web topic, no printed page)",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00277.html",
+          "reference": "Cargo security screen (web topic)",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00329.html",
+          "reference": "Luggage board (web topic)",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Kia Sportage Overview",
+          "publisher": "Kia America, Inc. (Kia Media)",
+          "url": "https://www.kiamedia.com/us/en/models/sportage/2023",
+          "reference": "Apr. 22, 2022: dual level cargo floor",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "spo-hybrid-hv-battery",
+      "title": "Hybrid / plug-in hybrid high-voltage battery under the seats (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Under the 2nd-row seats (Hybrid) or 1st-row seats (Plug-in Hybrid)",
+        "High-voltage battery"
+      ],
+      "summary": "Kia's hybrid manual places the high-voltage battery under the 2nd-row seats on the Hybrid, with its cooling duct under the rear seats, and under the 1st-row seats on the Plug-in Hybrid. The 12-volt auxiliary battery on the Hybrid is integrated within the high-voltage battery.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manual says never to touch orange or high-voltage-labeled components, wires, cables or connectors, and after an accident not to touch high-voltage cables, connectors and package modules. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the front and rear seats of a Sportage Hybrid or Plug-in Hybrid as high voltage.",
+        "Light the seat bases and footwells and look only; do not reach under the seats, probe the cooling duct or touch orange cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Duct covers or seat-base trim with tool marks",
+        "Orange cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00050.html",
+        "reference": "Hybrid vehicle components: high voltage battery system (web topic)",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00048.html",
+          "reference": "Plug-in hybrid vehicle components (web topic)",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00051.html",
+          "reference": "Hybrid battery cooling duct (web topic)",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Kia Sportage HEV Emergency Response Guide (NHTSA listing: 2023)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://static.nhtsa.gov/erg/KIA-CORPORATION/EmergencyResponseGuide-Kia-NQ5_SPORTAGE_Hybrid-2023.pdf",
+          "reference": "pp. 4, 18: orange cables under the floor; never touch",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "spo-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console storage"
+      ],
+      "summary": "To open the center console storage, pull up the lever.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever and open the lid.",
+        "Light the storage and look at its floor and walls before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00262.html",
+        "reference": "Center console storage (web topic, no printed page)",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00314.html",
+          "reference": "Center console storage (web topic)",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "spo-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "The glove box opens automatically when its lever is pushed (hybrid manual: pulled). No lock is described.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger air bag module is in the front passenger's panel above the glove box. Do not place objects on the panel above it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push (or pull) the lever to open.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the panel above the glove box."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00263.html",
+        "reference": "Glove box (web topic, no printed page)",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00066.html",
+          "reference": "SRS components and functions (web topic)",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00315.html",
+          "reference": "Glove box (web topic)",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
