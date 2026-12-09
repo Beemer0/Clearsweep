@@ -3,7 +3,7 @@ import { buildCatalog, findBaselineEntry, findProfile, getCatalog } from "@/lib/
 import { orderVoids, resolveProfileVoids, type ResolvedVoid } from "@/lib/resolve";
 import { validateContent } from "@/lib/content/validate";
 import type { ContentSet } from "@/lib/content/types";
-import { VEHICLE_PATH, makeValidTree, makeVehicle, makeVoid, withFile } from "../support/factories";
+import { VEHICLE_PATH, makeBaseline, makeBaselineVoid, makeValidTree, makeVehicle, makeVoid, withFile, type VehicleInput } from "../support/factories";
 
 function contentWith(profile = makeVehicle()): ContentSet {
   const result = validateContent(withFile(makeValidTree(), VEHICLE_PATH, profile));
@@ -49,6 +49,26 @@ describe("resolveProfileVoids (merge precedence)", () => {
     if (profile === undefined) throw new Error("fixture has no profile");
 
     expect(resolveProfileVoids(profile, content, "x").some((entry) => entry.origin === "platform")).toBe(false);
+  });
+
+  it("leaves out guide cards whose powertrains the vehicle does not have", () => {
+    const combustionOnly = makeBaselineVoid("undercarriage_bumpers", {
+      id: "suv-fuel-and-exhaust",
+      appliesTo: { powertrains: ["ICE", "Hybrid"] },
+    });
+    const suv = makeBaseline("suv");
+    const tree = withFile(makeValidTree(), "baselines/suv.json", { ...suv, voids: [...suv.voids, combustionOnly] });
+    const idsFor = (powertrains: VehicleInput["powertrains"]) => {
+      const result = validateContent(withFile(tree, VEHICLE_PATH, makeVehicle({ powertrains })));
+      const profile = result.content?.vehicles[0]?.data;
+      if (result.content === null || profile === undefined) throw new Error(`fixture invalid: ${JSON.stringify(result.errors)}`);
+      return resolveProfileVoids(profile, result.content, "x").map((entry) => entry.id);
+    };
+
+    expect(idsFor(["EV"])).not.toContain("suv-fuel-and-exhaust");
+    expect(idsFor(["EV"])).toContain("suv-cargo-trunk-quarters");
+    expect(idsFor(["ICE"])).toContain("suv-fuel-and-exhaust");
+    expect(idsFor(["Hybrid"])).toContain("suv-fuel-and-exhaust");
   });
 
   it("adds the EV/Hybrid overlay only for Hybrid or EV profiles", () => {

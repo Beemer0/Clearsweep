@@ -32,6 +32,12 @@
   },
   "voids": [
     {
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ]
+      },
       "verificationLevel": "general_anatomy",
       "lastVerified": "2026-12-07",
       "id": "sedan-engine-compartment-firewall",
@@ -682,6 +688,12 @@
       }
     },
     {
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ]
+      },
       "verificationLevel": "general_anatomy",
       "lastVerified": "2026-12-07",
       "id": "sedan-underbody-fuel-system",
@@ -746,6 +758,12 @@
       ]
     },
     {
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ]
+      },
       "verificationLevel": "general_anatomy",
       "lastVerified": "2026-12-07",
       "id": "sedan-exhaust-system",

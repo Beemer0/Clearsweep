@@ -32,6 +32,12 @@
   },
   "voids": [
     {
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ]
+      },
       "verificationLevel": "general_anatomy",
       "lastVerified": "2026-12-07",
       "id": "suv-engine-compartment-firewall",
@@ -693,6 +699,12 @@
       }
     },
     {
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ]
+      },
       "verificationLevel": "general_anatomy",
       "lastVerified": "2026-12-07",
       "id": "suv-underbody-fuel-system",
@@ -757,6 +769,12 @@
       ]
     },
     {
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ]
+      },
       "verificationLevel": "general_anatomy",
       "lastVerified": "2026-12-07",
       "id": "suv-exhaust-system",

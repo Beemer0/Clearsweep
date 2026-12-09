@@ -32,6 +32,12 @@
   },
   "voids": [
     {
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ]
+      },
       "verificationLevel": "general_anatomy",
       "lastVerified": "2026-12-07",
       "id": "pickup-engine-compartment-firewall",
@@ -686,6 +692,12 @@
       }
     },
     {
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ]
+      },
       "verificationLevel": "general_anatomy",
       "lastVerified": "2026-12-07",
       "id": "pickup-underbody-fuel-system",
@@ -750,6 +762,12 @@
       ]
     },
     {
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ]
+      },
       "verificationLevel": "general_anatomy",
       "lastVerified": "2026-12-07",
       "id": "pickup-exhaust-system",

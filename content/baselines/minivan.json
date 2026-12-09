@@ -32,6 +32,12 @@
   },
   "voids": [
     {
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ]
+      },
       "verificationLevel": "general_anatomy",
       "lastVerified": "2026-12-07",
       "id": "minivan-engine-compartment-firewall",
@@ -726,6 +732,12 @@
       }
     },
     {
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ]
+      },
       "verificationLevel": "general_anatomy",
       "lastVerified": "2026-12-07",
       "id": "minivan-underbody-fuel-system",
@@ -790,6 +802,12 @@
       ]
     },
     {
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ]
+      },
       "verificationLevel": "general_anatomy",
       "lastVerified": "2026-12-07",
       "id": "minivan-exhaust-system",

@@ -337,12 +337,14 @@ resolve(profile):
   platform  = platform.voids − excludedPlatformVoids          → origin "platform" (Shared Platform)
   baseline  = baselines[profile.bodyType].voids
             + baselines.ev_hybrid.voids if powertrains ∩ {Hybrid, EV} ≠ ∅
+              − baseline voids whose appliesTo.powertrains ∩ powertrains = ∅
                                                               → origin "baseline" (Body-Type Baseline)
   result    = vehicle, then platform, then baseline           (merge precedence)
   per zone (ZONE_IDS order): sort by origin precedence, then AccessLevel order, then title
 ```
 
 - Body-type baseline voids are inherited on every profile page and shown by default, each tagged "Body-Type Baseline". A "Show body-type baseline areas" toggle hides them.
+- Baseline voids that need a combustion engine (engine compartment and firewall, underbody fuel system, exhaust) carry `appliesTo.powertrains: ["ICE", "Hybrid"]`, so an EV-only profile does not inherit them. The baseline guide pages still show every baseline void.
 - Filters (`src/lib/filters.ts`): zone, category, "No tools only" (`visual_only`/`no_tools`), "Safety alerts only" (any hazard other than `none_noted`), the baseline toggle, and a powertrain filter on profiles with more than one powertrain. Filters only hide cards on screen: print always includes every card.
 - Each zone's diagram badge counts its cards under every filter except the zone filter.
 - Every card is linkable as `#<void-id>` (unique per page, X5); `#zone-<zoneId>` selects a zone.

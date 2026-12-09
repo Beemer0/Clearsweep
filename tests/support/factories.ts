@@ -20,7 +20,7 @@ type SourceInput = z.input<typeof SourceSchema>;
 type VoidInput = z.input<typeof VoidSchema>;
 type BaselineInput = z.input<typeof BaselineSchema>;
 type PlatformInput = z.input<typeof PlatformSchema>;
-type VehicleInput = z.input<typeof VehicleProfileSchema>;
+export type VehicleInput = z.input<typeof VehicleProfileSchema>;
 type RegistryInput = z.input<typeof RegistrySchema>;
 type AliasTableInput = z.input<typeof AliasTableSchema>;
 
