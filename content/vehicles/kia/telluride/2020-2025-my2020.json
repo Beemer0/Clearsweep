@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "id": "kia/telluride/2020-2025-my2020",
+  "make": "kia",
+  "model": "telluride",
+  "generation": {
+    "label": "2020–2025 (before the second-generation 2027 Telluride)",
+    "yearStart": 2020,
+    "yearEnd": 2025
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2020 Kia Telluride Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/telluride/2020",
+      "reference": "Mar. 19, 2019: the all-new 2020 Telluride, new midsize SUV; 3.8L V6",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Kia Telluride Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/telluride/2025",
+      "reference": "Sept. 25, 2024: 2025 Telluride",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Kia Telluride Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/telluride/2027",
+      "reference": "Mar. 10, 2026: the all-new, second-generation 2027 Telluride; previous generation",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "tel-luggage-box",
+      "title": "Luggage box under the cargo floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the floor cover",
+        "Luggage box"
+      ],
+      "summary": "The luggage box holds items such as a first aid kit, a reflector triangle and tools; grasp the handle on the edge of the cover and lift it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Grasp the handle on the edge of the cover and lift it.",
+        "Light the box and look before reaching in.",
+        "Lower the cover and check it sits flat."
+      ],
+      "anomalyIndicators": [
+        "Box shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Kia Telluride Owner's Manual",
+        "publisher": "Kia America, Inc.",
+        "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2020/telluride/2020%20Telluride%20Owner's%20Manual.pdf",
+        "reference": "Luggage box, p. 4-157",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Telluride Owner's Manual (web edition)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/ON/2025/en_US/topics/chapter4_33_4.html",
+          "reference": "Luggage box (web topic, no printed page)",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tel-jack-side-trim",
+      "title": "Jack and tools in the luggage side trim",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Side trim",
+        "Tray cover"
+      ],
+      "summary": "The jack and tools are stored in the luggage side trim, behind the tray cover shown in the manual's illustration.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the tray cover shown in the manual's illustration.",
+        "Light the space and look before reaching in; check the jack and tools.",
+        "Refit the cover."
+      ],
+      "normalIndicators": [
+        "Jack and tools in the side trim"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing with the space filled",
+        "Cover that does not fit flush; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Kia Telluride Owner's Manual",
+        "publisher": "Kia America, Inc.",
+        "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2020/telluride/2020%20Telluride%20Owner's%20Manual.pdf",
+        "reference": "Jack and tools, p. 6-16",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Telluride Owner's Manual (web edition)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/ON/2025/en_US/topics/chapter7_7_1.html",
+          "reference": "Jack and tools (web topic, no printed page)",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tel-underbody-spare",
+      "title": "Spare tire under the back of the vehicle",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire"
+      ],
+      "summary": "The spare tire is stored underneath the back of the vehicle.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its carrier from behind the vehicle with a light.",
+        "A correctly stowed spare sits tight and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight under the back of the vehicle"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Kia Telluride Owner's Manual",
+        "publisher": "Kia America, Inc.",
+        "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2020/telluride/2020%20Telluride%20Owner's%20Manual.pdf",
+        "reference": "Removing the spare tire, p. 6-17",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Telluride Owner's Manual (web edition)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/ON/2025/en_US/topics/chapter7_7_1.html",
+          "reference": "Removing the spare tire (web topic, no printed page)",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tel-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console storage"
+      ],
+      "summary": "To open the center console storage, pull up the lever.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever and open the lid.",
+        "Light the storage and look at its floor and walls before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Kia Telluride Owner's Manual",
+        "publisher": "Kia America, Inc.",
+        "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2020/telluride/2020%20Telluride%20Owner's%20Manual.pdf",
+        "reference": "Center console storage, p. 4-156",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Telluride Owner's Manual (web edition)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/ON/2025/en_US/topics/chapter4_33_1.html",
+          "reference": "Center console storage (web topic, no printed page)",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tel-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "The glove box locks and unlocks with the mechanical key; pull the lever to open it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger air bag module is in the front passenger's panel above the glove box. Do not place objects on the panel above it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock with the mechanical key if needed and pull the lever.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the panel above the glove box."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Kia Telluride Owner's Manual",
+        "publisher": "Kia America, Inc.",
+        "url": "https://owners.kia.com/content/dam/kia/us/owners/glovebox-manual/2020/telluride/2020%20Telluride%20Owner's%20Manual.pdf",
+        "reference": "Glove box, p. 4-156; air bag locations, pp. 3-57 to 3-58",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Telluride Owner's Manual (web edition)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/ON/2025/en_US/topics/chapter4_33_2.html",
+          "reference": "Glove box (web topic, no printed page)",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Telluride Owner's Manual (web edition)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/ON/2025/en_US/topics/chapter3_5_4.html",
+          "reference": "Air bag locations (web topic, no printed page)",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}

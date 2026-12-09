@@ -24,6 +24,8 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const PALISADE_2020 = "vehicle:hyundai/palisade/2020-2025-my2020";
+const TELLURIDE_2020 = "vehicle:kia/telluride/2020-2025-my2020";
 const IONIQ5_2022 = "vehicle:hyundai/ioniq-5/2022-present-my2022";
 const MACH_E_2021 = "vehicle:ford/mustang-mach-e/2021-present-my2021";
 const PRIUS_2023 = "vehicle:toyota/prius/2023-present-my2023";
@@ -568,6 +570,15 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2021 ioniq 5");
     expect(earlier.hits[0]?.doc.id).toBe("model:hyundai/ioniq-5");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2021. Profiles cover 2022–present.");
+  });
+
+
+  it("resolves Palisade and Telluride years to their own 2020–2025 profiles", () => {
+    expect(topId("hyundai palisade")).toBe(PALISADE_2020);
+    expect(topId("2023 kia telluride")).toBe(TELLURIDE_2020);
+    const later = catalog.search("2026 palisade");
+    expect(later.hits[0]?.doc.id).toBe("model:hyundai/palisade");
+    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2026. Profiles cover 2020–2025.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {

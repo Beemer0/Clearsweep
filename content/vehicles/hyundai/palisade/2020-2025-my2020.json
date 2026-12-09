@@ -1,0 +1,277 @@
+{
+  "schemaVersion": 1,
+  "id": "hyundai/palisade/2020-2025-my2020",
+  "make": "hyundai",
+  "model": "palisade",
+  "generation": {
+    "label": "2020–2025 (before the all-new 2026 Palisade)",
+    "yearStart": 2020,
+    "yearEnd": 2025
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2020 Hyundai Palisade Mid-size SUV Makes its Global Debut",
+      "publisher": "Hyundai Motor America (Hyundai News)",
+      "url": "https://www.hyundainews.com/releases/2658",
+      "reference": "Nov. 28, 2018: new flagship three-row Palisade SUV; 3.8-liter V6",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Hyundai Palisade (model page)",
+      "publisher": "Hyundai Motor America (Hyundai News)",
+      "url": "https://www.hyundainews.com/models/hyundai-palisade-2025-palisade/updates",
+      "reference": "2025 Palisade: carry-over model",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2026 Hyundai Palisade SUV Makes Debut at the New York International Auto Show",
+      "publisher": "Hyundai Motor America (Hyundai News)",
+      "url": "https://www.hyundainews.com/releases/all-new-2026-hyundai-palisade-suv-makes-bigger-better-further-debut-at-the-new-york-international-auto-show",
+      "reference": "Apr. 16, 2025: the all-new, new-generation 2026 Palisade replaces the outgoing generation",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "pal-cargo-tray",
+      "title": "Cargo (luggage) tray under the cargo floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the floor cover",
+        "Cargo tray"
+      ],
+      "summary": "The cargo tray (2021: luggage tray, if equipped) holds items such as a first aid kit, a reflector triangle (front tray) and tools; grasp the handle on top of the cover and lift it. The cargo security screen stows in the tray, and the jack, jack handle, wheel lug nut wrench and socket are stored in the luggage compartment under the luggage box cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Grasp the handle on top of the cover and lift it.",
+        "Light the tray and look before reaching in; check the jack and tools.",
+        "Lower the cover and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Jack, handle, lug nut wrench and socket under the cover"
+      ],
+      "anomalyIndicators": [
+        "Tray shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2025
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Palisade Owner's Manual (LX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2021/en_US",
+        "reference": "Luggage Tray, p. 3-200; Cargo Security Screen, p. 3-213; Jack and Tools, p. 6-14",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2025/en_US",
+          "reference": "Cargo tray, p. 5-141; Cargo Security Screen, p. 5-153; Jack and Tools, p. 8-14",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pal-underbody-spare",
+      "title": "Spare tire under the vehicle, below the cargo area",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Below the cargo area",
+        "Spare tire"
+      ],
+      "summary": "The spare tire is stored underneath the vehicle, directly below the cargo area.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its carrier from behind the vehicle with a light.",
+        "A correctly stowed spare sits tight and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight below the cargo area"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2025
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Palisade Owner's Manual (LX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2021/en_US",
+        "reference": "Removing and Storing the Spare Tire, p. 6-15",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2025/en_US",
+          "reference": "Removing and Storing the Spare Tire, p. 8-14",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pal-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console storage"
+      ],
+      "summary": "The center console storage opens by holding the latch on the armrest and lifting the lid (2021) or pressing the button (2025). Hyundai's launch release says the bridge-type console frees up storage space underneath the console control area, reachable from both front seats.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the console lid with its latch or button; light it and look before reaching in.",
+        "Light the open space under the console from each side and look before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Non-factory fasteners, tape or wiring under the console"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2025
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Palisade Owner's Manual (LX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2021/en_US",
+        "reference": "Center Console Storage, p. 3-199",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2025/en_US",
+          "reference": "Center Console Storage, p. 5-141",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-New 2020 Hyundai Palisade Mid-size SUV Makes its Global Debut",
+          "publisher": "Hyundai Motor America (Hyundai News)",
+          "url": "https://www.hyundainews.com/releases/2658",
+          "reference": "Nov. 28, 2018: center console bridge design frees up storage space underneath",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pal-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "To open the glove box, pull the lever. No lock is described.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger's air bag is in the passenger's side front panel pad above the glove box. Do not place objects on the panel above it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever to open.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the panel above the glove box."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2025
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Palisade Owner's Manual (LX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2021/en_US",
+        "reference": "Glove Box, p. 3-199; air bag locations, pp. 2-59, 2-66",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2025/en_US",
+          "reference": "Glove Box, p. 5-141; air bag locations, pp. 3-58, 3-64",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
