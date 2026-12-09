@@ -129,7 +129,7 @@ export const SourceType = z.enum([
 `sedan` | `suv` | `pickup` | `minivan` | `cargo_van` | `ev_hybrid`.
 
 ### 3.6 `BodyType` (schematic silhouettes)
-`sedan` | `suv` | `pickup` | `minivan` | `cargo_van`: the `BaselineId` values without `ev_hybrid`. Every registry model and every profile has exactly one. Map to the closest silhouette: coupes and hatchbacks → `sedan`; wagons and crossovers → `suv`.
+`sedan` | `suv` | `pickup` | `minivan` | `cargo_van`: the `BaselineId` values without `ev_hybrid`. Every registry model and every profile has exactly one. Map to the closest silhouette: coupes and hatchbacks → `sedan`; wagons and crossovers → `suv`; minivans and MPVs → `minivan`; cargo, passenger and cutaway vans → `cargo_van`; pickups, including "utility" trucks → `pickup`. Take the category from the OEM's own lineup page; when it disagrees with the model's own page (a pickup listed under SUVs), follow the model's page, and leave out a model whose OEM wording fits no silhouette.
 
 ### 3.7 `AccessLevel`
 
@@ -307,7 +307,7 @@ export const Registry = z.object({
 }).strict();
 ```
 
-The registry holds names and default body types only: no years, generations, powertrains, trims or aliases. Entries are US/Canada-market models (current or discontinued) confirmed on public OEM sites. A make may list no models yet; search then shows it with "no models listed yet" and the body-type guides.
+The registry holds names and default body types only: no years, generations, powertrains, trims or aliases. Entries are US/Canada-market models (current or discontinued) confirmed on public OEM sites. One entry per OEM model line: versions sold under the same model name (Hybrid, Plug-in Hybrid, Cargo / Passenger, sedan / hatchback) share it. A make may list no models yet; search then shows it with "no models listed yet" and the body-type guides.
 
 ### 4.9 `AliasTable` (`content/aliases.json`)
 

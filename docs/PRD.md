@@ -98,7 +98,7 @@ Six baselines: `sedan`, `suv`, `pickup`, `minivan`, `cargo_van`, `ev_hybrid`. Ea
 | Situation | Display |
 |---|---|
 | Model and generation have a profile | Profile page: schematic, vehicle and platform voids, baseline fallback in any empty zone |
-| Model is in the registry, no profile | "No verified profile for <Make Model> yet." + link to the <body type> baseline + "If you see orange high-voltage cables or EV/hybrid badging, also use the EV/Hybrid guide." |
+| Model is in the registry, no profile | "No verified profile for <Make Model> yet." + link to the <body type> baseline + "If you see orange high-voltage cables or EV/hybrid badging, also use the EV/Hybrid guide." (search shows this reminder once, above the results, whenever any listed model has no profile) |
 | Model has profiles, but not for the chosen year | "No verified profile for <year>. Profiles exist for <ranges>." + baseline link |
 | Nothing matches | Body-type chooser, "What does the vehicle look like?", with six tiles |
 | Any profile page | Model-specific and shared-platform cards first, then the inherited body-type baseline cards, each tagged "Body-Type Baseline" (a toggle hides them) |

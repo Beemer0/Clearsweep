@@ -19,6 +19,7 @@ function dataset(): SearchDataset {
         models: [
           { id: "example-model", name: "Example Model", bodyType: "suv" },
           { id: "other-model", name: "Other Model", bodyType: "sedan" },
+          { id: "third-model", name: "Third Model", bodyType: "pickup" },
         ],
       },
     ],
@@ -34,7 +35,7 @@ async function search(text: string) {
 }
 
 describe("Omnibox", () => {
-  it("points a model with no profile to its body-type guide and the EV / Hybrid guide", async () => {
+  it("points a model with no profile to its body-type guide, with the EV / Hybrid reminder", async () => {
     await search("other model");
 
     const hit = screen.getByText("Example Make Other Model").closest("li");
@@ -42,7 +43,19 @@ describe("Omnibox", () => {
     const card = within(hit as HTMLElement);
     expect(card.getByText(/No verified profile for Example Make Other Model yet\./)).toBeInTheDocument();
     expect(card.getByRole("link", { name: "Open the Sedan guide" })).toHaveAttribute("href", baselineHref("sedan"));
-    expect(card.getByRole("link", { name: "Open the EV / Hybrid guide" })).toHaveAttribute("href", baselineHref("ev_hybrid"));
+    expect(screen.getByText(/If you see orange high-voltage cables or EV\/hybrid badging/)).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Open the EV / Hybrid guide" })).toHaveAttribute("href", baselineHref("ev_hybrid"));
+  });
+
+  it("shows the EV / Hybrid reminder once, before the results, however many models lack a profile", async () => {
+    await search("model");
+
+    expect(screen.getByText("Example Make Other Model")).toBeInTheDocument();
+    expect(screen.getByText("Example Make Third Model")).toBeInTheDocument();
+    const reminders = screen.getAllByRole("link", { name: "Open the EV / Hybrid guide" });
+    expect(reminders).toHaveLength(1);
+    const firstResult = screen.getAllByRole("listitem")[0];
+    expect(reminders[0]?.compareDocumentPosition(firstResult as Node)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
   });
 
   it("falls back to the body-type guides when nothing has a profile", async () => {
@@ -52,13 +65,11 @@ describe("Omnibox", () => {
     expect(screen.getByRole("link", { name: "Go to body-type guides" })).toHaveAttribute("href", "#body-types");
   });
 
-  it("does not add the EV / Hybrid reminder to a model that has a profile", async () => {
-    await search("example model");
+  it("leaves the EV / Hybrid reminder out when no listed model lacks a profile", async () => {
+    await search("minivan");
 
-    const cards = screen.getAllByText("Example Make Example Model").map((title) => title.closest("li"));
-    expect(cards.length).toBeGreaterThan(0);
-    for (const card of cards) {
-      expect(within(card as HTMLElement).queryByRole("link", { name: "Open the EV / Hybrid guide" })).not.toBeInTheDocument();
-    }
+    expect(screen.getAllByRole("listitem").length).toBeGreaterThan(0);
+    expect(screen.queryByText(/If you see orange high-voltage cables/)).not.toBeInTheDocument();
+    expect(screen.queryByRole("link", { name: "Open the EV / Hybrid guide" })).not.toBeInTheDocument();
   });
 });

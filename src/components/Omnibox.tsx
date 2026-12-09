@@ -22,6 +22,10 @@ function isTypingTarget(target: EventTarget | null): boolean {
   return target instanceof HTMLElement && (target.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName));
 }
 
+/** A registry model with no profile at all: the case PRD §8 pairs with the EV / Hybrid reminder. */
+const isUnprofiledModel = (hit: SearchHit) =>
+  hit.doc.kind === "model" && hit.doc.bodyType !== null && hit.doc.profileRanges.length === 0;
+
 function HitDetail({ hit }: { readonly hit: SearchHit }) {
   const { doc } = hit;
   if (doc.kind === "model" && doc.bodyType !== null) {
@@ -34,7 +38,6 @@ function HitDetail({ hit }: { readonly hit: SearchHit }) {
         <Link href={baselineHref(doc.bodyType)} className="inline-flex min-h-11 items-center font-semibold text-accent underline">
           Open the {BODY_TYPE_LABELS[doc.bodyType]} guide
         </Link>
-        {noProfile && <EvHybridReminder className="text-ink" />}
       </div>
     );
   }
@@ -122,6 +125,10 @@ export function Omnibox({ dataset }: { readonly dataset: SearchDataset }) {
                 Go to body-type guides
               </a>
             </div>
+          )}
+          {response.hits.some(isUnprofiledModel) && (
+            // Once per result list, before the results: many unprofiled models can match one query.
+            <EvHybridReminder className="rounded-xl border border-line bg-surface p-4 text-ink" />
           )}
           {response.hits.length > 0 && (
             <ul className="space-y-3">

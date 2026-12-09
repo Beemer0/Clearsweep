@@ -1,39 +1,318 @@
 {
   "schemaVersion": 1,
   "makes": [
-    { "id": "bmw", "name": "BMW", "models": [] },
-    { "id": "cadillac", "name": "Cadillac", "models": [] },
-    { "id": "chevrolet", "name": "Chevrolet", "models": [] },
+    {
+      "id": "acura",
+      "name": "Acura",
+      "models": [
+        { "id": "integra", "name": "Integra", "bodyType": "sedan" },
+        { "id": "mdx", "name": "MDX", "bodyType": "suv" },
+        { "id": "rdx", "name": "RDX", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "audi",
+      "name": "Audi",
+      "models": [
+        { "id": "a5", "name": "A5", "bodyType": "sedan" },
+        { "id": "q5", "name": "Q5", "bodyType": "suv" },
+        { "id": "q7", "name": "Q7", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "bmw",
+      "name": "BMW",
+      "models": [
+        { "id": "3-series", "name": "3 Series", "bodyType": "sedan" },
+        { "id": "5-series", "name": "5 Series", "bodyType": "sedan" },
+        { "id": "x1", "name": "X1", "bodyType": "suv" },
+        { "id": "x3", "name": "X3", "bodyType": "suv" },
+        { "id": "x5", "name": "X5", "bodyType": "suv" },
+        { "id": "x7", "name": "X7", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "buick",
+      "name": "Buick",
+      "models": [
+        { "id": "enclave", "name": "Enclave", "bodyType": "suv" },
+        { "id": "encore-gx", "name": "Encore GX", "bodyType": "suv" },
+        { "id": "envision", "name": "Envision", "bodyType": "suv" },
+        { "id": "envista", "name": "Envista", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "cadillac",
+      "name": "Cadillac",
+      "models": [
+        { "id": "ct5", "name": "CT5", "bodyType": "sedan" },
+        { "id": "escalade", "name": "Escalade", "bodyType": "suv" },
+        { "id": "lyriq", "name": "Lyriq", "bodyType": "suv" },
+        { "id": "xt5", "name": "XT5", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "chevrolet",
+      "name": "Chevrolet",
+      "models": [
+        { "id": "blazer", "name": "Blazer", "bodyType": "suv" },
+        { "id": "colorado", "name": "Colorado", "bodyType": "pickup" },
+        { "id": "equinox", "name": "Equinox", "bodyType": "suv" },
+        { "id": "express", "name": "Express", "bodyType": "cargo_van" },
+        { "id": "silverado", "name": "Silverado", "bodyType": "pickup" },
+        { "id": "silverado-hd", "name": "Silverado HD", "bodyType": "pickup" },
+        { "id": "suburban", "name": "Suburban", "bodyType": "suv" },
+        { "id": "tahoe", "name": "Tahoe", "bodyType": "suv" },
+        { "id": "trailblazer", "name": "Trailblazer", "bodyType": "suv" },
+        { "id": "traverse", "name": "Traverse", "bodyType": "suv" },
+        { "id": "trax", "name": "Trax", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "chrysler",
+      "name": "Chrysler",
+      "models": [
+        { "id": "pacifica", "name": "Pacifica", "bodyType": "minivan" },
+        { "id": "town-and-country", "name": "Town & Country", "bodyType": "minivan" },
+        { "id": "voyager", "name": "Voyager", "bodyType": "minivan" }
+      ]
+    },
     {
       "id": "dodge",
       "name": "Dodge",
-      "models": [{ "id": "grand-caravan", "name": "Grand Caravan", "bodyType": "minivan" }]
+      "models": [
+        { "id": "charger", "name": "Charger", "bodyType": "sedan" },
+        { "id": "durango", "name": "Durango", "bodyType": "suv" },
+        { "id": "grand-caravan", "name": "Grand Caravan", "bodyType": "minivan" }
+      ]
     },
     {
       "id": "ford",
       "name": "Ford",
-      "models": [{ "id": "f-150", "name": "F-150", "bodyType": "pickup" }]
+      "models": [
+        { "id": "bronco", "name": "Bronco", "bodyType": "suv" },
+        { "id": "bronco-sport", "name": "Bronco Sport", "bodyType": "suv" },
+        { "id": "e-series", "name": "E-Series", "bodyType": "cargo_van" },
+        { "id": "expedition", "name": "Expedition", "bodyType": "suv" },
+        { "id": "explorer", "name": "Explorer", "bodyType": "suv" },
+        { "id": "f-150", "name": "F-150", "bodyType": "pickup" },
+        { "id": "maverick", "name": "Maverick", "bodyType": "pickup" },
+        { "id": "mustang", "name": "Mustang", "bodyType": "sedan" },
+        { "id": "mustang-mach-e", "name": "Mustang Mach-E", "bodyType": "suv" },
+        { "id": "ranger", "name": "Ranger", "bodyType": "pickup" },
+        { "id": "super-duty", "name": "Super Duty", "bodyType": "pickup" },
+        { "id": "transit", "name": "Transit", "bodyType": "cargo_van" }
+      ]
+    },
+    {
+      "id": "gmc",
+      "name": "GMC",
+      "models": [
+        { "id": "acadia", "name": "Acadia", "bodyType": "suv" },
+        { "id": "canyon", "name": "Canyon", "bodyType": "pickup" },
+        { "id": "savana", "name": "Savana", "bodyType": "cargo_van" },
+        { "id": "sierra-1500", "name": "Sierra 1500", "bodyType": "pickup" },
+        { "id": "sierra-hd", "name": "Sierra HD", "bodyType": "pickup" },
+        { "id": "terrain", "name": "Terrain", "bodyType": "suv" },
+        { "id": "yukon", "name": "Yukon", "bodyType": "suv" },
+        { "id": "yukon-xl", "name": "Yukon XL", "bodyType": "suv" }
+      ]
     },
     {
       "id": "honda",
       "name": "Honda",
-      "models": [{ "id": "cr-v", "name": "CR-V", "bodyType": "suv" }]
+      "models": [
+        { "id": "accord", "name": "Accord", "bodyType": "sedan" },
+        { "id": "civic", "name": "Civic", "bodyType": "sedan" },
+        { "id": "cr-v", "name": "CR-V", "bodyType": "suv" },
+        { "id": "hr-v", "name": "HR-V", "bodyType": "suv" },
+        { "id": "odyssey", "name": "Odyssey", "bodyType": "minivan" },
+        { "id": "passport", "name": "Passport", "bodyType": "suv" },
+        { "id": "pilot", "name": "Pilot", "bodyType": "suv" },
+        { "id": "ridgeline", "name": "Ridgeline", "bodyType": "pickup" }
+      ]
     },
-    { "id": "mercedes-benz", "name": "Mercedes-Benz", "models": [] },
+    {
+      "id": "hyundai",
+      "name": "Hyundai",
+      "models": [
+        { "id": "elantra", "name": "Elantra", "bodyType": "sedan" },
+        { "id": "ioniq-5", "name": "Ioniq 5", "bodyType": "suv" },
+        { "id": "kona", "name": "Kona", "bodyType": "suv" },
+        { "id": "palisade", "name": "Palisade", "bodyType": "suv" },
+        { "id": "santa-fe", "name": "Santa Fe", "bodyType": "suv" },
+        { "id": "sonata", "name": "Sonata", "bodyType": "sedan" },
+        { "id": "tucson", "name": "Tucson", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "infiniti",
+      "name": "Infiniti",
+      "models": [
+        { "id": "qx60", "name": "QX60", "bodyType": "suv" },
+        { "id": "qx80", "name": "QX80", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "jeep",
+      "name": "Jeep",
+      "models": [
+        { "id": "cherokee", "name": "Cherokee", "bodyType": "suv" },
+        { "id": "compass", "name": "Compass", "bodyType": "suv" },
+        { "id": "gladiator", "name": "Gladiator", "bodyType": "pickup" },
+        { "id": "grand-cherokee", "name": "Grand Cherokee", "bodyType": "suv" },
+        { "id": "wrangler", "name": "Wrangler", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "kia",
+      "name": "Kia",
+      "models": [
+        { "id": "carnival", "name": "Carnival", "bodyType": "minivan" },
+        { "id": "k4", "name": "K4", "bodyType": "sedan" },
+        { "id": "k5", "name": "K5", "bodyType": "sedan" },
+        { "id": "seltos", "name": "Seltos", "bodyType": "suv" },
+        { "id": "sorento", "name": "Sorento", "bodyType": "suv" },
+        { "id": "sportage", "name": "Sportage", "bodyType": "suv" },
+        { "id": "telluride", "name": "Telluride", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "lexus",
+      "name": "Lexus",
+      "models": [
+        { "id": "es", "name": "ES", "bodyType": "sedan" },
+        { "id": "gx", "name": "GX", "bodyType": "suv" },
+        { "id": "nx", "name": "NX", "bodyType": "suv" },
+        { "id": "rx", "name": "RX", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "lincoln",
+      "name": "Lincoln",
+      "models": [
+        { "id": "aviator", "name": "Aviator", "bodyType": "suv" },
+        { "id": "corsair", "name": "Corsair", "bodyType": "suv" },
+        { "id": "nautilus", "name": "Nautilus", "bodyType": "suv" },
+        { "id": "navigator", "name": "Navigator", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "mazda",
+      "name": "Mazda",
+      "models": [
+        { "id": "cx-5", "name": "CX-5", "bodyType": "suv" },
+        { "id": "cx-9", "name": "CX-9", "bodyType": "suv" },
+        { "id": "cx-30", "name": "CX-30", "bodyType": "suv" },
+        { "id": "cx-50", "name": "CX-50", "bodyType": "suv" },
+        { "id": "cx-90", "name": "CX-90", "bodyType": "suv" },
+        { "id": "mazda3", "name": "Mazda3", "bodyType": "sedan" }
+      ]
+    },
+    {
+      "id": "mercedes-benz",
+      "name": "Mercedes-Benz",
+      "models": [
+        { "id": "c-class", "name": "C-Class", "bodyType": "sedan" },
+        { "id": "e-class", "name": "E-Class", "bodyType": "sedan" },
+        { "id": "glc", "name": "GLC", "bodyType": "suv" },
+        { "id": "gle", "name": "GLE", "bodyType": "suv" },
+        { "id": "metris", "name": "Metris", "bodyType": "cargo_van" },
+        { "id": "sprinter", "name": "Sprinter", "bodyType": "cargo_van" }
+      ]
+    },
+    {
+      "id": "mitsubishi",
+      "name": "Mitsubishi",
+      "models": [
+        { "id": "outlander", "name": "Outlander", "bodyType": "suv" },
+        { "id": "outlander-sport", "name": "Outlander Sport", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "nissan",
+      "name": "Nissan",
+      "models": [
+        { "id": "altima", "name": "Altima", "bodyType": "sedan" },
+        { "id": "armada", "name": "Armada", "bodyType": "suv" },
+        { "id": "frontier", "name": "Frontier", "bodyType": "pickup" },
+        { "id": "kicks", "name": "Kicks", "bodyType": "suv" },
+        { "id": "murano", "name": "Murano", "bodyType": "suv" },
+        { "id": "pathfinder", "name": "Pathfinder", "bodyType": "suv" },
+        { "id": "rogue", "name": "Rogue", "bodyType": "suv" },
+        { "id": "sentra", "name": "Sentra", "bodyType": "sedan" }
+      ]
+    },
     {
       "id": "ram",
       "name": "Ram",
-      "models": [{ "id": "1500", "name": "1500", "bodyType": "pickup" }]
+      "models": [
+        { "id": "1500", "name": "1500", "bodyType": "pickup" },
+        { "id": "2500", "name": "2500", "bodyType": "pickup" },
+        { "id": "3500", "name": "3500", "bodyType": "pickup" },
+        { "id": "promaster", "name": "ProMaster", "bodyType": "cargo_van" },
+        { "id": "promaster-city", "name": "ProMaster City", "bodyType": "cargo_van" }
+      ]
     },
-    { "id": "subaru", "name": "Subaru", "models": [] },
+    {
+      "id": "subaru",
+      "name": "Subaru",
+      "models": [
+        { "id": "ascent", "name": "Ascent", "bodyType": "suv" },
+        { "id": "crosstrek", "name": "Crosstrek", "bodyType": "suv" },
+        { "id": "forester", "name": "Forester", "bodyType": "suv" },
+        { "id": "impreza", "name": "Impreza", "bodyType": "sedan" },
+        { "id": "outback", "name": "Outback", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "tesla",
+      "name": "Tesla",
+      "models": [
+        { "id": "cybertruck", "name": "Cybertruck", "bodyType": "pickup" },
+        { "id": "model-3", "name": "Model 3", "bodyType": "sedan" },
+        { "id": "model-s", "name": "Model S", "bodyType": "sedan" },
+        { "id": "model-x", "name": "Model X", "bodyType": "suv" },
+        { "id": "model-y", "name": "Model Y", "bodyType": "suv" }
+      ]
+    },
     {
       "id": "toyota",
       "name": "Toyota",
       "models": [
         { "id": "4runner", "name": "4Runner", "bodyType": "suv" },
-        { "id": "rav4", "name": "RAV4", "bodyType": "suv" }
+        { "id": "camry", "name": "Camry", "bodyType": "sedan" },
+        { "id": "corolla", "name": "Corolla", "bodyType": "sedan" },
+        { "id": "corolla-cross", "name": "Corolla Cross", "bodyType": "suv" },
+        { "id": "grand-highlander", "name": "Grand Highlander", "bodyType": "suv" },
+        { "id": "highlander", "name": "Highlander", "bodyType": "suv" },
+        { "id": "prius", "name": "Prius", "bodyType": "sedan" },
+        { "id": "rav4", "name": "RAV4", "bodyType": "suv" },
+        { "id": "sequoia", "name": "Sequoia", "bodyType": "suv" },
+        { "id": "sienna", "name": "Sienna", "bodyType": "minivan" },
+        { "id": "tacoma", "name": "Tacoma", "bodyType": "pickup" },
+        { "id": "tundra", "name": "Tundra", "bodyType": "pickup" }
       ]
     },
-    { "id": "volkswagen", "name": "Volkswagen", "models": [] }
+    {
+      "id": "volkswagen",
+      "name": "Volkswagen",
+      "models": [
+        { "id": "atlas", "name": "Atlas", "bodyType": "suv" },
+        { "id": "id-4", "name": "ID.4", "bodyType": "suv" },
+        { "id": "jetta", "name": "Jetta", "bodyType": "sedan" },
+        { "id": "taos", "name": "Taos", "bodyType": "suv" },
+        { "id": "tiguan", "name": "Tiguan", "bodyType": "suv" }
+      ]
+    },
+    {
+      "id": "volvo",
+      "name": "Volvo",
+      "models": [
+        { "id": "xc40", "name": "XC40", "bodyType": "suv" },
+        { "id": "xc60", "name": "XC60", "bodyType": "suv" },
+        { "id": "xc90", "name": "XC90", "bodyType": "suv" }
+      ]
+    }
   ]
 }

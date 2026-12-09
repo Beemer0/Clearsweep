@@ -66,8 +66,57 @@ describe("alias search", () => {
     ["truck", "baseline:pickup"],
     ["crossover", "baseline:suv"],
     ["phev", "baseline:ev_hybrid"],
+    ["burban", "model:chevrolet/suburban"],
+    ["express van", "model:chevrolet/express"],
+    ["silverado 2500", "model:chevrolet/silverado-hd"],
+    ["silverado 3500", "model:chevrolet/silverado-hd"],
+    ["t&c", "model:chrysler/town-and-country"],
+    ["town and country", "model:chrysler/town-and-country"],
+    ["econoline", "model:ford/e-series"],
+    ["e350", "model:ford/e-series"],
+    ["e-350", "model:ford/e-series"],
+    ["f450", "model:ford/super-duty"],
+    ["cx-50", "model:mazda/cx-50"],
+    ["f250", "model:ford/super-duty"],
+    ["f-350", "model:ford/super-duty"],
+    ["transit van", "model:ford/transit"],
+    ["savana van", "model:gmc/savana"],
+    ["sierra 2500", "model:gmc/sierra-hd"],
+    ["hrv", "model:honda/hr-v"],
+    ["cx5", "model:mazda/cx-5"],
+    ["cx-9", "model:mazda/cx-9"],
+    ["sprinter van", "model:mercedes-benz/sprinter"],
+    ["ram 3500", "model:ram/3500"],
+    ["promaster van", "model:ram/promaster"],
+    ["model3", "model:tesla/model-3"],
+    ["models", "model:tesla/model-s"],
+    ["modelx", "model:tesla/model-x"],
+    ["modely", "model:tesla/model-y"],
   ])("%s → %s", (query, expected) => {
     expect(topId(query)).toBe(expected);
+  });
+});
+
+describe("everyday patrol queries", () => {
+  it.each([
+    ["chevy tahoe", "model:chevrolet/tahoe", "suv"],
+    ["2019 camry", "model:toyota/camry", "sedan"],
+    ["honda civic", "model:honda/civic", "sedan"],
+    ["ford transit", "model:ford/transit", "cargo_van"],
+    ["jeep wrangler", "model:jeep/wrangler", "suv"],
+    ["tesla model 3", "model:tesla/model-3", "sedan"],
+    ["ram 2500", "model:ram/2500", "pickup"],
+    ["prius", "model:toyota/prius", "sedan"],
+  ])("%j → %s and the %s guide, with no profile", (query, id, bodyType) => {
+    const response = catalog.search(query);
+
+    expect(response.hits[0]?.doc.id).toBe(id);
+    expect(response.hits[0]?.doc.bodyType).toBe(bodyType);
+    expect(response.hasProfileMatch).toBe(false);
+  });
+
+  it("says a model year has no profile yet rather than implying coverage", () => {
+    expect(catalog.search("2019 camry").hits[0]?.yearNote).toBe("No model-specific profile yet.");
   });
 });
 
