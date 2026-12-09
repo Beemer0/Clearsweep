@@ -24,6 +24,7 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const SIENNA_GEN4 = "vehicle:toyota/sienna/2021-present-gen4";
 const ODYSSEY_GEN5 = "vehicle:honda/odyssey/2018-present-gen5";
 const TACOMA_GEN3 = "vehicle:toyota/tacoma/2016-2023-gen3";
 const FOURRUNNER_GEN5 = "vehicle:toyota/4runner/2010-2024-gen5";
@@ -436,6 +437,15 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2017 odyssey");
     expect(earlier.hits[0]?.doc.id).toBe("model:honda/odyssey");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2017. Profiles cover 2018–present.");
+  });
+
+
+  it("resolves Sienna years to the fourth-generation hybrid profile", () => {
+    expect(topId("toyota sienna")).toBe(SIENNA_GEN4);
+    expect(topId("2024 sienna")).toBe(SIENNA_GEN4);
+    const earlier = catalog.search("2020 sienna");
+    expect(earlier.hits[0]?.doc.id).toBe("model:toyota/sienna");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {

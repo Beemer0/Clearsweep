@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "id": "toyota/sienna/2021-present-gen4",
+  "make": "toyota",
+  "model": "sienna",
+  "generation": {
+    "label": "4th generation, 2021–present (hybrid only; updated for 2027)",
+    "yearStart": 2021,
+    "yearEnd": null
+  },
+  "bodyType": "minivan",
+  "powertrains": [
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Toyota Launches All-New 2021 Sienna to Suit a Variety of Lifestyles",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/toyota-launches-all-new-2021-sienna-to-suit-a-variety-of-lifestyles/",
+      "reference": "May 18, 2020: the fourth generation Sienna; standard hybrid powertrain across all trims",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "All-New, All-Hybrid, And Impressively Priced: The 2021 Toyota Sienna",
+      "publisher": "Toyota Canada Inc.",
+      "url": "https://media.toyota.ca/en/releases/2020/all-new-all-hybrid-and-impressively-priced-the-2021-toyota-sienna.html",
+      "reference": "Nov. 30, 2020 (Canada): the fourth generation of the Sienna",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Toyota Sienna Packs in More Standard Features",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2026-toyota-sienna-packs-in-more-standard-features/",
+      "reference": "Oct. 23, 2025: the Sienna offers hybrid power exclusively",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Toyota Enhances the 2027 Sienna with Comprehensive Powertrain and Safety Upgrades",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/toyota-enhances-the-2027-sienna-with-comprehensive-powertrain-and-safety-upgrades/",
+      "reference": "Nov. 20, 2026: updated 2027 Sienna; new hybrid system and battery; no new generation named",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Rescue Sheet: Toyota Sienna HV (MY 2021–)",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-SiennaHV-2021.pdf",
+      "reference": "Cover: Toyota Sienna HV, MY: 2021 –",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "sienna-hv-battery-front-seats",
+      "title": "Hybrid battery and its air intake vents under the front seats (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Underneath, hybrid battery and air intake vents"
+      ],
+      "summary": "The 2021 and 2026 manuals place the hybrid battery (traction battery) under the front seats, with air intake vents under the front seats that cool it. They say not to block the vents with anything, such as a seat cover, plastic cover or luggage, and not to get water or foreign materials in them.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. Toyota's rescue sheet says lack of engine noise does not mean the vehicle is off, and never to breach or remove the battery assembly cover. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under both front seats as high voltage.",
+        "Light the air intake vents under the front seats and look only: do not put a hand, tool or probe into them and do not remove their covers.",
+        "Note anything blocking or packed against the vents.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vent covers in place and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside a vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2026
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2021 Sienna HV Owner's Manual (OM08031U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08031U/pdf/OM08031U.pdf",
+        "reference": "Hybrid system features, p. 81; Hybrid system precautions, pp. 84–85; NOTICE, p. 86",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sienna Owner's Manual (OM08082U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM08082U/pdf/OM08082U.pdf",
+          "reference": "Hybrid system features, p. 90; Hybrid system precautions, pp. 95, 97",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rescue Sheet: Toyota Sienna HV (MY 2021–)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-SiennaHV-2021.pdf",
+          "reference": "pp. 2, 4: vehicle may be on when silent; never breach the battery assembly cover",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "sienna-under-console-open-tray",
+      "title": "Open storage under the bridge console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Under the console box"
+      ],
+      "summary": "Toyota's launch release describes the Bridge Console with a large open area beneath it for items such as a purse or bag; the manuals list an open tray position under the console box. The 2021 and 2026 manuals say never to try to open the service plug access hole located underneath the console box.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The hybrid system's service plug access hole is underneath the console box: never try to open it. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the open area under the console box from each side and look before reaching in.",
+        "Lift out loose items by hand; do not pry panels or probe any access hole or cover under the console.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Tool marks or loose panels under the console",
+        "Non-factory wiring, tape or fasteners under the console"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2021 Sienna HV Owner's Manual (OM08031U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08031U/pdf/OM08031U.pdf",
+        "reference": "Open tray: Under the console box, p. 371; High voltage precautions (service plug access hole), p. 84",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sienna Owner's Manual (OM08082U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM08082U/pdf/OM08082U.pdf",
+          "reference": "Open tray: Under the console box, p. 480; service plug access hole, p. 95",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Toyota Launches All-New 2021 Sienna to Suit a Variety of Lifestyles",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/toyota-launches-all-new-2021-sienna-to-suit-a-variety-of-lifestyles/",
+          "reference": "May 18, 2020: Bridge Console with a large open storage area beneath it",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "sienna-console-box",
+      "title": "Console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Console box"
+      ],
+      "summary": "Press the button to open the console box.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button and open the console box.",
+        "Light the box and look at its floor and walls before reaching in."
+      ],
+      "normalIndicators": [
+        "Lid opens on its button and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2021 Sienna HV Owner's Manual (OM08031U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08031U/pdf/OM08031U.pdf",
+        "reference": "List of storage features, p. 366; Console box, p. 367",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sienna Owner's Manual (OM08082U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM08082U/pdf/OM08082U.pdf",
+          "reference": "List of storage features, p. 472; Console box, p. 473",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "sienna-fridge-vacuum",
+      "title": "Console refrigerator and vacuum cleaner (if equipped)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front center console",
+        "Refrigerator and vacuum"
+      ],
+      "summary": "The manuals describe a refrigerator and a vacuum cleaner (if equipped); where they sit is shown only in drawings. Toyota's 2025 and 2026 releases say the vacuum and FridgeBox are integrated into the front center console, standard on Platinum and available on Limited.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the refrigerator compartment, light it and look before reaching in.",
+        "Check the vacuum port, hose and cleaning heads are in their places.",
+        "Close both and check that they latch."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (2025–2026 releases: standard on Platinum, available on Limited)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2021 Sienna HV Owner's Manual (OM08031U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08031U/pdf/OM08031U.pdf",
+        "reference": "Refrigerator, p. 388; Vacuum cleaner, p. 389",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sienna Owner's Manual (OM08082U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM08082U/pdf/OM08082U.pdf",
+          "reference": "Refrigerator, p. 507; Vacuum cleaner, p. 509",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Toyota Sienna Adds New Seat Reminder Tech and Interior Updates for 2025",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/toyota-sienna-adds-new-seat-reminder-tech-and-interior-updates-for-2025/",
+          "reference": "Sept. 17, 2024: vacuum and FridgeBox integrated into the front center console",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "sienna-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "The glove box opens by pulling up its lever and locks and unlocks with the mechanical key (drawing labels in the manuals).",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag and a front passenger seat cushion airbag, and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever; if it is locked, use the mechanical key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2021 Sienna HV Owner's Manual (OM08031U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08031U/pdf/OM08031U.pdf",
+        "reference": "Glove box, p. 367; Location of the SRS airbags, p. 41; SRS airbags, pp. 46, 48",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sienna Owner's Manual (OM08082U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM08082U/pdf/OM08082U.pdf",
+          "reference": "Glove box, p. 473; Location of the SRS airbags, p. 45; SRS airbags, pp. 51, 54",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "sienna-12v-battery-luggage",
+      "title": "12-volt battery, right side of the luggage compartment (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Luggage compartment",
+        "Right-hand side",
+        "12-volt battery"
+      ],
+      "summary": "The manuals state that the 12-volt battery is located in the right-hand side of the luggage compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Find the battery area on the right-hand side of the luggage compartment.",
+        "Look only: do not remove covers or disconnect anything.",
+        "Light around the area and look for anything non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery area",
+        "Tool marks or fresh adhesive on the trim"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2021 Sienna HV Owner's Manual (OM08031U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08031U/pdf/OM08031U.pdf",
+        "reference": "12-volt battery: Location, p. 422",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sienna Owner's Manual (OM08082U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM08082U/pdf/OM08082U.pdf",
+          "reference": "12-volt battery: Location, p. 554",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "sienna-luggage-side-boxes",
+      "title": "Luggage compartment side auxiliary boxes",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Side trim",
+        "Side auxiliary box"
+      ],
+      "summary": "The manuals list side auxiliary boxes in the luggage compartment: Type A and Type B (vehicles without a spare tire only), whose cover is held by a latch buckle.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open each side auxiliary box (release the latch buckle on Type B).",
+        "Light the box and look before reaching in.",
+        "Close the cover and check that it latches."
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Non-factory fasteners, tape or wiring in the box"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Type B on vehicles without a spare tire only"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2021 Sienna HV Owner's Manual (OM08031U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08031U/pdf/OM08031U.pdf",
+        "reference": "Luggage compartment features: Side auxiliary box, p. 372",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sienna Owner's Manual (OM08082U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM08082U/pdf/OM08082U.pdf",
+          "reference": "Luggage compartment features: Side auxiliary box, p. 482",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "sienna-tools-spare-luggage",
+      "title": "Tools, wheel lock key and spare tire (if equipped) in the luggage compartment",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Side panels",
+        "Tools and spare tire"
+      ],
+      "summary": "The wheel lock key is stored with the tools on the right-hand side of the luggage compartment. The manual's drawing shows the spare tire, jack and tools in the luggage compartment (drawing only). Vehicles without a spare tire have no jack or tools and store the emergency tire puncture repair kit in the luggage compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the tool storage on the right-hand side of the luggage compartment; light it and look before reaching in.",
+        "On vehicles with a spare tire, check the spare and jack positions shown in the manual's drawing.",
+        "Check that each space holds only its tools, spare or repair kit."
+      ],
+      "normalIndicators": [
+        "Tools and wheel lock key together on the right-hand side"
+      ],
+      "anomalyIndicators": [
+        "Tools or spare missing with the space filled",
+        "Non-factory fasteners or tape in the tool area"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2021 Sienna HV Owner's Manual (OM08031U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08031U/pdf/OM08031U.pdf",
+        "reference": "Location of the spare tire, jack and tools, pp. 492–493; Emergency tire puncture repair kit, p. 490",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sienna Owner's Manual (OM08082U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM08082U/pdf/OM08082U.pdf",
+          "reference": "Location of the spare tire, jack and tools, pp. 650–652",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
