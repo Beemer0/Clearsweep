@@ -24,6 +24,7 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const DURANGO_GEN3 = "vehicle:dodge/durango/2011-present-gen3";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -183,7 +184,7 @@ describe("multi-word queries match every word", () => {
   const ids = (query: string) => catalog.search(query).hits.map((hit) => hit.doc.id);
 
   it.each([
-    ["2016 dodge durango", "model:dodge/durango"],
+    ["2016 dodge challenger", "model:dodge/challenger"],
     ["dodge challenger", "model:dodge/challenger"],
     ["dodge journey", "model:dodge/journey"],
   ])("%j → %s, without the Grand Caravan profile of the same make", (query, id) => {
@@ -192,6 +193,11 @@ describe("multi-word queries match every word", () => {
     expect(response.hits[0]?.doc.id).toBe(id);
     expect(ids(query).filter((hit) => GRAND_CARAVAN_IDS.includes(hit))).toEqual([]);
     expect(response.hasProfileMatch).toBe(false);
+  });
+
+  it("finds the Durango profile, not the Grand Caravan, for \"2016 dodge durango\"", () => {
+    expect(topId("2016 dodge durango")).toBe(DURANGO_GEN3);
+    expect(ids("2016 dodge durango").filter((hit) => GRAND_CARAVAN_IDS.includes(hit))).toEqual([]);
   });
 
   it("finds the Charger profile, not the Grand Caravan, for \"dodge charger\"", () => {
@@ -381,6 +387,15 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2020 escalade");
     expect(earlier.hits[0]?.doc.id).toBe("model:cadillac/escalade");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
+  });
+
+
+  it("resolves Durango years to the third-generation profile", () => {
+    expect(topId("dodge durango")).toBe(DURANGO_GEN3);
+    expect(topId("2027 durango srt hellcat")).toBe(DURANGO_GEN3);
+    const earlier = catalog.search("2010 durango");
+    expect(earlier.hits[0]?.doc.id).toBe("model:dodge/durango");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2010. Profiles cover 2011–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {

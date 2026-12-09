@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "id": "dodge/durango/2011-present-gen3",
+  "make": "dodge",
+  "model": "durango",
+  "generation": {
+    "label": "3rd generation, 2011–present (refreshed for 2021)",
+    "yearStart": 2011,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2011 Dodge Durango — All-new, Three-row SUV With A Soul",
+      "publisher": "Stellantis Media (Chrysler Group LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=10198",
+      "reference": "June 22, 2011: all-new 2011 Durango; 3.6-liter Pentastar V-6 and 5.7-liter HEMI V-8",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "The New 2014 Dodge Durango — The Ultimate No Compromise SUV",
+      "publisher": "Stellantis Media (Chrysler Group LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=14010",
+      "reference": "Mar. 27, 2013: third-generation Durango reintroduced for the 2011 model year",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Cat out of Hell: Dodge//SRT Introduces the Most Powerful SUV Ever – 2021 Durango SRT Hellcat",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=21839",
+      "reference": "July 2, 2020: refreshed exterior and new interior for the 2021 Durango lineup",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Press Kit: 2027 Dodge Durango",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27784",
+      "reference": "June 2, 2026: ordering open for the 2027 Dodge Durango",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Dodge Now Offers Industry's Most Affordable Full-size SUV",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=28227",
+      "reference": "Dec. 7, 2026: 2027 engines 3.6L V-6, 5.7L and 6.4L HEMI V-8, supercharged 6.2L (SRT Hellcat)",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Stellantis to Invest $13 Billion to Grow in the United States",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27127",
+      "reference": "Oct. 14, 2025: next-generation Dodge Durango production anticipated to launch in 2029",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "dur-12v-battery-passenger-seat",
+      "title": "12V battery under the front passenger seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Underneath the seat"
+      ],
+      "summary": "The manuals state that the battery is located under the front passenger seat, with remote jump-start terminals under the hood. The 2027 manual also places the airbag system's Occupant Classification Module underneath the front passenger seat. The manuals do not describe an access cover.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the occupant restraint controller has a backup power supply that may deploy the air bags even if the battery loses power or is disconnected. Do not disturb wiring or modules under the seat.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the front passenger seat from the footwells and look only.",
+        "Do not reach in, pry, or disconnect anything: the battery and the Occupant Classification Module are both under this seat.",
+        "Note any wiring, objects or fasteners that look non-factory."
+      ],
+      "anomalyIndicators": [
+        "Objects lodged under the front passenger seat",
+        "Non-factory wiring or tape around the seat base"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Durango Owner's Manual",
+        "publisher": "Chrysler Group LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Durango/705.pdf",
+        "reference": "Preparations For Jump-Start (battery location), p. 464; Occupant Restraint Controller, p. 75",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Durango User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Durango/883.pdf",
+          "reference": "Preparations for Jump-Start (battery location), p. 73",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Dodge Durango Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Dodge/Durango/106465_27_WD_OM_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Air Bag Warning Light, p. 42; Occupant Classification System, p. 44; Preparations For Jump Start, p. 209",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Dodge Owner Handbook (Durango)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Dodge/Durango/106468_27_WD_OH_EN_USC_DIGITAL_E4.pdf",
+          "reference": "Preparations For Jump Start (battery location), p. 50",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "dur-cargo-left-storage-bin",
+      "title": "Removable storage bin, left side of the rear cargo area",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Left side",
+        "Removable storage bin"
+      ],
+      "summary": "A removable storage bin on the left side of the rear cargo area. The 2011 manuals say the emergency fuel filler door release cable is in the opening behind it, reached by removing the bin.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the bin, light it and look before reaching in.",
+        "If the bin lifts out by hand, light the opening behind it and look before reaching in.",
+        "Leave the fuel filler door release cable alone (2011 manuals)."
+      ],
+      "normalIndicators": [
+        "2011: fuel filler door release cable in the opening behind the bin (factory)"
+      ],
+      "anomalyIndicators": [
+        "Bin that will not seat flush",
+        "Non-factory fasteners, tape or wiring behind the bin"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Durango Owner's Manual",
+        "publisher": "Chrysler Group LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Durango/705.pdf",
+        "reference": "Cargo Storage, p. 226; Emergency Fuel Filler Door Release, p. 421",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Durango User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Durango/883.pdf",
+          "reference": "Fuel Door Emergency Release, p. 79",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Dodge Durango Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Dodge/Durango/106465_27_WD_OM_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Cargo Storage, p. 87",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "dur-load-floor-storage-jack",
+      "title": "Load-floor storage with the jack and tools",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Floor",
+        "Under the load floor"
+      ],
+      "summary": "Storage in the load floor, opened by lifting the handle and raising the storage lid. The scissor-type jack and tire changing tools are below the load floor (2027: if equipped), and the 2027 manual keeps the fuel funnel with them.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the handle and raise the storage lid.",
+        "Light the whole space and look before reaching in.",
+        "Check that the jack and tools, and the fuel funnel if equipped, are in place.",
+        "Lower the lid and check that it sits flat."
+      ],
+      "normalIndicators": [
+        "Jack and tools in place below the load floor"
+      ],
+      "anomalyIndicators": [
+        "Load floor sitting higher than normal",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Durango Owner's Manual",
+        "publisher": "Chrysler Group LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Durango/705.pdf",
+        "reference": "Cargo Storage, p. 226; Jack Location, p. 450",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Durango User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Durango/883.pdf",
+          "reference": "Jack Location, p. 69",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Dodge Durango Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Dodge/Durango/106465_27_WD_OM_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Cargo Storage, p. 87; Jack Location, p. 200; Refueling In An Emergency, p. 211",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Dodge Owner Handbook (Durango)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Dodge/Durango/106468_27_WD_OH_EN_USC_DIGITAL_E4.pdf",
+          "reference": "Jack Location, p. 40",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "dur-underbody-spare-winch",
+      "title": "Spare tire on the rear underbody cable winch",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire winch"
+      ],
+      "summary": "The spare tire is stowed under the rear of the vehicle by a cable winch mechanism (2027: if equipped). The 2027 manual says SRT models have run-flat tires.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and winch cable from behind the vehicle with a light.",
+        "A correctly stowed spare sits tight against the underside and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure; do not force the winch."
+      ],
+      "normalIndicators": [
+        "Spare held tight against the underside"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the winch"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (2027 manual); SRT models have run-flat tires"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Durango Owner's Manual",
+        "publisher": "Chrysler Group LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Durango/705.pdf",
+        "reference": "Spare Tire Stowage, p. 451",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Dodge Durango Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Dodge/Durango/106465_27_WD_OM_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Run Flat Tires, p. 200; Spare Tire Stowage, p. 201",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Dodge Owner Handbook (Durango)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Dodge/Durango/106468_27_WD_OH_EN_USC_DIGITAL_E4.pdf",
+          "reference": "Spare Tire Stowage, p. 41",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "dur-front-center-console",
+      "title": "Front center console (upper and lower storage)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "The front center console has an upper and a lower storage area. The 2011 manual says the small latch on the lid opens the upper compartment and the larger latch opens the lower one.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the small latch on the lid to open the upper compartment; light it and look before reaching in.",
+        "Lift the larger latch to open the lower compartment; light it and look before reaching in.",
+        "Compare the depth of both compartments with the outside of the console."
+      ],
+      "normalIndicators": [
+        "Both compartments open on their own latches"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Durango Owner's Manual",
+        "publisher": "Chrysler Group LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Durango/705.pdf",
+        "reference": "Center Console, p. 224",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Dodge Durango Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Dodge/Durango/106465_27_WD_OM_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Front Center Console, p. 79",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "dur-rear-center-console",
+      "title": "Rear center console (2027 manual, if equipped)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Second row",
+        "Rear center console"
+      ],
+      "summary": "The 2027 manual lists a rear full center console (if equipped) with upper and lower storage and open areas or cubby bins with removable liners, and a rear mini center console (if equipped) with an open area or cubby bin with a removable liner.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open each storage area of the rear console; light it and look before reaching in.",
+        "Lift out the removable liners and look beneath them."
+      ],
+      "normalIndicators": [
+        "Liners lift out and sit flat"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than the liner explains",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (2027 manual)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2027 Dodge Durango Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Dodge/Durango/106465_27_WD_OM_EN_USC_DIGITAL_E3.pdf",
+        "reference": "Rear Full Center Console, pp. 79–80; Rear Mini Center Console, p. 81",
+        "accessedDate": "2026-12-09"
+      },
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "dur-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "summary": "The glove compartment is on the passenger (right) side of the instrument panel. 2011: pull the latch and lower the door, and the emergency key also locks it. 2027: pull the release handle; no lock is described.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment. The manuals say not to place objects over or near it and not to drill, cut or tamper with the knee bolster.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove compartment with its latch or release handle; on a 2011 model it may be locked with the emergency key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the instrument panel or the knee bolster."
+      ],
+      "normalIndicators": [
+        "Door opens and latches by hand"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Durango Owner's Manual",
+        "publisher": "Chrysler Group LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Durango/705.pdf",
+        "reference": "Glove Compartment, p. 223; Key Fob, p. 15; SRS -- Air Bags, pp. 67–68; Advanced Front Air Bag Features, p. 70",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Dodge Durango Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Dodge/Durango/106465_27_WD_OM_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Glove Compartment, pp. 78–79; Front Air Bags, p. 42; Front Air Bag Features, p. 43",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
