@@ -23,6 +23,12 @@ export interface LabelPlacement extends Point {
   readonly anchor: "middle" | "end";
 }
 
+/** The decorative high-voltage battery band and where its "HV" label goes. */
+export interface HighVoltageBand {
+  readonly band: Rect;
+  readonly label: LabelPlacement;
+}
+
 export interface DiagramLayout {
   readonly width: number;
   readonly height: number;
@@ -32,7 +38,7 @@ export interface DiagramLayout {
   /** Zone labels: below the badge inside large zones, outside the body for the door strips and underbody. */
   readonly labels: Readonly<Record<ZoneId, LabelPlacement>>;
   /** High-voltage battery band, drawn for the EV/Hybrid overlay (decorative). */
-  readonly highVoltage: Rect | null;
+  readonly highVoltage: HighVoltageBand | null;
 }
 
 interface BodySpec {
@@ -47,6 +53,14 @@ interface BodySpec {
 
 export const DIAGRAM_WIDTH = 1000;
 export const DIAGRAM_HEIGHT = 460;
+/** Count badges, labels and hazard markers: shared by the schematic and its overlap tests. */
+export const BADGE_RADIUS = 30;
+export const LABEL_FONT_SIZE = 26;
+/** Smaller than zone labels so "HV" fits the band's strip above the cabin badge with room to spare. */
+export const HV_LABEL_FONT_SIZE = 22;
+/** The hazard marker sits on the badge's upper-right rim, clear of the count and of neighboring badges. */
+export const MARKER_SIZE = 40;
+export const MARKER_OFFSET = { x: 14, y: -52 } as const;
 const BODY_START = 60;
 const BODY_LENGTH = 880;
 const BUMPER = 40;
@@ -56,6 +70,13 @@ const WHEEL = { w: 130, h: 46 };
 const LABEL_BELOW_BADGE = 52;
 const LABEL_OUTSIDE_BODY = 32;
 const LABEL_EDGE_MARGIN = 10;
+/** The center console's share of the cabin length, at most. */
+const CONSOLE_SHARE = 0.45;
+/**
+ * The console belongs to the dash zone, drawn above the cabin: it ends this far short of the
+ * cabin badge (beyond any outline stroke), so a click anywhere on that badge selects Cabin.
+ */
+const CONSOLE_BADGE_GAP = 6;
 
 const SPECS: Readonly<Record<BodyType, BodySpec>> = {
   sedan: { hood: 0.26, dash: 0.08, cabin: 0.38, gap: 0, cargo: 0.28, width: 300 },
@@ -66,6 +87,17 @@ const SPECS: Readonly<Record<BodyType, BodySpec>> = {
 };
 
 const center = (rect: Rect): Point => ({ x: rect.x + rect.w / 2, y: rect.y + rect.h / 2 });
+
+/**
+ * The battery band spans most of the cabin floor. Its "HV" label sits in the band's strip above
+ * the cabin badge and ends at the badge's center: clear of the badge, of the badge's hazard
+ * marker (upper right) and label (below), and of the dash badge's marker.
+ */
+function highVoltageBand(cabin: Rect, cabinBadge: Point, spec: BodySpec, top: number): HighVoltageBand {
+  const band: Rect = { x: cabin.x + 12, y: top + spec.width * 0.3, w: cabin.w * 0.85, h: spec.width * 0.4, rx: 10 };
+  const label: LabelPlacement = { x: cabinBadge.x, y: (band.y + cabinBadge.y - BADGE_RADIUS) / 2, anchor: "end" };
+  return { band, label };
+}
 
 function wheels(spec: BodySpec, top: number, inner: number, start: number): Rect[] {
   const frontAxle = start + inner * spec.hood * 0.55;
@@ -88,7 +120,8 @@ export function diagramLayout(bodyType: BodyType, highVoltage = false): DiagramL
   const cargoX = cabinX + len(spec.cabin) + len(spec.gap);
   const engine: Rect = { x: start, y: top, w: len(spec.hood), h: spec.width, rx: 18 };
   const dash: Rect = { x: dashX, y: top + strip, w: len(spec.dash), h: spec.width - 2 * strip };
-  const console: Rect = { x: cabinX, y: top + spec.width * 0.42, w: len(spec.cabin) * 0.45, h: spec.width * 0.16, rx: 8 };
+  const consoleLength = Math.min(len(spec.cabin) * CONSOLE_SHARE, len(spec.cabin) / 2 - BADGE_RADIUS - CONSOLE_BADGE_GAP);
+  const console: Rect = { x: cabinX, y: top + spec.width * 0.42, w: consoleLength, h: spec.width * 0.16, rx: 8 };
   const cabin: Rect = { x: cabinX, y: top + strip, w: len(spec.cabin), h: spec.width - 2 * strip };
   const doorLength = len(spec.dash) + len(spec.cabin);
   const doorsTop: Rect = { x: dashX, y: top, w: doorLength, h: strip };
@@ -123,9 +156,7 @@ export function diagramLayout(bodyType: BodyType, highVoltage = false): DiagramL
     zones,
     badges,
     labels,
-    highVoltage: highVoltage
-      ? { x: cabinX + 12, y: top + spec.width * 0.3, w: len(spec.cabin) * 0.85, h: spec.width * 0.4, rx: 10 }
-      : null,
+    highVoltage: highVoltage ? highVoltageBand(cabin, badges.cabin_seats_floor, spec, top) : null,
   };
 }
 

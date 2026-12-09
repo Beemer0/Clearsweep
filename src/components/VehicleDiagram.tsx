@@ -1,7 +1,18 @@
 "use client";
 
 import type { KeyboardEvent } from "react";
-import { DRAW_ORDER, diagramLayout, type DiagramLayout } from "@/lib/diagram";
+import {
+  BADGE_RADIUS,
+  DRAW_ORDER,
+  HV_LABEL_FONT_SIZE,
+  LABEL_FONT_SIZE,
+  MARKER_OFFSET,
+  MARKER_SIZE,
+  diagramLayout,
+  type DiagramLayout,
+  type HighVoltageBand,
+  type LabelPlacement,
+} from "@/lib/diagram";
 import { HAZARDS, hazardTone, type HazardTone } from "@/lib/hazards";
 import { ZONE_DIAGRAM_LABELS, countLabel } from "@/lib/labels";
 import type { BodyType, SafetyHazard, ZoneId } from "@/schemas/enums";
@@ -18,15 +29,13 @@ interface Props {
   readonly onSelect: (zone: ZoneId | null) => void;
 }
 
-const BADGE_RADIUS = 30;
-const LABEL_FONT_SIZE = 26;
-/**
- * The hazard marker sits on the badge's upper-right rim, clear of the count and of neighboring
- * badges on short-hood bodies. Its glyph is drawn on a 24-unit grid.
- */
-const MARKER_SIZE = 40;
-const MARKER_OFFSET = { x: 14, y: -52 } as const;
+/** The hazard marker's glyph is drawn on a 24-unit grid. */
 const GLYPH_GRID = 24;
+const DIMMED_OPACITY = 0.5;
+
+type LayerProps = Pick<Props, "counts" | "topHazards" | "labels" | "activeZone"> & { readonly layout: DiagramLayout };
+
+const isDimmed = (zone: ZoneId, activeZone: ZoneId | null) => activeZone !== null && activeZone !== zone;
 
 /** The zone's name always contains its visible schematic label (WCAG 2.5.3, label in name). */
 function zoneTitle(zone: ZoneId, label: string): string {
@@ -52,33 +61,39 @@ function HazardMarker({ x, y, tone }: { readonly x: number; readonly y: number; 
   );
 }
 
+/** Bold schematic text with a background-colored halo, legible over shapes, hatching and print. */
+function HaloText({ place, fontSize = LABEL_FONT_SIZE, children }: { readonly place: LabelPlacement; readonly fontSize?: number; readonly children: string }) {
+  return (
+    <text
+      x={place.x}
+      y={place.y}
+      textAnchor={place.anchor}
+      dominantBaseline="central"
+      className="fill-ink stroke-bg"
+      strokeWidth={8}
+      strokeLinejoin="round"
+      paintOrder="stroke"
+      fontSize={fontSize}
+      fontWeight={700}
+    >
+      {children}
+    </text>
+  );
+}
+
 /**
  * Zone labels and hazard markers, drawn above every zone. Decorative: each zone's name says the
  * same. Never dimmed with an unselected zone, so labels and hazards keep their full contrast.
  */
-function ZoneOverlay({ layout, topHazards }: Pick<Props, "topHazards"> & { readonly layout: DiagramLayout }) {
+function ZoneOverlay({ layout, topHazards }: Pick<LayerProps, "layout" | "topHazards">) {
   return (
-    <g aria-hidden="true" pointerEvents="none">
+    <g data-layer="overlay" aria-hidden="true" pointerEvents="none">
       {DRAW_ORDER.map((zone) => {
-        const label = layout.labels[zone];
         const badge = layout.badges[zone];
         const hazard = topHazards[zone];
         return (
           <g key={zone}>
-            <text
-              x={label.x}
-              y={label.y}
-              textAnchor={label.anchor}
-              dominantBaseline="central"
-              className="fill-ink stroke-bg"
-              strokeWidth={8}
-              strokeLinejoin="round"
-              paintOrder="stroke"
-              fontSize={LABEL_FONT_SIZE}
-              fontWeight={700}
-            >
-              {ZONE_DIAGRAM_LABELS[zone]}
-            </text>
+            <HaloText place={layout.labels[zone]}>{ZONE_DIAGRAM_LABELS[zone]}</HaloText>
             {hazard !== null && (
               <HazardMarker x={badge.x + MARKER_OFFSET.x} y={badge.y + MARKER_OFFSET.y} tone={hazardTone([hazard])} />
             )}
@@ -89,19 +104,91 @@ function ZoneOverlay({ layout, topHazards }: Pick<Props, "topHazards"> & { reado
   );
 }
 
+/** Count badges, drawn above the high-voltage band. Decorative: each zone's name carries its count. */
+function ZoneBadges({ layout, counts, activeZone }: Pick<LayerProps, "layout" | "counts" | "activeZone">) {
+  return (
+    <g data-layer="badges" aria-hidden="true" pointerEvents="none">
+      {DRAW_ORDER.map((zone) => {
+        const { x, y } = layout.badges[zone];
+        const active = activeZone === zone;
+        return (
+          <g key={zone} data-zone={zone} opacity={isDimmed(zone, activeZone) ? DIMMED_OPACITY : 1}>
+            <circle cx={x} cy={y} r={BADGE_RADIUS} className={active ? "fill-ink" : "fill-accent"} />
+            <text x={x} y={y} textAnchor="middle" dominantBaseline="central" className={active ? "fill-bg" : "fill-accent-ink"} fontSize={30} fontWeight={700}>
+              {counts[zone]}
+            </text>
+          </g>
+        );
+      })}
+    </g>
+  );
+}
+
+/** The hatched battery band and its "HV" label, above the zone shapes and below the badges. */
+function HighVoltageLayer({ highVoltage }: { readonly highVoltage: HighVoltageBand }) {
+  return (
+    <g data-layer="high-voltage" aria-hidden="true" pointerEvents="none">
+      <rect {...rectProps(highVoltage.band)} fill="url(#hv-hatch)" opacity={0.85} />
+      <HaloText place={highVoltage.label} fontSize={HV_LABEL_FONT_SIZE}>
+        HV
+      </HaloText>
+    </g>
+  );
+}
+
 /**
- * Interactive top-down zone schematic (front at left). Each zone is a keyboard-operable button
- * with a badge counting its cards, a label and a marker for its most severe hazard; the zone
- * buttons beside it offer the same choice.
+ * One keyboard-operable button per zone: its shapes, plus an invisible circle where its badge is
+ * drawn, so a click anywhere on a badge selects that badge's zone.
  */
-export function VehicleDiagram({ bodyType, highVoltage = false, counts, topHazards, labels, activeZone, onSelect }: Props) {
-  const layout = diagramLayout(bodyType, highVoltage);
-  const toggle = (zone: ZoneId) => onSelect(activeZone === zone ? null : zone);
+function ZoneButtons({ layout, counts, topHazards, labels, activeZone, onToggle }: LayerProps & { readonly onToggle: (zone: ZoneId) => void }) {
   const onKeyDown = (zone: ZoneId) => (event: KeyboardEvent<SVGGElement>) => {
     if (event.key !== "Enter" && event.key !== " ") return;
     event.preventDefault();
-    toggle(zone);
+    onToggle(zone);
   };
+  return (
+    <g data-layer="zones">
+      {DRAW_ORDER.map((zone) => {
+        const active = activeZone === zone;
+        const badge = layout.badges[zone];
+        return (
+          <g
+            key={zone}
+            role="button"
+            tabIndex={0}
+            aria-pressed={active}
+            aria-label={zoneName(zoneTitle(zone, labels[zone]), counts[zone], topHazards[zone])}
+            onClick={() => onToggle(zone)}
+            onKeyDown={onKeyDown(zone)}
+            className="zone-button cursor-pointer outline-none"
+            opacity={isDimmed(zone, activeZone) ? DIMMED_OPACITY : 1}
+          >
+            {layout.zones[zone].map((rect, index) => (
+              <rect
+                key={index}
+                {...rectProps(rect)}
+                className={active ? "fill-zone-active stroke-ink" : "fill-zone stroke-line hover:stroke-accent"}
+                strokeWidth={active ? 8 : 4}
+                fillOpacity={active ? 0.55 : 1}
+              />
+            ))}
+            <circle cx={badge.x} cy={badge.y} r={BADGE_RADIUS} fill="transparent" />
+          </g>
+        );
+      })}
+    </g>
+  );
+}
+
+/**
+ * Interactive top-down zone schematic (front at left). Each zone is a keyboard-operable button
+ * with a badge counting its cards, a label and a marker for its most severe hazard; the zone
+ * buttons beside it offer the same choice. Paint order: zone shapes, high-voltage band, count
+ * badges, then labels and hazard markers, so the band never covers a badge.
+ */
+export function VehicleDiagram({ bodyType, highVoltage = false, counts, topHazards, labels, activeZone, onSelect }: Props) {
+  const layout = diagramLayout(bodyType, highVoltage);
+  const onToggle = (zone: ZoneId) => onSelect(activeZone === zone ? null : zone);
 
   return (
     <figure className="print-diagram">
@@ -118,53 +205,9 @@ export function VehicleDiagram({ bodyType, highVoltage = false, counts, topHazar
           </pattern>
         </defs>
         <rect {...rectProps(layout.outline)} className="fill-raised stroke-line" strokeWidth={6} />
-        {DRAW_ORDER.map((zone) => {
-          const active = activeZone === zone;
-          const badge = layout.badges[zone];
-          return (
-            <g
-              key={zone}
-              role="button"
-              tabIndex={0}
-              aria-pressed={active}
-              aria-label={zoneName(zoneTitle(zone, labels[zone]), counts[zone], topHazards[zone])}
-              onClick={() => toggle(zone)}
-              onKeyDown={onKeyDown(zone)}
-              className="zone-button cursor-pointer outline-none"
-              opacity={activeZone !== null && !active ? 0.5 : 1}
-            >
-              {layout.zones[zone].map((rect, index) => (
-                <rect
-                  key={index}
-                  {...rectProps(rect)}
-                  className={active ? "fill-zone-active stroke-ink" : "fill-zone stroke-line hover:stroke-accent"}
-                  strokeWidth={active ? 8 : 4}
-                  fillOpacity={active ? 0.55 : 1}
-                />
-              ))}
-              <circle cx={badge.x} cy={badge.y} r={BADGE_RADIUS} className={active ? "fill-ink" : "fill-accent"} />
-              <text x={badge.x} y={badge.y} textAnchor="middle" dominantBaseline="central" className={active ? "fill-bg" : "fill-accent-ink"} fontSize={30} fontWeight={700}>
-                {counts[zone]}
-              </text>
-            </g>
-          );
-        })}
-        {layout.highVoltage && (
-          <g aria-hidden="true" pointerEvents="none">
-            <rect {...rectProps(layout.highVoltage)} fill="url(#hv-hatch)" opacity={0.85} />
-            <text
-              x={layout.highVoltage.x + layout.highVoltage.w / 2}
-              y={layout.highVoltage.y + layout.highVoltage.h / 2}
-              textAnchor="middle"
-              dominantBaseline="central"
-              className="fill-ink"
-              fontSize={30}
-              fontWeight={800}
-            >
-              HV
-            </text>
-          </g>
-        )}
+        <ZoneButtons layout={layout} counts={counts} topHazards={topHazards} labels={labels} activeZone={activeZone} onToggle={onToggle} />
+        {layout.highVoltage && <HighVoltageLayer highVoltage={layout.highVoltage} />}
+        <ZoneBadges layout={layout} counts={counts} activeZone={activeZone} />
         <ZoneOverlay layout={layout} topHazards={topHazards} />
       </svg>
       <figcaption className="mt-1 text-sm text-muted">

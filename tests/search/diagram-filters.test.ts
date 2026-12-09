@@ -1,9 +1,61 @@
 import { describe, expect, it } from "vitest";
-import { DIAGRAM_HEIGHT, DIAGRAM_WIDTH, DRAW_ORDER, diagramLayout } from "@/lib/diagram";
+import {
+  BADGE_RADIUS,
+  DIAGRAM_HEIGHT,
+  DIAGRAM_WIDTH,
+  DRAW_ORDER,
+  HV_LABEL_FONT_SIZE,
+  LABEL_FONT_SIZE,
+  MARKER_OFFSET,
+  MARKER_SIZE,
+  diagramLayout,
+  type LabelPlacement,
+  type Point,
+} from "@/lib/diagram";
 import { DEFAULT_FILTERS, countByZone, matchesFilters, topHazardByZone } from "@/lib/filters";
+import { ZONE_DIAGRAM_LABELS } from "@/lib/labels";
 import type { ResolvedVoid } from "@/lib/resolve";
 import { BODY_TYPES, ZONE_IDS } from "@/schemas/enums";
 import { makeVoid } from "../support/factories";
+
+interface Box {
+  readonly left: number;
+  readonly top: number;
+  readonly right: number;
+  readonly bottom: number;
+}
+
+/**
+ * Generous box for bold schematic text: no glyph is wider than 0.8 em, and the height is the
+ * font's whole line box (ascent to descent, as a browser's getBBox measures it), not just capitals.
+ */
+const TEXT_WIDTH_EM = 0.8;
+const TEXT_HEIGHT_EM = 1.35;
+
+function textBox(place: LabelPlacement, text: string, fontSize = LABEL_FONT_SIZE): Box {
+  const width = text.length * fontSize * TEXT_WIDTH_EM;
+  const half = (fontSize * TEXT_HEIGHT_EM) / 2;
+  const left = place.anchor === "end" ? place.x - width : place.x - width / 2;
+  return { left, right: left + width, top: place.y - half, bottom: place.y + half };
+}
+
+const markerBox = (badge: Point): Box => ({
+  left: badge.x + MARKER_OFFSET.x,
+  right: badge.x + MARKER_OFFSET.x + MARKER_SIZE,
+  top: badge.y + MARKER_OFFSET.y,
+  bottom: badge.y + MARKER_OFFSET.y + MARKER_SIZE,
+});
+
+/** A zone's outline takes clicks too: half its widest stroke (8, when selected) reaches past its shape. */
+const STROKE_REACH = 4;
+
+const overlaps = (a: Box, b: Box) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom;
+
+function touchesCircle(box: Box, center: Point, radius: number): boolean {
+  const dx = center.x - Math.min(Math.max(center.x, box.left), box.right);
+  const dy = center.y - Math.min(Math.max(center.y, box.top), box.bottom);
+  return dx * dx + dy * dy < radius * radius;
+}
 
 describe("diagramLayout", () => {
   it.each(BODY_TYPES)("gives %s exactly one clickable group per zone, inside the view box", (bodyType) => {
@@ -34,7 +86,25 @@ describe("diagramLayout", () => {
 
   it("adds the high-voltage band only for the overlay", () => {
     expect(diagramLayout("sedan").highVoltage).toBeNull();
-    expect(diagramLayout("sedan", true).highVoltage).not.toBeNull();
+    expect(diagramLayout("sedan", true).highVoltage?.band).toBeDefined();
+  });
+
+  it.each(BODY_TYPES)("puts the %s HV label inside its band, clear of every badge, zone label and hazard marker", (bodyType) => {
+    const layout = diagramLayout(bodyType, true);
+    if (layout.highVoltage === null) throw new Error("expected a high-voltage band");
+    const { band, label } = layout.highVoltage;
+    const hv = textBox(label, "HV", HV_LABEL_FONT_SIZE);
+
+    expect(hv.left).toBeGreaterThanOrEqual(band.x);
+    expect(hv.right).toBeLessThanOrEqual(band.x + band.w);
+    expect(hv.top).toBeGreaterThanOrEqual(band.y);
+    expect(hv.bottom).toBeLessThanOrEqual(band.y + band.h);
+    for (const zone of ZONE_IDS) {
+      const badge = layout.badges[zone];
+      expect(touchesCircle(hv, badge, BADGE_RADIUS), `${zone} badge`).toBe(false);
+      expect(overlaps(hv, markerBox(badge)), `${zone} hazard marker`).toBe(false);
+      expect(overlaps(hv, textBox(layout.labels[zone], ZONE_DIAGRAM_LABELS[zone])), `${zone} label`).toBe(false);
+    }
   });
 
   it.each(BODY_TYPES)("places a %s label for every zone inside the view box", (bodyType) => {
@@ -48,6 +118,24 @@ describe("diagramLayout", () => {
       expect(y).toBeGreaterThan(20);
       expect(y).toBeLessThan(DIAGRAM_HEIGHT);
     }
+  });
+
+  it.each(BODY_TYPES)("lets a click anywhere on a %s badge select its zone: no zone drawn later covers it", (bodyType) => {
+    const layout = diagramLayout(bodyType);
+
+    DRAW_ORDER.forEach((zone, index) => {
+      for (const later of DRAW_ORDER.slice(index + 1)) {
+        for (const rect of layout.zones[later]) {
+          const reach: Box = {
+            left: rect.x - STROKE_REACH,
+            top: rect.y - STROKE_REACH,
+            right: rect.x + rect.w + STROKE_REACH,
+            bottom: rect.y + rect.h + STROKE_REACH,
+          };
+          expect(touchesCircle(reach, layout.badges[zone], BADGE_RADIUS), `${later} over the ${zone} badge`).toBe(false);
+        }
+      }
+    });
   });
 
   it("draws every zone once", () => {

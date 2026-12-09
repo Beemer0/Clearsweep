@@ -139,6 +139,20 @@ describe("buildPrecacheManifest", () => {
     expect(urlsOf(buildPrecacheManifest(out))).toEqual(EXPORT_URLS);
   });
 
+  it("leaves out the folders a trailingSlash export writes for the not-found page: 404/ and _not-found/", () => {
+    const out = makeOut({
+      ...EXPORT,
+      "404/index.html": "<html>not found</html>",
+      "_not-found/index.html": "<html>not found</html>",
+      "_not-found/index.txt": "payload",
+      "_not-found/__next._tree.txt": "tree",
+    });
+
+    const urls = urlsOf(buildPrecacheManifest(out)) ?? [];
+    expect(urls.filter((url) => url.startsWith("404/") || url.startsWith("_not-found/"))).toEqual([]);
+    expect(urls).toEqual(EXPORT_URLS);
+  });
+
   it("changes the revision when any listed file changes, and only then", () => {
     const out = makeOut(EXPORT);
     const before = buildPrecacheManifest(out).revision;

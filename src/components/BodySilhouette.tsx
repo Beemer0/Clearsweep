@@ -19,7 +19,7 @@ export function BodySilhouette({ bodyType, highVoltage = false, className }: Pro
         )),
       )}
       {layout.highVoltage && (
-        <rect {...rectProps(layout.highVoltage)} className="fill-warn" opacity={0.75} />
+        <rect {...rectProps(layout.highVoltage.band)} className="fill-warn" opacity={0.75} />
       )}
     </svg>
   );

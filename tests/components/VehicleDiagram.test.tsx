@@ -87,4 +87,34 @@ describe("VehicleDiagram", () => {
     expect(container.querySelectorAll("[data-hazard-tone='warning']")).toHaveLength(2);
     expect(screen.getByText(/Solid triangle/)).toBeInTheDocument();
   });
+
+  it("draws the high-voltage band behind the count badges, so it never covers the Cabin badge", () => {
+    const { container } = render(
+      <VehicleDiagram bodyType="sedan" highVoltage counts={COUNTS} topHazards={TOP_HAZARDS} labels={ZONE_LABELS} activeZone={null} onSelect={vi.fn()} />,
+    );
+
+    const layers = [...container.querySelectorAll("svg > [data-layer]")].map((layer) => layer.getAttribute("data-layer"));
+    expect(layers).toEqual(["zones", "high-voltage", "badges", "overlay"]);
+    const band = container.querySelector("[data-layer='high-voltage']");
+    const cabinBadge = container.querySelector("[data-layer='badges'] [data-zone='cabin_seats_floor']");
+    expect(band).toHaveTextContent("HV");
+    expect(cabinBadge).toHaveTextContent(String(COUNTS.cabin_seats_floor));
+    expect(band?.compareDocumentPosition(cabinBadge as Node)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+  });
+
+  it("lets a click on a badge reach its zone: the drawn badges ignore the pointer", async () => {
+    const user = userEvent.setup();
+    const onSelect = vi.fn();
+    const { container } = render(
+      <VehicleDiagram bodyType="sedan" highVoltage counts={COUNTS} topHazards={TOP_HAZARDS} labels={ZONE_LABELS} activeZone={null} onSelect={onSelect} />,
+    );
+
+    for (const layer of ["high-voltage", "badges", "overlay"]) {
+      expect(container.querySelector(`[data-layer='${layer}']`)).toHaveAttribute("pointer-events", "none");
+    }
+    const hitArea = screen.getByRole("button", { name: /^Underbody/ }).querySelector("circle");
+    expect(hitArea).not.toBeNull();
+    await user.click(hitArea as Element);
+    expect(onSelect).toHaveBeenCalledWith("undercarriage_bumpers");
+  });
 });

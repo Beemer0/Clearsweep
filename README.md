@@ -33,6 +33,13 @@ npm run test:e2e          # Playwright against the built out/ (run after npm run
 
 Set `NEXT_PUBLIC_BASE_PATH` (for example `/clearsweep`) when hosting under a sub-path.
 
+## Deployment
+
+Deploy only the `out/` folder from `npm run build`, after `npm run check:csp` and `npm run check:offline` pass.
+
+- **Serve `out/` unmodified.** The service worker checks every file it saves for offline use against a SHA-256 hash, and each page's Content-Security-Policy allows only the inline scripts it was built with. Turn off any host feature that rewrites or injects into responses, such as Cloudflare's Rocket Loader and Email Address Obfuscation (or Auto Minify on setups that still have it). Otherwise offline install fails on every device, and injected scripts are blocked.
+- **GitHub Pages:** `out/.nojekyll` (from `public/`) turns off Jekyll, which would otherwise drop the `_next/` folder.
+
 ## License
 
 Code: [MIT](LICENSE). Content in `content/`: [CC BY-SA 4.0](content/LICENSE.md).

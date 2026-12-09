@@ -78,6 +78,7 @@ src/
   lib/coverage.ts                # About page counts: profiles, voids by level, due for re-review
   lib/build/                     # postbuild steps: flatten-segments, csp, precache
 public/sw.js, manifest.webmanifest   # hand-written service worker (precaches the whole export, never caches on view) + PWA manifest
+public/.nojekyll                 # keeps GitHub Pages from dropping _next/
 scripts/                         # validate-content (prebuild); flatten-export-segments, inject-csp, write-precache (postbuild); serve-export (E2E)
 tests/                           # schema, content, search/merge/filters/diagram, build (CSP, precache, sw.js) suites;
                                  # components/ (RTL, *.test.tsx); e2e/ (Playwright, *.spec.ts)

@@ -34,6 +34,11 @@ const SAFE_SEGMENT = /^[A-Za-z0-9._~$-]+$/;
  * them would fail every install. Offline, the worker has its own page for unknown addresses.
  */
 const NOT_PRECACHED: ReadonlySet<string> = new Set(["_headers", "_redirects", "404.html"]);
+/**
+ * Top-level folders a trailingSlash export also writes for the not-found page (`404/index.html`,
+ * `_not-found/` with its RSC files). The app never links to them, so they are left out like 404.html.
+ */
+const NOT_PRECACHED_FOLDERS: ReadonlySet<string> = new Set(["404", "_not-found"]);
 
 const PrecacheFileSchema = z
   .object({ url: z.string(), integrity: z.string().regex(/^sha256-[A-Za-z0-9+/]{43}=$/) })
@@ -60,7 +65,9 @@ export function precacheUrl(relativePath: string): string {
 
 function isPrecached(relativePath: string): boolean {
   if (relativePath === SERVICE_WORKER_FILE || NOT_PRECACHED.has(relativePath)) return false;
-  return !relativePath.split("/").some((segment) => segment.startsWith("."));
+  const segments = relativePath.split("/");
+  if (segments.length > 1 && NOT_PRECACHED_FOLDERS.has(segments[0] ?? "")) return false;
+  return !segments.some((segment) => segment.startsWith("."));
 }
 
 function exportFiles(outDir: string): PrecacheFile[] {
