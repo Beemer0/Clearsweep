@@ -1,0 +1,590 @@
+{
+  "schemaVersion": 1,
+  "id": "toyota/highlander/2020-2026-gen4",
+  "make": "toyota",
+  "model": "highlander",
+  "generation": {
+    "label": "4th generation, 2020–2026 (gas and Hybrid; 2.4L turbo from 2023)",
+    "yearStart": 2020,
+    "yearEnd": 2026
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "World Premiere of All-New 2020 Highlander at New York International Auto Show",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/world-premiere-of-all-new-2020-highlander-at-new-york-international-auto-show/",
+      "reference": "Apr. 17, 2019: Toyota's fourth generation SUV; gas and Highlander Hybrid",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Toyota's Fourth Generation 2020 Highlander Redesigned from the Ground Up",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/toyotas-fourth-generation-2020-highlander-redesigned-from-the-ground-up/",
+      "reference": "Dec. 18, 2019: 3.5-liter V6 or hybrid; battery pack under the rear seats",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2023 Toyota Highlander Revs Up Driving with New Turbocharged Engine",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2023-toyota-highlander-revs-up-driving-with-new-turbocharged-engine/",
+      "reference": "May 11, 2022: 2.4-liter turbo four-cylinder replaces the V6",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Toyota Highlander Gets Standard All Wheel Drive Across the Lineup",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2026-toyota-highlander-gets-standard-all-wheel-drive-across-the-lineup/",
+      "reference": "Sept. 5, 2025: gas or hybrid; hybrid battery under the second-row seats",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Elevated Style Meets Modern Power in the Next Generation 2028 Toyota Highlander",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/elevated-style-meets-modern-power-in-the-next-generation-2027-toyota-highlander/",
+      "reference": "Feb. 10, 2026: the 2028 model starts the fifth generation",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "hl-hv-battery-second-row",
+      "title": "Hybrid battery and air intake vents under the second-row seats (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Second-row seats",
+        "Underneath, hybrid battery and air intake vents"
+      ],
+      "summary": "On the Highlander Hybrid the manuals place the hybrid battery (traction battery) under the rear (2026: second-row) seats, with air intake vents under each side of the rear seatback (2026: second seat) that cool it. They say not to block the vents and never to try to open the service plug access hole under the rear (second) seat.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors; the 2026 manual adds that high-voltage components are extremely hot after driving. Toyota's quick guides say never to breach or remove the battery assembly cover. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the second-row seats of every Highlander Hybrid as high voltage.",
+        "Light the air intake vents on each side and look only: do not put a hand, tool or probe into them, and do not remove covers.",
+        "Note anything blocking or packed against the vents.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vent covers in place and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside a vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Highlander HV Owner's Manual (OM0E037U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E037U/pdf/OM0E037U.pdf",
+        "reference": "Hybrid system: features, p. 73; precautions, pp. 75–76; air intake vents, pp. 77–78",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander HV Owner's Manual USA and Canada Only (OM0E311U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E311U/pdf/OM0E311U.pdf",
+          "reference": "Hybrid system: features, p. 73; precautions, pp. 75–76; air intake vents, pp. 77–78",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Guide: 2020 - 2024 Highlander HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-073-D/pdf/T-ERG-073-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 4: never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2025- Toyota Highlander HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-120-D/pdf/T-ERG-120-D.pdf?sisuffix=ff&locale=en",
+          "reference": "MY: 2025 - present; p. 4: never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "hl-hybrid-12v-battery-luggage",
+      "title": "12-volt battery, right side of the luggage compartment (Hybrid; look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Luggage compartment",
+        "Right-hand side",
+        "Under the side deck board"
+      ],
+      "summary": "On the Highlander Hybrid the manuals state that the 12-volt battery is located in the right-hand side of the luggage compartment, under the side deck board.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Find the right-hand side deck board in the luggage compartment.",
+        "Look only: do not remove the board's claws or disconnect anything.",
+        "Light around the board and look for anything non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery area",
+        "Tool marks or broken claws on the side deck board"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Highlander HV Owner's Manual (OM0E037U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E037U/pdf/OM0E037U.pdf",
+        "reference": "12-volt battery: Location, p. 416",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander HV Owner's Manual USA and Canada Only (OM0E311U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E311U/pdf/OM0E311U.pdf",
+          "reference": "12-volt battery: Location, p. 404",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "hl-center-deck-under-tray",
+      "title": "Center deck under tray (with the jack and luggage cover)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Floor",
+        "Center deck board"
+      ],
+      "summary": "Pull the strap upwards to open the center deck board over the center deck under tray. The manuals take the jack out from under the center deck board and stow the luggage cover unit there, and warn to keep the deck board closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the strap up and open the center deck board.",
+        "Light the tray and look before reaching in; check the jack and luggage cover unit.",
+        "Close the deck board and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Jack held by its hook under the center deck board"
+      ],
+      "anomalyIndicators": [
+        "Tray shallower than expected",
+        "Non-factory fasteners, tape or adhesive under the deck board"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Highlander Owner's Manual (OM0E036U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E036U/pdf/OM0E036U.pdf",
+        "reference": "Luggage compartment features: Auxiliary boxes, p. 366; Location of the spare tire, jack and tools, p. 465",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Highlander HV Owner's Manual (OM0E037U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E037U/pdf/OM0E037U.pdf",
+          "reference": "Auxiliary boxes, p. 367; Location of the spare tire, jack and tools, p. 475",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander Owner's Manual USA and Canada Only (OM0E310U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E310U/pdf/OM0E310U.pdf",
+          "reference": "Auxiliary boxes, p. 344; Location of the spare tire, jack and tools, p. 443",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander HV Owner's Manual USA and Canada Only (OM0E311U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E311U/pdf/OM0E311U.pdf",
+          "reference": "Auxiliary boxes, p. 356; Location of the spare tire, jack and tools, p. 464",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "hl-deck-side-box",
+      "title": "Deck side box (if equipped)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Side",
+        "Side deck board"
+      ],
+      "summary": "If equipped, a deck side box opens by pulling the strap upwards on the side deck board. On the Highlander Hybrid the 12-volt battery is under the right-hand side deck board.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the strap up and open the side deck board.",
+        "Light the box and look before reaching in; on a Hybrid, do not disturb the 12-volt battery area.",
+        "Close the board and check it sits flat."
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Non-factory wiring or fasteners in the box"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Highlander Owner's Manual (OM0E036U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E036U/pdf/OM0E036U.pdf",
+        "reference": "Luggage compartment features: Auxiliary boxes, p. 366",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Highlander HV Owner's Manual (OM0E037U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E037U/pdf/OM0E037U.pdf",
+          "reference": "Auxiliary boxes, p. 367",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander Owner's Manual USA and Canada Only (OM0E310U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E310U/pdf/OM0E310U.pdf",
+          "reference": "Auxiliary boxes, p. 344",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander HV Owner's Manual USA and Canada Only (OM0E311U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E311U/pdf/OM0E311U.pdf",
+          "reference": "Auxiliary boxes, p. 356",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "hl-instrument-panel-trays",
+      "title": "Instrument panel open trays and driver's side auxiliary box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Open trays and auxiliary box"
+      ],
+      "summary": "The manuals list open trays on the instrument panel (with a cable pass-through hole), at the front of the console and at the rear of the console box (if equipped), plus a driver's side instrument panel auxiliary box opened by pulling the tab. They say to keep the auxiliary box closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light each open tray and the cable pass-through hole and look before reaching in.",
+        "Pull the tab to open the driver's side auxiliary box; light it and look inside.",
+        "Do not pry the instrument panel around the trays."
+      ],
+      "anomalyIndicators": [
+        "Tray or box floor higher than expected",
+        "Non-factory wiring through the pass-through hole"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Highlander Owner's Manual (OM0E036U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E036U/pdf/OM0E036U.pdf",
+        "reference": "Open tray and Auxiliary boxes, pp. 361–362",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Highlander HV Owner's Manual (OM0E037U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E037U/pdf/OM0E037U.pdf",
+          "reference": "Open tray and Auxiliary boxes, pp. 362–363",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander Owner's Manual USA and Canada Only (OM0E310U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E310U/pdf/OM0E310U.pdf",
+          "reference": "Open tray and Auxiliary boxes, p. 339",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander HV Owner's Manual USA and Canada Only (OM0E311U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E311U/pdf/OM0E311U.pdf",
+          "reference": "Open tray and Auxiliary boxes, p. 351",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "hl-console-box",
+      "title": "Console box (sliding lid and tray)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Console box"
+      ],
+      "summary": "Push the tab and slide the console box lid to open it. The tray inside can be slid forward or backward; in 2020 models with wireless charging, the charger lifts up.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the tab and slide the lid open.",
+        "Slide the tray and, on 2020 models with wireless charging, lift the charger to see beneath.",
+        "Light the box and look before reaching in."
+      ],
+      "normalIndicators": [
+        "Tray slides; lid latches"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Highlander Owner's Manual (OM0E036U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E036U/pdf/OM0E036U.pdf",
+        "reference": "Console box, p. 359",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Highlander HV Owner's Manual (OM0E037U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E037U/pdf/OM0E037U.pdf",
+          "reference": "Console box, p. 360",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander Owner's Manual USA and Canada Only (OM0E310U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E310U/pdf/OM0E310U.pdf",
+          "reference": "Console box, p. 337",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander HV Owner's Manual USA and Canada Only (OM0E311U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E311U/pdf/OM0E311U.pdf",
+          "reference": "Console box, p. 349",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "hl-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "The glove box opens by pulling its lever and locks and unlocks with the mechanical key (drawing labels in the manuals). Its light turns on when the tail lights are on.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag and a front passenger seat cushion airbag, and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever; if it is locked, use the mechanical key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Highlander Owner's Manual (OM0E036U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E036U/pdf/OM0E036U.pdf",
+        "reference": "Glove box, p. 359; SRS airbags, pp. 32, 39",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Highlander HV Owner's Manual (OM0E037U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E037U/pdf/OM0E037U.pdf",
+          "reference": "Glove box, p. 360; SRS airbags, pp. 34, 41",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander Owner's Manual USA and Canada Only (OM0E310U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E310U/pdf/OM0E310U.pdf",
+          "reference": "Glove box, p. 337; SRS airbags, pp. 34, 39",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander HV Owner's Manual USA and Canada Only (OM0E311U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E311U/pdf/OM0E311U.pdf",
+          "reference": "Glove box, p. 349; SRS airbags, pp. 36, 41",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "hl-spare-tire-hoist",
+      "title": "Spare tire on its cable hoist",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire"
+      ],
+      "summary": "The spare tire hangs on a wire cable that lowers it completely to the ground; the manuals warn that an improperly stored spare can damage the wire cable that holds it. Their drawing shows where it is carried.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its cable from behind and beneath the vehicle with a light.",
+        "A correctly stowed spare sits tight and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight by its cable"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Highlander Owner's Manual (OM0E036U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E036U/pdf/OM0E036U.pdf",
+        "reference": "Tires, p. 411; Location of the spare tire, jack and tools, p. 465",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Highlander HV Owner's Manual (OM0E037U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E037U/pdf/OM0E037U.pdf",
+          "reference": "Tires, p. 419; Location of the spare tire, jack and tools, p. 475",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander Owner's Manual USA and Canada Only (OM0E310U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E310U/pdf/OM0E310U.pdf",
+          "reference": "Tires, p. 390; Location of the spare tire, jack and tools, p. 443",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Highlander HV Owner's Manual USA and Canada Only (OM0E311U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E311U/pdf/OM0E311U.pdf",
+          "reference": "Tires, p. 407; Location of the spare tire, jack and tools, p. 464",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
