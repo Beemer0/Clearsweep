@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 1,
+  "id": "honda/ridgeline/2017-present-gen2",
+  "make": "honda",
+  "model": "ridgeline",
+  "generation": {
+    "label": "2nd generation, 2017–present (restyled for 2021)",
+    "yearStart": 2017,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2017 Honda Ridgeline Launches Nationwide, Delivering New Levels of Versatility, Capability and Comfort",
+      "publisher": "Honda News (hondanews.com)",
+      "url": "https://hondanews.com/en-US/releases/release-a6bc35a134774e4194edae65e9171348-all-new-2017-honda-ridgeline-launches-nationwide-delivering-new-levels-of-versatility-capability-and-comfort-in-a-mid-size-pickup",
+      "reference": "June 20, 2016: 2017 Ridgeline is the second generation; new 3.5-liter V-6",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2017 Honda Ridgeline Launches Across Canada",
+      "publisher": "Honda News Canada (hondanews.ca)",
+      "url": "https://hondanews.ca/en-CA/hci-automobiles/releases/release-e777790e745691685050cb45b9da058b587fca0b-all-new-2017-honda-ridgeline-launches-across-canada",
+      "reference": "July 28, 2016: Canadian launch of the second-generation Ridgeline (V6)",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Redesigned 2021 Honda Ridgeline Unleashes New Styling to Match its Rugged and Versatile Truck Capabilities",
+      "publisher": "Honda News (hondanews.com)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-6863b02537c7e48379ea3d103c04b4d3-redesigned-2021-honda-ridgeline-unleashes-new-styling-to-match-its-rugged-and-versatile-truck-capabilities",
+      "reference": "Oct. 7, 2020: 2021 restyle from the front roof pillars forward; 3.5-liter V6, 9-speed automatic",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Rugged 2026 Honda Ridgeline Now Arriving at Dealers with Refreshed Color Options",
+      "publisher": "Honda News (hondanews.com)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-6fd6ada09b9fddda83f81fadc2003671-rugged-2026-honda-ridgeline-now-arriving-at-dealers-with-refreshed-color-options",
+      "reference": "Sept. 9, 2025: the second-generation Ridgeline continues for 2026",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Honda Confirms Third-Generation Ridgeline Midsize Pickup with More Rugged Design, Arriving Within Two Years",
+      "publisher": "Honda News (hondanews.com)",
+      "url": "https://hondanews.com/en-US/releases/honda-confirms-third-generation-ridgeline-midsize-pickup-with-more-rugged-design-arriving-within-two-years",
+      "reference": "July 23, 2026: 2026 Ridgeline is current; its production pauses later in 2026",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 Honda Ridgeline Owner's Manual",
+      "publisher": "Honda Motor Co., Ltd.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z2424OMEN/enu/AT6Z2424OMEN.pdf",
+      "reference": "Specifications, p. 554: 3,471 cm3 engine, unleaded gasoline; Contents: U.S. and Canada vehicles",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [
+    {
+      "id": "rl-glove-box",
+      "title": "Glove box (with trunk main switch)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "Lockable glove box in the instrument panel. It opens with its lever and locks with the built-in key. The trunk main switch, which disables the release button on the In-Bed Trunk lid, is inside it.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The front passenger's airbag is housed in the dashboard. The manual says not to place objects on the airbag covers or any cover over the passenger-side dashboard.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever to open the glove box (it may be locked with the built-in key).",
+        "Light the box and look at its walls and floor before reaching in.",
+        "Note the trunk main switch inside and its ON or OFF position.",
+        "Do not pry the dashboard around the box: the passenger airbag is housed in the dashboard."
+      ],
+      "normalIndicators": [
+        "Trunk main switch inside the box"
+      ],
+      "anomalyIndicators": [
+        "Cut or re-glued box walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda Ridgeline Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z1717OM/enu/AT6Z1717OM.pdf",
+        "reference": "Visual Index, p. 6; Trunk Main Switch, p. 131; Glove Box, p. 173; Airbags, pp. 44–45, 48",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Honda Ridgeline Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z2424OMEN/enu/AT6Z2424OMEN.pdf",
+          "reference": "Types of Airbags, p. 47; Trunk Main Switch, p. 128; Storage Items: Glove Box, p. 170",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rl-center-console",
+      "title": "Center console compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Console between the front seats",
+        "Console compartment"
+      ],
+      "summary": "Storage compartment in the console between the front seats. The 2017 and 2023 manuals describe a lid that unlocks with a button and slides rearward, a sliding tray, and a USB port and an accessory power socket inside; the 2024 manual says to press the button to open the compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button on the lid; if the lid slides, slide it rearward.",
+        "Slide the tray aside, where fitted, to see the compartment floor.",
+        "Light the compartment and look before reaching in.",
+        "Open the power-socket cover, where fitted, and check behind it."
+      ],
+      "normalIndicators": [
+        "Accessory power socket behind its cover"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda Ridgeline Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z1717OM/enu/AT6Z1717OM.pdf",
+        "reference": "Console Compartment, p. 174; Beverage Holders, p. 175; Power Sockets, p. 177; USB Ports, p. 201",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Ridgeline Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z2323OM/enu/AT6Z2323OM.pdf",
+          "reference": "Storage Items: Console Tray, Console Compartment, p. 178",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Honda Ridgeline Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z2424OMEN/enu/AT6Z2424OMEN.pdf",
+          "reference": "Storage Items: Console Compartment, p. 170",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rl-rear-underseat-storage",
+      "title": "Rear under-seat storage (lift-up rear cushions)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the left and right cushions"
+      ],
+      "summary": "Storage space under the rear seat. The left and right rear cushions lift independently and lock against the back support to make room for cargo; each cushion's leg retracts as it rises. Honda's 2017 press kit lists 2.9 cu ft of rear under-seat storage.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual warns that an unlatched cushion drops abruptly under its own weight if you do not support it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Raise the armrest if it is lowered.",
+        "Pull the handle and lift each cushion until it locks against the back support.",
+        "Light the floor under the seat and look before reaching in.",
+        "To lower, hold the cushion, pull the handle and lower it slowly until the leg rests in the floor guide."
+      ],
+      "anomalyIndicators": [
+        "Fresh adhesive or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda Ridgeline Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z1717OM/enu/AT6Z1717OM.pdf",
+        "reference": "Adjusting the Seats: Rear Seats, Folding Up the Rear Seat, p. 166",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2017 Honda Ridgeline Press Kit - Interior",
+          "publisher": "Honda News (hondanews.com)",
+          "url": "https://hondanews.com/en-US/releases/2017-honda-ridgeline-press-kit-interior",
+          "reference": "May 9, 2016: second-row underseat storage; under-seat storage volume 2.9 cu ft",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Honda Ridgeline Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z2424OMEN/enu/AT6Z2424OMEN.pdf",
+          "reference": "Seats: Rear Seats, p. 161",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rl-door-pockets",
+      "title": "Front and rear door side pockets",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Doors",
+        "Lower inner door panels",
+        "Door side pockets"
+      ],
+      "summary": "Pockets on the lower section of the front and rear inner door panels, which carry the door-side beverage holders.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open each door and light its pocket.",
+        "Look into the pocket before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Loose or non-factory fasteners on the door panel"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Honda Ridgeline Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z2424OMEN/enu/AT6Z2424OMEN.pdf",
+        "reference": "Storage Items: Beverage Holders (door side beverage holders), p. 171",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Ridgeline Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z1717OM/enu/AT6Z1717OM.pdf",
+          "reference": "Beverage Holders, p. 175; Specifications: Light Bulbs (Door Pocket Lights), p. 588",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rl-interior-fuse-box",
+      "title": "Interior fuse box (under the dashboard)",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Under the dashboard",
+        "Interior fuse box"
+      ],
+      "summary": "Interior fuse box located under the dashboard, with fuse positions shown on a label on the side panel. Its fuse chart includes an SRS circuit.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The interior fuse chart lists an SRS fuse. The manual says owners should not perform any maintenance on airbag system components.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the dashboard and locate the fuse box.",
+        "Look at the box and the surrounding trim without removing anything.",
+        "Do not pull fuses or disturb wiring: the box carries an SRS circuit."
+      ],
+      "normalIndicators": [
+        "Fuse label in place; no loose wiring around the box"
+      ],
+      "anomalyIndicators": [
+        "Spliced or added wiring near the box",
+        "Tool marks on surrounding trim"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda Ridgeline Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z1717OM/enu/AT6Z1717OM.pdf",
+        "reference": "Fuses: Fuse Locations, Interior Fuse Box, p. 580; Airbag Care, p. 54",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Honda Ridgeline Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z2424OMEN/enu/AT6Z2424OMEN.pdf",
+          "reference": "Fuses: Fuse Locations, Interior Fuse Box Type A, p. 545",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rl-in-bed-trunk",
+      "title": "In-Bed Trunk (lockable, under the bed floor)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Pickup bed",
+        "Under the bed floor",
+        "In-Bed Trunk"
+      ],
+      "summary": "Lockable, washable trunk under the pickup bed floor (7.3 cu ft per Honda). The lid opens with the release button on the lid once the doors are unlocked, or with the key after swinging open the tailgate. It has a drain plug, three grocery-bag hooks at the back and an inside emergency release lever.",
+      "safetyHazards": [
+        "hot_components",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual warns not to stand in front of the exhaust pipe while loading cargo with the engine idling (burns), and never to let anyone ride in the trunk space.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Do not stand in front of the exhaust pipe while the engine is idling.",
+        "Unlock the doors and push up the release button on the trunk lid, or swing open the tailgate and use the key.",
+        "Open the lid all the way: a partly open lid can close under its own weight.",
+        "Light the trunk and look before reaching in.",
+        "Check the drain plug and the grocery-bag hooks at the back of the trunk.",
+        "If the release button does not work, check the trunk main switch in the glove box."
+      ],
+      "normalIndicators": [
+        "Drain plug seated; three bag hooks at the back"
+      ],
+      "anomalyIndicators": [
+        "Trunk floor or walls higher than expected",
+        "Fresh sealant or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda Ridgeline Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z1717OM/enu/AT6Z1717OM.pdf",
+        "reference": "Tailgate, p. 128; Trunk, pp. 130–132; Cargo Hooks, p. 187; Carrying Cargo, p. 404; Washing the Trunk, p. 547",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Rugged 2026 Honda Ridgeline Now Arriving at Dealers with Refreshed Color Options",
+          "publisher": "Honda News (hondanews.com)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-6fd6ada09b9fddda83f81fadc2003671-rugged-2026-honda-ridgeline-now-arriving-at-dealers-with-refreshed-color-options",
+          "reference": "Sept. 9, 2025: washable, lockable In-Bed Trunk under the bed floor; 7.3 cu ft; drain",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Honda Ridgeline Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z2424OMEN/enu/AT6Z2424OMEN.pdf",
+          "reference": "Trunk, pp. 127–129; Cargo Hooks, p. 186; Washing the Trunk, p. 511",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rl-spare-tire-tray",
+      "title": "Spare tire tray, jack and tool box (in the In-Bed Trunk)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Pickup bed",
+        "In-Bed Trunk",
+        "Tire tray"
+      ],
+      "summary": "The compact spare, jack and tools are stored in the In-Bed Trunk. The spare sits on a pull-out tire tray held by two holding bolts, with the jack strapped to the tray. A wing bolt secures a tool box and spacer cone that come off before the spare; the tool box holds the spacer washer and the refueling funnel.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "Same exhaust caution as the trunk when the engine is idling. The manual warns that a loose wheel, jack or tools can be thrown out of the vehicle in a crash.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the In-Bed Trunk and light the tire tray.",
+        "Check that the spare, the strapped jack, the tool box and the spacer cone sit in place.",
+        "Pulling out the tray (two holding bolts, then the handles) follows the owner's manual flat-tire procedure.",
+        "Restow the wheel, jack and tools securely before the truck is driven."
+      ],
+      "normalIndicators": [
+        "Spare, jack and tool box held in their factory positions"
+      ],
+      "anomalyIndicators": [
+        "Spare or jack missing with the space filled",
+        "Tray bolts or wing bolt replaced with non-factory parts"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda Ridgeline Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z1717OM/enu/AT6Z1717OM.pdf",
+        "reference": "Tailgate, p. 128; Tools, p. 554; Changing a Flat Tire, pp. 556–557, 561–562; Refueling, p. 584",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2017 Honda Ridgeline Press Kit - Exterior",
+          "publisher": "Honda News (hondanews.com)",
+          "url": "https://hondanews.com/en-US/releases/2017-honda-ridgeline-press-kit-exterior",
+          "reference": "May 9, 2016: In-Bed Trunk stores the spare tire, jack and tools",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Honda Ridgeline Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z2424OMEN/enu/AT6Z2424OMEN.pdf",
+          "reference": "Tools, p. 518; Changing a Flat Tire, pp. 520–521; Refueling, p. 551",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rl-in-bed-box",
+      "title": "In-Bed Box (bed side-lining pocket)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Pickup bed",
+        "Side lining",
+        "In-Bed Box"
+      ],
+      "summary": "Lidded box in the pickup bed, opened by turning its knobs to the left. On equipped models it houses the 115-volt AC power outlet; Honda's 2017 press kit places that outlet in the right side lining pocket, which has a hinged lid.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "On equipped models the box houses a 115-volt AC outlet, which the manual says works only with the power mode in ACCESSORY or ON.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Confirm the power mode is VEHICLE OFF.",
+        "Turn the knobs to the left and open the lid.",
+        "Light the box and look before reaching in; leave the outlet cover closed."
+      ],
+      "anomalyIndicators": [
+        "Non-factory fasteners on the lid or lining",
+        "Box shallower than expected"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda Ridgeline Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z1717OM/enu/AT6Z1717OM.pdf",
+        "reference": "In-Bed Convenience Items: In-Bed Box, AC Power Outlet, pp. 184–185",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2017 Honda Ridgeline Press Kit - Exterior",
+          "publisher": "Honda News (hondanews.com)",
+          "url": "https://hondanews.com/en-US/releases/2017-honda-ridgeline-press-kit-exterior",
+          "reference": "May 9, 2016: side lining pocket with hinged lid; AC outlet in right side lining pocket",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Honda Ridgeline Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z2424OMEN/enu/AT6Z2424OMEN.pdf",
+          "reference": "In-Bed Convenience Items: In-Bed Box, p. 183",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}

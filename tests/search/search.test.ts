@@ -236,6 +236,13 @@ describe("vehicle profiles", () => {
     expect(response.hasProfileMatch).toBe(true);
   });
 
+  it("resolves a Ridgeline model year to its second-generation profile", () => {
+    const response = catalog.search("2020 honda ridgeline");
+
+    expect(response.hits[0]?.doc.id).toBe("vehicle:honda/ridgeline/2017-present-gen2");
+    expect(response.hasProfileMatch).toBe(true);
+  });
+
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
     const response = catalog.search("ram 1500 classic");
 
