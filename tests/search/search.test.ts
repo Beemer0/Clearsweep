@@ -18,6 +18,7 @@ const CIVIC_GEN11 = "vehicle:honda/civic/2022-present-gen11";
 const TRANSIT_NA = "vehicle:ford/transit/2015-present-north-america";
 const SPRINTER_GEN3 = "vehicle:mercedes-benz/sprinter/2019-2025-gen3";
 const CAMRY_GEN8 = "vehicle:toyota/camry/2018-2024-gen8";
+const PROMASTER = "vehicle:ram/promaster/2014-present-gen1";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -99,7 +100,7 @@ describe("alias search", () => {
     ["cx-9", "model:mazda/cx-9"],
     ["sprinter van", SPRINTER_GEN3],
     ["ram 3500", "model:ram/3500"],
-    ["promaster van", "model:ram/promaster"],
+    ["promaster van", PROMASTER],
     ["model3", MODEL_3_GEN1],
     ["models", "model:tesla/model-s"],
     ["modelx", "model:tesla/model-x"],
@@ -341,6 +342,15 @@ describe("vehicle profiles", () => {
     const later = catalog.search("2025 camry");
     expect(later.hits[0]?.doc.id).toBe("model:toyota/camry");
     expect(later.hits[0]?.yearNote).toBe("No verified profile for 2025. Profiles cover 2018–2024.");
+  });
+
+  it("resolves gas and electric ProMaster years to the 2014–present profile", () => {
+    expect(topId("2018 ram promaster")).toBe(PROMASTER);
+    expect(topId("2025 promaster ev")).toBe(PROMASTER);
+    expect(topId("promaster city")).toBe("model:ram/promaster-city");
+    const earlier = catalog.search("2013 promaster");
+    expect(earlier.hits[0]?.doc.id).toBe("model:ram/promaster");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2013. Profiles cover 2014–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {

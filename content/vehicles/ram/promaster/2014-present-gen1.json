@@ -1,0 +1,921 @@
+{
+  "schemaVersion": 1,
+  "id": "ram/promaster/2014-present-gen1",
+  "make": "ram",
+  "model": "promaster",
+  "generation": {
+    "label": "2014–present (updated for 2023; ProMaster EV from 2024)",
+    "yearStart": 2014,
+    "yearEnd": null
+  },
+  "bodyType": "cargo_van",
+  "powertrains": [
+    "ICE",
+    "EV"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Ram Truck Confirms All-new Large Van",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=13559",
+      "reference": "Nov. 27, 2012: 2014 Ram ProMaster, on sale from Q3 2013, for U.S. and Canadian customers",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "New 2014 Ram ProMaster Expands Ram Commercial Offerings with New Full-size Van Featuring Best-in-class Fuel Economy…",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=13803",
+      "reference": "Sept. 7, 2013: new 2014 full-size van; gasoline 3.6L V-6 and 3.0L I-4 EcoDiesel; front-wheel drive",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "New 2023 Ram ProMaster Unveiled at the Work Truck Week Trade Show in Indianapolis",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=23582",
+      "reference": "Mar. 9, 2022: 2023 update called the latest evolution; new fascia; 3.6L Pentastar V-6, 9-speed",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "What's New for 2026: Ram ProMaster",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27342",
+      "reference": "2026 model in dealerships; 3.6-liter Pentastar V-6; Class 2 full-size van",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Ram Introduces All-new ProMaster Electric Van",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25617",
+      "reference": "Jan. 16, 2024: battery-electric ProMaster EV, built on the ProMaster architecture; front-wheel drive",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Ram Professional ProMaster EV Fact Sheet",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26188",
+      "reference": "Sept. 2, 2024: 2025 ProMaster EV cargo van and step van models",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 ProMaster / ProMaster EV Owner Handbook",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/ProMaster/103645_24_VF_OH_EN_USC_DIGITAL_E2_V1.pdf",
+      "reference": "Cover: 2024 ProMaster / ProMaster EV; Exterior: High Voltage Battery, p. 42",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Ram ProMaster / ProMaster EV Owner Handbook",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/ProMaster_ProMaster_EV/104704_26_VF_OH_EN_USC_DIGITAL_E3.pdf",
+      "reference": "Cover: Ram ProMaster / ProMaster EV 2026; Exterior: High Voltage Battery, p. 35",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "pm-glove-compartments",
+      "title": "Upper and lower glove compartments",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Upper and lower glove compartments"
+      ],
+      "summary": "Two glove compartments, an upper and a lower, on the passenger (right) side of the instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment (the 2026 manual lists it as if equipped). The manual says to place no objects over or near it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the upper and the lower glove compartment.",
+        "Light both compartments and look at their back walls and floors before reaching in.",
+        "Do not pry the instrument panel above the compartments: that is the passenger air bag area."
+      ],
+      "normalIndicators": [
+        "Compartment walls intact, with no added fasteners"
+      ],
+      "anomalyIndicators": [
+        "Cut or re-glued compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 ProMaster Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/ProMaster/P5580858-22_VF_OM_EN_USC_DIGITAL_V3.pdf",
+        "reference": "Interior Storage And Equipment: Glove Compartments, p. 36; Safety: Front Air Bags, p. 134",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 ProMaster Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2014/ProMaster/285.pdf",
+          "reference": "Storage: Glove Compartments, p. 120; Instrument Panel legend, p. 126; SRS: Front Air Bags, pp. 42, 44–45",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Owner's Manual – 2026 Ram ProMaster (online edition)",
+          "publisher": "FCA US LLC",
+          "url": "https://www.mopar.com/en-us/my-vehicle/explore-the-manual.html?year=2026&brand=Ram&model=ProMaster",
+          "reference": "Interior Storage And Features; Supplemental Restraint Systems (SRS) (online, no page numbers)",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pm-dash-storage",
+      "title": "Dash storage, right side of the instrument panel",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Right side",
+        "Dash storage"
+      ],
+      "summary": "A dash storage area on the right side of the instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment, on this same side (the 2026 manual lists it as if equipped). The manual says to place no objects over or near it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the dash storage if it has a cover.",
+        "Light the space and look before reaching in.",
+        "Do not pry the instrument panel around it."
+      ],
+      "normalIndicators": [
+        "Storage walls intact, with no added fasteners"
+      ],
+      "anomalyIndicators": [
+        "Storage floor higher or shallower than expected",
+        "Non-factory screws, tape or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 ProMaster Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/ProMaster/P5580858-22_VF_OM_EN_USC_DIGITAL_V3.pdf",
+        "reference": "Interior Storage And Equipment: Dash Storage, p. 37; Safety: Front Air Bags, p. 134",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 ProMaster Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2014/ProMaster/285.pdf",
+          "reference": "Storage: Dash Storage, p. 121; Instrument Panel legend, p. 126; SRS: Front Air Bags, pp. 42, 44–45",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Owner's Manual – 2026 Ram ProMaster (online edition)",
+          "publisher": "FCA US LLC",
+          "url": "https://www.mopar.com/en-us/my-vehicle/explore-the-manual.html?year=2026&brand=Ram&model=ProMaster",
+          "reference": "Interior Storage And Features: Dash Storage; Supplemental Restraint Systems (SRS) (online, no pages)",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pm-dash-top-clipboard-bins",
+      "title": "Dashboard-top clipboard and storage bins",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Top of the dashboard",
+        "Clipboard and storage bins"
+      ],
+      "summary": "A clipboard on top of the dashboard, with storage bins on each side of it.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment. The manual says to place no objects over or near the instrument panel air bag.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light each bin beside the clipboard and look before reaching in.",
+        "Check the bin floors and the clipboard area for non-factory fasteners or tape.",
+        "Do not pry the dashboard top or the instrument panel."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than the other bin",
+        "Non-factory screws, tape or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2014,
+          "end": 2019
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 ProMaster Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2014/ProMaster/285.pdf",
+        "reference": "Storage: Dashboard Clipboard, p. 122; Instrument Panel legend, p. 126; SRS: Front Air Bags, pp. 42, 44–45",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 ProMaster Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/ProMaster/104368_19_VF_OM_EN_USC_DIGITAL_E1_V1.pdf",
+          "reference": "Getting To Know Your Vehicle: Dashboard Clipboard, p. 59; SRS: Front Air Bags, pp. 112, 114",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pm-front-door-storage",
+      "title": "Front door storage and bottle holders",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front doors",
+        "Door trim panels",
+        "Storage areas and bottle holders"
+      ],
+      "summary": "Storage areas and bottle holders in both front door trim panels.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light each door storage area and bottle holder and look before reaching in.",
+        "Check that the door trim around the storage is seated; do not pry it."
+      ],
+      "anomalyIndicators": [
+        "One side shallower than the other",
+        "Non-factory fasteners or loose trim around the storage"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2014,
+          "end": 2019
+        },
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 ProMaster Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2014/ProMaster/285.pdf",
+        "reference": "Storage: Front Door Storage – If Equipped, p. 121",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 ProMaster Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/ProMaster/104368_19_VF_OM_EN_USC_DIGITAL_E1_V1.pdf",
+          "reference": "Getting To Know Your Vehicle: Front Door Storage – If Equipped, p. 58",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pm-driver-underseat-tray",
+      "title": "Storage tray under the driver's seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cab",
+        "Driver's seat",
+        "Underseat storage tray"
+      ],
+      "summary": "A removable storage tray under the driver's seat. It lifts off hooks on its support base and slides out from under the seat.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front seats carry seat-mounted side air bags on their outboard side.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the tray to free it from the hooks on its support base, then slide it out from under the seat.",
+        "Light the tray and the space under the seat before reaching in.",
+        "Do not probe or unplug wiring or connectors under the seat."
+      ],
+      "anomalyIndicators": [
+        "Tray will not lift off its hooks or slide fully out",
+        "Non-factory fasteners, tape or packages under the seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2015,
+          "end": 2026
+        },
+        "trimNote": "If equipped (driver side only)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 ProMaster Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/ProMaster/P5580858-22_VF_OM_EN_USC_DIGITAL_V3.pdf",
+        "reference": "Underseat Storage Tray (Driver Side Only) – If Equipped, p. 37; Safety: Side Air Bags, p. 135",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 ProMaster Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2015/ProMaster/252.pdf",
+          "reference": "Underseat Storage Tray (Driver Side Only) – If Equipped, p. 86",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Owner's Manual – 2026 Ram ProMaster (online edition)",
+          "publisher": "FCA US LLC",
+          "url": "https://www.mopar.com/en-us/my-vehicle/explore-the-manual.html?year=2026&brand=Ram&model=ProMaster",
+          "reference": "Interior Storage And Features: Underseat Storage Tray (online, no page numbers)",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pm-passenger-seat-jack-kit",
+      "title": "Jack kit under the front passenger seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cab",
+        "Front passenger seat",
+        "Jack kit container underneath"
+      ],
+      "summary": "The jack and tools are kept in a kit container under the front passenger seat. A lock knob holds the kit in place, and the container separates into a top and bottom at its release.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front seats carry seat-mounted side air bags on their outboard side. The manual cautions not to force the lock knob past its limit.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the space under the front passenger seat before reaching in.",
+        "Turn the kit's lock knob a quarter turn counterclockwise to unlock it (the 2014 manual says to push down while turning); do not force it past its limit.",
+        "Push the container release to separate the top and bottom, and check the jack and tools.",
+        "Return the kit and lock it as found."
+      ],
+      "normalIndicators": [
+        "Kit holds the jack, wrench handle, lug bolt adapter and winch extension",
+        "2014 manual: tire repair kit also under the passenger seat"
+      ],
+      "anomalyIndicators": [
+        "Kit container missing with the space filled",
+        "Non-factory fasteners, tape or packages under the seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "If equipped; location depends on trim level"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 ProMaster Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/ProMaster/P5580858-22_VF_OM_EN_USC_DIGITAL_V3.pdf",
+        "reference": "In Case Of Emergency: Jack Location – If Equipped, pp. 148–149; Safety: Side Air Bags, p. 135",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 ProMaster Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2014/ProMaster/285.pdf",
+          "reference": "Jack And Tools Location, pp. 293–295; TIREFIT Storage, p. 282; SRS: Side Air Bags, pp. 45–46",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Ram ProMaster / ProMaster EV Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/ProMaster_ProMaster_EV/104704_26_VF_OH_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Emergency: Jack And Tools Location, pp. 47–48",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pm-driver-seat-tool-bag",
+      "title": "Jack tool bag behind the driver seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cab",
+        "Behind the driver seat",
+        "Strapped tool bag"
+      ],
+      "summary": "On some trims the jack and tools are carried in a tool bag strapped behind the driver seat instead of the box under the passenger seat.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front seats carry seat-mounted side air bags on their outboard side. The manual warns that a loose jack can be thrown forward in a collision: re-stow it as found.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the space behind the driver seat and look before reaching in.",
+        "Open the tool bag and check that the jack and tools are inside.",
+        "Re-strap the bag in place as found."
+      ],
+      "anomalyIndicators": [
+        "Bag holds items other than the jack and tools",
+        "Non-factory fasteners or packages behind the seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2026
+        },
+        "trimNote": "If equipped; depends on trim level"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 ProMaster Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/ProMaster/P5580858-22_VF_OM_EN_USC_DIGITAL_V3.pdf",
+        "reference": "Jack Location – If Equipped, p. 148; stowing warning, p. 153; Safety: Side Air Bags, p. 135",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Ram ProMaster / ProMaster EV Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/ProMaster_ProMaster_EV/104704_26_VF_OH_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Emergency: Jack And Tools Location, p. 47",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pm-battery-floor-access-panel",
+      "title": "12-volt battery access panel, driver's side floor",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cab",
+        "Driver's side floor",
+        "Battery access panel"
+      ],
+      "summary": "The 12-volt battery sits under an access panel in the driver's side floor. The manual names the two remote jump-start posts under the hood as the recommended jump-start points.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual warns that batteries contain sulfuric acid and give off flammable, explosive hydrogen gas: keep sparks and flames away and remove metal jewelry near the battery.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Find the battery access panel on the driver's side floor.",
+        "Light the panel edges and check that it sits flush with factory fit.",
+        "The manual does not describe opening the panel: leave it closed and do not pry it."
+      ],
+      "anomalyIndicators": [
+        "Panel sits proud or uneven",
+        "Non-factory screws, tape or sealant around the panel"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 ProMaster Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/ProMaster/P5580858-22_VF_OM_EN_USC_DIGITAL_V3.pdf",
+        "reference": "In Case Of Emergency: Battery Location, p. 159; Jump Starting warnings, p. 158",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 ProMaster Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2014/ProMaster/285.pdf",
+          "reference": "What To Do In Emergencies: Battery Location, p. 315; Jump-Starting warnings, p. 312",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Owner's Manual – 2026 Ram ProMaster (online edition)",
+          "publisher": "FCA US LLC",
+          "url": "https://www.mopar.com/en-us/my-vehicle/explore-the-manual.html?year=2026&brand=Ram&model=ProMaster",
+          "reference": "Jump Starting: Battery Location (gas models) (online, no page numbers)",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pm-underbody-spare-winch",
+      "title": "Spare tire on the underbody cable winch",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear of the vehicle",
+        "Spare tire winch carrier"
+      ],
+      "summary": "The spare tire is stowed under the vehicle on a cable winch. The winch mechanism is under the rear of the vehicle, between the right rear tire and the spare. It is lowered with the winch extension, lug bolt adapter and wrench handle from the jack kit.",
+      "safetyHazards": [
+        "sharp_sheet_metal"
+      ],
+      "safetyNote": "The manual says to use only the jack wrench extension tool on the winch (no air wrench or power tool), warns that a loose tire can be thrown forward in a collision, and says never to put any part of your body under a vehicle on a jack.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "From the ground, light the spare and the winch cable.",
+        "Locate the winch mechanism under the rear, between the right rear tire and the spare.",
+        "Lowering the spare uses the jack kit's winch extension, lug bolt adapter and wrench handle per the owner's manual; do not use power tools.",
+        "Check that the spare is held tight under the vehicle."
+      ],
+      "normalIndicators": [
+        "Spare held tight under the vehicle, valve stem facing the ground"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 ProMaster Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/ProMaster/P5580858-22_VF_OM_EN_USC_DIGITAL_V3.pdf",
+        "reference": "Spare Tire Removal, pp. 149–150; Jacking And Tire Changing, p. 147; Jacking Instructions, pp. 151–153",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 ProMaster Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2014/ProMaster/285.pdf",
+          "reference": "Removing The Spare Tire, pp. 296–299; Jacking warnings and instructions, pp. 292, 301, 304, 306–308",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Ram ProMaster / ProMaster EV Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/ProMaster_ProMaster_EV/104704_26_VF_OH_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Emergency: Jacking And Tire Changing – If Equipped, p. 47; Spare Tire Removal, p. 48",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pm-ev-hv-battery-underbody",
+      "title": "High-voltage battery under the middle of the van (EV)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Middle section, ahead of the second-row area",
+        "High-voltage battery"
+      ],
+      "summary": "On the ProMaster EV the lithium-ion high-voltage battery sits under the middle section of the vehicle, below and in front of the second-row seating. Look at this area only; never touch it.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The handbook's collision warnings say never to touch high-voltage wiring, connectors or parts such as the inverter unit and the lithium-ion battery, and never to touch fluid leaking from the battery; high-voltage wires and connectors are orange.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "From the ground, light the underbody at the middle of the van and look only.",
+        "Do not touch, probe, pry or pierce the battery case or any orange cable or connector.",
+        "If fluid is leaking from the battery, keep clear, treat the system as live and contact emergency services, as the handbook directs; after an underbody impact the handbook calls for a dealer inspection."
+      ],
+      "anomalyIndicators": [
+        "Fluid leaking from the battery area",
+        "Impact damage to the battery underside",
+        "Non-factory objects attached to the battery case"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ],
+        "years": {
+          "start": 2024,
+          "end": 2026
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Ram ProMaster / ProMaster EV Owner Handbook",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/ProMaster_ProMaster_EV/104704_26_VF_OH_EN_USC_DIGITAL_E3.pdf",
+        "reference": "Exterior: High Voltage Battery, pp. 35–36; collision and leak warnings, p. 37",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 ProMaster / ProMaster EV Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/ProMaster/103645_24_VF_OH_EN_USC_DIGITAL_E2_V1.pdf",
+          "reference": "Exterior: High Voltage Battery, pp. 42–43; collision and leak warnings, p. 44",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Ram Introduces All-new ProMaster Electric Van",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25617",
+          "reference": "Battery positioned under the floor in the center of the vehicle",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Owner Handbook (Ram ProMaster / ProMaster EV)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2025/ProMaster/104833_25_VF_GB_OH_EN_USC_DIGITAL_E1_V2.pdf",
+          "reference": "Exterior: High Voltage Battery, pp. 35–36; collision and leak warnings, p. 37",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pm-ev-hv-access-panel-passenger-seat",
+      "title": "High-voltage access panel under the front passenger seat (EV)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cab",
+        "Under the front passenger seat",
+        "High-voltage access panel"
+      ],
+      "summary": "On the ProMaster EV an access panel under the front passenger seat covers a high-voltage battery component. The handbook says only a qualified service technician should access it. Look at the panel only; never open it.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The handbook warns that tampering with or damaging high-voltage components can cause electrical shock, fire, death or serious injury, and that high-voltage wires and connectors are orange. The 2026 manual places side air bags in the outboard side of the front seats. Do not open the panel or touch anything under it.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the front passenger seat and look; do not reach in.",
+        "Look at the access panel only: do not open, lift, probe or pry it.",
+        "Note any loose, damaged or missing panel and keep clear: treat the system as live."
+      ],
+      "anomalyIndicators": [
+        "Access panel loose, missing or out of place",
+        "Non-factory screws, tape or packages at the panel"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ],
+        "years": {
+          "start": 2024,
+          "end": 2026
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Ram ProMaster / ProMaster EV Owner Handbook",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/ProMaster_ProMaster_EV/104704_26_VF_OH_EN_USC_DIGITAL_E3.pdf",
+        "reference": "Exterior: High Voltage Battery (access panel under front passenger seat; warnings), p. 36",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 ProMaster / ProMaster EV Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/ProMaster/103645_24_VF_OH_EN_USC_DIGITAL_E2_V1.pdf",
+          "reference": "Exterior: High Voltage Battery (access panel under front passenger seat), p. 43; warnings, p. 44",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Owner Handbook (Ram ProMaster / ProMaster EV)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2025/ProMaster/104833_25_VF_GB_OH_EN_USC_DIGITAL_E1_V2.pdf",
+          "reference": "Exterior: High Voltage Battery (access panel under front passenger seat; warnings), p. 36",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Ram ProMaster / ProMaster EV Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/ProMaster_ProMaster_EV/105661_26_VF_OM_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Supplemental Restraint Systems: Side Air Bags (outboard side of the front seats), PDF p. 39",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pm-ev-cordset-side-bin",
+      "title": "Charging cordset bin, driver's side of the cargo area (EV)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Driver's side",
+        "Cordset storage bin"
+      ],
+      "summary": "On the 2024 and 2025 ProMaster EV, if equipped, the portable charging cordset is kept in its storage bag in a cargo-area storage bin on the driver's side, opened by its door.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The handbook says not to open, disassemble or tamper with the charging cordset; misuse can cause electrical shock and fire.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the door of the cargo-area storage bin on the driver's side.",
+        "Light the bin and look before reaching in.",
+        "Check that the cordset is in its storage bag; do not open the cordset."
+      ],
+      "anomalyIndicators": [
+        "Bin holds items other than the cordset bag",
+        "Non-factory fasteners, tape or packages in the bin"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ],
+        "years": {
+          "start": 2024,
+          "end": 2025
+        },
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 ProMaster / ProMaster EV Owner Handbook",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/ProMaster/103645_24_VF_OH_EN_USC_DIGITAL_E2_V1.pdf",
+        "reference": "High Voltage Charging Operation: AC Level 1 Charging, pp. 45–46",
+        "accessedDate": "2026-12-09"
+      },
+      "lastVerified": "2026-12-09",
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Owner Handbook (Ram ProMaster / ProMaster EV)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2025/ProMaster/104833_25_VF_GB_OH_EN_USC_DIGITAL_E1_V2.pdf",
+          "reference": "High Voltage Charging Operation: AC Level 1 Charging, p. 39",
+          "accessedDate": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "pm-ev-cordset-underfloor",
+      "title": "Charging cordset bin below the rear cargo load floor (EV)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Below the load floor",
+        "Cordset storage bin"
+      ],
+      "summary": "On the 2026 ProMaster EV the portable charging cordset is stored in a bin below the rear cargo load floor. Lift the load floor cover by its cargo strap to reach it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The handbook says not to open, disassemble, penetrate or tamper with the charging cordset; misuse can cause electrical shock and fire.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the load floor cover by its cargo strap.",
+        "Light the bin below and look before reaching in.",
+        "Check that the cordset is in its storage bag; do not open the cordset.",
+        "Lower the cover and check that it sits flat."
+      ],
+      "anomalyIndicators": [
+        "Load floor cover will not sit flat",
+        "Non-factory fasteners, tape or packages below the floor"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ],
+        "years": {
+          "start": 2026,
+          "end": 2026
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Ram ProMaster / ProMaster EV Owner Handbook",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Ram/ProMaster_ProMaster_EV/104704_26_VF_OH_EN_USC_DIGITAL_E3.pdf",
+        "reference": "High Voltage Charging Operation – If Equipped: AC Level 1 Charging, pp. 38–39",
+        "accessedDate": "2026-12-09"
+      },
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
