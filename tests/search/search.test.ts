@@ -24,6 +24,7 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const MAVERICK_2022 = "vehicle:ford/maverick/2022-present-my2022";
 const EXPLORER_2020 = "vehicle:ford/explorer/2020-present-my2020";
 const BRONCO_GEN6 = "vehicle:ford/bronco/2021-present-gen6";
 const SUPER_DUTY_2023 = "vehicle:ford/super-duty/2023-present-my2023";
@@ -518,6 +519,15 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2019 explorer");
     expect(earlier.hits[0]?.doc.id).toBe("model:ford/explorer");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2020–present.");
+  });
+
+
+  it("resolves Maverick years to the 2022–present profile", () => {
+    expect(topId("ford maverick")).toBe(MAVERICK_2022);
+    expect(topId("2025 maverick hybrid")).toBe(MAVERICK_2022);
+    const earlier = catalog.search("2021 maverick");
+    expect(earlier.hits[0]?.doc.id).toBe("model:ford/maverick");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2021. Profiles cover 2022–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {

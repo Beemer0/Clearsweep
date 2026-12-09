@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "id": "ford/maverick/2022-present-my2022",
+  "make": "ford",
+  "model": "maverick",
+  "generation": {
+    "label": "2022–present (hybrid standard; 2.0L EcoBoost available)",
+    "yearStart": 2022,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Hybrid Meets All-Wheel Drive on New Tech-Packed 2025 Ford Maverick",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2024/hybrid-meets-all-wheel-drive-on-new-tech-packed-2025-ford-maveri",
+      "reference": "July 31, 2024: Maverick debuted in 2021; hybrid AWD new for 2025; 2.0L EcoBoost",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "A True Maverick: Behind the Making of the 2026 MotorTrend Truck of the Year",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/maverick-2026-motortrend-truck-of-the-year-behind-the-scenes",
+      "reference": "Mar. 30, 2026: the newly introduced Maverick (2022) with its standard hybrid",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Ford Maverick Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-Maverick-and-Lobo-Technical-Specs.pdf",
+      "reference": "Unibody SuperCrew pickup; 2.5-liter FHEV standard, 2.0L EcoBoost available",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2022 Maverick Owner's Manual (Printing 1)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Maverick-P758-Owners-Manual-version-1_om_EN-US_07_2021.pdf",
+      "reference": "Cover: 2022 Maverick Owner's Manual; footer (CFE)",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Maverick Owner's Manual",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Maverick-OM-EN-US-V1.pdf",
+      "reference": "Footer: Maverick (CFE), edition 202609",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "mav-under-rear-seat-storage",
+      "title": "Storage under the rear seat cushion",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat cushion"
+      ],
+      "summary": "If equipped, under-seat storage is reached by lifting the front of the rear seat cushion; Ford's model page lists rear under-seat storage bins. The 2027 manual keeps the tire inflator kit under the rear seat and, on hybrid models, says the 12-volt battery is under the rear seat.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the front of the rear seat cushion.",
+        "Light the bins and look before reaching in; on a hybrid, do not disturb the 12-volt battery.",
+        "Lower the cushion and check it latches."
+      ],
+      "normalIndicators": [
+        "Tire inflator kit under the rear seat (2027)",
+        "12-volt battery under the rear seat on hybrids (2027)"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Non-factory wiring, tape or fasteners under the seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Maverick Owner's Manual (Printing 1)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Maverick-P758-Owners-Manual-version-1_om_EN-US_07_2021.pdf",
+        "reference": "Storage: Under Seat Storage, p. 154",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Maverick Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Maverick-OM-EN-US-V1.pdf",
+          "reference": "Under Seat Storage, p. 136; 12V battery location (HEV), p. 348; inflator kit, p. 388",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "mav-bed-storage",
+      "title": "Pickup bed storage compartment (if equipped)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Pickup bed",
+        "Side wall",
+        "Bed storage"
+      ],
+      "summary": "If equipped, the pickup bed storage opens by turning its latch; where it sits in the bed is shown only in the manuals' drawing.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Turn the latch and open the bed storage.",
+        "Light it and look before reaching in.",
+        "Close it and check the latch holds."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory fasteners, sealant or wiring inside"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Maverick Owner's Manual (Printing 1)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Maverick-P758-Owners-Manual-version-1_om_EN-US_07_2021.pdf",
+        "reference": "Pickup Bed Storage, p. 154",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Maverick Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Maverick-OM-EN-US-V1.pdf",
+          "reference": "Pickup Bed Storage, pp. 136–137",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "mav-jack-behind-passenger-seat",
+      "title": "Jack and tool bag behind the rear passenger-side seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear passenger side, behind the seat",
+        "Jack and tool bag"
+      ],
+      "summary": "The vehicle jack and tool bag are on the rear passenger side, behind the passenger seat; the fuel filler funnel and (2022) the emergency opening tool are kept with them.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Fold or move the rear passenger-side seat as the manual describes to reach the jack.",
+        "Light the space and look before reaching in.",
+        "Check that only the jack, tool bag and funnel are stowed."
+      ],
+      "normalIndicators": [
+        "Jack, tool bag and fuel filler funnel together"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing with the space filled",
+        "Non-factory fasteners or tape at the mount"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Maverick Owner's Manual (Printing 1)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Maverick-P758-Owners-Manual-version-1_om_EN-US_07_2021.pdf",
+        "reference": "Changing a Road Wheel, p. 349; Locating the Fuel Filler Funnel, p. 172",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Maverick Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Maverick-OM-EN-US-V1.pdf",
+          "reference": "Changing a Road Wheel, p. 401; Locating the Fuel Filler Funnel, p. 152",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "mav-underbody-spare",
+      "title": "Spare tire under the truck, forward of the rear bumper",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Just forward of the rear bumper",
+        "Spare tire"
+      ],
+      "summary": "The spare tire is located under the vehicle, just forward of the rear bumper.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its carrier from behind the truck with a light.",
+        "A correctly stowed spare sits tight against the underside and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight under the rear of the truck"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Maverick Owner's Manual (Printing 1)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Maverick-P758-Owners-Manual-version-1_om_EN-US_07_2021.pdf",
+        "reference": "Changing a Road Wheel, p. 349",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Maverick Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Maverick-OM-EN-US-V1.pdf",
+          "reference": "Changing a Road Wheel, p. 402",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "mav-hybrid-hv-battery-underbody",
+      "title": "Hybrid high-voltage battery under the cabin and orange cables (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the cabin",
+        "High-voltage battery and cabling"
+      ],
+      "summary": "On the Maverick Hybrid, Ford's specifications place the high-voltage battery under the cabin, and its emergency response guides say high-voltage cabling (all orange) runs underneath the vehicle from the battery to the underhood compartments. The manuals say the orange wiring must not be touched.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Ford's guides say to always assume the high-voltage system is powered up and that the battery pack remains live after depowering; do not cut, crush or touch high-voltage components or orange cables. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the underbody of every Maverick Hybrid as high voltage.",
+        "Look at the underside from a distance with a light; do not touch, pry or probe orange cables, shields or the skid plate.",
+        "Note any orange cable that is cut, re-routed or spliced.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Shields or skid plate with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Ford Maverick Hybrid 2022-2025 Emergency Response Guide",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Maverick-2022-2025-v2.pdf",
+        "reference": "pp. 11, 17: orange high-voltage cabling under the vehicle; assume powered up",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford Maverick Hybrid 2026- Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Maverick-2026-2027.pdf",
+          "reference": "pp. 16, 31: cabling under the vehicle; do not touch HV components or orange cabling",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2025 Ford Maverick Technical Specifications",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-Maverick-and-Lobo-Technical-Specs.pdf",
+          "reference": "Battery location: passenger side under cabin",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Maverick Owner's Manual (Printing 1)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Maverick-P758-Owners-Manual-version-1_om_EN-US_07_2021.pdf",
+          "reference": "High Voltage Battery (orange wiring), p. 182",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Maverick Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Maverick-OM-EN-US-V1.pdf",
+          "reference": "High Voltage Battery (orange wiring), p. 163",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "mav-center-console",
+      "title": "Center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "Push the latch to open the center console (2027 manual).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the latch and open the console.",
+        "Light it and look at its floor and walls before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Console floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2027 Maverick Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Maverick-OM-EN-US-V1.pdf",
+        "reference": "Center console, p. 135",
+        "accessedDate": "2026-12-09"
+      },
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "mav-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove compartment"
+      ],
+      "summary": "Pull the latch to the left to open the glove compartment (2027 manual); the cabin air filter is behind it. No lock is described.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list driver and passenger airbag modules and a driver knee airbag under or within the instrument panel, and say not to affix anything to or over airbag covers.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the latch to the left to open.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the instrument panel."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2027 Maverick Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Maverick-OM-EN-US-V1.pdf",
+        "reference": "Glove compartment, p. 135; Airbags, pp. 45–47",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Maverick Owner's Manual (Printing 1)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Maverick-P758-Owners-Manual-version-1_om_EN-US_07_2021.pdf",
+          "reference": "Visual search: Glove compartment, p. 27; Airbags, pp. 50–51",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
