@@ -260,6 +260,13 @@ describe("vehicle profiles", () => {
     expect(jk.hits.map((hit) => hit.doc.id)).not.toContain(WRANGLER_JL);
   });
 
+  it("resolves a Pacifica model year to its 2017–present profile", () => {
+    const response = catalog.search("2020 chrysler pacifica");
+
+    expect(response.hits[0]?.doc.id).toBe("vehicle:chrysler/pacifica/2017-present-gen2");
+    expect(response.hasProfileMatch).toBe(true);
+  });
+
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
     const response = catalog.search("ram 1500 classic");
 

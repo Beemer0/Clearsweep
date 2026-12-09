@@ -1,0 +1,822 @@
+{
+  "schemaVersion": 1,
+  "id": "chrysler/pacifica/2017-present-gen2",
+  "make": "chrysler",
+  "model": "pacifica",
+  "generation": {
+    "label": "2017–present (all-new for 2017; refreshed for 2027)",
+    "yearStart": 2017,
+    "yearEnd": null
+  },
+  "bodyType": "minivan",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-new 2017 Chrysler Pacifica Reinvents Minivan Segment with Unprecedented Level of Functionality, Versatility…",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=17211&mid=",
+      "reference": "Jan. 11, 2016: all-new 2017 minivan on an all-new platform; Pentastar V-6 gas and hybrid powertrains",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "All-new 2017 Chrysler Pacifica Hybrid Is the First Electrified Minivan, Expands Segment Leadership for FCA US",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=17998&fIId=17996&mid=",
+      "reference": "Nov. 16, 2016: plug-in hybrid with a 16-kWh battery stored under the second-row floor",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Century of Innovation Celebration: Chrysler Brand Reveals Chrysler Pacifica 100th Anniversary Edition…",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26829&mid=1",
+      "reference": "June 4, 2025: 2026 Pacifica Select gas (FWD/AWD) and Select Plug-in Hybrid, U.S. and Canada",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Chrysler Redefined: 2027 Pacifica Leads With Modern New Aesthetic and Proven Family-friendly Features",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27612&mid=1",
+      "reference": "April 1, 2026: refreshed 2027 Pacifica; 3.6-liter Pentastar V-6",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 Chrysler Pacifica Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2024/Pacifica/5538911_24_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+      "reference": "US/Canada edition covering gas and Hybrid models (e.g. Jump Starting, pp. 254–257)",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [
+    {
+      "id": "pac-hybrid-engine-compartment",
+      "title": "Hybrid engine compartment: high-voltage parts",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Hybrid models"
+      ],
+      "summary": "On Hybrid models the engine compartment also holds high-voltage parts. The emergency response guide's diagrams show the power electronics (PIM) and the high-voltage A/C compressor at the front of the vehicle, fed by high-voltage cables from the battery under the cabin floor. The 2025 handbook places the 12V remote jump-start posts on the driver's side of the compartment.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manual warns that with the ignition in RUN and the propulsion system active, the electric motor could start when the hood is opened, and that the high-voltage system can be hot during and after starting, after shut-off and while charging. The emergency response guide says never to cut, pierce or damage any high-voltage component.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Put the ignition in OFF before opening the hood.",
+        "Pull the hood release lever under the driver's side of the instrument panel, then push the safety latch behind the center front edge of the hood toward the passenger side.",
+        "Keep hands clear of the radiator cooling fan: it can start any time the ignition is ON.",
+        "Look only, with a light. Do not touch, cut or pry high-voltage cables, connectors or components.",
+        "If you see damaged high-voltage parts, exposed cables or a battery leak, do not touch them; step away and call emergency services."
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Chrysler Pacifica Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2024/Pacifica/5538911_24_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "High Voltage Battery, pp. 13–14; Hood: Opening, p. 87; Jump Starting -- Hybrid Models, pp. 256–257",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide: 2019 Chrysler Pacifica Hybrid",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2019/Pacifica_Hybrid/9789.pdf",
+          "reference": "High Voltage Devices, p. 7; Fire Fighting Considerations, p. 17; Electrical Considerations, p. 20",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Pacifica Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2025/Pacifica_Hybrid/101095_25_RUP_OH_EN_USC_DIGITAL_E1.pdf",
+          "reference": "Preparations For Jump Start -- Hybrid Models, p. 60",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "pac-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "summary": "Glove compartment on the passenger side of the instrument panel, opened with its release handle and lockable with the emergency key from the key fob. The cabin air filter sits in the fresh-air inlet behind it; the manual's filter procedure lowers the door past its travel stops to reach that space.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The passenger front air bag is in the instrument panel above the glove compartment and the passenger knee air bag is below it. The manual says to keep objects off and away from air bag covers and not to drill, cut or tamper with the knee bolsters. The air bag controller has backup power and may deploy air bags even if the battery loses power.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the release handle to open the compartment; if it is locked, use the emergency key stored in the key fob.",
+        "Light the compartment and look before reaching in.",
+        "To see behind it, empty the compartment, slide the tension tether clip out of the side of the door, then push in the travel stop on each side and lower the door fully.",
+        "Look at the cabin air filter compartment cover through the opening. Do not pry the instrument panel above or the knee bolster below.",
+        "Refit the travel stops and the tether clip when done."
+      ],
+      "normalIndicators": [
+        "Tension tether clip and a travel stop on each side of the door",
+        "Cabin air filter compartment cover held by snaps"
+      ],
+      "anomalyIndicators": [
+        "Travel stops, tether clip or filter cover snaps missing or broken"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Chrysler Pacifica Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2024/Pacifica/5538911_24_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "Glove Compartment, p. 77; Key Fob, p. 20; Cabin Air Filter, pp. 271–272; SRS, pp. 216–217, 221",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chrysler Pacifica Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/Pacifica/1932.pdf",
+          "reference": "Storage: Glove Compartment, p. 161",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "pac-storage-drawer",
+      "title": "Storage drawer (lower instrument panel or center console)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Lower center or center console",
+        "Storage drawer"
+      ],
+      "summary": "A storage drawer in the lower center of the instrument panel, or built into the center console on some models. Pushing the access button above it releases the drawer, which is actuator-assisted; it then pulls out to its fully open position.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the access button above the drawer to release it.",
+        "Pull the drawer out to its fully open position.",
+        "Light the drawer and look before reaching in."
+      ],
+      "normalIndicators": [
+        "Drawer releases with assistance and opens to its full position"
+      ],
+      "anomalyIndicators": [
+        "Drawer will not reach its fully open position"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Chrysler Pacifica Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2024/Pacifica/5538911_24_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "Storage Drawers -- If Equipped, p. 78",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chrysler Pacifica Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/Pacifica/1932.pdf",
+          "reference": "Instrument Panel Drawer, p. 162",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "pac-ultra-console",
+      "title": "Ultra Console (Pinnacle)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Integrated center console",
+        "Ultra Console"
+      ],
+      "summary": "On Pinnacle models the Ultra Console blends into the instrument panel and offers storage on two levels, with a large pass-through underneath. Pinnacle models use removable 2nd-row seats instead of 2nd-row Stow 'n Go to make room for it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Check both storage levels of the console.",
+        "Light the pass-through underneath and look before reaching in."
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2027,
+          "end": 2027
+        },
+        "trimNote": "Pinnacle"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "Chrysler Redefined: 2027 Pacifica Leads With Modern New Aesthetic and Proven Family-friendly Features",
+        "publisher": "Stellantis Media",
+        "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27612&mid=1",
+        "reference": "The Pinnacle of Premium: Ultra Console; Stow 'n Go Seating and Storage System",
+        "accessedDate": "2026-12-08"
+      },
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "pac-overhead-sunglass-storage",
+      "title": "Overhead sunglass storage",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Headliner",
+        "Front of the overhead console",
+        "Sunglass compartment"
+      ],
+      "summary": "A compartment at the front of the overhead console, sized for one pair of sunglasses. Pushing the indentation releases the door, which rotates slowly to fully open.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the indentation on the closed door and let it rotate fully open.",
+        "Light the compartment and look inside."
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Chrysler Pacifica Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2024/Pacifica/5538911_24_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "Overhead Sunglass Storage, p. 77",
+        "accessedDate": "2026-12-08"
+      },
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "pac-front-passenger-seat-underside",
+      "title": "Under the front passenger seat (air bag classification module)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Underneath the seat"
+      ],
+      "summary": "The Occupant Classification Module, part of the passenger air bag system, is underneath the front passenger seat, and its sensor is beneath the seat cushion foam. Both front seats have side air bags in their outboard sides that deploy through the seatback seam.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manual says not to modify the front passenger seat or any air bag component, lists objects lodged under the seat among things that affect the classification system, and notes that the air bag controller may deploy air bags even if the battery loses power.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look under the seat from the front and both sides with a light and mirror.",
+        "Do not pull on, unplug or move the module or wiring under the seat.",
+        "Do not cut the seat cushion or the outboard seatback trim: the side air bag deploys through that seam.",
+        "Note any loose objects lodged under the seat."
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Chrysler Pacifica Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2024/Pacifica/5538911_24_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "SRS, p. 216; Occupant Classification System, pp. 218–219, 221; Seat-Mounted Side Air Bags, p. 221",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide: 2019 Chrysler Pacifica Hybrid",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2019/Pacifica_Hybrid/9789.pdf",
+          "reference": "Passive Restraint Device Considerations, p. 19",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "pac-second-row-floor-bins",
+      "title": "2nd-row Stow 'n Go in-floor storage bins",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Floor in front of the 2nd-row seats",
+        "Stow 'n Go storage bins"
+      ],
+      "summary": "Storage bins below the load floor in front of the 2nd-row seats; some have removable plastic storage bins. The 2nd-row Stow 'n Go seats fold into these spaces; with the seats upright they are open storage. Each cover opens with a floor latch near the 2nd-row seat once the lock rod lets the load floor fold.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Each bin cover latch has a glow-in-the-dark emergency release lever for opening it from inside. The manual warns that a child trapped in a bin can die from suffocation or heat stroke, and that the covers must be closed and latched before driving.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the floor mat if fitted. With the front seats rearward, put the lock rod in its unlocked position so the load floor can fold up.",
+        "Pull the floor latch near the 2nd-row seat to open the floor panel.",
+        "Lift out the removable plastic storage bin if fitted.",
+        "Light the bin and look before reaching in.",
+        "Close the covers flat and latched afterward."
+      ],
+      "normalIndicators": [
+        "Glow-in-the-dark emergency release lever on each cover latch",
+        "Removable plastic storage bin (if equipped)"
+      ],
+      "anomalyIndicators": [
+        "Emergency release lever missing or disabled"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "If equipped with 2nd-row Stow 'n Go (2027 Pinnacle has removable 2nd-row seats)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Chrysler Pacifica Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2024/Pacifica/5538911_24_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "Stow 'n Go Seating, p. 45; Second Row Stow 'n Go, pp. 46–48; Second Row Floor Storage Bins, pp. 78–79",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chrysler Pacifica Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/Pacifica/1932.pdf",
+          "reference": "Second Row Floor Storage Bins, pp. 164–167",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Chrysler Pacifica Hybrid 2019 User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2019/Pacifica_Hybrid/10465.pdf",
+          "reference": "Second Row Removable Seat (Hybrid 2nd row does not stow in the floor), p. 34",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Century of Innovation Celebration: Chrysler Brand Reveals Chrysler Pacifica 100th Anniversary Edition…",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26829&mid=1",
+          "reference": "2026 Pacifica Select: second- and third-row Stow 'n Go on gas models",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Chrysler Redefined: 2027 Pacifica Leads With Modern New Aesthetic and Proven Family-friendly Features",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27612&mid=1",
+          "reference": "Stow 'n Go section: under-floor bins; Pinnacle has removable second-row seats",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "pac-hybrid-hv-floor-service-disconnect",
+      "title": "Hybrid: floor between 1st and 2nd rows (high-voltage battery service disconnect)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin floor",
+        "Between the 1st and 2nd rows (Hybrid)",
+        "Service disconnect access panel"
+      ],
+      "summary": "On Hybrid models the lithium-ion high-voltage battery is under the middle of the vehicle, below and in front of the 2nd-row seats, and the 2nd-row seats do not fold into the floor. The battery's service disconnect is under a carpeted access panel in the floor between the 1st and 2nd rows, in front of the 2nd-row passenger seating.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "High voltage. The manuals say only a qualified technician may access the service disconnect, never to remove it, and never to open, penetrate or tamper with the battery, its case, cables or connectors: doing so risks electric shock, fire and toxic emissions.",
+      "accessLevel": "specialist",
+      "inspectionSteps": [
+        "Do not lift the access panel, unbolt the cover beneath it or remove the service disconnect.",
+        "Look at the carpet and floor between the 1st and 2nd rows with a light, without cutting, drilling or prying.",
+        "If you find damage, exposed cables or leaking fluid, do not touch them; leave the vehicle and call emergency services."
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Chrysler Pacifica Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2024/Pacifica/5538911_24_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "High Voltage Battery; High Voltage Battery Service Disconnect, pp. 13–14",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide: 2019 Chrysler Pacifica Hybrid",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2019/Pacifica_Hybrid/9789.pdf",
+          "reference": "p. 12 (service disconnect location); Electrical Considerations, p. 20",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Chrysler Pacifica Hybrid 2019 User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2019/Pacifica_Hybrid/10465.pdf",
+          "reference": "High Voltage Battery, p. 9; Second Row Removable Seat, p. 34",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-new 2017 Chrysler Pacifica Hybrid Is the First Electrified Minivan, Expands Segment Leadership for FCA US",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=17998&fIId=17996&mid=",
+          "reference": "Recharging: battery pack stored under the second-row floor",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Century of Innovation Celebration: Chrysler Brand Reveals Chrysler Pacifica 100th Anniversary Edition…",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26829&mid=1",
+          "reference": "2026 Pacifica Select: second- and third-row Stow 'n Go on gas models",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "pac-umbrella-holder",
+      "title": "Umbrella holder in the front door entry scuff molding",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front door openings",
+        "Entry scuff molding",
+        "Umbrella holder"
+      ],
+      "summary": "The 2017 owner's manual describes an umbrella holder molded into the front door entry scuff moldings.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the front door and find the umbrella holder in the entry scuff molding.",
+        "Light the holder and look in before reaching in."
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2017,
+          "end": 2017
+        },
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Chrysler Pacifica Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/Pacifica/1932.pdf",
+        "reference": "Storage: Umbrella Holder, p. 164",
+        "accessedDate": "2026-12-08"
+      },
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "pac-third-row-storage-well",
+      "title": "3rd-row Stow 'n Go storage well",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Behind the 3rd row",
+        "Stow 'n Go storage well"
+      ],
+      "summary": "A storage well in the rear cargo floor behind the 3rd row. The 3rd-row Stow 'n Go seats tumble rearward into it, by pull straps or, on some models, by a power switch bank in the rear trim; with the seats up it is open storage. Hybrid models keep 3rd-row Stow 'n Go.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate.",
+        "If the 3rd-row seats are stowed, raise them: pull up the assist strap (manual seats) or press Normal on the rear trim switch bank (power seats work only with the liftgate open and in PARK).",
+        "Light the well and look before reaching in.",
+        "Check the floor and side walls of the well."
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (3rd-row Stow 'n Go, manual or power)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Chrysler Pacifica Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2024/Pacifica/5538911_24_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "Manually Folding Third Row Seats -- If Equipped, p. 44; Stow 'n Go Seating, p. 45",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Pacifica Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2025/Pacifica_Hybrid/101095_25_RUP_OH_EN_USC_DIGITAL_E1.pdf",
+          "reference": "Third Row Power Stow 'n Go Seat -- If Equipped, p. 24",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Chrysler Pacifica Hybrid 2019 User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2019/Pacifica_Hybrid/10465.pdf",
+          "reference": "Manually Folding Third Row Seats -- If Equipped, p. 35",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-new 2017 Chrysler Pacifica Hybrid Is the First Electrified Minivan, Expands Segment Leadership for FCA US",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=17998&fIId=17996&mid=",
+          "reference": "Battery placement preserves third-row Stow 'n Go seating and storage",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Chrysler Redefined: 2027 Pacifica Leads With Modern New Aesthetic and Proven Family-friendly Features",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27612&mid=1",
+          "reference": "Stow 'n Go section: under-floor bins provide storage when seats are deployed",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "pac-left-cargo-jack-compartment",
+      "title": "Left cargo-area compartment: jack, spare and tire equipment",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Left side",
+        "Behind the access panel"
+      ],
+      "summary": "The jack, an inflatable spare tire and either a portable air compressor or a Tire Service Kit are stowed behind an access panel on the left side, in the cargo area's side compartment. The spare is held by a wing nut, the wrench and fuel funnel sit in a foam tray and the jack is stowed behind the tire. Equipment varies by trim: the 2024 manual straps the Tire Service Kit under the 2nd-row load floor on some trims, and the 2017 manual keeps it in the storage bin behind the rear cargo trim panel.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the access panel on the left side of the cargo area.",
+        "Light the compartment and look before reaching in.",
+        "Check that the spare, the wrench and funnel tray, the jack and the compressor or tire kit sit in their stowed positions.",
+        "Refit the access panel."
+      ],
+      "normalIndicators": [
+        "Inflatable spare held by a hand-tightened wing nut",
+        "Wrench and fuel filler funnel in the foam tray",
+        "Jack stowed behind the spare tire"
+      ],
+      "anomalyIndicators": [
+        "Spare, jack or foam tray missing and the space filled with other items"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "If equipped; spare-tire equipment varies by trim"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Chrysler Pacifica Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2024/Pacifica/5538911_24_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "Jack And Spare Tire Location, p. 244; Equipment Removal, pp. 244–245; Air Compressor, p. 249; Tire Kit, p. 250",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chrysler Pacifica Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/Pacifica/1932.pdf",
+          "reference": "Jack And Spare Tire Location, pp. 470–471; Tire Service Kit Storage, p. 488",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Pacifica Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2025/Pacifica_Hybrid/101095_25_RUP_OH_EN_USC_DIGITAL_E1.pdf",
+          "reference": "Jack And Spare Tire Location, p. 53; Tire Service Kit Storage, pp. 57–58",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Chrysler Pacifica Hybrid 2019 User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2019/Pacifica_Hybrid/10465.pdf",
+          "reference": "Jacking And Tire Changing, p. 174 (Hybrid: no jack or spare tire)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "pac-hybrid-left-cargo-bin",
+      "title": "Hybrid: driver-side cargo storage bin",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Driver's side",
+        "Storage bin behind the rear cargo trim panel"
+      ],
+      "summary": "On Hybrid models the cargo-area storage bin on the driver's side holds the portable charging cord set (EVSE) in its bag. The manuals also describe a storage bin behind the rear cargo trim panel, holding the Tire Service Kit (if equipped) and the emergency fuel-door release, whose green handle sits behind an access cover in the bin's upper right corner; they do not say whether it is the same bin. The 2019 guide keeps a fuel funnel in the left rear quarter-trim bin.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2019 Hybrid emergency response guide places the 12V battery behind this driver's-side rear trim, reached through a battery terminal access door; the 2024 owner's manual instead places the Hybrid battery on the driver's side of the engine compartment. Leave any battery access door closed. The handbook warns that pulling the fuel-door release too hard may break its cable tether.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the door of the cargo-area storage bin on the driver's side.",
+        "Light the bin and look before reaching in.",
+        "Expect the charging cord set in its storage bag and, if equipped, the Tire Service Kit.",
+        "Do not open the battery terminal access door or pull the green fuel-door release handle."
+      ],
+      "normalIndicators": [
+        "Charging cord set (EVSE) in its storage bag",
+        "Tire Service Kit held by a strap (if equipped; 2019 guide)",
+        "Small access cover over the green fuel-door release"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 Pacifica Owner Handbook",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2025/Pacifica_Hybrid/101095_25_RUP_OH_EN_USC_DIGITAL_E1.pdf",
+        "reference": "High Voltage Charging: AC Level 1 Charging, p. 44; Emergency Fuel Door Release, pp. 40–41",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Chrysler Pacifica Hybrid 2019 User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2019/Pacifica_Hybrid/10465.pdf",
+          "reference": "EVSE, p. 11; Emergency Gas Can Refueling, p. 162; Emergency Fuel Door Release, p. 163; Tire Kit, p. 179",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide: 2019 Chrysler Pacifica Hybrid",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2019/Pacifica_Hybrid/9789.pdf",
+          "reference": "p. 14 (12V battery location); Electrical Considerations, p. 20",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "pac-stow-n-vac",
+      "title": "Stow 'n Vac integrated vacuum compartments",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear interior trim",
+        "Driver's side",
+        "Vacuum compartments and debris bin"
+      ],
+      "summary": "If equipped, the integrated vacuum is in the rear trim panel behind the driver's-side sliding door, with the nozzle storage location and a front attachment compartment there. In the 2024 manual its debris bin and hose access port are behind an access panel behind the 3rd-row seat on the driver's side, and the hose extension hangs in a bag on a grocery hook behind that seat; the 2017 manual describes upper and lower access panels, with the debris bin behind the lower one and the hose extension in the upper one.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the front attachment compartment next to the vacuum nozzle behind the driver's-side sliding door.",
+        "Behind the 3rd-row seat on the driver's side, pull the access panel's finger grip toward you, then downward.",
+        "Twist the debris bin release knob counterclockwise and pull the bin out.",
+        "Light each space and look before reaching in.",
+        "Reinstall and lock the debris bin: the vacuum works only when it is fully installed."
+      ],
+      "normalIndicators": [
+        "Debris bin and filter locked in place behind the access panel"
+      ],
+      "anomalyIndicators": [
+        "Debris bin missing or will not lock in"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (Stow 'n Vac)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Chrysler Pacifica Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2024/Pacifica/5538911_24_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "Stow 'n Vac Integrated Vacuum -- If Equipped, pp. 91–94",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chrysler Pacifica Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/Pacifica/1932.pdf",
+          "reference": "Stow 'n Vac Integrated Vacuum -- If Equipped, pp. 146–153",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}
