@@ -344,7 +344,8 @@ resolve(profile):
 ```
 
 - Body-type baseline voids are inherited on every profile page and shown by default, each tagged "Body-Type Baseline". A "Show body-type baseline areas" toggle hides them.
-- Baseline voids that need a combustion engine (engine compartment and firewall, underbody fuel system, exhaust) carry `appliesTo.powertrains: ["ICE", "Hybrid"]`, so an EV-only profile does not inherit them. The baseline guide pages still show every baseline void.
+- Baseline voids that need a combustion engine (engine compartment and firewall, underbody fuel system, exhaust) carry `appliesTo.powertrains: ["ICE", "Hybrid"]`, so an EV-only profile does not inherit them. Every `ev_hybrid` overlay void is scoped too: the high-voltage cards carry `["Hybrid", "EV"]` and the front trunk card `["EV"]`, so a Hybrid profile without an EV powertrain gets no front trunk card, and choosing `ICE` in the powertrain filter hides every overlay card. The baseline guide pages still show every baseline void.
+- The schematic's high-voltage band follows the powertrain filter: with no powertrain chosen it shows for any profile with `Hybrid` or `EV`; once one is chosen it shows only for `Hybrid` or `EV` (`ICE` hides it).
 - Filters (`src/lib/filters.ts`): zone, category, "No tools only" (`visual_only`/`no_tools`), "Safety alerts only" (any hazard other than `none_noted`), the baseline toggle, and a powertrain filter on profiles with more than one powertrain. Filters only hide cards on screen: print always includes every card.
 - Each zone's diagram badge counts its cards under every filter except the zone filter.
 - Every card is linkable as `#<void-id>` (unique per page, X5); `#zone-<zoneId>` selects a zone.

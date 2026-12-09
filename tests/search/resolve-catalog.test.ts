@@ -71,6 +71,23 @@ describe("resolveProfileVoids (merge precedence)", () => {
     expect(idsFor(["Hybrid"])).toContain("suv-fuel-and-exhaust");
   });
 
+  it("leaves an EV-only overlay card off profiles with ICE and Hybrid but no EV", () => {
+    const evOnly = makeBaselineVoid("engine_bay_firewall", { id: "overlay-front-storage", appliesTo: { powertrains: ["EV"] } });
+    const highVoltage = makeBaselineVoid("cabin_seats_floor", { id: "overlay-battery", appliesTo: { powertrains: ["Hybrid", "EV"] } });
+    const tree = withFile(makeValidTree(), "baselines/ev_hybrid.json", makeBaseline("ev_hybrid", { voids: [evOnly, highVoltage] }));
+    const idsFor = (powertrains: VehicleInput["powertrains"]) => {
+      const result = validateContent(withFile(tree, VEHICLE_PATH, makeVehicle({ powertrains })));
+      const profile = result.content?.vehicles[0]?.data;
+      if (result.content === null || profile === undefined) throw new Error(`fixture invalid: ${JSON.stringify(result.errors)}`);
+      return resolveProfileVoids(profile, result.content, "x").map((entry) => entry.id);
+    };
+
+    expect(idsFor(["ICE", "Hybrid"])).not.toContain("overlay-front-storage");
+    expect(idsFor(["ICE", "Hybrid"])).toContain("overlay-battery");
+    expect(idsFor(["ICE", "EV"])).toContain("overlay-front-storage");
+    expect(idsFor(["EV"])).toEqual(expect.arrayContaining(["overlay-front-storage", "overlay-battery"]));
+  });
+
   it("adds the EV/Hybrid overlay only for Hybrid or EV profiles", () => {
     const content = contentWith(makeVehicle({ powertrains: ["ICE"] }));
     const profile = content.vehicles[0]?.data;

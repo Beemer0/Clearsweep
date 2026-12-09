@@ -132,7 +132,7 @@ Each requirement lists its acceptance criteria (AC).
 - AC: Interactive zone schematic + zone chips. Selecting a zone shows its cards. Zones deep-link with `#zone-<zoneId>` and cards with `#<void-id>`.
 - AC: Filters: zone, category (OEM Storage, OEM Cavity, Common Inspection Area), No tools only, Safety alerts only.
 - AC: Inherited body-type baseline cards follow the model-specific and platform cards, tagged "Body-Type Baseline"; a toggle shows or hides them.
-- AC: When `Hybrid` or `EV` is selected, the `ev_hybrid` overlay cards appear in their zones and a high-voltage alert strip tops each affected zone.
+- AC: When `Hybrid` or `EV` is selected, the `ev_hybrid` overlay cards appear in their zones and a high-voltage alert strip tops each affected zone. When `ICE` is selected, every overlay card and the schematic's high-voltage band are hidden. The front trunk card applies to `EV` only.
 
 ### FR-5 Interactive SVG zone schematic
 - AC: One reusable top-down schematic per body type (sedan, SUV, pickup, minivan, cargo van). `ev_hybrid` uses the vehicle's body schematic plus a high-voltage overlay band.

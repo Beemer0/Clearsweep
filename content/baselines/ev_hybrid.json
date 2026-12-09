@@ -88,7 +88,13 @@
           "reference": "p. 1: lack of engine noise",
           "accessedDate": "2026-12-07"
         }
-      ]
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid",
+          "EV"
+        ]
+      }
     },
     {
       "verificationLevel": "general_anatomy",
@@ -129,6 +135,11 @@
         "url": "https://en.wikipedia.org/wiki/Trunk_(car)",
         "reference": "Designs",
         "accessedDate": "2026-12-07"
+      },
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ]
       }
     },
     {
@@ -170,6 +181,12 @@
         "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/Toyota_Rettungsleitfaden_2018_engl_tcm-17-21658.pdf",
         "reference": "High Voltage Battery, p. 26",
         "accessedDate": "2026-12-07"
+      },
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid",
+          "EV"
+        ]
       }
     },
     {
@@ -220,7 +237,13 @@
           "reference": "p. 4: never breach the battery assembly cover",
           "accessedDate": "2026-12-07"
         }
-      ]
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid",
+          "EV"
+        ]
+      }
     },
     {
       "verificationLevel": "general_anatomy",
@@ -260,6 +283,12 @@
         "url": "https://www.toyota.de/content/dam/toyota/nmsc/germany/downloads/Toyota_Rettungsleitfaden_2018_engl_tcm-17-21658.pdf",
         "reference": "High Voltage Battery, p. 26",
         "accessedDate": "2026-12-07"
+      },
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid",
+          "EV"
+        ]
       }
     },
     {
@@ -312,7 +341,13 @@
           "reference": "p. 2: cribbing warning for high-voltage cables",
           "accessedDate": "2026-12-07"
         }
-      ]
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid",
+          "EV"
+        ]
+      }
     }
   ],
   "lastReviewed": "2026-12-07"

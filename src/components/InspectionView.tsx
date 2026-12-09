@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { DEFAULT_FILTERS, countByZone, matchesFilters, topHazardByZone, type VoidFilters } from "@/lib/filters";
 import { orderVoids, type ResolvedVoid } from "@/lib/resolve";
-import { ZONE_IDS, type BodyType, type Powertrain, type ZoneId } from "@/schemas/enums";
+import { ZONE_IDS, hasHighVoltage, type BodyType, type Powertrain, type ZoneId } from "@/schemas/enums";
 import { VehicleDiagram } from "./VehicleDiagram";
 import { VoidCard } from "./VoidCard";
 import { ZoneFilters } from "./ZoneFilters";
@@ -59,13 +59,15 @@ export function InspectionView({ bodyType, highVoltage, voids, zoneLabels, zoneO
   const resetFilters = () => setFilters((current) => ({ ...DEFAULT_FILTERS, showBaseline: current.showBaseline }));
 
   const visibleCount = ordered.filter((entry) => matchesFilters(entry, filters)).length;
+  // A chosen powertrain decides the high-voltage band: ICE hides it, Hybrid or EV shows it.
+  const effectiveHighVoltage = filters.powertrain !== null ? hasHighVoltage([filters.powertrain]) : highVoltage;
 
   return (
     <div className="lg:grid lg:grid-cols-[minmax(320px,440px)_1fr] lg:gap-8">
       <aside className="mb-8 space-y-4 lg:sticky lg:top-4 lg:mb-0 lg:max-h-[calc(100dvh-2rem)] lg:self-start lg:overflow-y-auto lg:pb-4">
         <VehicleDiagram
           bodyType={bodyType}
-          highVoltage={highVoltage}
+          highVoltage={effectiveHighVoltage}
           counts={counts}
           topHazards={topHazards}
           labels={zoneLabels}
