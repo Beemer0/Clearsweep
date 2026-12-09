@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "id": "toyota/prius/2023-present-my2023",
+  "make": "toyota",
+  "model": "prius",
+  "generation": {
+    "label": "2023–present (Prius and Prius Prime / Plug-in Hybrid)",
+    "yearStart": 2023,
+    "yearEnd": null
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Hybrid Reborn: 2023 Toyota Prius Revealed",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/hybrid-reborn-2023-toyota-prius-revealed/",
+      "reference": "Nov. 16, 2022: all-new 2023 Prius and Prius Prime; lithium-ion battery under the rear seat",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Prime Time for More EV Miles with the All-New 2023 Prius Prime",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/prime-time-for-more-ev-miles-with-the-all-new-2023-prius-prime/",
+      "reference": "All-new Prius Prime; plug-in lithium-ion battery under the rear seat",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Electrify the Road in the 2025 Toyota Prius Plug-in Hybrid",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/electrify-the-road-in-the-2025-toyota-prius-plug-in-hybrid/",
+      "reference": "Sept. 26, 2024: for 2025 the Prius Prime is renamed Prius Plug-in Hybrid",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Toyota Prius: Designed to Stand Out, Built on Hybrid Innovation",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2027-toyota-prius-designed-to-stand-out-built-on-hybrid-innovation/",
+      "reference": "July 16, 2026: 2027 Prius, fifth-generation Toyota Hybrid System",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Emergency Response Quick Reference: 2025-Present Prius PHV",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-123-D/pdf/T-ERG-123-D.pdf?sisuffix=ff&locale=en",
+      "reference": "Toyota Prius / Prius PHEV, MY: 2025 - present",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "pri-hv-battery-rear-seat",
+      "title": "Hybrid battery under the rear seat (or floor) and its air intake vent (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Underneath, hybrid battery"
+      ],
+      "summary": "On the Prius the manuals place the hybrid battery (traction battery) under the rear seats, cooled through an air intake vent under the left side of the rear seat, and say never to try to open the service plug access hole underneath the rear seats. On the Prius Prime / Plug-in Hybrid the battery is under the rear seats or under the floor; its service plug access hole is in the luggage compartment (2023–2025 manuals) or underneath the rear seats (2027).",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors, and not to block the air intake vent. Toyota's quick references say never to breach or remove the battery assembly cover. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the rear seat (and the floor on the Prime / Plug-in Hybrid) as high voltage.",
+        "Prius: light the air intake vent under the left side of the rear seat and look only; do not put a hand, tool or probe into it.",
+        "Do not open any service plug access hole or cover.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vent cover in place and unobstructed (Prius)"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects packed against the vent or under the rear seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Prius Owner's Manual (OM47E41U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47E41U/pdf/OM47E41U.pdf",
+        "reference": "Hybrid system: features, p. 72; precautions, pp. 74–75; air intake vent, p. 77",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Prius Owner's Manual USA and Canada Only (OM47F87U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47F87U/pdf/OM47F87U.pdf",
+          "reference": "Hybrid system: features, p. 70; precautions, pp. 73–74; air intake vent, p. 76",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Prius Prime Owner's Manual (OM47E73U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47E73U/pdf/OM47E73U.pdf",
+          "reference": "Hybrid system: features, p. 80; precautions, pp. 83–86",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Prius PHV Owner's Manual USA and Canada Only (OM47F91U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47F91U/pdf/OM47F91U.pdf",
+          "reference": "Hybrid system: features, p. 76; precautions, pp. 79–83",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2023 - 2024 Prius",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-092-D/pdf/T-ERG-092-D.pdf?sisuffix=ff&locale=en",
+          "reference": "MY: 2023 -; p. 4: never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pri-12v-battery-luggage",
+      "title": "12-volt battery, right side of the luggage compartment (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Luggage compartment",
+        "Right-hand side",
+        "12-volt battery"
+      ],
+      "summary": "All four manuals state that the 12-volt battery is located in the right-hand side of the luggage compartment, under a cover reached by opening the deck board.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the deck board and find the 12-volt battery cover on the right-hand side.",
+        "Look only: do not remove the cover or disconnect anything.",
+        "Note any non-factory wiring or tool marks at the cover."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery area",
+        "Tool marks or broken clips on the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Prius Owner's Manual (OM47E41U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47E41U/pdf/OM47E41U.pdf",
+        "reference": "12-volt battery: Location, p. 422",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Prius Owner's Manual USA and Canada Only (OM47F87U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47F87U/pdf/OM47F87U.pdf",
+          "reference": "12-volt battery: Location, p. 420",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Prius Prime Owner's Manual (OM47E73U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47E73U/pdf/OM47E73U.pdf",
+          "reference": "12-volt battery: Location, p. 511",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Prius PHV Owner's Manual USA and Canada Only (OM47F91U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47F91U/pdf/OM47F91U.pdf",
+          "reference": "12-volt battery: Location, p. 495",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pri-deck-under-tray",
+      "title": "Deck under tray (luggage floor) and tire repair kit",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Under the deck board",
+        "Deck under tray"
+      ],
+      "summary": "Storage sits in the deck under tray beneath the deck board; the manuals say to keep the deck board closed. Most versions carry an emergency tire puncture repair kit instead of a spare (the 2023 Prius manual also shows spare-tire versions). On the 2023–2025 Prius Prime / Plug-in Hybrid the service plug access hole is in the luggage compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps",
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Never try to open the hybrid system's service plug access hole (in the luggage compartment on the 2023–2025 Prius Prime / Plug-in Hybrid).",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the deck board.",
+        "Light the deck under tray and look before reaching in; check the repair kit or spare and tools.",
+        "Do not open any service plug cover; close the deck board."
+      ],
+      "normalIndicators": [
+        "Repair kit (or spare and tool bag) in place"
+      ],
+      "anomalyIndicators": [
+        "Tray shallower than expected",
+        "Non-factory fasteners, tape or wiring under the deck board"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Prius Owner's Manual (OM47E41U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47E41U/pdf/OM47E41U.pdf",
+        "reference": "Deck under tray, pp. 375–376; repair kit, pp. 483–485; spare tire, pp. 495–496",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Prius Owner's Manual USA and Canada Only (OM47F87U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47F87U/pdf/OM47F87U.pdf",
+          "reference": "Deck under tray, p. 372; repair kit, pp. 488–491",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Prius Prime Owner's Manual (OM47E73U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47E73U/pdf/OM47E73U.pdf",
+          "reference": "Deck under tray, p. 454; service plug, p. 85; repair kit, pp. 574–575",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Prius PHV Owner's Manual USA and Canada Only (OM47F91U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47F91U/pdf/OM47F91U.pdf",
+          "reference": "Deck under tray, p. 438; repair kit, pp. 559–561",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pri-console-box",
+      "title": "Console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Console box"
+      ],
+      "summary": "Push the button to release the lock and open the console box lid; its shape lets power cables pass through with the lid closed.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the button and open the lid.",
+        "Light the box and look at its floor and walls before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Prius Owner's Manual (OM47E41U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47E41U/pdf/OM47E41U.pdf",
+        "reference": "Console box, p. 372",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Prius Owner's Manual USA and Canada Only (OM47F87U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47F87U/pdf/OM47F87U.pdf",
+          "reference": "Console box, p. 368",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Prius Prime Owner's Manual (OM47E73U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47E73U/pdf/OM47E73U.pdf",
+          "reference": "Console box, p. 451",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Prius PHV Owner's Manual USA and Canada Only (OM47F91U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47F91U/pdf/OM47F91U.pdf",
+          "reference": "Console box, p. 435",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pri-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "Pull up the lever to open the glove box; its light turns on when the tail lights are on. No lock is described.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals show the front passenger airbag in the dashboard and say not to attach anything to or lean anything against the dashboard.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever to open.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Prius Owner's Manual (OM47E41U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47E41U/pdf/OM47E41U.pdf",
+        "reference": "Glove box, p. 372; SRS airbags, pp. 35–36, 39, 41",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Prius Owner's Manual USA and Canada Only (OM47F87U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47F87U/pdf/OM47F87U.pdf",
+          "reference": "Glove box, p. 368; SRS airbags, pp. 35, 38, 40",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Prius Prime Owner's Manual (OM47E73U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47E73U/pdf/OM47E73U.pdf",
+          "reference": "Glove box, p. 451; SRS airbags, pp. 35–36, 39, 41",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Prius PHV Owner's Manual USA and Canada Only (OM47F91U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47F91U/pdf/OM47F91U.pdf",
+          "reference": "Glove box, p. 435; SRS airbags, pp. 35, 38, 40",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}

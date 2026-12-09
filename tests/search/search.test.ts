@@ -24,6 +24,7 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const PRIUS_2023 = "vehicle:toyota/prius/2023-present-my2023";
 const GRAND_CHEROKEE_GEN5 = "vehicle:jeep/grand-cherokee/2021-present-gen5";
 const MAVERICK_2022 = "vehicle:ford/maverick/2022-present-my2022";
 const EXPLORER_2020 = "vehicle:ford/explorer/2020-present-my2020";
@@ -140,7 +141,7 @@ describe("everyday queries", () => {
     ["jeep compass", "model:jeep/compass", "suv"],
     ["tesla model s", "model:tesla/model-s", "sedan"],
     ["ram 2500", "model:ram/2500", "pickup"],
-    ["prius", "model:toyota/prius", "sedan"],
+    ["nissan sentra", "model:nissan/sentra", "sedan"],
     // Discontinued models still common on the road.
     ["impala", "model:chevrolet/impala", "sedan"],
     ["chevy malibu", "model:chevrolet/malibu", "sedan"],
@@ -540,6 +541,15 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2020 grand cherokee");
     expect(earlier.hits[0]?.doc.id).toBe("model:jeep/grand-cherokee");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
+  });
+
+
+  it("resolves Prius and Prius Prime years to the 2023–present profile", () => {
+    expect(topId("toyota prius")).toBe(PRIUS_2023);
+    expect(topId("2024 prius prime")).toBe(PRIUS_2023);
+    const earlier = catalog.search("2018 prius");
+    expect(earlier.hits[0]?.doc.id).toBe("model:toyota/prius");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2018. Profiles cover 2023–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
