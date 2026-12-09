@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "id": "chrysler/town-and-country/2011-2016-gen5",
+  "make": "chrysler",
+  "model": "town-and-country",
+  "generation": {
+    "label": "5th generation, 2011–2016 (post-refresh)",
+    "yearStart": 2011,
+    "yearEnd": 2016
+  },
+  "bodyType": "minivan",
+  "powertrains": [
+    "ICE"
+  ],
+  "platformId": "chrysler-town-country-grand-caravan-2011",
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "The New 2011 Chrysler Town & Country Delivers Exquisite Innovation",
+      "publisher": "Stellantis Media (Chrysler Group LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=10231",
+      "reference": "Nov. 14, 2010: refreshed for 2011; 3.6-liter Pentastar V-6 replaces the 3.3, 3.8 and 4.0 V-6s",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Exquisite Innovation Drives Families Safely to Their Destination",
+      "publisher": "Stellantis Media (Chrysler Group LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=10009",
+      "reference": "Sept. 13, 2010: the new 2011 Town & Country, latest generation minivan",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Town & Country Celebrates 90 Years of Chrysler Brand With Anniversary Edition for 2016",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=16738",
+      "reference": "Aug. 31, 2015: 2016 Town & Country; 3.6-liter Pentastar V-6",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Windsor Assembly Plant (plant fact page)",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=344",
+      "reference": "The last Chrysler Town & Country rolled off the line on March 21, 2016",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2008 Dodge Grand Caravan and Chrysler Town & Country Minivans",
+      "publisher": "Stellantis Media (Chrysler Group LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=6492",
+      "reference": "Jan. 6, 2007: fifth generation of Chrysler Group minivans (2008)",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "tnc-glove-compartments",
+      "title": "Upper and lower glove compartments",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Upper and lower glove compartments"
+      ],
+      "summary": "Upper and lower glove compartments are on the passenger side of the instrument panel. The upper door opens with the button on its left side; the lower opens by pulling out the release handle. No lock is described in the Town & Country manuals.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger's Advanced Front Air Bag is mounted in the instrument panel above the glove compartment. The manuals say not to put anything on or around the air bag covers.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the upper compartment with the button on the left side of its door.",
+        "Pull out the lower compartment's release handle.",
+        "Light both compartments and look at their back walls and floors before reaching in.",
+        "Do not pry the instrument panel above the compartments: that is the air bag area."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Town & Country Owner's Manual",
+        "publisher": "Chrysler Group LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/Town_Country/698.pdf",
+        "reference": "Glove Compartments, pp. 221–222; Air Bag, pp. 76, 79",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Town & Country Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2016/Town_Country/71.pdf",
+          "reference": "Glove Compartments, pp. 287–288; Air Bag, pp. 85, 87",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tnc-second-row-floor-bins",
+      "title": "Second-row floor storage bins (Stow 'n Go)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Floor in front of the second-row seats",
+        "Storage bins"
+      ],
+      "summary": "The area below the floor covers in front of the second-row seats is available for storage; slide the lock to the unlocked position to open a cover. Stow 'n Go seating is if equipped.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that children trapped in a storage bin can die from suffocation or heat stroke; each bin has a glow-in-the-dark emergency release lever on its cover latch.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Slide each cover's lock to the unlocked position and open the cover.",
+        "Light the bin and look before reaching in.",
+        "Compare the depth and lining of the left and right bins."
+      ],
+      "normalIndicators": [
+        "Glow-in-the-dark emergency release lever on each cover latch"
+      ],
+      "anomalyIndicators": [
+        "Bin shallower than its partner",
+        "Non-factory fasteners, tape or adhesive in a bin"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (Stow 'n Go seating)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Town & Country Owner's Manual",
+        "publisher": "Chrysler Group LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/Town_Country/698.pdf",
+        "reference": "Stow 'n Go, p. 143; Second Row Floor Storage Bins, pp. 224–226",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Town & Country Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2016/Town_Country/71.pdf",
+          "reference": "Stow 'n Go, p. 203; Second Row Floor Storage Bins, pp. 290–292",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "tnc-rear-storage-bin",
+      "title": "Rear storage bin behind the third row",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Behind the third row",
+        "Storage bin"
+      ],
+      "summary": "When folded manually, the third-row seats tumble rearward into a storage bin in the rear cargo floor.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate.",
+        "Light the storage bin and look before reaching in.",
+        "Check the bin floor and side walls for fit and fasteners."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (manually folding third row)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Town & Country Owner's Manual",
+        "publisher": "Chrysler Group LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/Town_Country/698.pdf",
+        "reference": "Manually Folding Third Row Seats, p. 161",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Town & Country Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2016/Town_Country/71.pdf",
+          "reference": "Manually Folding Third Row Seats, pp. 220–221",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}

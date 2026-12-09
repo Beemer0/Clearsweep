@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "id": "chrysler-town-country-grand-caravan-2011",
+  "name": "Chrysler Town & Country and Dodge Grand Caravan (2011 on)",
+  "description": "Voids documented with the same wording in the Dodge Grand Caravan (2011–2020) and Chrysler Town & Country (2011–2016) owner's manuals. Each void cites both models' manuals. No OEM document names a shared platform for these minivans; this file only groups the identically documented voids.",
+  "bodyTypes": [
+    "minivan"
+  ],
+  "voids": [
+    {
+      "id": "chgc-super-console",
+      "title": "Super Console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Super Console"
+      ],
+      "summary": "Optional front console with a front lower pass-through, top forward and rearward bins behind sliding tambour doors, and a rear pull-out drawer.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Slide open the tambour doors over the top forward and rearward bins.",
+        "Pull out the rear drawer and check the front lower pass-through.",
+        "Light each space and look before reaching in.",
+        "Lift the front bin liner: the spare-tire winch drive nut sits beneath it on Super Console models."
+      ],
+      "normalIndicators": [
+        "Bin liners seat flat; drawer slides its full travel"
+      ],
+      "anomalyIndicators": [
+        "Drawer stops short of full travel",
+        "Bin floor higher than the liner allows"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (Super Console)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Dodge Grand Caravan Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Grand_Caravan/P136127_20_RT_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Getting To Know Your Vehicle: Super Console – If Equipped, pp. 58–59; spare tire winch access, pp. 158–160",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Caravan Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://web.archive.org/web/20120916162716id_/http://www.dodge.com/download/pdf/manuals/2011-Grand_Caravan-OM-4th.pdf",
+          "reference": "Super Console – If Equipped, pp. 229–231",
+          "accessedDate": "2026-12-07"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Town & Country Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/Town_Country/698.pdf",
+          "reference": "Super Console -- If Equipped, pp. 233–235",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Town & Country Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2016/Town_Country/71.pdf",
+          "reference": "Super Console -- If Equipped, pp. 299–301",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "chgc-jack-stowage",
+      "title": "Jack and tool stowage (rear left trim panel)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Left side",
+        "Behind the rear left side trim panel"
+      ],
+      "summary": "The jack and its tools are stowed behind the rear left side trim panel in the rear cargo area. The cover releases by turning its two latches.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Turn the two cover latches to release the cover.",
+        "Light the space and look before reaching in.",
+        "Check that the jack and tools sit in their factory positions.",
+        "Compare the panel fit with the right side trim."
+      ],
+      "normalIndicators": [
+        "Jack and tools held in their molded positions"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing with the space filled",
+        "Non-factory fasteners on the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Dodge Grand Caravan Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Grand_Caravan/P136127_20_RT_OM_EN_USC_DIGITAL.pdf",
+        "reference": "In Case Of Emergency: Jack Location, p. 157",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Caravan Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://web.archive.org/web/20120916162716id_/http://www.dodge.com/download/pdf/manuals/2011-Grand_Caravan-OM-4th.pdf",
+          "reference": "Jack Location, p. 440",
+          "accessedDate": "2026-12-07"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Town & Country Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/Town_Country/698.pdf",
+          "reference": "Jack Location, p. 448",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Town & Country Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2016/Town_Country/71.pdf",
+          "reference": "Jacking and Tire Changing, p. 597; Jack Location, p. 598",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "chgc-underbody-spare-winch",
+      "title": "Spare tire on the underbody winch",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Center, between the front doors",
+        "Spare tire winch carrier"
+      ],
+      "summary": "The spare tire is stowed under the center of the vehicle, between the front doors, on a cable winch. The winch drive nut is on the floor under a plastic cap at the front of the floor console (under the front bin liner on Super Console models).",
+      "safetyHazards": [
+        "sharp_sheet_metal"
+      ],
+      "safetyNote": "The manual says to lower the spare only with the winch T-handle (not power tools), and warns that a spare not properly stowed can be thrown forward in a crash.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and the winch cable from the ground with a light.",
+        "Find the winch drive nut under the plastic cap at the front of the floor console.",
+        "Lowering the spare uses the vehicle's own winch tool per the owner's manual; do not use power tools.",
+        "Check that the spare sits flat against the underbody with the cable taut."
+      ],
+      "normalIndicators": [
+        "Spare held flat and tight against the underbody"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Dodge Grand Caravan Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Grand_Caravan/P136127_20_RT_OM_EN_USC_DIGITAL.pdf",
+        "reference": "In Case Of Emergency: Spare Tire Removal, pp. 158–160; Spare Tire Stowing, pp. 163–164",
+        "accessedDate": "2026-12-07"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Caravan Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://web.archive.org/web/20120916162716id_/http://www.dodge.com/download/pdf/manuals/2011-Grand_Caravan-OM-4th.pdf",
+          "reference": "Spare Tire, pp. 441–446",
+          "accessedDate": "2026-12-07"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Town & Country Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/Town_Country/698.pdf",
+          "reference": "Spare Tire Removal, pp. 449–451",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Town & Country Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2016/Town_Country/71.pdf",
+          "reference": "Spare Tire Removal, pp. 599–601",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}

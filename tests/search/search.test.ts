@@ -24,6 +24,7 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const TOWN_COUNTRY_GEN5 = "vehicle:chrysler/town-and-country/2011-2016-gen5";
 const SILVERADO_2019 = "vehicle:chevrolet/silverado/2019-2026-my2019";
 const SIERRA_2019 = "vehicle:gmc/sierra-1500/2019-2026-my2019";
 const TUCSON_GEN4 = "vehicle:hyundai/tucson/2022-2026-gen4";
@@ -112,8 +113,8 @@ describe("alias search", () => {
     ["express van", "model:chevrolet/express"],
     ["silverado 2500", "model:chevrolet/silverado-hd"],
     ["silverado 3500", "model:chevrolet/silverado-hd"],
-    ["t&c", "model:chrysler/town-and-country"],
-    ["town and country", "model:chrysler/town-and-country"],
+    ["t&c", TOWN_COUNTRY_GEN5],
+    ["town and country", TOWN_COUNTRY_GEN5],
     ["econoline", "model:ford/e-series"],
     ["e350", "model:ford/e-series"],
     ["e-350", "model:ford/e-series"],
@@ -603,6 +604,16 @@ describe("vehicle profiles", () => {
     const later = catalog.search("2027 silverado");
     expect(later.hits[0]?.doc.id).toBe("model:chevrolet/silverado");
     expect(later.hits[0]?.yearNote).toBe("No verified profile for 2027. Profiles cover 2019–2026.");
+  });
+
+
+  it("resolves Town & Country years to the 2011–2016 profile, apart from the Grand Caravan", () => {
+    expect(topId("chrysler town and country")).toBe(TOWN_COUNTRY_GEN5);
+    expect(topId("2014 town & country")).toBe(TOWN_COUNTRY_GEN5);
+    expect(topId("2014 grand caravan")).toBe(GRAND_CARAVAN);
+    const earlier = catalog.search("2010 town and country");
+    expect(earlier.hits[0]?.doc.id).toBe("model:chrysler/town-and-country");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2010. Profiles cover 2011–2016.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
