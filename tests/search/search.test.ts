@@ -6,6 +6,7 @@ import { correctSwap, createCatalogSearch, fuzziness, parseQuery, type CatalogSe
 import { buildSearchDataset } from "@/lib/search-dataset";
 
 const GRAND_CARAVAN = "vehicle:dodge/grand-caravan/2011-2020-gen5";
+const RAM_1500_DT = "vehicle:ram/1500/2019-present-dt";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -61,7 +62,7 @@ describe("alias search", () => {
     ["crv", "model:honda/cr-v"],
     ["rav 4", "model:toyota/rav4"],
     ["4runner", "model:toyota/4runner"],
-    ["ram 1500", "model:ram/1500"],
+    ["ram 1500", RAM_1500_DT],
     ["caravan", GRAND_CARAVAN],
     ["truck", "baseline:pickup"],
     ["crossover", "baseline:suv"],
@@ -204,7 +205,7 @@ describe("multi-word queries match every word", () => {
     ["2019 ford f150 xlt", "model:ford/f-150"],
     ["crown vic blue", "model:ford/crown-victoria"],
     ["dodge charger blue", "model:dodge/charger"],
-    ["dodge ram 1500", "model:ram/1500"],
+    ["dodge ram 1500", RAM_1500_DT],
   ])("%j: words the catalog does not know (trims, colors) never hide the model the rest names", (query, id) => {
     expect(topId(query)).toBe(id);
   });
@@ -223,6 +224,23 @@ describe("multi-word queries match every word", () => {
 
     expect(response.hits[0]?.doc.id).toBe("baseline:cargo_van");
     expect(ids("cargo van").filter((hit) => GRAND_CARAVAN_IDS.includes(hit))).toEqual([]);
+    expect(response.hasProfileMatch).toBe(false);
+  });
+});
+
+describe("vehicle profiles", () => {
+  it("resolves a Ram 1500 model year to the DT profile", () => {
+    const response = catalog.search("2021 ram 1500");
+
+    expect(response.hits[0]?.doc.id).toBe(RAM_1500_DT);
+    expect(response.hasProfileMatch).toBe(true);
+  });
+
+  it("keeps the Ram 1500 Classic apart from the DT profile", () => {
+    const response = catalog.search("ram 1500 classic");
+
+    expect(response.hits[0]?.doc.id).toBe("model:ram/1500-classic");
+    expect(response.hits.map((hit) => hit.doc.id)).not.toContain(RAM_1500_DT);
     expect(response.hasProfileMatch).toBe(false);
   });
 });

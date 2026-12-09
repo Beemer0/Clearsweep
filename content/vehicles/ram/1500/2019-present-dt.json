@@ -1,0 +1,592 @@
+{
+  "schemaVersion": 1,
+  "id": "ram/1500/2019-present-dt",
+  "make": "ram",
+  "model": "1500",
+  "generation": {
+    "label": "5th generation (DT), 2019–present",
+    "code": "DT",
+    "yearStart": 2019,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-new 2019 Ram 1500 – No Compromise Truck, Leading in Durability, Technology and Efficiency",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18755",
+      "reference": "Jan. 15, 2018: all-new 2019 Ram 1500; Crew Cab and Quad Cab; eTorque mild hybrid, 48-volt",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Ram Truck Brands Its Legacy Half-ton with 'Classic' Badge for 2019 MY to Sell Alongside the All-new 2019 Ram 1500",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=19969",
+      "reference": "June 25, 2018: all-new 2019 Ram 1500 is \"DT\"; 2019 Ram 1500 Classic is \"DS\"",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Sterling Heights Assembly Plant",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=335",
+      "reference": "Fact sheet (updated Jan. 2026): next-generation Ram 1500 launched March 2018",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "The Apex Pickup Returns: Ram's TRX Is Back as the Fastest and Most Powerful Production Gas Pickup Truck in the World",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27351",
+      "reference": "Calls the 2021–2024 TRX's base truck Ram's fifth-generation 1500",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "What's New for 2027: Ram 1500",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27864",
+      "reference": "2027 powertrains (eTorque hybrid, HEMI V8, Hurricane I6); Quad Cab and Crew Cab; in dealerships",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 All-New Ram 1500 Owner's Manual (Canada)",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-ca/Ram/2019/1500_DT/9705.pdf",
+      "reference": "Publication code 19DT-126-AE (back cover): first DT model year",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 Ram 1500 Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf",
+      "reference": "Publication code 24_DT_OM_EN_USC (back cover)",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Ram 1500 Owner Handbook",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Ram/1500/105862_27_DT_OH_EN_USC_DIGITAL_E2.pdf",
+      "reference": "Publication code 27_DT_OH_EN_USC (back cover): 2027 truck is still DT",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [
+    {
+      "id": "ram-dt-glove-compartments",
+      "title": "Upper and lower glove compartments",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Upper and lower glove compartments"
+      ],
+      "summary": "The glove compartment on the passenger side of the instrument panel has an upper and a lower storage area. Not every truck has a door on the upper area; where fitted, it opens with a release button. The lower area opens with its release handle.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment. The manual says not to put anything on or around the air bag covers or try to open them.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the upper area with its release button if it has a door.",
+        "Pull the release handle to open the lower compartment.",
+        "Light both compartments and look before reaching in.",
+        "Do not pry or probe the instrument panel above the glove compartment: the passenger air bag is there."
+      ],
+      "normalIndicators": [
+        "Upper area is open, or closed by a door with a release button"
+      ],
+      "anomalyIndicators": [
+        "Compartment walls or floor that do not match the factory molding",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2024
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "Getting To Know Your Vehicle: Glove Compartment, p. 58; Safety: Front Air Bags, pp. 296–297",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 All-New Ram 1500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-ca/Ram/2019/1500_DT/9705.pdf",
+          "reference": "Getting To Know Your Vehicle: Glove Compartment, p. 111; Safety: Front Air Bags, pp. 238–240",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "ram-dt-center-console",
+      "title": "Center storage compartment and console bins",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "Console between the front seats with an armrest lid over an upper storage area and a separate lower bin that holds a power inverter. A premium console adds two front bins, which may have push-open tandem doors, and a cupholder tray that slides to reach front and rear lower bins.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the upper handle on the front of the armrest to raise the lid and check the upper storage area.",
+        "Close the upper lid, then pull the lower handle to open the lower bin.",
+        "On a premium console, push the front or rear bin door to open it. Press the release button at the front of the cupholder bin and slide the tray rearward to reach the front lower bin, or forward to reach the rear lower bin.",
+        "Light each space and look before reaching in."
+      ],
+      "normalIndicators": [
+        "Power inverter at the forward portion of the lower bin",
+        "Fill line along the rear inside wall of the lower bin"
+      ],
+      "anomalyIndicators": [
+        "Cupholder tray that will not slide its full travel",
+        "Bin walls or floor that do not match the factory molding"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2024
+        },
+        "trimNote": "If equipped (center console; premium console with tandem doors if equipped)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "Getting To Know Your Vehicle: Center Storage Compartment; Premium Center Console, pp. 59–60",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 All-New Ram 1500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-ca/Ram/2019/1500_DT/9705.pdf",
+          "reference": "Getting To Know Your Vehicle: Center Storage Compartment; Premium Center Console, pp. 113–115",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "ram-dt-front-bench-storage",
+      "title": "Front bench center-seat storage",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front bench seat",
+        "Center seat section"
+      ],
+      "summary": "On trucks with a front bench seat, folding down the center seatback gives a console storage area and cupholders. With the seatback upright, lifting the center seat bottom reveals more storage underneath.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Fold down the center seatback to reach the console storage and cupholders.",
+        "Return the seatback upright, then lift the center seat bottom to see the storage underneath.",
+        "Light each space and look before reaching in."
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2024
+        },
+        "trimNote": "If equipped (front bench seat)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "Getting To Know Your Vehicle: Front Bench Seat Storage, p. 61",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 All-New Ram 1500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-ca/Ram/2019/1500_DT/9705.pdf",
+          "reference": "Getting To Know Your Vehicle: Front Bench Seat Storage, p. 116",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "ram-dt-second-row-floor-bins",
+      "title": "Second-row in-floor storage bins (RamBins)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Floor in front of the 2nd-row seats",
+        "In-floor storage bins"
+      ],
+      "summary": "Lidded storage bins in the floor in front of the second-row seats, one at each end of the flat rear floor. Each has a removable liner and two cargo hooks. Ram's press material calls them RamBins.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Move the front seat forward if needed so the lid can open fully.",
+        "Lift the latch handle and open each lid.",
+        "Light the bin and look before reaching in.",
+        "Lift out the removable liner, check beneath it, and compare the left and right bins."
+      ],
+      "normalIndicators": [
+        "Removable liner in each bin",
+        "Two cargo hooks in each bin"
+      ],
+      "anomalyIndicators": [
+        "Liner that will not lift out",
+        "One bin shallower than the other",
+        "Non-factory fasteners or fresh adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "Getting To Know Your Vehicle: Second Row In-Floor Storage Bin, p. 62",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 All-New Ram 1500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-ca/Ram/2019/1500_DT/9705.pdf",
+          "reference": "Getting To Know Your Vehicle: Second Row In-Floor Storage Bin, pp. 118–119",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-new 2019 Ram 1500 – No Compromise Truck, Leading in Durability, Technology and Efficiency",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18755",
+          "reference": "Interior Design: two RamBins bookend the flat-load floor",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "What's New for 2027: Ram 1500",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27864",
+          "reference": "Highlights: second-row RamBin in-floor storage",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "ram-dt-under-rear-seat-storage",
+      "title": "Storage under the rear seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat base"
+      ],
+      "summary": "Storage under the rear seat. Rotating the lock in the center of the seat base and folding the front of the base forward opens it; the inner part of the base then flips up and locks to enlarge the space. The rear seat does not need to be folded up first.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Rotate the lock mechanism in the center of the seat base to either side.",
+        "Fold the front of the seat base forward.",
+        "Flip the inside of the base upward until it locks to open the extended storage area.",
+        "Light the space and look before reaching in."
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "Getting To Know Your Vehicle: Storage Under Rear Seat, pp. 62–63",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 All-New Ram 1500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-ca/Ram/2019/1500_DT/9705.pdf",
+          "reference": "Getting To Know Your Vehicle: Below Rear Seat Storage, pp. 119–121",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "What's New for 2027: Ram 1500",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27864",
+          "reference": "Highlights: expandable under-seat storage",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2019 Ram 1500 Hauls More, Tows More and Uses Less Fuel With eTorque Mild Hybrid Technology…",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18758",
+          "reference": "Jan. 15, 2018: eTorque 48-volt battery pack mounted to the rear wall inside the cab",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08",
+      "safetyNote": "On eTorque trucks, Ram's press material places the 48-volt battery pack against the rear wall inside the cab. Look only; do not pry at the rear wall or any battery cover."
+    },
+    {
+      "id": "ram-dt-jack-under-passenger-seat",
+      "title": "Jack and tool storage under the front passenger seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Under the seat, behind a side access cover"
+      ],
+      "summary": "The jack and its tools are stored under the front passenger seat, held to the floor pan by a wing bolt. A plastic access cover on the side of the seat must come off first.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual places the Occupant Classification Module underneath the front passenger seat, its sensor under the seat cushion foam, and a side air bag in the outboard side of each front seat. It says not to modify the passenger seat or its components, and not to put objects on the floor under it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the front of the access cover on the side of the passenger seat toward you to release its tab, then slide it forward off the seat frame.",
+        "Light the space under the seat and look before reaching in.",
+        "Check that the jack and tool bag sit in place, held by the wing bolt.",
+        "Do not move, unplug or alter anything else under the passenger seat.",
+        "Reinstall the jack, wing bolt and cover as found."
+      ],
+      "normalIndicators": [
+        "Jack held to the floor pan by the wing bolt",
+        "Tool bag strapped to the jack; lug wrench under the jack by its turn-screw"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing and the space filled",
+        "Access cover that will not seat on the seat frame",
+        "Non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "In Case Of Emergency: Jack Location, pp. 320–321, 326; Safety: OCS, Side Air Bags, pp. 297, 300",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 All-New Ram 1500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-ca/Ram/2019/1500_DT/9705.pdf",
+          "reference": "In Case Of Emergency: Jack Location, pp. 452–453, 465–466; Safety: OCS, Side Air Bags, pp. 241, 246–248",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Ram 1500 Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Ram/1500/105862_27_DT_OH_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Emergency: Jack And Tools Location, p. 46",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "ram-dt-rambox-bins",
+      "title": "RamBox bed-side storage bins",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Pickup bed",
+        "Both bed sides",
+        "RamBox storage bins"
+      ],
+      "summary": "Lockable, lit, watertight storage bins built into both sides of the pickup bed. With the RamBox unlocked, the button on each lid opens it. Each bin has two removable drain plugs and may have a glow-in-the-dark emergency release lever on the lid latch; a power inverter outlet may be inside.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock the RamBox with the key fob, or with the key in the lid keyhole.",
+        "Push and release the button on the lid, then lift the lid fully open.",
+        "Light the bin and look before reaching in.",
+        "Compare the left and right bins, and check the drain plugs and the lid latch."
+      ],
+      "normalIndicators": [
+        "Two removable drain plugs in each bin",
+        "Glow-in-the-dark emergency release lever on the lid latch (if equipped)",
+        "Bin light comes on when the lid opens"
+      ],
+      "anomalyIndicators": [
+        "One bin shallower than the other",
+        "Non-factory fasteners, sealant or panels in the bin"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (RamBox)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "Getting To Know Your Vehicle: RamBox, pp. 79–81",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 All-New Ram 1500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-ca/Ram/2019/1500_DT/9705.pdf",
+          "reference": "Getting To Know Your Vehicle: RamBox, pp. 131–135",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Ram 1500 Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Ram/1500/105862_27_DT_OH_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Exterior: RamBox, p. 42",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "ram-dt-underbody-spare",
+      "title": "Spare tire on the underbody winch",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Spare tire winch carrier"
+      ],
+      "summary": "The spare tire is held against the underside of the truck by a cable winch. The winch is turned with the truck's own jack tools through an access hole, behind a sliding cover, between the lower tailgate and the top of the rear bumper. Some trucks carry a tire service kit instead of a spare.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "The manual says the winch is for the supplied extension tubes only, not air or power tools, and never to put any part of your body under a vehicle that is on a jack.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "From the ground, light the spare and the winch cable under the truck.",
+        "Find the winch access hole cover between the lower tailgate and the rear bumper.",
+        "Check that the spare sits tight against the underside of the truck.",
+        "Lowering the spare uses the truck's own extension tubes and lug wrench per the owner's manual; the manual advises against air or power tools, which can damage the winch."
+      ],
+      "normalIndicators": [
+        "Spare drawn tight against the underside of the truck"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low or loose",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (some trucks have a tire service kit instead)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_DT/5538888_24_DT_OM_EN_USC_DIGITAL_E1.pdf",
+        "reference": "In Case Of Emergency: Jacking And Tire Changing, pp. 320–326; Spare Tires, p. 384",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 All-New Ram 1500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-ca/Ram/2019/1500_DT/9705.pdf",
+          "reference": "In Case Of Emergency: Removing The Spare Tire, pp. 455–458; To Stow The Flat Or Spare, pp. 463–465",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Ram 1500 Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Ram/1500/105862_27_DT_OH_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Emergency: Spare Tire Removal, p. 47",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}

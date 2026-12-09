@@ -266,6 +266,7 @@
       "name": "Ram",
       "models": [
         { "id": "1500", "name": "1500", "bodyType": "pickup" },
+        { "id": "1500-classic", "name": "1500 Classic", "bodyType": "pickup" },
         { "id": "2500", "name": "2500", "bodyType": "pickup" },
         { "id": "3500", "name": "3500", "bodyType": "pickup" },
         { "id": "promaster", "name": "ProMaster", "bodyType": "cargo_van" },
