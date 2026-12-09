@@ -203,18 +203,10 @@
         "title": "Ford Transit Owner's Manual, Transit (TTH) Canada/Mexico/U.S., CG4070en, edition 202503",
         "publisher": "Ford Motor Company",
         "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG4070en-202503-20250916163016.pdf",
-        "reference": "Changing a Road Wheel: Vehicle Jack Storage, pp. 438, 447; Wheel Trim, pp. 440, 449; Stowing, pp. 443, 451",
+        "reference": "Changing a Road Wheel and Changing a Flat Tire, pp. 434–451; Locating the Fuel Filler Funnel, p. 172",
         "accessedDate": "2026-12-08"
       },
       "additionalSources": [
-        {
-          "type": "oem_owners_manual",
-          "title": "Ford Transit Owner's Manual, Transit (TTH) Canada/Mexico/U.S., CG4070en, edition 202503",
-          "publisher": "Ford Motor Company",
-          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG4070en-202503-20250916163016.pdf",
-          "reference": "Locating the Fuel Filler Funnel, p. 172; Changing a Flat Tire, pp. 434, 444",
-          "accessedDate": "2026-12-08"
-        },
         {
           "type": "oem_owners_manual",
           "title": "2020 Transit Owner's Manual (March 2020 second printing, LK3J 19A321 HA)",
@@ -586,7 +578,7 @@
         "title": "Ford Transit Owner's Manual, Transit (TTH) Canada/Mexico/U.S., CG4070en, edition 202503",
         "publisher": "Ford Motor Company",
         "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG4070en-202503-20250916163016.pdf",
-        "reference": "Changing a Flat Tire - Battery Electric Vehicle, pp. 444–446; Front Jacking Points, p. 448",
+        "reference": "Changing a Flat Tire - Battery Electric Vehicle, pp. 444–448; High Voltage Battery (Vehicle) Precautions, pp. 178, 338",
         "accessedDate": "2026-12-08"
       },
       "additionalSources": [
@@ -604,14 +596,6 @@
           "publisher": "Ford Motor Company",
           "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-E-Transit-2026-2027.pdf",
           "reference": "2. Immobilization / stabilization / lifting, p. 7; 4. Access to the Occupants, p. 27",
-          "accessedDate": "2026-12-08"
-        },
-        {
-          "type": "oem_owners_manual",
-          "title": "Ford Transit Owner's Manual, Transit (TTH) Canada/Mexico/U.S., CG4070en, edition 202503",
-          "publisher": "Ford Motor Company",
-          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG4070en-202503-20250916163016.pdf",
-          "reference": "High Voltage Battery Precautions, p. 178; High Voltage Battery Vehicle Precautions, p. 338",
           "accessedDate": "2026-12-08"
         }
       ],
