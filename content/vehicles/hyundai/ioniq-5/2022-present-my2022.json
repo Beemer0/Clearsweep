@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "id": "hyundai/ioniq-5/2022-present-my2022",
+  "make": "hyundai",
+  "model": "ioniq-5",
+  "generation": {
+    "label": "2022–present (all-electric; refreshed for 2025)",
+    "yearStart": 2022,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "EV"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2022 Hyundai IONIQ 5 (model page)",
+      "publisher": "Hyundai Motor America (Hyundai News)",
+      "url": "https://www.hyundainews.com/models/hyundai-ioniq_5-2022-ioniq_5/updates",
+      "reference": "Dec. 7, 2021: the all-new IONIQ 5, an electric sport utility vehicle",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Hyundai IONIQ 5 (model page)",
+      "publisher": "Hyundai Motor America (Hyundai News)",
+      "url": "https://www.hyundainews.com/models/hyundai-ioniq_5-2025-ioniq_5/updates",
+      "reference": "Sept. 3, 2024: the refreshed 2025 IONIQ 5, including the IONIQ 5 XRT",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Hyundai IONIQ 5 (model page)",
+      "publisher": "Hyundai Motor America (Hyundai News)",
+      "url": "https://www.hyundainews.com/models/hyundai-ioniq_5-2027-ioniq_5/updates",
+      "reference": "2027 IONIQ 5 (EV): carryover model (minor changes)",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Hyundai IONIQ 5 Owner's Manual (NE1a)",
+      "publisher": "Hyundai Motor America",
+      "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2026/en_US",
+      "reference": "Owner's manual for the 2026 IONIQ 5 (project NE1a), electric vehicle",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "io5-front-trunk",
+      "title": "Front trunk in the motor compartment",
+      "zone": "engine_bay_firewall",
+      "category": "oem_storage",
+      "locationPath": [
+        "Motor compartment",
+        "Center",
+        "Front trunk"
+      ],
+      "summary": "With the hood open, the front trunk cover lifts while its lever is held down. The manuals say the front trunk is at the center of the motor compartment, never to attempt to get inside it, and give a smaller load limit for AWD than 2WD models. The 12-volt battery's cover is inside the front trunk, and the 2026 manual places the high-voltage cut-off switch inside the motor compartment.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2026 manual says never to touch the high-voltage cut-off switch, and the manuals say not to touch orange high-voltage wiring. Do not remove the front trunk or battery covers. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the hood, hold the front trunk lever down and lift the cover.",
+        "Light the front trunk and look before reaching in.",
+        "Do not remove the battery cover or probe anything around the trunk; leave orange wiring and the cut-off switch alone."
+      ],
+      "anomalyIndicators": [
+        "Trunk tub or covers with tool marks or non-factory fasteners",
+        "Non-factory wiring in the motor compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Hyundai IONIQ 5 Owner's Manual (NE1)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2022/en_US",
+        "reference": "Front trunk, pp. 5-85 to 5-86; Jump starting (battery cover in the front trunk), p. 8-6",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai IONIQ 5 Owner's Manual (NE1a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2026/en_US",
+          "reference": "Front trunk, p. 302; High voltage cut-off switch, p. 15; Jump starting, p. 698",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "io5-center-console",
+      "title": "Center console box and sliding console (if equipped)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "The console box opens by holding the latch on the armrest and lifting the lid. If equipped, the sliding console moves forward or backward when its handle is pressed. Hyundai's press material calls it the Universal Island, sliding back and forth 5.5 inches.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Hold the armrest latch and lift the console box lid; light it and look before reaching in.",
+        "If the console slides, press its handle and move it to see the floor beneath and around it.",
+        "Return the console to its position."
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Non-factory fasteners, tape or wiring under the console"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Hyundai IONIQ 5 Owner's Manual (NE1)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2022/en_US",
+        "reference": "Center Console Storage, Console Box, p. 5-147; Sliding console, p. 5-148",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai IONIQ 5 Owner's Manual (NE1a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2026/en_US",
+          "reference": "Console Box, p. 363; Sliding console, p. 364",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Hyundai IONIQ 5 (model page)",
+          "publisher": "Hyundai Motor America (Hyundai News)",
+          "url": "https://www.hyundainews.com/models/hyundai-ioniq_5-2022-ioniq_5/updates",
+          "reference": "Dec. 7, 2021: Universal Island moveable center console slides back and forth 5.5 inches",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "io5-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "To open the glove box, pull the lever. No lock is described.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger's air bag is in the passenger's side front panel pad above the glove box. Do not place objects on the panel above the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever to open.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the panel above the glove box."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Hyundai IONIQ 5 Owner's Manual (NE1)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2022/en_US",
+        "reference": "Glove Box, p. 5-149; air bag locations, pp. 3-57, 3-65",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai IONIQ 5 Owner's Manual (NE1a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2026/en_US",
+          "reference": "Glove Box, pp. 364–365; air bag locations, pp. 147, 154",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "io5-hv-battery-underbody",
+      "title": "High-voltage battery under the chassis (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the floor",
+        "High-voltage battery"
+      ],
+      "summary": "Hyundai's emergency response guides say the high-voltage battery is located under the IONIQ 5 chassis, with orange cables running under the floor of the vehicle to the motor compartment. The 2026 manual refers to the lower part of the vehicle where the high-voltage battery is located.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The guides say never to touch the chassis wires, cables, connectors or any electric components, and the manuals say not to touch the orange high-voltage wire. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the whole underbody as high voltage.",
+        "Look at the underside from a distance with a light; do not touch, pry or probe cables, shields or the battery case.",
+        "Note any orange cable that is cut, re-routed or spliced.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Battery case or shields with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Hyundai IONIQ 5 Emergency Response Guide (NHTSA listing: MY 2022)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://static.nhtsa.gov/erg/HYUNDAI/EmergencyResponseGuide_Hyuandai-IONIQ_5-2022.pdf",
+        "reference": "Section 5.1–5.2, pp. 14–15: battery under the chassis; cables under the floor; never touch",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Hyundai IONIQ 5 Emergency Response Guide (NHTSA listing: MY 2025–2027)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/erg/HYUNDAI/EmergencyResponseGuide_Hyundai-IONIQ_5-2025.pdf",
+          "reference": "Section 5.1–5.2, p. 13: battery under the chassis",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Hyundai IONIQ 5 Owner's Manual (NE1)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2022/en_US",
+          "reference": "High voltage (orange wire) warnings, pp. 1-28, 1-84",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai IONIQ 5 Owner's Manual (NE1a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2026/en_US",
+          "reference": "High voltage battery location, p. 79",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}

@@ -24,6 +24,7 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const IONIQ5_2022 = "vehicle:hyundai/ioniq-5/2022-present-my2022";
 const MACH_E_2021 = "vehicle:ford/mustang-mach-e/2021-present-my2021";
 const PRIUS_2023 = "vehicle:toyota/prius/2023-present-my2023";
 const GRAND_CHEROKEE_GEN5 = "vehicle:jeep/grand-cherokee/2021-present-gen5";
@@ -558,6 +559,15 @@ describe("vehicle profiles", () => {
     expect(topId("ford mustang mach-e")).toBe(MACH_E_2021);
     expect(topId("2023 mach e")).toBe(MACH_E_2021);
     expect(topId("ford mustang")).toBe("model:ford/mustang");
+  });
+
+
+  it("resolves IONIQ 5 years to the 2022–present profile", () => {
+    expect(topId("hyundai ioniq 5")).toBe(IONIQ5_2022);
+    expect(topId("2025 ioniq 5")).toBe(IONIQ5_2022);
+    const earlier = catalog.search("2021 ioniq 5");
+    expect(earlier.hits[0]?.doc.id).toBe("model:hyundai/ioniq-5");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2021. Profiles cover 2022–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
