@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "chevrolet/silverado/2019-2026-my2019",
+  "make": "chevrolet",
+  "model": "silverado",
+  "generation": {
+    "label": "2019–2026 Silverado 1500 (all-new for 2019; refreshed for 2022)",
+    "yearStart": 2019,
+    "yearEnd": 2026
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "platformId": "gm-silverado-sierra-1500-2019",
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Silverado - 2019",
+      "publisher": "General Motors (Chevrolet Pressroom)",
+      "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/chevrolet/silverado/2019.html",
+      "reference": "All-new 2019 Silverado; regular, double and crew cab 1500; 4.3L V-6 to 6.2L V-8 and 3.0L turbo-diesel",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Introduces Redesigned 2022 Silverado with Major Enhancements",
+      "publisher": "General Motors (Chevrolet Pressroom)",
+      "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/chevrolet/silverado/2022.html",
+      "reference": "Robustly refreshed 2022 Silverado; 5.3L and 6.2L V-8, 3.0L Duramax",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Next-Generation 2027 Silverado 1500",
+      "publisher": "General Motors (Chevrolet Newsroom)",
+      "url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2026/jun/0516-chevrolet-next-generation-2027-silverado.html",
+      "reference": "June 16, 2026: the next-generation 2027 Silverado 1500",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Chevrolet Silverado 1500 Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_1500/26_CHEV_Silverado_1500_OM_en_US_U_86595939C_2026JUN15_3P.pdf",
+      "reference": "Engine Specifications: 2.7L L4, 5.3L V8, 6.2L V8; Duramax supplement, pp. 401–402",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [],
+  "lastReviewed": "2026-12-09"
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "gmc/sierra-1500/2019-2026-my2019",
+  "make": "gmc",
+  "model": "sierra-1500",
+  "generation": {
+    "label": "2019–2026 Sierra 1500 (redesigned for 2019; refreshed for 2022)",
+    "yearStart": 2019,
+    "yearEnd": 2026
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "platformId": "gm-silverado-sierra-1500-2019",
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "GMC Sierra - 2019",
+      "publisher": "General Motors (GMC Pressroom)",
+      "url": "https://pressroom.gmc.com/gmbx/us/en/gmc/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/gmc/sierra/2019.html",
+      "reference": "Redesigned from the ground up; regular, double and crew cab 1500; gas V-6/V-8 and 3.0L turbo-diesel",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "GMC Sierra - 2022",
+      "publisher": "General Motors (GMC Pressroom)",
+      "url": "https://pressroom.gmc.com/gmbx/us/en/gmc/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/gmc/sierra/2022.html",
+      "reference": "The refreshed GMC Sierra arrives in the first quarter of 2022",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "GMC Sierra 1500 - 2027",
+      "publisher": "General Motors (GMC Pressroom)",
+      "url": "https://pressroom.gmc.com/gmbx/us/en/gmc/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/gmc/sierra/2027.html",
+      "reference": "Sept. 22, 2026: the next-generation 2027 GMC Sierra 1500",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 GMC Sierra/Sierra Denali Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_GMC_Sierra_Sierra_Denali_OM_en_US_U_23400205D_2019MAY14_4P.pdf",
+      "reference": "Cover: 2019 Sierra/Sierra Denali Owner's Manual",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [],
+  "lastReviewed": "2026-12-09"
+}

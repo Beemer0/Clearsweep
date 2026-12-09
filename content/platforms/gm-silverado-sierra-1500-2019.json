@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "id": "gm-silverado-sierra-1500-2019",
+  "name": "Chevrolet Silverado 1500 and GMC Sierra 1500 (2019–2026)",
+  "description": "Voids documented with the same wording in the Chevrolet Silverado 1500 and GMC Sierra 1500 owner manuals for the generation introduced for 2019, through 2026. Each void cites both brands' manuals. The 2019 Silverado LD 1500 and Sierra Limited 1500 have their own manuals and are not covered.",
+  "bodyTypes": [
+    "pickup"
+  ],
+  "voids": [
+    {
+      "id": "gmpu-rear-seat-storage",
+      "title": "Storage in the rear seat (pull-tab door)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Storage door"
+      ],
+      "summary": "There may be storage in the rear seat, opened by pulling a tab; the manuals say to push the storage door closed before installing child restraints.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the tab to open the storage.",
+        "Light it and look before reaching in.",
+        "Push the storage door closed."
+      ],
+      "anomalyIndicators": [
+        "Storage shallower than expected",
+        "Non-factory fasteners, tape or adhesive at the door"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Silverado 1500 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Silverado_1500_OM_en_US_U_23400204D_2019MAR01_4P.pdf",
+        "reference": "Rear Storage, p. 126",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 GMC Sierra/Sierra Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_GMC_Sierra_Sierra_Denali_OM_en_US_U_23400205D_2019MAY14_4P.pdf",
+          "reference": "Rear Storage, p. 127",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Silverado 1500 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_1500/26_CHEV_Silverado_1500_OM_en_US_U_86595939C_2026JUN15_3P.pdf",
+          "reference": "Rear Seat Storage, p. 95",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Sierra/Sierra Denali 1500 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/sierra_1500/26_GMC_Sierra_Sierra_Denali_1500_OM_en_US_U_86595943C_2026JUN15_3P.pdf",
+          "reference": "Rear Seat Storage, p. 99",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gmpu-underseat-storage",
+      "title": "Storage under the rear passenger seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat bench"
+      ],
+      "summary": "There may be storage under the rear passenger seat: lift up on the seat bench to reach it and push the bench down to close.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift up on the rear seat bench.",
+        "Light the storage and look before reaching in.",
+        "Push the bench down to close."
+      ],
+      "anomalyIndicators": [
+        "Storage floor higher than expected",
+        "Non-factory fasteners, tape or wiring under the seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Silverado 1500 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Silverado_1500_OM_en_US_U_23400204D_2019MAR01_4P.pdf",
+        "reference": "Underseat Storage, p. 126",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 GMC Sierra/Sierra Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_GMC_Sierra_Sierra_Denali_OM_en_US_U_23400205D_2019MAY14_4P.pdf",
+          "reference": "Underseat Storage, p. 127",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Silverado 1500 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_1500/26_CHEV_Silverado_1500_OM_en_US_U_86595939C_2026JUN15_3P.pdf",
+          "reference": "Underseat Storage, p. 95",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Sierra/Sierra Denali 1500 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/sierra_1500/26_GMC_Sierra_Sierra_Denali_1500_OM_en_US_U_86595943C_2026JUN15_3P.pdf",
+          "reference": "Underseat Storage, p. 99",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gmpu-glove-boxes",
+      "title": "Upper and lower glove boxes (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Upper and lower glove boxes"
+      ],
+      "summary": "2019: pull up the handle to open the upper glove box; unlock the lower glove box with the key and pull down its handle. 2026: push the button left of the upper glove box; pull the lower glove box handle to the left; the vehicle key locks and unlocks.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger frontal airbag is in the passenger side instrument panel. Do not pry the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the upper glove box with its handle or button; light it and look before reaching in.",
+        "Unlock the lower glove box with the key if needed and open it; light it and look before reaching in.",
+        "Do not pry the instrument panel."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Silverado 1500 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Silverado_1500_OM_en_US_U_23400204D_2019MAR01_4P.pdf",
+        "reference": "Glove Box, p. 125; Keys, p. 33; Where Are the Airbags?, pp. 88–89",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 GMC Sierra/Sierra Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_GMC_Sierra_Sierra_Denali_OM_en_US_U_23400205D_2019MAY14_4P.pdf",
+          "reference": "Glove Box, p. 126; Keys, p. 33; Where Are the Airbags?, pp. 89–90",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Silverado 1500 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_1500/26_CHEV_Silverado_1500_OM_en_US_U_86595939C_2026JUN15_3P.pdf",
+          "reference": "Glove Box, p. 94; Where Are the Airbags?, pp. 60–61",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Sierra/Sierra Denali 1500 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/sierra_1500/26_GMC_Sierra_Sierra_Denali_1500_OM_en_US_U_86595943C_2026JUN15_3P.pdf",
+          "reference": "Glove Box, p. 98; Where Are the Airbags?, pp. 64–65",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gmpu-center-console",
+      "title": "Center console or front center seat storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Console or center seat storage"
+      ],
+      "summary": "With bucket seats, press the latch and lift to open the center console. With a bench, pull the strap on the center seatback to reach its storage area and cupholders; front center seat (floor console) storage, if equipped, unlocks with the ignition key (2026: the mechanical key) and opens with its latch.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Bucket seats: press the latch and lift the console lid.",
+        "Bench: pull the strap to lower the center seatback; unlock and open the floor console storage if fitted.",
+        "Light each space and look before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Storage floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Silverado 1500 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Silverado_1500_OM_en_US_U_23400204D_2019MAR01_4P.pdf",
+        "reference": "Center Console Storage, p. 126; Floor Console Storage, p. 127",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 GMC Sierra/Sierra Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_GMC_Sierra_Sierra_Denali_OM_en_US_U_23400205D_2019MAY14_4P.pdf",
+          "reference": "Center Console Storage, p. 127; Floor Console Storage, p. 128",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Silverado 1500 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_1500/26_CHEV_Silverado_1500_OM_en_US_U_86595939C_2026JUN15_3P.pdf",
+          "reference": "Center Console Storage, p. 95; Floor Console Storage, p. 96",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Sierra/Sierra Denali 1500 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/sierra_1500/26_GMC_Sierra_Sierra_Denali_1500_OM_en_US_U_86595943C_2026JUN15_3P.pdf",
+          "reference": "Center Console Storage, p. 99; Floor Console Storage, p. 100",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gmpu-jack-tools",
+      "title": "Jack and tools under the second-row seats (behind the seats on regular cabs)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Under the second-row seats",
+        "Jack and tools"
+      ],
+      "summary": "The jack and tire-changing equipment are under the second-row seats if equipped, or behind the front-row seats on regular cab models.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Raise the second-row seat (or reach behind the front seats on a regular cab).",
+        "Light the area and look before reaching in.",
+        "Check that only the jack, tool kit and wheel blocks are stowed."
+      ],
+      "normalIndicators": [
+        "Jack, jack knob, tool kit and wheel blocks in place"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing with the space filled",
+        "Non-factory fasteners or tape at the mounts"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Location differs on regular cab models"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Silverado 1500 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Silverado_1500_OM_en_US_U_23400204D_2019MAR01_4P.pdf",
+        "reference": "Removing the Spare Tire and Tools, p. 387",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 GMC Sierra/Sierra Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_GMC_Sierra_Sierra_Denali_OM_en_US_U_23400205D_2019MAY14_4P.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 390",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Silverado 1500 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_1500/26_CHEV_Silverado_1500_OM_en_US_U_86595939C_2026JUN15_3P.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 365",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Sierra/Sierra Denali 1500 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/sierra_1500/26_GMC_Sierra_Sierra_Denali_1500_OM_en_US_U_86595943C_2026JUN15_3P.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 369",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gmpu-underbody-spare",
+      "title": "Spare tire in the underbody carrier",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire carrier"
+      ],
+      "summary": "The spare tire is underbody-mounted in the spare tire carrier under the rear of the truck; it is lowered with the jack handle extensions and wheel wrench.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and carrier from behind the truck with a light.",
+        "A correctly stowed spare sits tight against the underside and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight in the carrier"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Silverado 1500 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Silverado_1500_OM_en_US_U_23400204D_2019MAR01_4P.pdf",
+        "reference": "Removing the Spare Tire and Tools, p. 387; Storing a Flat or Spare Tire, p. 393",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 GMC Sierra/Sierra Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_GMC_Sierra_Sierra_Denali_OM_en_US_U_23400205D_2019MAY14_4P.pdf",
+          "reference": "Removing the Spare Tire, p. 390; Storing a Flat or Spare Tire, p. 397",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Silverado 1500 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_1500/26_CHEV_Silverado_1500_OM_en_US_U_86595939C_2026JUN15_3P.pdf",
+          "reference": "Removing the Spare Tire, p. 365; Storing a Flat or Spare Tire, p. 371",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Sierra/Sierra Denali 1500 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/sierra_1500/26_GMC_Sierra_Sierra_Denali_1500_OM_en_US_U_86595943C_2026JUN15_3P.pdf",
+          "reference": "Removing the Spare Tire, p. 369; Storing a Flat or Spare Tire, p. 375",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}

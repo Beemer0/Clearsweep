@@ -24,6 +24,8 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const SILVERADO_2019 = "vehicle:chevrolet/silverado/2019-2026-my2019";
+const SIERRA_2019 = "vehicle:gmc/sierra-1500/2019-2026-my2019";
 const TUCSON_GEN4 = "vehicle:hyundai/tucson/2022-2026-gen4";
 const SPORTAGE_GEN5 = "vehicle:kia/sportage/2023-present-gen5";
 const PALISADE_2020 = "vehicle:hyundai/palisade/2020-2025-my2020";
@@ -227,8 +229,8 @@ describe("multi-word queries match every word", () => {
   });
 
   it.each([
-    ["silverado 1500", "model:chevrolet/silverado"],
-    ["chevy silverado 1500", "model:chevrolet/silverado"],
+    ["silverado 1500", SILVERADO_2019],
+    ["chevy silverado 1500", SILVERADO_2019],
     ["chevy silverado 2500", "model:chevrolet/silverado-hd"],
   ])("%j → %s: a make, then a model alias", (query, id) => {
     expect(topId(query)).toBe(id);
@@ -591,6 +593,16 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2022 sportage");
     expect(earlier.hits[0]?.doc.id).toBe("model:kia/sportage");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2022. Profiles cover 2023–present.");
+  });
+
+
+  it("resolves Silverado 1500 and Sierra 1500 years to their 2019–2026 profiles, keeping the HD trucks apart", () => {
+    expect(topId("2021 chevy silverado")).toBe(SILVERADO_2019);
+    expect(topId("2024 gmc sierra 1500")).toBe(SIERRA_2019);
+    expect(topId("silverado 2500")).toBe("model:chevrolet/silverado-hd");
+    const later = catalog.search("2027 silverado");
+    expect(later.hits[0]?.doc.id).toBe("model:chevrolet/silverado");
+    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2027. Profiles cover 2019–2026.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
