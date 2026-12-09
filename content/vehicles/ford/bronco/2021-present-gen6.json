@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "id": "ford/bronco/2021-present-gen6",
+  "make": "ford",
+  "model": "bronco",
+  "generation": {
+    "label": "6th generation, 2021–present (2-door and 4-door)",
+    "yearStart": 2021,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2022 Bronco Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2022/specs/2022-Ford-Bronco-Technical-Specifications.pdf",
+      "reference": "Midsize two-door and four-door rugged 4x4 SUV; 2.3L EcoBoost I-4 and 2.7L EcoBoost V6",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Ford Bronco SUV Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Ford_Bronco_Technical_Specifications.pdf",
+      "reference": "2-door and 4-door 4x4 SUV; 2.3L I-4, 2.7L V6, 3.0L V6 (Raptor)",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Ford Bronco Filson: Premium Off-Road SUV, Explained",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-bronco-filson-premium-off-road-suv",
+      "reference": "June 3, 2026: a premium version of the 6th-generation Ford Bronco; compared with the 2021 Bronco",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2021 Bronco Owner's Manual",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Owners-Manual-version-1B_om_EN-US_03_2021.pdf",
+      "reference": "Cover: 2021 Ford Bronco Owner's Manual",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Bronco Owner's Manual",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_U725_Bronco_TG1_OM_EN-US_v1.pdf",
+      "reference": "2027 Bronco Owner's Manual; footer Bronco (TG1), as on the 2021 manual",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "bro-under-floor-storage",
+      "title": "Under-floor storage in the luggage compartment (jack and tools)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Floor",
+        "Under-floor storage"
+      ],
+      "summary": "Lift the strap to open the under-floor storage in the luggage compartment. The manuals keep the fuel filler funnel in the rear floor compartment with the jack and tools.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the strap and open the under-floor storage.",
+        "Light the compartment and look before reaching in; check the jack, tool kit and funnel.",
+        "Close the floor and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Jack, tools and fuel filler funnel in the compartment"
+      ],
+      "anomalyIndicators": [
+        "Compartment shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Bronco Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Owners-Manual-version-1B_om_EN-US_03_2021.pdf",
+        "reference": "Storage: Under Floor Storage, p. 150; Locating the Fuel Filler Funnel, p. 167; Changing a Flat Tire, p. 388",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Bronco Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_U725_Bronco_TG1_OM_EN-US_v1.pdf",
+          "reference": "Under Floor Storage, p. 146; Locating the Fuel Filler Funnel, p. 163; Changing a Flat Tire, pp. 438, 442",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "bro-center-console",
+      "title": "Center console (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "Push the latch to open the center console; it can be locked with the key. The 2027 manual's door-removal steps keep the tool kit in the center console.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock with the key if needed and push the latch to open.",
+        "Light the console and look at its floor and walls before reaching in.",
+        "Check that the tool kit, if stowed there, holds only its tools."
+      ],
+      "normalIndicators": [
+        "Lid latches and locks with the key"
+      ],
+      "anomalyIndicators": [
+        "Console floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Bronco Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Owners-Manual-version-1B_om_EN-US_03_2021.pdf",
+        "reference": "Storage: Center Console, p. 149",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Bronco Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_U725_Bronco_TG1_OM_EN-US_v1.pdf",
+          "reference": "Storage: Center Console, p. 145; tube door procedures, pp. 370–371",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "bro-glove-compartment",
+      "title": "Glove compartment (lower compartment lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove compartment"
+      ],
+      "summary": "Pull the latch to the left to open the glove compartment; the lower glove compartment can be locked with the key. The 2027 manual keeps soft-top straps in the glove compartment.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list driver and passenger airbag modules and say to keep the areas in front of the airbags free from obstruction. Do not pry the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock with the key if needed and pull the latch to the left.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the instrument panel."
+      ],
+      "normalIndicators": [
+        "Soft-top straps may be stowed inside (2027)"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Bronco Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Owners-Manual-version-1B_om_EN-US_03_2021.pdf",
+        "reference": "Storage: Glove Compartment, p. 149; Airbags, p. 59",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Bronco Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_U725_Bronco_TG1_OM_EN-US_v1.pdf",
+          "reference": "Storage: Glove Compartment, p. 145; Airbags, p. 50; Fully Opening the Soft Top, p. 385",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "bro-rear-spare-carrier",
+      "title": "Spare tire carrier on the rear of the vehicle",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear exterior",
+        "Tailgate / swing gate",
+        "Spare tire carrier"
+      ],
+      "summary": "The manuals remove and stow the spare tire on the rear of the vehicle; the rear view camera is in the spare tire carrier. The 2027 manual describes a Raptor spare tire carrier reinforcement on the rear swing gate.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare, its carrier and the camera mount on the rear of the vehicle with a light.",
+        "A correctly mounted spare sits tight on its carrier.",
+        "Removing the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare tight on the carrier; camera in the carrier"
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or fasteners at the carrier",
+        "Spare cover or wheel with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Bronco Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Owners-Manual-version-1B_om_EN-US_03_2021.pdf",
+        "reference": "Rear view camera, p. 226; Changing a Flat Tire, pp. 389, 391",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Bronco Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_U725_Bronco_TG1_OM_EN-US_v1.pdf",
+          "reference": "Unique Features - Raptor, p. 29",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
