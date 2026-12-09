@@ -1,0 +1,629 @@
+{
+  "schemaVersion": 1,
+  "id": "jeep/grand-cherokee/2021-present-gen5",
+  "make": "jeep",
+  "model": "grand-cherokee",
+  "generation": {
+    "label": "5th generation, 2021–present (3-row L from 2021; 2-row and 4xe from 2022)",
+    "yearStart": 2021,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-new 2021 Jeep Grand Cherokee Breaks New Ground in the Full-size SUV Segment",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=22410",
+      "reference": "All-new 2021 Grand Cherokee L, seating for six or seven; 3.6-liter V-6 and 5.7-liter V-8",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "All-new 2022 Jeep Grand Cherokee",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=23144",
+      "reference": "Sept. 29, 2021: fifth-generation lineup incl. Grand Cherokee 4xe; battery under the floor",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Jeep Brand Previews Next-generation 2026 Grand Cherokee",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26759",
+      "reference": "May 8, 2025: the refreshed 2026 Grand Cherokee, two-row, three-row L and plug-in hybrid 4xe",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "What's New for 2027: Jeep Grand Cherokee",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27971",
+      "reference": "Aug. 12, 2026: 3.6-liter V6 and 2.0-liter Hurricane 4 turbo",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Jeep Grand Cherokee Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Grand_Cherokee/106183_27_WL_OM_EN_USC_DIGITAL_E2.pdf",
+      "reference": "Back cover 27_WL_OM_EN_USC, the same series as 21_WL_OM",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "gch-12v-battery-driver-seat",
+      "title": "12-volt battery under the driver's front seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Driver's front seat",
+        "Underneath"
+      ],
+      "summary": "The 2021 Grand Cherokee L and 2022 Grand Cherokee manuals state that the battery is located under the driver's front seat, with remote jump-start terminals under the hood. The 2026 and 2027 manuals give no location, and the 2022 hybrid supplement puts the 4xe's 12-volt battery in the rear under the spare tire.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the driver's front seat from the footwells and look only.",
+        "Do not reach in, pry or disconnect anything.",
+        "Note any wiring or objects that look non-factory."
+      ],
+      "anomalyIndicators": [
+        "Objects lodged under the driver's seat",
+        "Non-factory wiring or tape around the seat base"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2021,
+          "end": 2022
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Jeep Grand Cherokee L Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2021/Grand_Cherokee_L/P135640_21_WL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Preparations For Jump Start (battery location), p. 297",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Jeep Grand Cherokee/Grand Cherokee L Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Grand_Cherokee_L/5617643_22_WL_OM_EN_USC_DIGITAL_E5.pdf",
+          "reference": "Preparations For Jump Start (battery location), p. 259",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gch-passenger-seat-underside",
+      "title": "Under the front passenger seat: OCM and rear power distribution center (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Underneath"
+      ],
+      "summary": "The manuals place the airbag system's Occupant Classification Module underneath the front passenger seat, and the rear power distribution center (fuse box) underneath the passenger seat. The 2022 hybrid supplement puts the 4xe's rear power distribution center under the left rear quarter trim panel instead.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The Occupant Classification Module under the front passenger seat is part of the airbag system. Do not reach in, pry, or disturb wiring or modules under the seat.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the front passenger seat from the footwells and look only.",
+        "Do not reach in or disturb the module, fuse box or wiring.",
+        "Note any wiring or objects that look non-factory."
+      ],
+      "anomalyIndicators": [
+        "Objects lodged under the passenger seat",
+        "Non-factory wiring or tape at the fuse box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Jeep Grand Cherokee L Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2021/Grand_Cherokee_L/P135640_21_WL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Occupant Classification System, p. 258; Rear Power Distribution Center, p. 341",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Jeep Grand Cherokee/Grand Cherokee L Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Grand_Cherokee_L/5617643_22_WL_OM_EN_USC_DIGITAL_E5.pdf",
+          "reference": "Occupant Classification System, p. 226",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Jeep Grand Cherokee and 4xe Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Jeep/Grand_Cherokee_and_4xe/105652_26_WL_OM_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Occupant Classification System, p. 57; Rear Power Distribution Center, p. 325",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Grand_Cherokee/106183_27_WL_OM_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Occupant Classification System, p. 56; Rear Power Distribution Center, p. 295",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gch-cargo-storage",
+      "title": "Rear cargo storage bin and under-floor storage (jack and tools)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Left side and under the load floor",
+        "Storage bin"
+      ],
+      "summary": "There is (2026–2027: if equipped) a removable storage bin on the left side of the rear cargo area, with more storage under the storage lid, opened by lifting its handle. The scissor-type jack and tire changing tools are under the load floor; their location varies between two- and three-row vehicles. On the 4xe the charging cord can be stored below the load floor.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the left-side storage bin, light it and look before reaching in.",
+        "Lift the handle and raise the storage lid; light the space below and look before reaching in.",
+        "Check the jack, tools and (4xe) charging cord are in place."
+      ],
+      "normalIndicators": [
+        "Jack and tools under the load floor",
+        "4xe charging cord below the load floor (if equipped)"
+      ],
+      "anomalyIndicators": [
+        "Load floor sitting higher than normal",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Jeep Grand Cherokee L Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2021/Grand_Cherokee_L/P135640_21_WL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Cargo Storage, p. 88; Jack Location, p. 290",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Jeep Grand Cherokee/Grand Cherokee L Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Grand_Cherokee_L/5617643_22_WL_OM_EN_USC_DIGITAL_E5.pdf",
+          "reference": "Cargo Storage, p. 78; Jack Location, p. 251",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Jeep Grand Cherokee and 4xe Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Jeep/Grand_Cherokee_and_4xe/105652_26_WL_OM_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Cargo Storage, pp. 101–102; Jack Location, p. 267; charging cord, p. 182",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Grand_Cherokee/106183_27_WL_OM_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Cargo Storage, pp. 100–101; Jack Location, p. 237",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gch-two-row-cargo-spare",
+      "title": "Spare tire under the cargo load floor (two-row models)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the load floor",
+        "Spare tire"
+      ],
+      "summary": "On vehicles with second-row seating only, the spare tire (if equipped) is in the rear cargo area under the load floor. The 2022 hybrid supplement says the 4xe's 12-volt battery is in the rear underneath the spare tire.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the load floor.",
+        "Light the spare tire area and look before reaching in; on a 4xe, do not disturb the 12-volt battery beneath the spare.",
+        "Lower the load floor and check it sits flat."
+      ],
+      "normalIndicators": [
+        "4xe: 12-volt battery beneath the spare tire (factory)"
+      ],
+      "anomalyIndicators": [
+        "Spare missing with the space filled",
+        "Non-factory wiring or fasteners around the spare"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Two-row models, if equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Jeep Grand Cherokee/Grand Cherokee L Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Grand_Cherokee_L/5617643_22_WL_OM_EN_USC_DIGITAL_E5.pdf",
+        "reference": "Spare Tire Stowage, p. 253",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Jeep Grand Cherokee Hybrid Supplement",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Grand_Cherokee_4xe/P137968_22_WL_H_SU_EN_USC_DIGITAL.pdf",
+          "reference": "Storing The Vehicle (12 Volt battery location), p. 58",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Jeep Grand Cherokee and 4xe Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Jeep/Grand_Cherokee_and_4xe/105652_26_WL_OM_EN_USC_DIGITAL_E3.pdf",
+          "reference": "Spare Tire Stowage, p. 269",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Grand_Cherokee/106183_27_WL_OM_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Spare Tire Stowage, p. 239",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gch-three-row-underbody-spare",
+      "title": "Spare tire under the rear on a cable winch (three-row L)",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire winch"
+      ],
+      "summary": "On three-row vehicles the spare tire (if equipped) is stowed under the rear of the vehicle by a cable winch mechanism; the winch nut is under a plastic cover at the center-rear of the cargo floor, just inside the liftgate.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and winch cable from behind the vehicle with a light.",
+        "A correctly stowed spare sits tight against the underside and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight against the underside"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the winch"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "trimNote": "Three-row Grand Cherokee L, if equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Jeep Grand Cherokee L Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2021/Grand_Cherokee_L/P135640_21_WL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Spare Tire Stowage, p. 291",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Jeep Grand Cherokee/Grand Cherokee L Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Grand_Cherokee_L/5617643_22_WL_OM_EN_USC_DIGITAL_E5.pdf",
+          "reference": "Spare Tire Stowage, p. 253",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Grand_Cherokee/106183_27_WL_OM_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Spare Tire Stowage, p. 239",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gch-front-center-console",
+      "title": "Front center console (upper and lower storage, sunglasses bin)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "The front center console has an upper and a lower storage area, with a sunglasses compartment at its front.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the upper and lower storage areas with their latches.",
+        "Light each and look before reaching in.",
+        "Open the sunglasses compartment and look inside."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Jeep Grand Cherokee L Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2021/Grand_Cherokee_L/P135640_21_WL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Front Center Console; Sunglasses Bin Door, pp. 73–74",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Jeep Grand Cherokee/Grand Cherokee L Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Grand_Cherokee_L/5617643_22_WL_OM_EN_USC_DIGITAL_E5.pdf",
+          "reference": "Front Center Console, pp. 64–65",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Grand_Cherokee/106183_27_WL_OM_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Front Center Console, pp. 92–93",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gch-rear-full-center-console",
+      "title": "Rear full center console (if equipped; reachable from the third row)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Second row",
+        "Rear full center console"
+      ],
+      "summary": "If equipped, the rear full center console has an upper and a lower storage area, and its storage compartment can also be reached from the third row.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the upper and lower storage areas.",
+        "Light each and look before reaching in, including from the third row."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Jeep Grand Cherokee L Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2021/Grand_Cherokee_L/P135640_21_WL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Rear Full Center Console, p. 74",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Jeep Grand Cherokee/Grand Cherokee L Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Grand_Cherokee_L/5617643_22_WL_OM_EN_USC_DIGITAL_E5.pdf",
+          "reference": "Rear Full Center Console, p. 65",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Grand_Cherokee/106183_27_WL_OM_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Rear Full Center Console, p. 93",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gch-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "summary": "The glove compartment is on the passenger side of the instrument panel and opens with its release handle. No lock is described.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment, and a supplemental passenger knee air bag is mounted below it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the release handle.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the instrument panel above or below the glove compartment."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Jeep Grand Cherokee L Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2021/Grand_Cherokee_L/P135640_21_WL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Glove Compartment, pp. 73–74; Front Air Bags, p. 256; Supplemental Knee Air Bags, p. 262",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Jeep Grand Cherokee/Grand Cherokee L Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Grand_Cherokee_L/5617643_22_WL_OM_EN_USC_DIGITAL_E5.pdf",
+          "reference": "Glove Compartment, p. 64; Front Air Bags, p. 224; Knee Air Bags, p. 229",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Grand_Cherokee/106183_27_WL_OM_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Glove Compartment, p. 92; Front Air Bags, p. 54; Knee Air Bags, p. 59",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "gch-4xe-hv-battery-underbody",
+      "title": "4xe high-voltage battery under the vehicle (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the floor",
+        "High-voltage battery"
+      ],
+      "summary": "On the Grand Cherokee 4xe the high-voltage battery is located underneath the vehicle; Jeep's release says the battery units mount under the floor, protected by skid plates. The high-voltage battery service disconnect is under the load floor of the cargo area at the front left side.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to try to remove the service disconnect and never to touch high-voltage wiring and connectors; the 2026 manual says high-voltage wires are orange. Jeep's guide says to treat high-voltage components as energized at all times. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the underbody and the front left of the cargo floor of every 4xe as high voltage.",
+        "Look at the underside from a distance with a light; do not touch, pry or probe orange cables, skid plates or covers.",
+        "Do not open the service disconnect area under the cargo floor.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Skid plates or covers with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2026
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Jeep Grand Cherokee Hybrid Supplement",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Grand_Cherokee_4xe/P137968_22_WL_H_SU_EN_USC_DIGITAL.pdf",
+        "reference": "High Voltage Battery and Service Disconnect, pp. 6–7",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Jeep Grand Cherokee and 4xe Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Jeep/Grand_Cherokee_and_4xe/105652_26_WL_OM_EN_USC_DIGITAL_E3.pdf",
+          "reference": "High Voltage Battery, pp. 178–179",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2022-2025 Jeep Grand Cherokee 4xe Hybrid Emergency Response Guide",
+          "publisher": "Stellantis US LLC",
+          "url": "https://www.mopar.com/content/dam/mopar/images/first-responders/pdf/2025-Jeep-Grand-Cherokee-4Xe-Hybrid-Emergency-Response-Guide.pdf",
+          "reference": "pp. 11–12, 15: treat high voltage components as energized; do not cut HV cables",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}

@@ -24,6 +24,7 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const GRAND_CHEROKEE_GEN5 = "vehicle:jeep/grand-cherokee/2021-present-gen5";
 const MAVERICK_2022 = "vehicle:ford/maverick/2022-present-my2022";
 const EXPLORER_2020 = "vehicle:ford/explorer/2020-present-my2020";
 const BRONCO_GEN6 = "vehicle:ford/bronco/2021-present-gen6";
@@ -136,7 +137,7 @@ describe("everyday queries", () => {
     ["2019 elantra", "model:hyundai/elantra", "sedan"],
     ["honda pilot", "model:honda/pilot", "suv"],
     ["chevy express", "model:chevrolet/express", "cargo_van"],
-    ["jeep cherokee", "model:jeep/cherokee", "suv"],
+    ["jeep compass", "model:jeep/compass", "suv"],
     ["tesla model s", "model:tesla/model-s", "sedan"],
     ["ram 2500", "model:ram/2500", "pickup"],
     ["prius", "model:toyota/prius", "sedan"],
@@ -528,6 +529,17 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2021 maverick");
     expect(earlier.hits[0]?.doc.id).toBe("model:ford/maverick");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2021. Profiles cover 2022–present.");
+  });
+
+
+  it("resolves Grand Cherokee years to the fifth-generation profile and keeps the Cherokee apart", () => {
+    expect(topId("jeep grand cherokee")).toBe(GRAND_CHEROKEE_GEN5);
+    expect(topId("2023 grand cherokee 4xe")).toBe(GRAND_CHEROKEE_GEN5);
+    expect(topId("jeep cherokee")).toBe("model:jeep/cherokee");
+    expect(catalog.search("2019 jeep cherokee").hits[0]?.yearNote).toBe("No model-specific profile yet.");
+    const earlier = catalog.search("2020 grand cherokee");
+    expect(earlier.hits[0]?.doc.id).toBe("model:jeep/grand-cherokee");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
