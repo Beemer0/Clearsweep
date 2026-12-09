@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "id": "gm-tahoe-suburban-2021",
+  "name": "Chevrolet Tahoe and Suburban (2021–present)",
+  "description": "Voids common to the Chevrolet Tahoe and Suburban from the 2021 model year. GM publishes one combined Tahoe/Suburban owner's manual per model year; each void is documented in the manuals for the years it applies to.",
+  "bodyTypes": [
+    "suv"
+  ],
+  "voids": [
+    {
+      "id": "gmsuv-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "Lockable glove box in the instrument panel. It opens by lifting its handle and locks with the mechanical key from the remote key.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger frontal airbag is in the passenger-side instrument panel. The manuals say not to open or break airbag coverings.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the glove box handle to open it; if it is locked, use the mechanical key from the remote key.",
+        "Light the compartment and look before reaching in.",
+        "Check the floor and back wall of the bin by sight.",
+        "Do not pry the instrument panel or open any airbag covering."
+      ],
+      "normalIndicators": [
+        "Bin sits evenly in its opening; lid and lock work by hand"
+      ],
+      "anomalyIndicators": [
+        "Tool marks, cut or re-glued bin walls",
+        "Non-factory fasteners in or around the bin"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Tahoe and 2021 Chevrolet Suburban Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Tahoe_Suburban_OM_en_US_U_84266975C_2025MAY12_3P.pdf",
+        "reference": "Glove Box, p. 89; Keys, p. 7; Where Are the Airbags?, p. 61; Airbag System Check, p. 69",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Tahoe and 2027 Chevrolet Suburban Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/tahoe-suburban/27_CHEV_Tahoe_Suburban_OM_en_US_U_85836475A_2026JUL15.pdf",
+          "reference": "Instrument Panel Overview callout list (illustration legend), pp. 5–6; Glove Box, p. 92",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Tahoe and 2027 Chevrolet Suburban Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/tahoe-suburban/27_CHEV_Tahoe_Suburban_OM_en_US_U_85836475A_2026JUL15.pdf",
+          "reference": "Where Are the Airbags?, p. 64; Airbag System Check, p. 72",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "gmsuv-instrument-panel-storage",
+      "title": "Instrument panel storage (2021–2024)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Storage compartment"
+      ],
+      "summary": "A storage space on the instrument panel. Where it has a cover, pressing the button lets the cover slide open until it locks; pressing the button again lets the door close on its own.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "If the storage is covered, press the button and slide the cover open until it locks.",
+        "Light the space and look before reaching in.",
+        "Press the button to release the cover; it closes on its own.",
+        "Do not pry the instrument panel around the opening."
+      ],
+      "normalIndicators": [
+        "Cover slides and closes smoothly by hand"
+      ],
+      "anomalyIndicators": [
+        "Cover that will not close",
+        "Tool marks or non-factory fasteners around the opening"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2024
+        },
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Tahoe and 2021 Chevrolet Suburban Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Tahoe_Suburban_OM_en_US_U_84266975C_2025MAY12_3P.pdf",
+        "reference": "Instrument Panel Overview callout 11 (If Equipped), p. 5; Instrument Panel Storage, p. 89",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Chevrolet Tahoe and 2024 Chevrolet Suburban Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Tahoe_Suburban_OM_en_US_U_85657847D_2025JUN26_4P.pdf",
+          "reference": "Instrument Panel Storage, p. 91",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "gmsuv-center-console",
+      "title": "Center console (bucket seats), incl. power-sliding console bin",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front bucket seats",
+        "Center console"
+      ],
+      "summary": "Center console between the front bucket seats. The lid opens with a latch; inside there may be a removable storage tray, an auxiliary jack and USB ports. With the power-sliding console, a control on the overhead console moves it forward and rearward; fully rearward, a storage bin under the armrest opens with a handle.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "If equipped, the front center airbag is in the inboard side of the driver seatback. The manuals say not to use console accessories that block its inflation path, or to lean on the console.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the latch and lift the lid; lift out the removable tray if there is one.",
+        "Light the console bin and look before reaching in.",
+        "If the console slides, hold the rearward control on the overhead console to move it fully back.",
+        "Pull the handle to open the storage bin under the armrest; light it and look before reaching in.",
+        "Do not strike or pry near the inboard side of the driver seatback (front center airbag, if equipped).",
+        "Return the console and bin as found; the 2027 manual says the bin should be fully back and latched with no gap."
+      ],
+      "normalIndicators": [
+        "Tray and bin liners seat flat",
+        "Console slides its full travel"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners in a bin"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Bucket seats; power-sliding console and front center airbag if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Tahoe and 2021 Chevrolet Suburban Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Tahoe_Suburban_OM_en_US_U_84266975C_2025MAY12_3P.pdf",
+        "reference": "Center Console Storage, pp. 91–92; Airbag System, p. 60; Where Are the Airbags?, pp. 61–62",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Tahoe and 2027 Chevrolet Suburban Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/tahoe-suburban/27_CHEV_Tahoe_Suburban_OM_en_US_U_85836475A_2026JUL15.pdf",
+          "reference": "Center Console Storage, pp. 94–95; Airbag System, p. 62; Where Are the Airbags?, pp. 63–64",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "gmsuv-front-bench-storage",
+      "title": "Front center seat storage (bench seat)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front bench seat, center position",
+        "Armrest and floor console storage"
+      ],
+      "summary": "With a front bench seat, the front center seat armrest folds down to reveal a storage area with cupholders; its lid opens with a button and may hold a removable divider. The manuals also describe front center seat (floor console) storage that opens with a latch and can be locked with the mechanical key.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the front center seat armrest down.",
+        "Press the button and lift the lid; lift out the divider if there is one.",
+        "For the floor console storage, press the latch and lift; if it is locked, use the mechanical key from the remote key.",
+        "Light each space and look before reaching in.",
+        "Raise the center seatback and push and pull it to confirm it is locked: the 2027 manual warns that an unlocked seatback can move in a crash."
+      ],
+      "normalIndicators": [
+        "Divider and liner seat flat"
+      ],
+      "anomalyIndicators": [
+        "Storage floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (front bench seat)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Tahoe and 2021 Chevrolet Suburban Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Tahoe_Suburban_OM_en_US_U_84266975C_2025MAY12_3P.pdf",
+        "reference": "Center Console Storage (Bench Seat), p. 91; Floor Console Storage, p. 92",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Tahoe and 2027 Chevrolet Suburban Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/tahoe-suburban/27_CHEV_Tahoe_Suburban_OM_en_US_U_85836475A_2026JUL15.pdf",
+          "reference": "Center Seat, p. 39; Center Console Storage (Bench Seat), p. 94; Floor Console Storage, p. 95",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "gmsuv-cabin-air-filter-access",
+      "title": "Cabin air filter access through the glove box bin",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box bin removed",
+        "Passenger compartment air filter door"
+      ],
+      "summary": "The passenger compartment air filter sits behind a filter door that is reached by lowering and removing the glove box bin by hand.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger frontal airbag is in the passenger-side instrument panel. Do not probe or unplug anything behind the bin.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the lower glove box door fully.",
+        "Press the sides of the bin inward past the stoppers and rotate it down.",
+        "Unsnap the dampener to lift the bin out.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "To see the filter, pull the lever on the left side of the filter door and slide the door left.",
+        "Reinstall the filter door and glove box bin in reverse order."
+      ],
+      "normalIndicators": [
+        "Filter door closed and seated"
+      ],
+      "anomalyIndicators": [
+        "Filter door missing or forced",
+        "Objects in the filter housing or behind the bin"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Tahoe and 2021 Chevrolet Suburban Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Tahoe_Suburban_OM_en_US_U_84266975C_2025MAY12_3P.pdf",
+        "reference": "Passenger Compartment Air Filter, pp. 213–214; Where Are the Airbags?, p. 61",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Tahoe and 2027 Chevrolet Suburban Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/tahoe-suburban/27_CHEV_Tahoe_Suburban_OM_en_US_U_85836475A_2026JUL15.pdf",
+          "reference": "Passenger Compartment Air Filter, p. 179; Where Are the Airbags?, p. 64",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "gmsuv-rear-underfloor-storage",
+      "title": "Rear cargo underfloor storage and jacking tools",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Floor",
+        "Under the load floor"
+      ],
+      "summary": "Storage in the rear cargo floor, under a load floor that lifts by its handle. The manuals also keep the jacking tools (jack handle, extensions and wheel wrench) under the load floor in a tool bag held by hook-and-loop straps.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "From the rear cargo area, lift the load floor by its handle.",
+        "Light the whole space and look before reaching in.",
+        "Check that the tool bag holds only the jacking tools and is held by its straps.",
+        "Lower the load floor and check that it sits flat."
+      ],
+      "normalIndicators": [
+        "Tool bag strapped in place under the load floor"
+      ],
+      "anomalyIndicators": [
+        "Load floor sits higher than normal",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Tahoe and 2021 Chevrolet Suburban Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Tahoe_Suburban_OM_en_US_U_84266975C_2025MAY12_3P.pdf",
+        "reference": "Rear Storage, p. 90; Removing the Spare Tire and Tools, pp. 368–369; Storing the Tools, p. 377",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Tahoe and 2027 Chevrolet Suburban Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/tahoe-suburban/27_CHEV_Tahoe_Suburban_OM_en_US_U_85836475A_2026JUL15.pdf",
+          "reference": "Rear Storage, p. 93; Removing the Spare Tire and Tools, pp. 384–385; Storing the Tools, p. 394",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "gmsuv-jack-trim-panel",
+      "title": "Jack stowage behind the driver-side cargo trim panel door",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Driver side, over the wheelhouse",
+        "Trim panel door"
+      ],
+      "summary": "The jack, and the wheel blocks if equipped, sit in a bracket behind a door in the driver-side trim panel over the wheelhouse, clamped by the jack knob. The third-row driver-side seat may need folding to reach the door.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Fold the third-row driver-side seat if it blocks the door.",
+        "Pull the trim panel door open.",
+        "Light the space and look before reaching in.",
+        "Check that only the jack and wheel blocks are in the bracket; leave them clamped unless needed.",
+        "Close the trim panel door."
+      ],
+      "normalIndicators": [
+        "Jack held tight in its bracket by the knob"
+      ],
+      "anomalyIndicators": [
+        "Jack missing with the space filled",
+        "Door that does not close flush; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Tahoe and 2021 Chevrolet Suburban Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Tahoe_Suburban_OM_en_US_U_84266975C_2025MAY12_3P.pdf",
+        "reference": "Removing the Spare Tire and Tools, p. 368; Storing the Tools, p. 377",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Tahoe and 2027 Chevrolet Suburban Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/tahoe-suburban/27_CHEV_Tahoe_Suburban_OM_en_US_U_85836475A_2026JUL15.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 384; Storing the Tools, p. 394",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "gmsuv-underbody-spare-hoist",
+      "title": "Spare tire on the rear underbody hoist",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire hoist"
+      ],
+      "summary": "The spare tire is carried under the rear of the vehicle on a cable hoist, valve stem up. It is lowered with the vehicle's jack-handle extensions and wheel wrench through the hoist shaft access hole in the rear bumper, behind a cover, after the spare tire lock is removed with the mechanical key.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to use power tools on the hoist, do not recommend an air wrench, and say to use only the supplied tools.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and hoist cable from behind the vehicle with a light.",
+        "Find the hoist shaft access cover on the rear bumper; the spare tire lock is behind it.",
+        "Lowering the spare uses the vehicle's own extensions and wheel wrench per the owner's manual; do not use power tools.",
+        "A correctly stowed spare sits fully against the underside and does not move when pushed."
+      ],
+      "normalIndicators": [
+        "Spare held fully against the underside, valve stem up"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the hoist"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Tahoe and 2021 Chevrolet Suburban Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Tahoe_Suburban_OM_en_US_U_84266975C_2025MAY12_3P.pdf",
+        "reference": "Removing the Spare Tire and Tools, pp. 369–370; Storing a Flat or Spare Tire and Tools, pp. 374–377",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Tahoe and 2027 Chevrolet Suburban Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/tahoe-suburban/27_CHEV_Tahoe_Suburban_OM_en_US_U_85836475A_2026JUL15.pdf",
+          "reference": "Removing the Spare Tire and Tools, pp. 385–386; Storing a Flat or Spare Tire and Tools, pp. 392–393",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}

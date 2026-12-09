@@ -19,6 +19,8 @@ const TRANSIT_NA = "vehicle:ford/transit/2015-present-north-america";
 const SPRINTER_GEN3 = "vehicle:mercedes-benz/sprinter/2019-2025-gen3";
 const CAMRY_GEN8 = "vehicle:toyota/camry/2018-2024-gen8";
 const PROMASTER = "vehicle:ram/promaster/2014-present-gen1";
+const TAHOE_2021 = "vehicle:chevrolet/tahoe/2021-present-my2021";
+const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -79,7 +81,7 @@ describe("alias search", () => {
     ["truck", "baseline:pickup"],
     ["crossover", "baseline:suv"],
     ["phev", "baseline:ev_hybrid"],
-    ["burban", "model:chevrolet/suburban"],
+    ["burban", SUBURBAN_2021],
     ["express van", "model:chevrolet/express"],
     ["silverado 2500", "model:chevrolet/silverado-hd"],
     ["silverado 3500", "model:chevrolet/silverado-hd"],
@@ -113,7 +115,7 @@ describe("alias search", () => {
 
 describe("everyday queries", () => {
   it.each([
-    ["chevy tahoe", "model:chevrolet/tahoe", "suv"],
+    ["chevy traverse", "model:chevrolet/traverse", "suv"],
     ["2019 corolla", "model:toyota/corolla", "sedan"],
     ["honda accord", "model:honda/accord", "sedan"],
     ["chevy express", "model:chevrolet/express", "cargo_van"],
@@ -351,6 +353,14 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2013 promaster");
     expect(earlier.hits[0]?.doc.id).toBe("model:ram/promaster");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2013. Profiles cover 2014–present.");
+  });
+
+  it("resolves Tahoe and Suburban years to their 2021–present profiles, each to its own model", () => {
+    expect(topId("chevy tahoe")).toBe(TAHOE_2021);
+    expect(topId("2023 chevrolet suburban")).toBe(SUBURBAN_2021);
+    const earlier = catalog.search("2020 tahoe");
+    expect(earlier.hits[0]?.doc.id).toBe("model:chevrolet/tahoe");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {

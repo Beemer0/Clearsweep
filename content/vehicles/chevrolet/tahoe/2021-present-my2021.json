@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "id": "chevrolet/tahoe/2021-present-my2021",
+  "make": "chevrolet",
+  "model": "tahoe",
+  "generation": {
+    "label": "2021–present (all-new for 2021; freshened for 2025)",
+    "yearStart": 2021,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "platformId": "gm-tahoe-suburban-2021",
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Tahoe - 2021",
+      "publisher": "General Motors (Chevrolet Pressroom)",
+      "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/chevrolet/tahoe/2021.html",
+      "reference": "2021 specs: 5.3L V-8, 6.2L V-8, 3.0L I-6 turbo-diesel; lists Spanish release on the all-new 2021 Tahoe and Suburban",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2021 Chevrolet Tahoe - 060321 (fact sheet)",
+      "publisher": "General Motors (Chevrolet Pressroom)",
+      "url": "https://pressroom.chevrolet.com/content/dam/Media/images/US/Vehicles/Chevrolet/Trucks/Tahoe/2021/2021%20Chevrolet%20Tahoe%20-%20060321.pdf",
+      "reference": "All-new for 2021; redesigned, with an independent rear suspension",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2022 Chevrolet Tahoe and Suburban Offer More Power and Technology",
+      "publisher": "Chevrolet Newsroom",
+      "url": "https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2021/sep/0927-technology.html",
+      "reference": "Sept. 27, 2021: 5.3L V-8 standard on LS, LT, Z71, RST, Premier; 6.2L V-8 on High Country; 3.0L diesel",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Meet the new 2025 Chevrolet Tahoe and Suburban",
+      "publisher": "General Motors (GM News)",
+      "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/nov/1129-tahoe-suburban.html",
+      "reference": "Nov. 29, 2023: freshened 2025 update of the current Tahoe and Suburban; 5.3L, 6.2L V-8, 3.0L Duramax",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Meet the New 2025 Chevrolet Tahoe and Suburban",
+      "publisher": "Chevrolet Canada Newsroom",
+      "url": "https://news.chevrolet.ca/en/chevrolet/newsroom.detail.html/Pages/news/ca/en/2023/nov/1129_tahoe-suburban.html",
+      "reference": "Canadian release: same 5.3L and 6.2L V-8 and 3.0L Duramax engines",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2021 Chevrolet Tahoe and 2021 Chevrolet Suburban Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Tahoe_Suburban_OM_en_US_U_84266975C_2025MAY12_3P.pdf",
+      "reference": "One manual for both, U.S./Canada/Mexico edition; Capacities and Specifications, pp. 412–414",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Chevrolet Tahoe and 2027 Chevrolet Suburban Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/tahoe-suburban/27_CHEV_Tahoe_Suburban_OM_en_US_U_85836475A_2026JUL15.pdf",
+      "reference": "One manual for both, U.S./Canada/Mexico edition; Engine Specifications (gas V8s, 3.0L diesel), p. 423",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Tahoe - 2027",
+      "publisher": "General Motors (Chevrolet Pressroom)",
+      "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/chevrolet/tahoe/2027.html",
+      "reference": "What's New in 2027; 3.0L Duramax still offered",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [],
+  "lastReviewed": "2026-12-08"
+}
