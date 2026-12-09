@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 1,
+  "id": "toyota/corolla/2020-present-gen12",
+  "make": "toyota",
+  "model": "corolla",
+  "generation": {
+    "label": "12th generation sedan, 2020–present (gas and Hybrid; updated for 2023)",
+    "yearStart": 2020,
+    "yearEnd": null
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2020 Toyota Corolla Ready to Rock the Sedan World",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/all-new-2020-toyota-corolla-ready-to-rock-the-sedan-world/",
+      "reference": "Nov. 15, 2018: the 12th-generation Corolla sedan; the hatchback arrived first",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Performance and Design Highlight the All-New 2020 Toyota Corolla",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/driving-and-design-highlight-the-all-new-2020-toyota-corolla/",
+      "reference": "Feb. 26, 2019: 1.8L and 2.0L gas engines; first Corolla Hybrid in the U.S.; battery under the rear seat",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Toyota Boosts 2023 Corolla with Four New Hybrid Models, AWD, New Multimedia and Safety Tech, and Freshened Styling",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/toyota-boosts-2023-corolla-with-four-new-hybrid-models-awd-new-multimedia-and-safety-tech-and-freshened-styling/",
+      "reference": "June 1, 2022: enhancements to the 12th-generation Corolla",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Built for Generations: Toyota Corolla Celebrates 60 Years with 2027 Special Edition",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/built-for-generations-toyota-corolla-celebrates-60-years-with-2027-special-edition/",
+      "reference": "Aug. 18, 2026: 2027 Corolla, current generation; 2.0L gas and 1.8L hybrid",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "cor-trunk-underfloor",
+      "title": "Trunk underfloor: spare tire and tools, or tire puncture repair kit",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the deck mat",
+        "Spare tire or repair kit"
+      ],
+      "summary": "Under the trunk deck mat the manuals describe either a spare tire with a tool tray (jack, jack handle and wheel nut wrench) held by a center fastener, or, on vehicles without a spare, an emergency tire puncture repair kit (2027 Hybrid: in the tool tray under the deck mat). The 2020 manuals also list auxiliary boxes under the trunk deck mat. The manuals do not tie spare or kit to gas or Hybrid, except that the 2027 gas manual covers the spare only.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the trunk deck mat.",
+        "Light the space and look before reaching in.",
+        "Lift out the tool tray (or repair kit) and look beneath it; check that the spare sits under its center fastener.",
+        "Lower the deck mat and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Spare under its center fastener with the tool tray above, or the repair kit in its place"
+      ],
+      "anomalyIndicators": [
+        "Spare, tools or kit missing with the space filled",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Corolla Owner's Manual (OM02580U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02580U/pdf/OM02580U.pdf",
+        "reference": "Trunk auxiliary box, p. 403; repair kit, pp. 493–496; spare tire and tools, pp. 503–505",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Corolla HV Owners Manual (OM12K81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12K81U/pdf/OM12K81U.pdf",
+          "reference": "Trunk auxiliary box, p. 372; repair kit, pp. 462–465; spare tire, pp. 473–475",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla Owner's Manual USA and Canada Only (OM02735U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02735U/pdf/OM02735U.pdf",
+          "reference": "If you have a flat tire (spare tire), pp. 363–366",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla HV Owner's Manual USA and Canada Only (OM12V22U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12V22U/pdf/OM12V22U.pdf",
+          "reference": "Repair kit, pp. 384–387, 394; spare tire, pp. 395–397",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "cor-hybrid-battery-rear-seat",
+      "title": "Hybrid battery and air intake vent under the rear seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Underneath, hybrid battery and air intake vent"
+      ],
+      "summary": "On the Corolla Hybrid the manuals place the hybrid battery (traction battery) under the rear seats, cooled through an air intake vent under the right side (2020) or left side (2027) of the rear seat. They say not to block the vent, and never to try to open the service plug access hole under the right side of the rear seat.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. Toyota's quick guides say never to breach or remove the battery assembly cover. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the rear seat of every Corolla Hybrid as high voltage.",
+        "Light the air intake vent (right side in 2020, left side in 2027) and look only: do not put a hand, tool or probe into it.",
+        "Note anything blocking or packed against the vent.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vent cover in place and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside the vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Corolla HV Owners Manual (OM12K81U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12K81U/pdf/OM12K81U.pdf",
+        "reference": "Hybrid system: features, p. 70; precautions, p. 72; air intake vent, pp. 73–74",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla HV Owner's Manual USA and Canada Only (OM12V22U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12V22U/pdf/OM12V22U.pdf",
+          "reference": "Hybrid system: features, p. 69; precautions, p. 73; air intake vent, p. 75",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2020-2021 Corolla HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-068-D/pdf/T-ERG-068-D.pdf?sisuffix=ff&locale=en",
+          "reference": "MY: 2020 - 2021; never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Guide: 2022 - 2024 Corolla HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-080-D/pdf/T-ERG-080-D.pdf?sisuffix=ff&locale=en",
+          "reference": "2022 - 2024; never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "cor-console-box",
+      "title": "Console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Console box"
+      ],
+      "summary": "Lift the console box lid while pulling up the knob. Where fitted, the lid slides forward or backward; slide it to its rearmost position before opening.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Slide the lid fully rearward if it slides, then pull up the knob and lift it.",
+        "Light the box and look at its floor and walls before reaching in."
+      ],
+      "normalIndicators": [
+        "Lid opens on its knob and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Corolla Owner's Manual (OM02580U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02580U/pdf/OM02580U.pdf",
+        "reference": "List of storage features, p. 400; Console box, p. 402",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Corolla HV Owners Manual (OM12K81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12K81U/pdf/OM12K81U.pdf",
+          "reference": "Console box, p. 371",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla Owner's Manual USA and Canada Only (OM02735U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02735U/pdf/OM02735U.pdf",
+          "reference": "Console box, p. 271",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla HV Owner's Manual USA and Canada Only (OM12V22U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12V22U/pdf/OM12V22U.pdf",
+          "reference": "Console box, p. 288",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "cor-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "Pull up the lever to open the glove box; the manuals say to keep it closed. No lock is described.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag and a front passenger seat cushion airbag, and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Corolla Owner's Manual (OM02580U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02580U/pdf/OM02580U.pdf",
+        "reference": "Glove box, p. 401; SRS airbags, pp. 29, 36",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Corolla HV Owners Manual (OM12K81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12K81U/pdf/OM12K81U.pdf",
+          "reference": "Glove box, p. 370; SRS airbags, pp. 31, 38",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla Owner's Manual USA and Canada Only (OM02735U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02735U/pdf/OM02735U.pdf",
+          "reference": "Glove box, p. 270; SRS airbags, pp. 31, 38",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla HV Owner's Manual USA and Canada Only (OM12V22U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12V22U/pdf/OM12V22U.pdf",
+          "reference": "Glove box, p. 287; SRS airbags, pp. 33, 40",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}

@@ -24,6 +24,7 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const COROLLA_GEN12 = "vehicle:toyota/corolla/2020-present-gen12";
 const ACCORD_GEN10 = "vehicle:honda/accord/2018-2022-gen10";
 const HIGHLANDER_GEN4 = "vehicle:toyota/highlander/2020-2026-gen4";
 const ROGUE_GEN3 = "vehicle:nissan/rogue/2021-present-gen3";
@@ -128,7 +129,7 @@ describe("alias search", () => {
 describe("everyday queries", () => {
   it.each([
     ["chevy traverse", "model:chevrolet/traverse", "suv"],
-    ["2019 corolla", "model:toyota/corolla", "sedan"],
+    ["2019 elantra", "model:hyundai/elantra", "sedan"],
     ["honda pilot", "model:honda/pilot", "suv"],
     ["chevy express", "model:chevrolet/express", "cargo_van"],
     ["jeep cherokee", "model:jeep/cherokee", "suv"],
@@ -164,7 +165,7 @@ describe("everyday queries", () => {
   });
 
   it("says a model year has no profile yet rather than implying coverage", () => {
-    expect(catalog.search("2019 corolla").hits[0]?.yearNote).toBe("No model-specific profile yet.");
+    expect(catalog.search("2019 elantra").hits[0]?.yearNote).toBe("No model-specific profile yet.");
   });
 });
 
@@ -477,6 +478,15 @@ describe("vehicle profiles", () => {
     const later = catalog.search("2023 accord");
     expect(later.hits[0]?.doc.id).toBe("model:honda/accord");
     expect(later.hits[0]?.yearNote).toBe("No verified profile for 2023. Profiles cover 2018–2022.");
+  });
+
+
+  it("resolves Corolla sedan years to the twelfth-generation profile", () => {
+    expect(topId("toyota corolla")).toBe(COROLLA_GEN12);
+    expect(topId("2022 corolla hybrid")).toBe(COROLLA_GEN12);
+    const earlier = catalog.search("2019 corolla");
+    expect(earlier.hits[0]?.doc.id).toBe("model:toyota/corolla");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2020–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
