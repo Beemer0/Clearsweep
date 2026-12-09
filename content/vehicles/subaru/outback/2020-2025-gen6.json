@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "id": "subaru/outback/2020-2025-gen6",
+  "make": "subaru",
+  "model": "outback",
+  "generation": {
+    "label": "6th generation, 2020–2025 (refreshed for 2023)",
+    "yearStart": 2020,
+    "yearEnd": 2025
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Subaru Debuts All-New Sixth-Generation 2020 Outback",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/1422/1/subaru-debuts-all-new-sixth-generation-2020-outback",
+      "reference": "Apr. 17, 2019: all-new sixth-generation SUV; 2.5-liter and 2.4-liter turbocharged BOXER engines",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Subaru Debuts Refreshed 2023 Outback SUV at New York International Auto Show",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/1887/1/subaru-debuts-refreshed-2023-outback-suv-new-york",
+      "reference": "Apr. 13, 2022: refreshed 2023 Outback, updated styling",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Subaru Announces Pricing on 2025 Outback SUV and Legacy Sedan",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/2155/1/subaru-announces-pricing-2025-outback-suv-legacy-sedan",
+      "reference": "Apr. 11, 2024: 2025 Outback; 2.5-liter and 2.4-liter turbocharged BOXER engines",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Subaru Debuts All-New 2026 Outback",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/2309/subaru-debuts-all-new-2026-outback-bold-new",
+      "reference": "Apr. 16, 2025: the all-new, seventh-generation Outback for 2026",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Outback Owner's Manual (Subaru Canada online edition, MSA5M2004A)",
+      "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+      "url": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617",
+      "reference": "Covers Legacy and Outback; Subaru Canada's Owner's Manuals page links this edition",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "ob-under-floor-storage",
+      "title": "Under-floor storage compartment with the spare tire and tools beneath",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the floor",
+        "Under-floor storage compartment"
+      ],
+      "summary": "The subfloor storage compartment (2025: if equipped) is under the cargo floor and opens by pulling the tab or handle up; its lid can be hooked up. The lifting cargo cover can be stowed in it and the maintenance tools are stored in it. The temporary spare tire is stored under the under-floor storage compartment: the compartment is taken out and an attaching bolt turned to remove the spare.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the tab or handle up to open the lid, and hook it up.",
+        "Light the compartment and look before reaching in; check the maintenance tools and, if stowed, the cargo cover.",
+        "To see the spare, lift the compartment out as the manual describes and look beneath it.",
+        "Refit the compartment and lid and check they sit flat."
+      ],
+      "normalIndicators": [
+        "Maintenance tools in the compartment; temporary spare beneath it"
+      ],
+      "anomalyIndicators": [
+        "Compartment shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Outback Owner's Manual (Subaru Canada online edition, MSA5M2004A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617",
+        "reference": "Under-Floor Storage Compartment, pp. 314–315; Lifting Cargo Cover, p. 312; Spare Tire and Tools, pp. 443, 445, 447",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outback Owner's Manual (Subaru Canada online edition, MSA5M2504A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2025-outback-owners-manual/0008821001718224549",
+          "reference": "Under-Floor Storage Compartment, pp. 349–350; Lifting Cargo Cover, p. 347; Spare Tire and Tools, pp. 485–489",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "ob-center-console",
+      "title": "Center console box (upper and lower compartments)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console box"
+      ],
+      "summary": "The center console box has a two-layer structure with an upper and a lower compartment, opened with separate levers (drawing labels: upper lid lever, upper and lower lid lever).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the upper compartment with its lever; light it and look before reaching in.",
+        "Open the lower compartment with the other lever; light it and look before reaching in.",
+        "Compare the compartments' depth with the outside of the console."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Outback Owner's Manual (Subaru Canada online edition, MSA5M2004A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617",
+        "reference": "Storage Compartment: Center Console, p. 299",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outback Owner's Manual (Subaru Canada online edition, MSA5M2504A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2025-outback-owners-manual/0008821001718224549",
+          "reference": "Storage Compartment: Center Console, p. 333",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "ob-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "The glove box locks by inserting the key and turning it; on models with keyless access, the emergency key locks and unlocks it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals place the front passenger's SRS frontal airbag near the top of the dashboard, with an \"SRS AIRBAG\" mark on the right corner of the dashboard, and an airbag warning tag on the glove box lid. Do not place objects on the dashboard or pry it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock with the key (or emergency key) if needed and open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard."
+      ],
+      "normalIndicators": [
+        "Airbag warning tag on the glove box lid (factory)"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Outback Owner's Manual (Subaru Canada online edition, MSA5M2004A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617",
+        "reference": "Storage Compartment: Glove Box, p. 299; SRS Airbag Components, p. 83; airbag tag, p. 85",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outback Owner's Manual (Subaru Canada online edition, MSA5M2504A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2025-outback-owners-manual/0008821001718224549",
+          "reference": "Storage Compartment: Glove Box, p. 333; SRS Airbag Components, p. 89; airbag tag, p. 91",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
