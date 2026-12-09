@@ -175,7 +175,7 @@ Each requirement lists its acceptance criteria (AC).
 
 ### FR-13 Accessibility and input
 - AC: Fully keyboard operable; visible focus rings; skip-to-content link; landmarks; reduced motion respected.
-- AC: Every interactive target ≥ 44×44 px. Works with gloves on touchscreen MDTs; no hover-only interactions.
+- AC: Every interactive target ≥ 44×44 px. Works with gloves on touchscreen laptops; no hover-only interactions.
 
 ## 10. Non-functional requirements
 

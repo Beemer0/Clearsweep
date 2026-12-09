@@ -49,7 +49,7 @@ content/
 
 ## 3. Enums
 
-Values are exact and case-sensitive. User-facing labels live in code (`src/lib/zones.ts`, `src/lib/hazards.ts`), not in content, except the per-baseline zone label override in §4.5.
+Values are exact and case-sensitive. User-facing labels live in code (`src/lib/labels.ts`, `src/lib/hazards.ts`), not in content, except the per-baseline zone label override in §4.5.
 
 ```ts
 // src/schemas/enums.ts
@@ -628,4 +628,4 @@ Besides the rule codes below, reports use:
 
 - Adding an optional field does not change `schemaVersion`.
 - A breaking change (renaming or removing a field, changing an enum, tightening a rule that existing content fails) bumps `schemaVersion`, adds `docs/migrations/NNNN-<name>.md`, migrates every content file in the same PR, and updates this document.
-- Changing `ZoneId` or `SafetyHazard` is always breaking. It must also update the SVG schematics, `src/lib/zones.ts` / `src/lib/hazards.ts`, the print stylesheet, and PRD.md.
+- Changing `ZoneId` or `SafetyHazard` is always breaking. It must also update the SVG schematics, `src/lib/labels.ts` / `src/lib/hazards.ts`, the print stylesheet, and PRD.md.
