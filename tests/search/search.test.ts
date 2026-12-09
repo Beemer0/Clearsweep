@@ -23,6 +23,7 @@ const TAHOE_2021 = "vehicle:chevrolet/tahoe/2021-present-my2021";
 const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
+const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -372,6 +373,14 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2019 yukon");
     expect(earlier.hits[0]?.doc.id).toBe("model:gmc/yukon");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2021–present.");
+  });
+
+  it("resolves Escalade and Escalade ESV years to the fifth-generation profile", () => {
+    expect(topId("cadillac escalade")).toBe(ESCALADE_GEN5);
+    expect(topId("2025 escalade esv")).toBe(ESCALADE_GEN5);
+    const earlier = catalog.search("2020 escalade");
+    expect(earlier.hits[0]?.doc.id).toBe("model:cadillac/escalade");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
