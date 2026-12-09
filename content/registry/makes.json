@@ -96,6 +96,7 @@
       "models": [
         { "id": "bronco", "name": "Bronco", "bodyType": "suv" },
         { "id": "bronco-sport", "name": "Bronco Sport", "bodyType": "suv" },
+        { "id": "crown-victoria", "name": "Crown Victoria", "bodyType": "sedan" },
         { "id": "e-series", "name": "E-Series", "bodyType": "cargo_van" },
         { "id": "edge", "name": "Edge", "bodyType": "suv" },
         { "id": "escape", "name": "Escape", "bodyType": "suv" },

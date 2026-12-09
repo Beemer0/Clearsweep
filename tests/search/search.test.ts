@@ -114,6 +114,7 @@ describe("everyday patrol queries", () => {
     // Bare names: "dodge …" also lists the Grand Caravan profile, so hasProfileMatch would be true.
     ["challenger", "model:dodge/challenger", "sedan"],
     ["journey", "model:dodge/journey", "suv"],
+    ["crown vic", "model:ford/crown-victoria", "sedan"],
     ["ford edge", "model:ford/edge", "suv"],
     ["ford escape", "model:ford/escape", "suv"],
     ["ford focus", "model:ford/focus", "sedan"],
