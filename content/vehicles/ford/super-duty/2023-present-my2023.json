@@ -337,8 +337,9 @@
       ],
       "summary": "The manuals' under-hood overviews label two batteries on the 6.7L diesel and one on each gas engine, and warn that the vehicle may have more than one battery. Ford's 2026 specifications list dual AGM batteries as standard with the diesel engine.",
       "safetyHazards": [
-        "none_noted"
+        "hot_components"
       ],
+      "safetyNote": "The manuals say not to work on a hot engine, warn that batteries produce explosive gases (keep flames and sparks away) and contain sulfuric acid, and that the vehicle may have more than one battery. Look only: do not touch the batteries or their cables.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "With the hood open, find each battery using the manual's under-hood overview for the engine fitted.",
@@ -360,7 +361,7 @@
         "title": "2023 Super Duty Owner's Manual",
         "publisher": "Ford Motor Company",
         "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2023_Ford_Super_Duty_Owners_Manual_version_1_om_EN-US.pdf",
-        "reference": "Under Hood Overview (6.7L Diesel, 6.8L, 7.3L), pp. 441–443; 12V Battery, p. 456",
+        "reference": "Maintenance Precautions, p. 440; Under Hood Overview, pp. 441–443; 12V Battery Precautions, p. 456",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -369,7 +370,7 @@
           "title": "2027 Super Duty Owner's Manual",
           "publisher": "Ford Motor Company",
           "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-SuperDuty-OM-enUSA-V1.pdf",
-          "reference": "Under Hood Overview, pp. 435–436; 12V Battery, p. 455",
+          "reference": "Maintenance Precautions, p. 434; Under Hood Overview, pp. 435–436; 12V Battery Precautions, p. 455",
           "accessedDate": "2026-12-09"
         },
         {

@@ -136,6 +136,9 @@ describe("alias search", () => {
     ["models", "model:tesla/model-s"],
     ["modelx", "model:tesla/model-x"],
     ["modely", MODEL_Y_GEN1],
+    ["escalade esv", ESCALADE_GEN5],
+    ["prius prime", PRIUS_2023],
+    ["grand cherokee l", GRAND_CHEROKEE_GEN5],
     ["titan xd", "model:nissan/titan"],
   ])("%s → %s", (query, expected) => {
     expect(topId(query)).toBe(expected);

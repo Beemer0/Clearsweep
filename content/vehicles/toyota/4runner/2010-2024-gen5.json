@@ -263,18 +263,10 @@
         "title": "Toyota 2010 4Runner Owners Manual (OM35A36U)",
         "publisher": "Toyota",
         "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35A36U/pdf/OM35A36U.pdf",
-        "reference": "List of storage features, p. 416; Console box, p. 418; Coin holder, Tissue pocket, Pen holder, pp. 419–421",
+        "reference": "Console box, p. 418; Coin holder, Tissue pocket, Pen holder, pp. 419–421; Power outlets (120V AC), p. 439",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
-        {
-          "type": "oem_owners_manual",
-          "title": "Toyota 2010 4Runner Owners Manual (OM35A36U)",
-          "publisher": "Toyota",
-          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35A36U/pdf/OM35A36U.pdf",
-          "reference": "Power outlets (120V AC), p. 439",
-          "accessedDate": "2026-12-09"
-        },
         {
           "type": "oem_owners_manual",
           "title": "Toyota 2024 4Runner Owner's Manual USA and Canada Only (OM35C03U)",

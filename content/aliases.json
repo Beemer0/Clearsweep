@@ -48,6 +48,9 @@
     { "alias": "models", "make": "tesla", "model": "model-s" },
     { "alias": "modelx", "make": "tesla", "model": "model-x" },
     { "alias": "modely", "make": "tesla", "model": "model-y" },
+    { "alias": "escalade esv", "make": "cadillac", "model": "escalade" },
+    { "alias": "prius prime", "make": "toyota", "model": "prius" },
+    { "alias": "grand cherokee l", "make": "jeep", "model": "grand-cherokee" },
 
     { "alias": "truck", "baseline": "pickup" },
     { "alias": "crossover", "baseline": "suv" },

@@ -6,7 +6,7 @@ A free, open-source, read-only technical training reference of factory vehicle v
 - Hazards first: every entry leads with its safety hazards.
 - Verified or absent: every vehicle-specific fact cites its source and verification level.
 
-**Status:** pre-release (0.1). In place: the six body-type guides, search and the make/model/year picker, 18 verified vehicle generation profiles across all five body types (Hybrid and EV profiles also draw on the EV/Hybrid guide) plus one shared platform, the About page, the print field sheet, offline use after one visit, and the Playwright end-to-end suite (M1–M4, M6, most of M5). In progress: the rest of the M5 accessibility pass. Not yet deployed.
+**Status:** pre-release (0.1). In place: the six guides (five body types plus the EV/Hybrid guide), search and the make/model/year picker, 47 verified vehicle generation profiles across all five body types, 4 shared platforms, the About page, the print field sheet, offline use after one visit, and the Playwright end-to-end suite (M1–M4, M6, most of M5). In progress: the rest of the M5 accessibility pass. Not yet deployed.
 
 ## Docs
 
