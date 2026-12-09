@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "id": "nissan/rogue/2021-present-gen3",
+  "make": "nissan",
+  "model": "rogue",
+  "generation": {
+    "label": "3rd generation, 2021–present (refreshed for 2024)",
+    "yearStart": 2021,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2021 Nissan Rogue Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/2021-nissan-rogue-press-kit",
+      "reference": "July 8, 2020: all-new Rogue on an all-new platform; 2.5-liter 4-cylinder; midsize SUV",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Nissan announces Canadian pricing for the all-new 2021 Rogue",
+      "publisher": "Nissan Canada Inc. (Nissan News)",
+      "url": "https://canada.nissannews.com/en-CA/releases/nissan-announces-canadian-pricing-for-the-all-new-2021-rogue",
+      "reference": "Aug. 18, 2020: the Rogue enters its third generation",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2022 Rogue to feature Nissan's all-new 1.5-liter VC-Turbo engine",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/releases/2022-rogue-to-feature-nissans-all-new-15-liter-vc-turbo-engine",
+      "reference": "Nov. 17, 2021: 1.5-liter VC-Turbo 3-cylinder across the lineup",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2024 Nissan Rogue Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/releases/2024-nissan-rogue-press-kit",
+      "reference": "Oct. 16, 2023: exterior refresh for 2024",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Nissan Rogue Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/2027-nissan-rogue-press-kit",
+      "reference": "Sept. 21, 2026: 2027 Rogue, 1.5-liter VC-Turbo",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Nissan Rogue Owner's Manual and Maintenance Information",
+      "publisher": "Nissan North America, Inc.",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2027/2027-nissan-rogue-owner-manual.pdf",
+      "reference": "Back cover T33-D, as on the 2021 manual; KR15DDT engine",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "rog-adjustable-luggage-floor",
+      "title": "Adjustable luggage floor and the luggage under space (if equipped)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage area",
+        "Floor",
+        "Adjustable luggage boards"
+      ],
+      "summary": "If equipped, the adjustable luggage floor uses luggage boards that can be set in different positions (two-stage and vertical modes); pulling off the rear board opens the luggage under space. The manuals limit the load floor in its upper position to 165 lbs (75 kg). Nissan's press material calls it the Divide-N-Hide cargo system.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Release the locks on both sides of the rear luggage board as the manual shows, and lift or remove the boards.",
+        "Light the luggage under space and look before reaching in.",
+        "Refit the boards and check that they sit flat and lock."
+      ],
+      "normalIndicators": [
+        "Boards sit flat and lock in their positions"
+      ],
+      "anomalyIndicators": [
+        "Under-floor space shallower than expected",
+        "Non-factory fasteners, tape or adhesive on the boards"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (2021: SL and Platinum; 2027: Platinum, per Nissan News)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Nissan Rogue Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2021/2021-nissan-rogue-owner-manual.pdf",
+        "reference": "Adjustable luggage floor, pp. 2-75 to 2-77",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2027/2027-nissan-rogue-owner-manual.pdf",
+          "reference": "Adjustable luggage floor, pp. 153–155",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Nissan Rogue Quick Reference Guide",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2021/2021-nissan-rogue-quick-reference-guide.pdf",
+          "reference": "Adjustable cargo floor, p. 19",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2021 Nissan Rogue Press Kit",
+          "publisher": "Nissan North America, Inc. (Nissan News)",
+          "url": "https://usa.nissannews.com/en-US/releases/2021-nissan-rogue-press-kit",
+          "reference": "July 8, 2020: Divide-N-Hide cargo system",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "rog-spare-jack-storage",
+      "title": "Spare tire, jack and tools under the luggage board",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage area",
+        "Under the luggage board",
+        "Spare tire and storage"
+      ],
+      "summary": "The manuals say the jack, jacking tools and spare tire are stored in the storage in the luggage area, under the luggage board(s); a storage door comes off by pressing its two release tabs. The 2021 quick reference guide places the jack in the storage compartment to the left inside the storage area. The 2027 manual says vehicles with the emergency tire puncture repair kit have no spare tire.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the luggage board(s).",
+        "Remove the storage door by pressing its two release tabs.",
+        "Light the storage and look before reaching in; check the jack, tool bag and spare (or repair kit).",
+        "Refit the door and boards."
+      ],
+      "normalIndicators": [
+        "Spare held by its clamp; tool bag in the storage area"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Non-factory fasteners or tape in the storage"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Nissan Rogue Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2021/2021-nissan-rogue-owner-manual.pdf",
+        "reference": "Changing a flat tire, pp. 6-5 to 6-6",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2027/2027-nissan-rogue-owner-manual.pdf",
+          "reference": "Changing a flat tire, pp. 406–408; Repairing a flat tire, p. 411",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Nissan Rogue Quick Reference Guide",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2021/2021-nissan-rogue-quick-reference-guide.pdf",
+          "reference": "Jack/tool storage, p. 22",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "rog-console-box",
+      "title": "Center console box (two lids)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Console box"
+      ],
+      "summary": "To open the console box lids, push the knob rearward; to close, push each lid down until the lock latches. Nissan's press material describes it as a butterfly-opening console.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "If equipped, the front central side air bag is located in the inside of the driver's seatback. The manuals say no object should be placed between the seat cushion and the center console.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the knob rearward to open the lids.",
+        "Light the console box and look at its floor and walls before reaching in.",
+        "Close each lid until it latches."
+      ],
+      "normalIndicators": [
+        "Both lids open on the knob and latch closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Nissan Rogue Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2021/2021-nissan-rogue-owner-manual.pdf",
+        "reference": "Console box, p. 2-78; front central side air bag, p. 1-64; seating precautions, p. 1-54",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2027/2027-nissan-rogue-owner-manual.pdf",
+          "reference": "Console box, p. 156; front central side air bag, p. 72",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2021 Nissan Rogue Press Kit",
+          "publisher": "Nissan North America, Inc. (Nissan News)",
+          "url": "https://usa.nissannews.com/en-US/releases/2021-nissan-rogue-press-kit",
+          "reference": "July 8, 2020: butterfly-opening front center console",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "rog-lower-console-tray",
+      "title": "Lower console tray under the center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Under the center console",
+        "Lower console tray"
+      ],
+      "summary": "A lower console tray sits under the center console; the manuals say not to place objects in it that could be thrown about during sudden braking or a collision. Nissan's press material describes extra storage space under the floating center console.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the lower console tray from each side and look before reaching in.",
+        "Lift out loose items by hand; do not pry the console trim."
+      ],
+      "anomalyIndicators": [
+        "Tray floor higher than expected",
+        "Non-factory wiring, tape or fasteners under the console"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Nissan Rogue Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2021/2021-nissan-rogue-owner-manual.pdf",
+        "reference": "Lower console tray, p. 2-78",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2027/2027-nissan-rogue-owner-manual.pdf",
+          "reference": "Lower console tray, p. 156",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "rog-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "To open the glove box, pull the handle; to close, push the lid in until the lock latches. No key lock is described.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger supplemental front-impact air bag is mounted in the instrument panel above the glove box, and knee air bags are in the knee bolster on the driver's and front passenger's sides. The manuals say not to place objects on the instrument panel or between the knee bolster and the seat.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the instrument panel or the knee bolster."
+      ],
+      "normalIndicators": [
+        "Lid opens on its handle and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Nissan Rogue Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2021/2021-nissan-rogue-owner-manual.pdf",
+        "reference": "Glove box, p. 2-77; front air bags, p. 1-54; knee air bags, pp. 1-62 to 1-63",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2027/2027-nissan-rogue-owner-manual.pdf",
+          "reference": "Glove box, p. 155; front air bags, p. 64; knee air bags, pp. 71–72",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}

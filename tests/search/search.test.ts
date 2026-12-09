@@ -24,6 +24,7 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const ROGUE_GEN3 = "vehicle:nissan/rogue/2021-present-gen3";
 const SIENNA_GEN4 = "vehicle:toyota/sienna/2021-present-gen4";
 const ODYSSEY_GEN5 = "vehicle:honda/odyssey/2018-present-gen5";
 const TACOMA_GEN3 = "vehicle:toyota/tacoma/2016-2023-gen3";
@@ -445,6 +446,15 @@ describe("vehicle profiles", () => {
     expect(topId("2024 sienna")).toBe(SIENNA_GEN4);
     const earlier = catalog.search("2020 sienna");
     expect(earlier.hits[0]?.doc.id).toBe("model:toyota/sienna");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
+  });
+
+
+  it("resolves Rogue years to the third-generation profile", () => {
+    expect(topId("nissan rogue")).toBe(ROGUE_GEN3);
+    expect(topId("2023 rogue")).toBe(ROGUE_GEN3);
+    const earlier = catalog.search("2020 rogue");
+    expect(earlier.hits[0]?.doc.id).toBe("model:nissan/rogue");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
   });
 
