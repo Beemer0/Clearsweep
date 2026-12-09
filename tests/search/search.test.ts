@@ -9,6 +9,7 @@ const GRAND_CARAVAN = "vehicle:dodge/grand-caravan/2011-2020-gen5";
 const RAM_1500_DT = "vehicle:ram/1500/2019-present-dt";
 const CRV_GEN6 = "vehicle:honda/cr-v/2023-2027-gen6";
 const WRANGLER_JL = "vehicle:jeep/wrangler/2018-present-jl";
+const MODEL_Y_GEN1 = "vehicle:tesla/model-y/2020-2024-gen1";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -94,7 +95,7 @@ describe("alias search", () => {
     ["model3", "model:tesla/model-3"],
     ["models", "model:tesla/model-s"],
     ["modelx", "model:tesla/model-x"],
-    ["modely", "model:tesla/model-y"],
+    ["modely", MODEL_Y_GEN1],
     ["titan xd", "model:nissan/titan"],
   ])("%s → %s", (query, expected) => {
     expect(topId(query)).toBe(expected);
@@ -265,6 +266,13 @@ describe("vehicle profiles", () => {
 
     expect(response.hits[0]?.doc.id).toBe("vehicle:chrysler/pacifica/2017-present-gen2");
     expect(response.hasProfileMatch).toBe(true);
+  });
+
+  it("resolves a Model Y year to the 2020–2024 profile and explains a later year", () => {
+    expect(topId("2022 tesla model y")).toBe(MODEL_Y_GEN1);
+    const later = catalog.search("2025 model y");
+    expect(later.hits[0]?.doc.id).toBe("model:tesla/model-y");
+    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2025. Profiles cover 2020–2024.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {

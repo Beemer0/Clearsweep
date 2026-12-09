@@ -1,0 +1,659 @@
+{
+  "schemaVersion": 1,
+  "id": "tesla/model-y/2020-2024-gen1",
+  "make": "tesla",
+  "model": "model-y",
+  "generation": {
+    "label": "2020–2024 Model Y (before the Model Y 2025+)",
+    "yearStart": 2020,
+    "yearEnd": 2024
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "EV"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_owners_manual",
+      "title": "Owner's Manuals: Choose your vehicle",
+      "publisher": "Tesla, Inc.",
+      "url": "https://www.tesla.com/ownersmanual/",
+      "reference": "Lists '2020-2024 Model Y' separately from 'Model Y' (the Model Y 2025+ manual)",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "Model Y 2020-2024 Owner's Manual: locale selector",
+      "publisher": "Tesla, Inc.",
+      "url": "https://www.tesla.com/ownersmanual/index-model-y-2024.html",
+      "reference": "North America: United States (English); Canada (English, Français)",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+      "publisher": "Tesla, Inc.",
+      "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-E414862C-CFA1-4A0B-9548-BE21C32CAA58.html",
+      "reference": "Subsystems: Motor Type(s); Battery - High Voltage (liquid-cooled lithium ion)",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Model Y Emergency Response Guide",
+      "publisher": "Tesla, Inc.",
+      "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/Model_Y_Emergency_Response_Guide_en.pdf",
+      "reference": "Cover 'Tesla Model Y Electric', version 001; response sheet 'From 2020 -- Present' (PDF pp. 1, 3)",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "First Responders Information for Vehicles and Charging Products",
+      "publisher": "Tesla, Inc.",
+      "url": "https://www.tesla.com/firstresponders/vehicles-charging#modely",
+      "reference": "Model Y: '2020-2024 Model Y Documents' (ERG, rescue sheets, owner's manual)",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Model Y – Electric Midsize SUV",
+      "publisher": "Tesla, Inc.",
+      "url": "https://www.tesla.com/modely",
+      "reference": "Page title (current Model Y line page)",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [
+    {
+      "id": "my-front-trunk",
+      "title": "Front trunk (frunk)",
+      "zone": "engine_bay_firewall",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Front trunk"
+      ],
+      "summary": "Storage compartment under the hood, in the space an engine would normally occupy. With the vehicle in Park it is released from the touchscreen, key fob or mobile app, then the hood is pulled open by hand. The tow eye is stowed here. Without low-voltage power it cannot be released this way; the owner's manual documents a separate no-power procedure.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The ERG places the front drive unit (Dual Motor) between the front wheels and lists high-voltage cabling and the A/C compressor among high-voltage components. Do not pry out liners or panels around the compartment.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Check that no one is near the hood, then, with the vehicle in Park, release the front trunk from the touchscreen, key fob or mobile app and pull the hood open.",
+        "Light the whole compartment and look before reaching in; use a mirror for areas you cannot see.",
+        "Confirm the tow eye is in the front trunk.",
+        "Close the hood by lowering it onto the latches and pressing down with both hands on the front of the hood; never slam it."
+      ],
+      "normalIndicators": [
+        "Tow eye stowed in the front trunk"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-356E0168-47E5-400F-AD83-4F1B86C7D991.html",
+        "reference": "Storage Areas > Front Trunk: Opening; Closing",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FA9E3DC9-805C-45BD-A64D-C4B3F491B8C0.html",
+          "reference": "Instructions for Transporters: Pull Onto Flatbed Truck From Front (tow eye location)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-34181E3A-B4A7-4658-906A-38C6647B5664.html",
+          "reference": "In Case of Emergency > Opening the Hood with No Power",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model Y Emergency Response Guide",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/Model_Y_Emergency_Response_Guide_en.pdf",
+          "reference": "Opening the Hood with Power p. 14; HV Components p. 19; Drive Units p. 21 (PDF pp. 16, 21, 23)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "my-low-voltage-battery-bay",
+      "title": "Low-voltage battery under the rear underhood panel",
+      "zone": "engine_bay_firewall",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Under the hood",
+        "Rear of the front-trunk area, next to the windshield",
+        "Under the clipped access panel"
+      ],
+      "summary": "The low-voltage battery sits under a clipped plastic panel at the rear of the front-trunk area, next to the windshield. The manual calls it the maintenance panel or underhood apron; the ERG calls it the access panel. It lifts off by hand. Fremont-built vehicles from before about December 2021 have a lead-acid battery, later ones a lithium-ion battery (Controls > Software > Additional Vehicle Information shows which). Space here is limited.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The ERG places the first-responder loop here, a low-voltage circuit that feeds the airbag circuit and the high-voltage contactors. Touch, cut or disconnect nothing; treat it as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the front trunk (see the front trunk card).",
+        "Pull the panel at the rear of the front-trunk area upward by hand until its clips let go.",
+        "Look only, with a light: the battery, wiring and the first-responder loop should be in their factory positions.",
+        "Do not touch the battery terminals, the loop or any cable, and do not remove further parts such as the HEPA filter (if equipped).",
+        "Refit the panel and press it down until the clips hold."
+      ],
+      "anomalyIndicators": [
+        "Cut, spliced or re-routed wiring",
+        "Non-factory items, tape or fasteners under the panel"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-3567D5F4-A5F4-4323-8BE0-023D5438FFC6.html",
+        "reference": "In Case of Emergency > Jump Starting: Lead-Acid and Lithium-Ion sections (maintenance panel)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model Y Emergency Response Guide",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/Model_Y_Emergency_Response_Guide_en.pdf",
+          "reference": "Access p. 7; Cable Cut p. 8; Battery Low-Voltage pp. 9, 22 (PDF pp. 9, 10, 11, 24)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-ECA7C07B-7944-496B-8FC5-12762BF061F1.html",
+          "reference": "Parts and Accessories > Replacing the Low Voltage Lead-Acid Battery (underhood apron)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "my-center-console",
+      "title": "Center console compartments",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "Console between the front seats with two storage compartments: a front one whose cover slides forward and a main one whose cover pulls upward. Two USB ports are on the rear wall of the front compartment and a low-voltage power outlet is in the console's rear compartment. The console also houses the key-card RFID transmitter and a wireless phone charger (if equipped).",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The high-voltage battery is under the cabin floor; the ERG warns never to push on the floor pan. Some vehicles, depending on build date, have a seat-mounted airbag in the inside of the driver's seat, beside the console.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Slide the front compartment cover forward.",
+        "Pull the main compartment cover upward, keeping fingers clear of its opening edge and hinge.",
+        "Light each compartment and look before reaching in; use a mirror for the back walls.",
+        "Check the USB ports on the front compartment's rear wall and the power outlet in the rear compartment.",
+        "Do not pry the console or force its base or the floor around it."
+      ],
+      "normalIndicators": [
+        "Two USB ports on the front compartment's rear wall",
+        "Power outlet in the console's rear compartment"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory screws, tape or wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-9D326633-5F44-4F41-8852-FD6A4C966267.html",
+        "reference": "Storage Areas > Interior Storage: Center Console",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-7F07443D-5107-4A5A-A9F1-E02FF14E4A9A.html",
+          "reference": "Interior Electronics: USB Ports; Wireless Phone Charger; Low Voltage Power Outlet",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-A927360F-08D3-4F85-A0B8-C9DB7D1373CA.html",
+          "reference": "Airbags: Location of Airbags (seat-mounted airbag note); Types of Airbags",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model Y Emergency Response Guide",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/Model_Y_Emergency_Response_Guide_en.pdf",
+          "reference": "High Voltage Battery Pack: Pushing on the Floor Pan, p. 20 (PDF p. 22)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "my-glovebox",
+      "title": "Glovebox",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glovebox"
+      ],
+      "summary": "Glovebox in the passenger side of the instrument panel. It opens from the touchscreen (Controls > Glovebox) and closes by pushing it up until it clicks. An optional 4-digit Glovebox PIN can protect it, and it locks when the car is locked with the app, key card or Walk-Away Door Lock, or in Valet mode. Depending on build date it has a USB port with a pre-formatted flash drive.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manual's airbag diagram shows the passenger front airbag and a knee airbag in the passenger side of the instrument panel, where the glovebox is. Do not place objects on or near airbag covers.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glovebox from the touchscreen: Controls > Glovebox (a PIN may be required).",
+        "Light the interior and look before reaching in; check the back wall and the USB port (if equipped).",
+        "Do not pry the glovebox or the instrument panel around it: airbags are in this area.",
+        "Push it up to close it until it latches."
+      ],
+      "normalIndicators": [
+        "USB port with a pre-formatted flash drive (depending on build date)",
+        "Tesla Roadside Assistance Guide"
+      ],
+      "anomalyIndicators": [
+        "Liner or back wall not seated",
+        "Non-factory screws, tape or wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-9D326633-5F44-4F41-8852-FD6A4C966267.html",
+        "reference": "Storage Areas > Interior Storage: Glovebox",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-A5F2B9D0-E7C8-40F5-9642-58F3657B123E.html",
+          "reference": "Overview > Interior: front cabin diagram, callout Glovebox",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-7F07443D-5107-4A5A-A9F1-E02FF14E4A9A.html",
+          "reference": "Interior Electronics: USB Ports (glovebox USB port)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-A927360F-08D3-4F85-A0B8-C9DB7D1373CA.html",
+          "reference": "Airbags: Location of Airbags (diagram); Airbag Warnings",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model Y Emergency Response Guide",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/Model_Y_Emergency_Response_Guide_en.pdf",
+          "reference": "Airbags p. 10; Pushing the Vehicle p. 27 (PDF pp. 12, 29)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "my-rear-trunk-lower-compartment",
+      "title": "Rear trunk and lower compartment",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear trunk",
+        "Under the cargo cover",
+        "Lower trunk compartment"
+      ],
+      "summary": "The rear trunk has an upper cargo area and a lower compartment beneath a cargo cover, which pulls up by its strap and folds forward or lifts out. Some vehicles have a parcel shelf over the cargo area. Tesla limits the lower compartment to 88 lb (40 kg).",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The ERG places the rear drive unit between the rear wheels and lists the high-voltage busbars and the charge port among high-voltage components; the manual puts the charge port at the left rear. Do not pry out the compartment tub or trim.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Check the area around the liftgate, then, with the vehicle in Park, open it from the touchscreen, key fob, mobile app or the switch under its exterior handle.",
+        "Fold or remove the parcel shelf (if equipped).",
+        "Pull up the cargo cover by its strap, then fold it forward or lift it out.",
+        "Light the lower compartment and look before reaching in; check its floor and side walls.",
+        "Do not pry out the compartment tub or trim."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher or shallower than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-3667D28B-5B3B-49CE-A1C1-3D70AC60D9F6.html",
+        "reference": "Storage Areas > Rear Trunk: Opening; Parcel Shelf; Accessing the Cargo Area; Rear Trunk Load Limits",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model Y Emergency Response Guide",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/Model_Y_Emergency_Response_Guide_en.pdf",
+          "reference": "High Voltage Components p. 19; Drive Units p. 21 (PDF pp. 21, 23)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-BEE08D47-0CE0-4BDD-83F2-9854FB3D578F.html",
+          "reference": "Charging Instructions: Opening the Charge Port",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "my-left-trunk-side-trim",
+      "title": "Left rear trunk side trim (charge port release cable)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Rear trunk",
+        "Left side wall",
+        "Power outlet, seat-fold switches, release cable opening"
+      ],
+      "summary": "The left side wall of the rear trunk carries a low-voltage power outlet, the switches that fold the second-row seat backs, and, in a trim opening, the charge port's manual release cable with a ring or strap handle. The charge port, which the ERG lists as a high-voltage component, is on the left rear behind a door in the tail light assembly.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Tesla warns of electric shock if the release cable is misused or if orange high-voltage conductors are exposed. Look only: do not pull the cable or open the trim.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the liftgate and light the left side wall of the trunk.",
+        "Find the power outlet, the seat-fold switches and the release cable handle; the handle may sit recessed in the trim opening.",
+        "Look into the trim opening with a light or mirror; do not reach in, pull the cable or pry the trim.",
+        "Do not press the seat-fold switches while anyone is near the second-row seats: the seat backs swing forward with force."
+      ],
+      "normalIndicators": [
+        "Release cable handle (ring or strap) with nothing attached"
+      ],
+      "anomalyIndicators": [
+        "Trim loose or with non-factory fasteners",
+        "Exposed orange cables: stop and keep clear"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-BEE08D47-0CE0-4BDD-83F2-9854FB3D578F.html",
+        "reference": "Charging Instructions: Opening the Charge Port; Manually Releasing Charge Cable",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-9A3F0F72-71F4-433D-B68B-0A472A9359DF.html",
+          "reference": "Troubleshooting Alerts: charge port manual release cable (left-hand side of the trunk)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-7F07443D-5107-4A5A-A9F1-E02FF14E4A9A.html",
+          "reference": "Interior Electronics: Low Voltage Power Outlet",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-64C3BD83-0089-41A2-B9DD-9CDC0212D6AE.html",
+          "reference": "Front and Rear Seats (5- or 7-Seater): Folding Second Row Seat Backs",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model Y Emergency Response Guide",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/Model_Y_Emergency_Response_Guide_en.pdf",
+          "reference": "High Voltage Components p. 19 (PDF p. 21)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "my-rear-door-pocket-access",
+      "title": "Rear door pockets and release-cable access door",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear doors",
+        "Door pocket",
+        "Under the pocket mat: access door"
+      ],
+      "summary": "Each rear door has a door pocket with a removable mat at the bottom. On vehicles with a manual rear-door release, an access door under the mat, removed by pressing its red tab, covers a mechanical release cable. Not all Model Y vehicles have this release.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Pulling the release cable opens the door; the window does not lower and the window or trim can be damaged. Look only.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the rear door pocket and look before reaching in.",
+        "Lift out the mat from the bottom of the pocket.",
+        "If an access door is present, press its red tab to remove it and look inside with a light; do not pull the cable.",
+        "Put the access door and mat back as found, and compare the left and right doors."
+      ],
+      "anomalyIndicators": [
+        "Access door missing, loose or with non-factory fasteners",
+        "Left and right pockets of different depth"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Access door and cable only on vehicles with a manual rear-door release"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-AAD769C7-88A3-4695-987E-0E00025F64E0.html",
+        "reference": "In Case of Emergency > Opening Doors with No Power: Opening a Rear Door with No Power",
+        "accessedDate": "2026-12-08"
+      },
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "my-tow-eye-covers",
+      "title": "Front and rear tow eye covers",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Front and rear of the vehicle",
+        "Tow eye cover",
+        "Tow eye opening"
+      ],
+      "summary": "The front and rear of the vehicle each have a tow eye cover over the opening the tow eye fits into; the tow eye itself is stowed in the front trunk. A cover comes off by pushing its top-right edge so it tips inward. Behind the front cover are two wires (one red, one black) whose terminals release the hood latches.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Leave the wires behind the front cover in place: do not pull them out, cut them or connect anything to them.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push hard on the top-right edge of the cover so it tips inward, then ease the raised part out.",
+        "Light the opening and look in; do not reach in or pull out the wires behind the front cover.",
+        "Check that the tow eye is stowed in the front trunk.",
+        "Seat the cover back so it clicks in; at the front, tuck the wires back in first."
+      ],
+      "normalIndicators": [
+        "One red and one black wire in the front tow eye opening behind the cover"
+      ],
+      "anomalyIndicators": [
+        "Cover missing, loose or not snapping in",
+        "Non-factory items or tape in the opening"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-FA9E3DC9-805C-45BD-A64D-C4B3F491B8C0.html",
+        "reference": "Instructions for Transporters: Pull Onto Flatbed Truck From Front; From Rear",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-34181E3A-B4A7-4658-906A-38C6647B5664.html",
+          "reference": "In Case of Emergency > Opening the Hood with No Power (tow eye cover wires; refitting the cover)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-6C6C3944-9674-4E81-A0E8-94D60B6D87B9.html",
+          "reference": "Overview > Exterior: Front tow eye cover; Rear tow eye cover",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "my-underbody-hv-battery",
+      "title": "Underbody high-voltage battery pack",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the cabin floor",
+        "High-voltage battery pack"
+      ],
+      "summary": "A floor-mounted lithium-ion high-voltage battery takes up much of the undercarriage under the cabin floor. Orange high-voltage cables run along the underside of the pack, shielded by an extrusion. Tesla allows lifting only at designated body lift points, never under the battery or side rails.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Tesla: never breach, push on, lift or brace on the battery, and treat the pack and every orange cable as energized. Tesla states the pack itself stays energized at all times.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Inspect from the ground with a light and mirror; raise the vehicle only at Tesla's designated lift points.",
+        "Look along the pack's underside for damage, leaks (Tesla's coolant is blue) or attached items, without touching it.",
+        "Do not touch, pry, drill or attach anything to the pack, its shields or orange cables.",
+        "If you see exposed orange cables or damage, or notice smoke, popping or hissing, stop and keep clear."
+      ],
+      "normalIndicators": [
+        "Orange cables enclosed in the extrusion along the pack's underside"
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or attached items",
+        "Blue coolant leak or pack damage: keep clear"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model Y Emergency Response Guide",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/Model_Y_Emergency_Response_Guide_en.pdf",
+        "reference": "Lifting p. 6; Stored energy pp. 19-21; Fire Damage p. 24; p. 28 (PDF pp. 8, 21-23, 26, 30)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-9E6DD5CB-40BA-4A29-B20D-457303555037.html",
+          "reference": "Maintenance > Jacking and Lifting",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model Y Owner's Manual 2020–2024 (North America, en_us)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://www.tesla.com/ownersmanual/2020_2024_modely/en_us/GUID-8FA15856-1720-440F-838B-ACFBA8D7D608.html",
+          "reference": "Electric Vehicle Components: High Voltage Components",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}
