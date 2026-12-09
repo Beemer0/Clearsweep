@@ -1,0 +1,389 @@
+{
+  "schemaVersion": 1,
+  "id": "ford/super-duty/2023-present-my2023",
+  "make": "ford",
+  "model": "super-duty",
+  "generation": {
+    "label": "2023–present (all-new for 2023; F-250, F-350, F-450)",
+    "yearStart": 2023,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New Ford F-Series Super Duty Is Built Like Never Before",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2022/2023-ford-f-series-super-duty-reveal",
+      "reference": "Sept. 27, 2022: next-generation, all-new 2023 Super Duty; 6.8L and 7.3L gas V8, 6.7L Power Stroke diesel",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "What's New: 2027 Ford Super Duty",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/whats-new-2027-ford-super-duty",
+      "reference": "Mar. 10, 2026: 2027 Super Duty updates",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Super Duty Pickup Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Super_Duty_Pickups_Technical_Specifications_FINAL.pdf",
+      "reference": "Body on frame; Regular Cab, SuperCab, Crew Cab; 6.8L and 7.3L gas V8, 6.7L Power Stroke diesel",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Super Duty Owner's Manual",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2023_Ford_Super_Duty_Owners_Manual_version_1_om_EN-US.pdf",
+      "reference": "Footer 2023 Super Duty (TFH), Canada/United States",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Super Duty Owner's Manual",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-SuperDuty-OM-enUSA-V1.pdf",
+      "reference": "Footer Super Duty (TFH); engines 6.7L diesel and 7.3L gasoline",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "sd-rear-under-seat-storage",
+      "title": "Lockable, collapsible storage bin under the rear seat (if equipped)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat cushion"
+      ],
+      "summary": "If equipped, the rear seat has storage space under the seat cushion: lift the lever and flip up the cushion to reach the storage space and a power point. The bin expands by lifting its front panel and locking the front and side panels open, and collapses again; it has a removable divider and locks with the vehicle key (the cushion lock key is in the remote control). With Pro Power Onboard, the inverter's inlet and exhaust are near this compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock the cushion with the key from the remote control if it is locked, lift the lever and flip the cushion up.",
+        "Light the bin and look before reaching in; lift out the divider and look beneath it.",
+        "Check the area around the power point and, with Pro Power Onboard, the inverter inlet and exhaust, without disturbing them.",
+        "Return the bin and cushion as found."
+      ],
+      "normalIndicators": [
+        "Divider seats in the bin; panels lock open or fold flat",
+        "Inverter inlet and exhaust nearby (Pro Power Onboard)"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Non-factory fasteners, tape or wiring in the bin"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (Crew Cab per ford.com; removed with Pro Power 2 kW on XLT SuperCab)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Super Duty Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2023_Ford_Super_Duty_Owners_Manual_version_1_om_EN-US.pdf",
+        "reference": "Rear Seats, pp. 171–172; Under Seat Storage, pp. 199–200; Onboard Generator, p. 187",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Super Duty Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-SuperDuty-OM-enUSA-V1.pdf",
+          "reference": "Rear Seats, pp. 159–160; Under Seat Storage, pp. 186–187; Onboard Generator, p. 174",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "sd-front-center-storage",
+      "title": "Front center console or center-seat storage (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front, between the outer seats",
+        "Console or center-seat storage"
+      ],
+      "summary": "With a center console, push the button and lift to open (2027: a media bin behind a sliding door). With a front bench, a storage compartment is under the center seat cushion: unlock it with the key in the remote control, press the latch (2027: button) and lift the cushion.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Console: push the button and lift the lid; slide the media bin door forward (2027).",
+        "Bench: unlock with the remote control's key, release the cushion and lift it.",
+        "Light each space and look before reaching in."
+      ],
+      "normalIndicators": [
+        "Lids and cushion latch closed"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Super Duty Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2023_Ford_Super_Duty_Owners_Manual_version_1_om_EN-US.pdf",
+        "reference": "Center Console, p. 198; Front Under Seat Storage, pp. 198–199",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Super Duty Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-SuperDuty-OM-enUSA-V1.pdf",
+          "reference": "Center Console and Media Bin, p. 184; Front Under Seat Storage, p. 185",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "sd-glove-compartments",
+      "title": "Upper and lower glove compartments (lower lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Upper and lower glove compartments"
+      ],
+      "summary": "If equipped, the upper glove compartment opens with a button on the instrument panel; the lower one opens by pulling its latch or handle to the left and locks with the key. The passenger airbag on/off switch is in the glovebox.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger airbag on and off switch is in the glovebox; leave it as found. The manuals list driver and passenger airbag modules and say not to service, repair or modify the restraint system.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the button to open the upper compartment (if equipped); light it and look before reaching in.",
+        "Pull the lower compartment's latch to the left (unlock with the key if needed); light it and look before reaching in.",
+        "Do not change the passenger airbag switch or pry the instrument panel."
+      ],
+      "normalIndicators": [
+        "Passenger airbag switch inside (factory)",
+        "Tailgate removal kit or hitch pin sleeve may be stowed inside"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Super Duty Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2023_Ford_Super_Duty_Owners_Manual_version_1_om_EN-US.pdf",
+        "reference": "Storage: glove compartments, p. 197; Airbags, pp. 57, 59–61",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Super Duty Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-SuperDuty-OM-enUSA-V1.pdf",
+          "reference": "Storage: glove compartments, p. 183; Airbags, pp. 49, 51–53",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "sd-jack-and-tools",
+      "title": "Jack behind the rearmost seat and tools under the rear seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Behind the rearmost seat / under the rear seat",
+        "Jack and tools"
+      ],
+      "summary": "The jack is fastened to the floor pan behind the rearmost seat on the passenger side. The jack handle and lug wrench are fastened to the floor behind the driver seat on Regular Cab, or under the rear seat on the driver's side on SuperCab and Crew Cab.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the floor behind the rearmost seat on the passenger side and check the jack.",
+        "Check the tools behind the driver seat (Regular Cab) or under the rear seat on the driver's side (SuperCab, Crew Cab).",
+        "Look before reaching in; leave items fastened as found."
+      ],
+      "normalIndicators": [
+        "Jack fastened to the floor pan; tools fastened in place"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing with the space filled",
+        "Non-factory fasteners or tape at the mounts"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Tool location differs by cab (Regular vs. SuperCab/Crew Cab)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Super Duty Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2023_Ford_Super_Duty_Owners_Manual_version_1_om_EN-US.pdf",
+        "reference": "Changing a Road Wheel: location table, p. 510; Tire Change Procedure, p. 511",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Super Duty Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-SuperDuty-OM-enUSA-V1.pdf",
+          "reference": "Location table, p. 514; Tire Change Procedure, p. 515",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "sd-underbody-spare",
+      "title": "Spare tire under the truck, forward of the rear bumper",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Just forward of the rear bumper",
+        "Spare tire carrier"
+      ],
+      "summary": "On pickups the spare tire is under the vehicle, just forward of the rear bumper, on a winch carrier; a lock for it is at the rear bumper. The manuals say not to use impact tools or power tools over 200 RPM on the carrier winch.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and carrier from behind the truck with a light.",
+        "A correctly stowed spare sits tight against the underside and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure; do not use power or impact tools on the winch."
+      ],
+      "normalIndicators": [
+        "Spare held tight in the underbody storage area"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "trimNote": "Pickup trucks"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Super Duty Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2023_Ford_Super_Duty_Owners_Manual_version_1_om_EN-US.pdf",
+        "reference": "Location table, p. 510; Tire Change Procedure, pp. 511–512",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Super Duty Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-SuperDuty-OM-enUSA-V1.pdf",
+          "reference": "Location table, p. 514; Tire Change Procedure, p. 516",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "sd-engine-compartment-batteries",
+      "title": "Batteries in the engine compartment (two on diesel trucks; look only)",
+      "zone": "engine_bay_firewall",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Engine compartment",
+        "Batteries"
+      ],
+      "summary": "The manuals' under-hood overviews label two batteries on the 6.7L diesel and one on each gas engine, and warn that the vehicle may have more than one battery. Ford's 2026 specifications list dual AGM batteries as standard with the diesel engine.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the hood open, find each battery using the manual's under-hood overview for the engine fitted.",
+        "Look only: do not disconnect anything.",
+        "Note any wiring or objects that look non-factory around the batteries."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery terminals",
+        "Objects packed around a battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Two batteries with the 6.7L diesel"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Super Duty Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2023_Ford_Super_Duty_Owners_Manual_version_1_om_EN-US.pdf",
+        "reference": "Under Hood Overview (6.7L Diesel, 6.8L, 7.3L), pp. 441–443; 12V Battery, p. 456",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Super Duty Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-SuperDuty-OM-enUSA-V1.pdf",
+          "reference": "Under Hood Overview, pp. 435–436; 12V Battery, p. 455",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Super Duty Pickup Technical Specifications",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Super_Duty_Pickups_Technical_Specifications_FINAL.pdf",
+          "reference": "Batteries: dual 750-CCA AGM standard with the diesel engine",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
