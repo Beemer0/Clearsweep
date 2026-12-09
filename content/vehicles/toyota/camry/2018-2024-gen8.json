@@ -194,7 +194,253 @@
         }
       ],
       "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "camry8-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "Glove box in the instrument panel (placed in the manuals' storage-features drawing). It opens with a lever. The 2018 manuals show it locking with the key or mechanical key; the 2024 manuals mention no lock.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag and a front passenger knee airbag, and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever to open the glove box. On a 2018 model it may be locked: it unlocks with the key or mechanical key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel: the manuals' airbag warnings cover both."
+      ],
+      "normalIndicators": [
+        "Molded compartment that opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2018 Camry Owner's Manual (OM06122U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+        "reference": "Glove box, p. 374; SRS airbags, pp. 32, 38; Front passenger occupant classification system, p. 45",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Camry HV Owner's Manual (OM06123U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06123U/pdf/OM06123U.pdf",
+          "reference": "Glove box, p. 358; SRS airbags, pp. 34, 40; Front passenger occupant classification system, p. 47",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Camry Owner's Manual (OM06291U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+          "reference": "Glove box, p. 410 (PDF p. 411); SRS airbags, pp. 36, 42; Front passenger occupant classification system, p. 49",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Camry HV Owner's Manual (OM06293U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06293U/pdf/OM06293U.pdf",
+          "reference": "Glove box, p. 382; SRS airbags, pp. 34, 40; Front passenger occupant classification system, p. 47",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "camry8-console-box",
+      "title": "Console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console box"
+      ],
+      "summary": "The manuals list a console box (placed in their storage-features drawing). Push the knob to open it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the knob to open the console box.",
+        "Light the box and look at its floor and walls before reaching in."
+      ],
+      "normalIndicators": [
+        "Box floor sits flat; the lid latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2018 Camry Owner's Manual (OM06122U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+        "reference": "List of storage features, p. 373; Console box, p. 374",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Camry HV Owner's Manual (OM06123U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06123U/pdf/OM06123U.pdf",
+          "reference": "List of storage features, p. 357; Console box, p. 358",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Camry Owner's Manual (OM06291U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+          "reference": "List of storage features, p. 409; Console box, p. 410 (PDF pp. 410–411)",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Camry HV Owner's Manual (OM06293U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06293U/pdf/OM06293U.pdf",
+          "reference": "List of storage features, p. 381; Console box, p. 382",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "camry8-hybrid-12v-battery-trunk",
+      "title": "12-volt battery, right side of the trunk (Hybrid; look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Trunk",
+        "Right-hand side",
+        "12-volt battery cover"
+      ],
+      "summary": "On the Camry Hybrid the manuals state that the 12-volt battery is on the right-hand side of the trunk, under a cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the trunk and find the 12-volt battery cover on the right-hand side.",
+        "Look only: do not remove the cover or disconnect anything.",
+        "Light the area around the cover and look for anything non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery area",
+        "Tool marks or fresh adhesive on the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Camry HV Owner's Manual (OM06293U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06293U/pdf/OM06293U.pdf",
+        "reference": "12-volt battery: Location, p. 441",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Camry HV Owner's Manual (OM06123U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06123U/pdf/OM06123U.pdf",
+          "reference": "12-volt battery: Location, p. 424",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "camry8-hybrid-battery-air-intake",
+      "title": "Hybrid battery air intake vent, right side of the rear seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat, right side",
+        "Hybrid battery air intake vent"
+      ],
+      "summary": "The manuals place an air intake vent on the right side of the rear seat (2018: under it) that cools the hybrid battery (traction battery) under the rear seats. The service plug is under the right side of the rear seat.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The 2024 manual warns not to put a hand or leg in the air intake vent: a cooling fan or a high-voltage part can cause an electric shock, death or serious injury. Do not touch the service plug. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the vent and the area under the right side of the rear seat as high voltage.",
+        "Light the vent from outside and look only: do not put a hand, tool or probe into it, and do not remove its cover.",
+        "Note anything blocking the vent. The manuals say not to block it with anything such as a seat cover, plastic cover or luggage.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vent cover in place and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside the vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Camry HV Owner's Manual (OM06293U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06293U/pdf/OM06293U.pdf",
+        "reference": "Hybrid battery (traction battery) air intake vent, p. 83; High voltage precautions, p. 85; pp. 88, 469",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Camry HV Owner's Manual (OM06123U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06123U/pdf/OM06123U.pdf",
+          "reference": "Hybrid battery (traction battery) air intake vent, p. 78; High voltage precautions, p. 80; p. 83",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-09"
     }
   ],
-  "lastReviewed": "2026-12-08"
+  "lastReviewed": "2026-12-09"
 }
