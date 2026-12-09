@@ -24,6 +24,7 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const GLADIATOR_2020 = "vehicle:jeep/gladiator/2020-present-my2020";
 const DURANGO_GEN3 = "vehicle:dodge/durango/2011-present-gen3";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
@@ -396,6 +397,15 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2010 durango");
     expect(earlier.hits[0]?.doc.id).toBe("model:dodge/durango");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2010. Profiles cover 2011–present.");
+  });
+
+
+  it("resolves Gladiator years to the 2020–present profile", () => {
+    expect(topId("jeep gladiator")).toBe(GLADIATOR_2020);
+    expect(topId("2024 gladiator rubicon")).toBe(GLADIATOR_2020);
+    const earlier = catalog.search("2019 gladiator");
+    expect(earlier.hits[0]?.doc.id).toBe("model:jeep/gladiator");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2020–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {

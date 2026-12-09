@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "id": "jeep/gladiator/2020-present-my2020",
+  "make": "jeep",
+  "model": "gladiator",
+  "generation": {
+    "label": "2020–present (all-new for 2020; updated for 2024)",
+    "yearStart": 2020,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-new 2020 Jeep Gladiator: The Most Capable Jeep Truck Ever",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20427",
+      "reference": "Nov. 28, 2018: all-new 2020 Gladiator; 3.6-liter Pentastar V-6, 3.0-liter EcoDiesel V-6 offered in 2020",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "New 2021 Jeep Gladiator EcoDiesel",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=21845",
+      "reference": "July 10, 2020: 3.0-liter EcoDiesel V-6 available on Sport, Overland and Rubicon",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Press Kit: 2024 Jeep Gladiator",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=25289",
+      "reference": "Sept. 13, 2023: the new 2024 Gladiator, a midsize pickup; 3.6-liter Pentastar V-6",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "What's New for 2027: Jeep Gladiator",
+      "publisher": "Stellantis Media (FCA US LLC)",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=28121",
+      "reference": "2027: 3.6-liter V-6 only; lockable, removable rear underseat storage bin on Rubicon X and Mojave X",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Jeep Gladiator Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Gladiator/P138339_20_JT_OM_EN_USC_DIGITAL.pdf",
+      "reference": "Cover: \"All-new 2020 Gladiator Owner's Manual\"",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "glad-under-rear-seat-storage",
+      "title": "Storage under the rear seat (storage wall or locking bin), jack and tools",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat bottom"
+      ],
+      "summary": "Lifting the rear seat bottom into the Stadium Position gives access to the under-seat storage. If equipped, it is either a Non-Locking Storage Wall, with items placed behind the wall, or a Locking Storage Bin below the rear seats with two keyed locks (the same key as the glove compartment and center console) and three removable dividers. The jack and tools are stored under the right rear seat, and the 2020 manual describes a Fastener Bin there for door, windshield and hard top fasteners.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the rear seat bottom into the Stadium Position.",
+        "With a storage wall, light the space behind the wall and look before reaching in.",
+        "With a locking bin, unlock both keyed locks, open the bin, light it and look before reaching in; lift out the three dividers.",
+        "Check the jack and tools under the right rear seat and the fastener bin, and that each holds only its own items."
+      ],
+      "normalIndicators": [
+        "Jack and tools under the right rear seat",
+        "Fastener bin with door, windshield or hard top fasteners"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Non-factory fasteners, tape or adhesive around the bin or wall"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Storage wall or locking bin, if equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Jeep Gladiator Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Gladiator/P138339_20_JT_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Under Seat Storage, pp. 77–78; Fastener Bin, p. 79; Jack Location, p. 230",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Jeep Gladiator Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Gladiator/P138339_20_JT_OM_EN_USC_DIGITAL.pdf",
+          "reference": "60/40 Split Folding Rear Seat, p. 29",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Gladiator Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Gladiator/106135_27_JT_OM_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Split Folding Rear Seat, p. 38; Under Seat Storage, p. 97; Locking Storage Bin, pp. 97–98; Jack Location, p. 215",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Gladiator Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Gladiator/105148_27_JT_OH_EN_USC_DIGITAL_E1.pdf",
+          "reference": "Jack Location, p. 37",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "glad-rear-wall-storage",
+      "title": "Rear wall storage bin and wireless speaker behind the right rear seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Behind the right rear seat",
+        "Rear wall storage bin"
+      ],
+      "summary": "If equipped, a rear wall storage bin is behind the right rear seat; the rear seatback can be locked with the vehicle key to secure it. Rear wall netting is reached the same way. If equipped, the Jeep wireless speaker is also behind the right rear passenger seat and lifts out of its mount by a strap.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock the rear seatback with the vehicle key if it is locked, and fold it forward.",
+        "Light the rear wall storage bin and the netting and look before reaching in.",
+        "If the wireless speaker is fitted, check it sits in its mount; lift it out by its strap to see behind it."
+      ],
+      "normalIndicators": [
+        "Speaker held in its mount by the strap (if equipped)"
+      ],
+      "anomalyIndicators": [
+        "Bin or mount with non-factory fasteners or tool marks",
+        "Objects packed behind the netting or speaker mount"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Jeep Gladiator Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Gladiator/P138339_20_JT_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Folding The Rear Seats, p. 30; Rear Behind Seat Storage, p. 78; Rear Wall Netting, p. 79; Wireless Speaker, p. 355",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Gladiator Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Gladiator/106135_27_JT_OM_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Folding The Rear Seats, p. 39; Rear Behind Seat Storage, Rear Wall Netting, p. 98; Wireless Speaker, p. 99",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "glad-center-console",
+      "title": "Center console (upper and lower compartments, tool kit)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "The center console has an upper and a lower storage compartment, each opened by its own latch. The manuals keep the provided tool kit in the center console, and say the under-seat locking bin uses the same key as the center console.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the top latch to open the upper compartment; light it and look before reaching in.",
+        "Open the lower compartment with its latch; light it and look before reaching in.",
+        "Check that the tool kit holds only its tools."
+      ],
+      "normalIndicators": [
+        "Tool kit stowed in the console"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Jeep Gladiator Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Gladiator/P138339_20_JT_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Console Storage Compartment, p. 77; Provided Tools, p. 50; Locking Storage Bin, p. 78",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Gladiator Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Gladiator/106135_27_JT_OM_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Console Storage Compartment, p. 97; Provided Tools, p. 74",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "glad-glove-compartment",
+      "title": "Glove compartment (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "summary": "The glove compartment is on the passenger side of the instrument panel and opens with its release handle. The manuals say the mechanical flip key can lock and unlock it; the 2027 manual describes a lock cylinder worked with the emergency key in the key fob.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment, and the manuals show knee impact bolsters for the driver and passenger. They say not to drill, cut or tamper with the knee impact bolsters.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the release handle; if it is locked, use the mechanical (emergency) key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the instrument panel or the knee impact bolster."
+      ],
+      "normalIndicators": [
+        "Door opens and latches by hand; lock works with the key"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Jeep Gladiator Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Gladiator/P138339_20_JT_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Key Fob, p. 12; Glove Compartment, p. 77; Front Air Bags, p. 131; Knee Impact Bolsters, p. 137",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Gladiator Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Gladiator/106135_27_JT_OM_EN_USC_DIGITAL_E2.pdf",
+          "reference": "Key Fob, p. 15; Glove Compartment, pp. 96–97; Front Air Bags, p. 47; Knee Impact Bolsters, p. 54",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "glad-underbody-spare-winch",
+      "title": "Spare tire under the rear of the truck (winch and cable)",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire winch"
+      ],
+      "summary": "The spare tire is secured under the rear of the vehicle with a winch and cable mechanism. The winch is reached through an access hole between the lower tailgate and the top of the bumper (2020 manual).",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and winch cable from behind the truck with a light.",
+        "A correctly stowed spare is drawn up against the underside and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure; do not force the winch."
+      ],
+      "normalIndicators": [
+        "Spare drawn up against the underside"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the winch"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2027 Jeep Gladiator Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Gladiator/106135_27_JT_OM_EN_USC_DIGITAL_E2.pdf",
+        "reference": "Spare Tire Location And Removal, p. 216",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Jeep Gladiator Owner Handbook",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Gladiator/105148_27_JT_OH_EN_USC_DIGITAL_E1.pdf",
+          "reference": "Spare Tire Location And Removal, p. 37",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Jeep Gladiator Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Gladiator/P138339_20_JT_OM_EN_USC_DIGITAL.pdf",
+          "reference": "Spare Tire Removal, p. 231; To Stow The Flat Or Spare, p. 235",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}
