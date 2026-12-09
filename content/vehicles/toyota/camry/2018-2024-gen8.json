@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "id": "toyota/camry/2018-2024-gen8",
+  "make": "toyota",
+  "model": "camry",
+  "generation": {
+    "label": "8th generation, 2018–2024",
+    "yearStart": 2018,
+    "yearEnd": 2024
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Ready for Launch: The Countdown Begins for the Highly Anticipated All-New 2018 Toyota Camry",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/all-new-2018-toyota-camry-launch/",
+      "reference": "June 21, 2017 release: eighth-generation sedan; 2.5L I4 and 3.5L V6 gas engines; THS II hybrid",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2024 Toyota Camry: Style and Performance in America's Best-Selling Midsize Sedan",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/2024-toyota-camry-style-and-performance-in-americas-best-selling-midsize-sedan/",
+      "reference": "July 20, 2023 release: eighth design generation; 2.5L I4, 3.5L V-6 and THS II hybrid powertrains",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Toyota Unveils the Powerful and Purely Hybrid Next Generation Camry",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/toyota-unveils-the-powerful-and-purely-hybrid-next-generation-camry/",
+      "reference": "Nov. 14, 2023 release: 2025 Camry enters its ninth generation and is hybrid-only",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Now On Sale: 2024 Toyota Camry Series",
+      "publisher": "Toyota Canada Inc.",
+      "url": "https://media.toyota.ca/en/releases/2023/now-on-sale--2024-toyota-camry-series.html",
+      "reference": "Aug. 21, 2023 release (Canada): 2.5L four-cylinder, 3.5L V6 and Camry Hybrid models",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Camry Hybrid Emergency Response Quick Reference, MY 2018–2024",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-051-D/pdf/T-ERG-051-D.pdf?locale=en",
+      "reference": "p. 1 header: MY 2018 - 2024 (publication number T-ERG-051-D appears only in the URL)",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [
+    {
+      "id": "camry8-trunk-spare-tire-well",
+      "title": "Trunk underfloor: spare tire, tool tray and jack",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the luggage floor cover",
+        "Spare tire and tools"
+      ],
+      "summary": "The quick reference guides' Tool Location drawing places the spare tire, the jack, jack handle and wheel nut wrench under the luggage floor cover (2024 guide: also a wheel lock key, if equipped). Their printed steps remove the tool tray and loosen the center fastener that secures the spare tire.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk and lift the luggage floor cover.",
+        "Light the area and look before reaching in.",
+        "Lift out the tool tray to see the spare tire and its center fastener.",
+        "Check that the jack, jack handle and wheel nut wrench are present. To lift the spare, loosen its center fastener."
+      ],
+      "normalIndicators": [
+        "Spare tire held by its center fastener",
+        "Jack, jack handle and wheel nut wrench present"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "2024 guide: wheel lock key, if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Camry / Camry AWD / Camry Hybrid Quick Reference Guide",
+        "publisher": "Toyota Motor North America, Inc.",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM24K1QRG/pdf/OM24K1QRG.pdf",
+        "reference": "Safety & Emergency Features: Spare tire & tools, pp. 54–55 (PDF pp. 56–57); Tool Location drawing",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Camry Quick Reference Guide",
+          "publisher": "Toyota Motor North America, Inc.",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM18K21RG/pdf/OM18K1QRG.pdf",
+          "reference": "Safety & Emergency Features: Spare tire & tools, p. 43 (PDF p. 45); Tool Location drawing",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Camry Hybrid Quick Reference Guide",
+          "publisher": "Toyota Motor North America, Inc.",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM18K2QRG/pdf/OM18K2QRG.pdf",
+          "reference": "Safety & Emergency Features: Spare tire & tools, p. 40 (PDF p. 42); Tool Location drawing",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "camry8-hybrid-battery-rear-seat",
+      "title": "Under the rear seat: hybrid battery pack (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Beneath the rear seat"
+      ],
+      "summary": "On the Camry Hybrid the hybrid battery pack is installed beneath the rear seat; this generation moved it there from the trunk area. It is part of the high-voltage system.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Toyota's Camry Hybrid warranty guide says not to touch or try to remove high-voltage (orange) wiring and connectors and, after an accident, not to touch parts such as the hybrid vehicle battery assembly. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the space beneath the rear seat of every Camry Hybrid as high voltage.",
+        "Light the rear footwells and seat edges and inspect by looking only.",
+        "Do not lift, pry or probe beneath the rear seat, and do not touch orange cables or connectors.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "2024 Toyota Camry: Style and Performance in America's Best-Selling Midsize Sedan",
+        "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+        "url": "https://pressroom.toyota.com/2024-toyota-camry-style-and-performance-in-americas-best-selling-midsize-sedan/",
+        "reference": "July 20, 2023 release: Li-ion hybrid battery pack installed beneath the rear seat",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Ready for Launch: The Countdown Begins for the Highly Anticipated All-New 2018 Toyota Camry",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://pressroom.toyota.com/all-new-2018-toyota-camry-launch/",
+          "reference": "June 21, 2017 release, Toyota Hybrid System: battery pack moved from trunk area to beneath rear seat",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Camry Hybrid Warranty & Maintenance Guide",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-24CamryHV/pdf/T-MMS-24CamryHV.pdf",
+          "reference": "Safety Precautions, inside front cover (PDF p. 2, unnumbered)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Camry Hybrid Warranty & Maintenance Guide",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://assets.sia.toyota.com/publications/en/omms-s/T-MMS-18CamryHV/pdf/T-MMS-18CamryHV.pdf",
+          "reference": "Safety Precautions, inside front cover (PDF p. 2, unnumbered)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Clear-Cut Leader: The 2021 Toyota Camry Adds More Variants While Advancing Safety",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://pressroom.toyota.com/clear-cut-leader-the-2021-toyota-camry-adds-more-variants-while-advancing-safety/",
+          "reference": "July 15, 2020, Toyota Hybrid System: Li-ion hybrid battery pack installed beneath the rear seat",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}

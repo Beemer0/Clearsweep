@@ -17,6 +17,7 @@ const F150_2021 = "vehicle:ford/f-150/2021-present-2021-platform";
 const CIVIC_GEN11 = "vehicle:honda/civic/2022-present-gen11";
 const TRANSIT_NA = "vehicle:ford/transit/2015-present-north-america";
 const SPRINTER_GEN3 = "vehicle:mercedes-benz/sprinter/2019-2025-gen3";
+const CAMRY_GEN8 = "vehicle:toyota/camry/2018-2024-gen8";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -112,7 +113,7 @@ describe("alias search", () => {
 describe("everyday queries", () => {
   it.each([
     ["chevy tahoe", "model:chevrolet/tahoe", "suv"],
-    ["2019 camry", "model:toyota/camry", "sedan"],
+    ["2019 corolla", "model:toyota/corolla", "sedan"],
     ["honda accord", "model:honda/accord", "sedan"],
     ["chevy express", "model:chevrolet/express", "cargo_van"],
     ["jeep cherokee", "model:jeep/cherokee", "suv"],
@@ -148,7 +149,7 @@ describe("everyday queries", () => {
   });
 
   it("says a model year has no profile yet rather than implying coverage", () => {
-    expect(catalog.search("2019 camry").hits[0]?.yearNote).toBe("No model-specific profile yet.");
+    expect(catalog.search("2019 corolla").hits[0]?.yearNote).toBe("No model-specific profile yet.");
   });
 });
 
@@ -332,6 +333,14 @@ describe("vehicle profiles", () => {
     const later = catalog.search("2026 sprinter");
     expect(later.hits[0]?.doc.id).toBe("model:mercedes-benz/sprinter");
     expect(later.hits[0]?.yearNote).toBe("No verified profile for 2026. Profiles cover 2019–2025.");
+  });
+
+  it("resolves a Camry year to the eighth-generation profile and explains a later year", () => {
+    expect(topId("2019 camry")).toBe(CAMRY_GEN8);
+    expect(topId("2022 toyota camry hybrid")).toBe(CAMRY_GEN8);
+    const later = catalog.search("2025 camry");
+    expect(later.hits[0]?.doc.id).toBe("model:toyota/camry");
+    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2025. Profiles cover 2018–2024.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
