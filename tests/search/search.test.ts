@@ -15,6 +15,7 @@ const CHARGER_GEN7 = "vehicle:dodge/charger/2011-2023-gen7";
 const RAV4_GEN5 = "vehicle:toyota/rav4/2019-2025-gen5";
 const F150_2021 = "vehicle:ford/f-150/2021-present-2021-platform";
 const CIVIC_GEN11 = "vehicle:honda/civic/2022-present-gen11";
+const TRANSIT_NA = "vehicle:ford/transit/2015-present-north-america";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -88,7 +89,7 @@ describe("alias search", () => {
     ["cx-50", "model:mazda/cx-50"],
     ["f250", "model:ford/super-duty"],
     ["f-350", "model:ford/super-duty"],
-    ["transit van", "model:ford/transit"],
+    ["transit van", TRANSIT_NA],
     ["savana van", "model:gmc/savana"],
     ["sierra 2500", "model:gmc/sierra-hd"],
     ["hrv", "model:honda/hr-v"],
@@ -112,7 +113,7 @@ describe("everyday queries", () => {
     ["chevy tahoe", "model:chevrolet/tahoe", "suv"],
     ["2019 camry", "model:toyota/camry", "sedan"],
     ["honda accord", "model:honda/accord", "sedan"],
-    ["ford transit", "model:ford/transit", "cargo_van"],
+    ["chevy express", "model:chevrolet/express", "cargo_van"],
     ["jeep cherokee", "model:jeep/cherokee", "suv"],
     ["tesla model s", "model:tesla/model-s", "sedan"],
     ["ram 2500", "model:ram/2500", "pickup"],
@@ -314,6 +315,15 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2021 civic");
     expect(earlier.hits[0]?.doc.id).toBe("model:honda/civic");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2021. Profiles cover 2022–present.");
+  });
+
+  it("resolves a Transit or E-Transit year to the 2015–present profile, never the Transit Connect", () => {
+    expect(topId("2019 ford transit")).toBe(TRANSIT_NA);
+    expect(topId("e-transit")).toBe(TRANSIT_NA);
+    expect(topId("transit connect")).toBe("model:ford/transit-connect");
+    const earlier = catalog.search("2014 transit");
+    expect(earlier.hits[0]?.doc.id).toBe("model:ford/transit");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2014. Profiles cover 2015–present.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
