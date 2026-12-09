@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "id": "honda/accord/2018-2022-gen10",
+  "make": "honda",
+  "model": "accord",
+  "generation": {
+    "label": "10th generation, 2018–2022 (gas and Hybrid; refreshed for 2021)",
+    "yearStart": 2018,
+    "yearEnd": 2022
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2018 Honda Accord & Accord Hybrid Press Kit",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/releases/2018-honda-accord-press-kit-overview",
+      "reference": "Oct. 2, 2017: 10th-generation Accord; 1.5L and 2.0L VTEC Turbo; two-motor hybrid (Hybrid model)",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Honda Accord Timeline and Milestones",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones",
+      "reference": "Feb. 2, 2026: 10th-Generation Accord 2018–2022; updated for 2021; 11th generation from 2023",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2022 Honda Accords On Sale Now",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://www.hondanews.com/en-US/releases/release-9cc3a6ebff00753bc08baae86a037692-2022-honda-accords-on-sale-now",
+      "reference": "Oct. 26, 2021: 2022 Accord and Accord Hybrid on sale",
+      "accessedDate": "2026-12-09"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "2018-22 Honda Accord Hybrid Emergency Response Guide (Version 1)",
+      "publisher": "American Honda Motor Co., Inc.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG07617.pdf",
+      "reference": "Cover: 2018−22 Honda Accord Hybrid, 4-door sedan hybrid electric vehicle",
+      "accessedDate": "2026-12-09"
+    }
+  ],
+  "voids": [
+    {
+      "id": "acc-trunk-floor-well",
+      "title": "Trunk floor well: compact spare and jack (gas) or tire repair kit (Hybrid)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the trunk floor lid",
+        "Spare tire well"
+      ],
+      "summary": "Under the trunk floor lid, gas models carry a compact spare tire held by a wing bolt with the jack and tools in the trunk; Hybrid models carry a tire repair kit instead (press kit: gas trims have a temporary spare under the carpeted cargo floor, Hybrid models a Tire Repair Kit).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk floor lid.",
+        "Light the well and look before reaching in.",
+        "Gas: check the spare is held by its wing bolt and spacer cone and the jack and tools are present. Hybrid: check the tire repair kit.",
+        "Close the floor lid and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Spare held by its wing bolt (gas)",
+        "Tire repair kit in its place (Hybrid)"
+      ],
+      "anomalyIndicators": [
+        "Spare or kit missing with the well filled",
+        "Floor lid that does not sit flat; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Honda Accord Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATVA1818OM/enu/ATVA1818OM.pdf",
+        "reference": "Quick Reference: Flat Tire, p. 28; Types of Tools, p. 660; Getting Ready to Replace the Flat Tire, p. 662",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Honda Accord Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATVA2222OM/enu/ATVA2222OM.pdf",
+          "reference": "Flat Tire, p. 29; Types of Tools, p. 596; Getting Ready to Replace the Flat Tire, p. 598",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATWA1818OM/enu/ATWA1818OM.pdf",
+          "reference": "Flat Tire, p. 33; Types of Tools, p. 622; Temporarily Repairing a Flat Tire, p. 625",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATWA2222OM/enu/ATWA2222OM.PDF",
+          "reference": "Flat Tire, p. 34; Types of Tools, p. 586; Temporarily Repairing a Flat Tire, p. 589",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2018 Honda Accord & Accord Hybrid Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/releases/2018-honda-accord-press-kit-overview",
+          "reference": "Oct. 2, 2017, Chassis: temporary spare on gas trims; Hybrid models use a Tire Repair Kit",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "acc-hybrid-battery-rear-seat",
+      "title": "Hybrid high-voltage battery and air intake under the rear seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Underneath, high-voltage battery and air intake"
+      ],
+      "summary": "Honda's emergency response guide states that the high-voltage battery is located under the rear seats, and the press kit places its cooling vents beneath the rear seat bottom. The owner's manuals show the air intake and say not to cover it: if it is obstructed, the high-voltage battery can become too hot.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say not to touch any high-voltage system component or its orange wires, and that taking one apart or disconnecting a wire can cause severe electrical shock. The guide says responders should always assume the high-voltage system is powered on. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the rear seat of every Accord Hybrid as high voltage.",
+        "Light the air intake and look only: do not put a hand, tool or probe into it.",
+        "Note anything covering or packed against the air intake.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Air intake uncovered and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Air intake cover missing, loose or with tool marks",
+        "Objects or material packed against the air intake"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2018-22 Honda Accord Hybrid Emergency Response Guide (Version 1)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG07617.pdf",
+        "reference": "p. 8: high-voltage battery under the rear seats; pp. 35–36: high-voltage warnings",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATWA1818OM/enu/ATWA1818OM.pdf",
+          "reference": "Safety Precautions (air intake, High Voltage), p. 15",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATWA2222OM/enu/ATWA2222OM.PDF",
+          "reference": "Safety Precautions (air intake, High Voltage), p. 17",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2018 Honda Accord & Accord Hybrid Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/releases/2018-honda-accord-press-kit-overview",
+          "reference": "Oct. 2, 2017, Powertrain: IPU under the rear seat base; vents beneath the rear seat bottom",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "acc-center-console",
+      "title": "Center console compartment and center pocket",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Console compartment"
+      ],
+      "summary": "Pull the handle to open the console compartment; the tray inside it is detachable. The center pocket opens by pushing its cover. The press kit says a 12-volt power outlet is inside the central storage compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle and open the console compartment.",
+        "Lift out the detachable tray and look beneath it.",
+        "Push the center pocket cover to open it and look inside.",
+        "Light each space and look before reaching in."
+      ],
+      "normalIndicators": [
+        "Tray lifts out and sits flat"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Honda Accord Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATVA1818OM/enu/ATVA1818OM.pdf",
+        "reference": "Console Compartment, pp. 224–225",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATWA1818OM/enu/ATWA1818OM.pdf",
+          "reference": "Console Compartment, p. 220",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Honda Accord Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATVA2222OM/enu/ATVA2222OM.pdf",
+          "reference": "Console Compartment, p. 226",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATWA2222OM/enu/ATWA2222OM.PDF",
+          "reference": "Console Compartment, p. 231",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "acc-glove-box",
+      "title": "Glove box (lockable; trunk main switch inside)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "The glove box locks with the built-in key (gas manuals: models with the trunk main switch). The trunk main switch is inside the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the front passenger's airbag is stored in the dashboard and the front passenger's knee airbag is housed under the glove box. Do not attach or place objects on the airbag covers or near the knee airbags.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box; if it is locked, use the built-in key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Leave the trunk main switch as found, and do not pry the dashboard or the knee airbag area under the glove box."
+      ],
+      "normalIndicators": [
+        "Trunk main switch inside (factory, if equipped)"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Honda Accord Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATVA1818OM/enu/ATVA1818OM.pdf",
+        "reference": "Glove Box, p. 223; Airbag System Components, p. 46; Front Knee Airbags, p. 52",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATWA1818OM/enu/ATWA1818OM.pdf",
+          "reference": "Glove Box, p. 219; Airbag System Components, p. 50; Knee Airbags, p. 56",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Honda Accord Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATVA2222OM/enu/ATVA2222OM.pdf",
+          "reference": "Glove Box, p. 225",
+          "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATWA2222OM/enu/ATWA2222OM.PDF",
+          "reference": "Glove Box, p. 230; Airbag System Components, p. 54",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-09"
+    }
+  ],
+  "lastReviewed": "2026-12-09"
+}

@@ -24,6 +24,7 @@ const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
+const ACCORD_GEN10 = "vehicle:honda/accord/2018-2022-gen10";
 const HIGHLANDER_GEN4 = "vehicle:toyota/highlander/2020-2026-gen4";
 const ROGUE_GEN3 = "vehicle:nissan/rogue/2021-present-gen3";
 const SIENNA_GEN4 = "vehicle:toyota/sienna/2021-present-gen4";
@@ -128,7 +129,7 @@ describe("everyday queries", () => {
   it.each([
     ["chevy traverse", "model:chevrolet/traverse", "suv"],
     ["2019 corolla", "model:toyota/corolla", "sedan"],
-    ["honda accord", "model:honda/accord", "sedan"],
+    ["honda pilot", "model:honda/pilot", "suv"],
     ["chevy express", "model:chevrolet/express", "cargo_van"],
     ["jeep cherokee", "model:jeep/cherokee", "suv"],
     ["tesla model s", "model:tesla/model-s", "sedan"],
@@ -467,6 +468,15 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2019 highlander");
     expect(earlier.hits[0]?.doc.id).toBe("model:toyota/highlander");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2020–2026.");
+  });
+
+
+  it("resolves Accord years to the tenth-generation profile and notes later years", () => {
+    expect(topId("honda accord")).toBe(ACCORD_GEN10);
+    expect(topId("2020 accord hybrid")).toBe(ACCORD_GEN10);
+    const later = catalog.search("2023 accord");
+    expect(later.hits[0]?.doc.id).toBe("model:honda/accord");
+    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2023. Profiles cover 2018–2022.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
