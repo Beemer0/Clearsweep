@@ -1,0 +1,747 @@
+{
+  "schemaVersion": 1,
+  "id": "toyota/rav4/2019-2025-gen5",
+  "make": "toyota",
+  "model": "rav4",
+  "generation": {
+    "label": "5th generation, 2019–2025",
+    "yearStart": 2019,
+    "yearEnd": 2025
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2019 Toyota RAV4 Breaks the Mold for the Segment It Created",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/all-new-2019-toyota-rav4-breaks-the-mold-for-the-segment-it-created/",
+      "reference": "Nov 20, 2018: all-new fifth-generation 2019 RAV4; gas models, then RAV4 Hybrid (THS II)",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Get the First-Ever 2021 RAV4 Prime Starting at Under $40K MSRP",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/get-the-first-ever-2021-rav4-prime-starting-at-under-40k-msrp/",
+      "reference": "May 29, 2020: 2021 RAV4 Prime is the RAV4's first-ever plug-in model",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "New Name, Same Great Powertrain for the 2025 Toyota RAV4 Plug-in Hybrid",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/new-name-same-great-powertrain-for-the-2025-toyota-rav4-plug-in-hybrid/",
+      "reference": "Sep 26, 2024: RAV4 Prime renamed RAV4 Plug-in Hybrid for 2025; battery mounted under the floor",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Tackle Everyday Streets and Weekend Retreats in the 2025 Toyota RAV4",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/tackle-everyday-streets-and-weekend-retreats-in-the-2025-toyota-rav4/",
+      "reference": "Oct 10, 2024: 2025 RAV4 is the fifth-generation model; Hybrid, Plug-in Hybrid or gas",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Three...Two...One: Toyota Debuts Amazing All-New RAV4",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://pressroom.toyota.com/three-two-one-toyota-debuts-amazing-all-new-rav4/",
+      "reference": "May 20, 2025: all-new 2026 RAV4 is the sixth generation, so 2025 is the last fifth-gen year",
+      "accessedDate": "2026-12-08"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Now on sale: The 2025 Toyota RAV4 family",
+      "publisher": "Toyota Canada Inc.",
+      "url": "https://media.toyota.ca/en/releases/2024/now-on-sale--the-2025-toyota-rav4-family.html",
+      "reference": "Nov 18, 2024: Canada offers gasoline RAV4, RAV4 Hybrid and RAV4 Plug-In Hybrid",
+      "accessedDate": "2026-12-08"
+    }
+  ],
+  "voids": [
+    {
+      "id": "rav4-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Front passenger side",
+        "Glove box"
+      ],
+      "summary": "Glove box on the front passenger side (location shown in the manual's storage diagram). It opens by pulling up its lever. The 2025 RAV4 manual shows a lock worked with the mechanical key.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The front passenger airbag is in the dashboard. The manual says not to attach anything to or lean anything against the dashboard, and not to strike the area of SRS components.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever to open the glove box. If it is locked (shown in the 2025 manual), it unlocks with the vehicle's mechanical key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard: the front passenger airbag is in it."
+      ],
+      "normalIndicators": [
+        "Molded compartment that opens and closes on its lever"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2019 RAV4 Owner's Manual (OM0R009U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R009U/topics/chapter6/ch06se030401.html",
+        "reference": "Interior features: List of storage features, Glove box (digital edition, no printed page)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 RAV4 Owner's Manual (OM0R009U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R009U/topics/chapter1/ch01se010404.html",
+          "reference": "For safety and security: SRS airbags (digital edition, no printed page)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Owner's Manual USA and Canada Only (OM0R063U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R063U/topics/chapter5/ch05se030401.html",
+          "reference": "Interior features: List of storage features, Glove box (digital edition, no printed page)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 RAV4 HV Owner's Manual (OM0R010U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R010U/topics/chapter6/ch06se030401.html",
+          "reference": "Interior features: List of storage features, Glove box (digital edition, no printed page)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM42C07U/topics/chapter6/ch06se030401.html",
+          "reference": "Interior features: List of storage features, Glove box (digital edition, no printed page)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rav4-console-box",
+      "title": "Center console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Console box"
+      ],
+      "summary": "Lidded console box. Press the button and lift the lid. Some models have a removable tray that can be stowed in the bottom of the box.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the release button and lift the lid.",
+        "If a tray is fitted, lift it out and look at the bottom of the box, where the tray can be stowed.",
+        "Light the box and look before reaching in."
+      ],
+      "normalIndicators": [
+        "Tray and box floor sit flat; lid latches on its button"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2019 RAV4 Owner's Manual (OM0R009U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R009U/topics/chapter6/ch06se030401.html",
+        "reference": "Interior features: List of storage features, Console box (digital ed., no printed page)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 RAV4 HV Owner's Manual (OM0R010U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R010U/topics/chapter6/ch06se030401.html",
+          "reference": "Interior features: List of storage features, Console box (digital edition, no printed page)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM42C07U/topics/chapter6/ch06se030401.html",
+          "reference": "Interior features: List of storage features, Console box (digital edition, no printed page)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Owner's Manual USA and Canada Only (OM0R063U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R063U/topics/chapter5/ch05se030401.html",
+          "reference": "Interior features: List of storage features, Console box (digital edition, no printed page)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rav4-open-trays",
+      "title": "Open trays (instrument panel and front of console)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side, passenger side, front of console",
+        "Open trays"
+      ],
+      "summary": "Open trays on the driver's side, on the front passenger's side and at the front of the console, where equipped vehicles have the wireless charger. Toyota's launch release calls the first two in-dash trays for the driver and passenger.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manual says not to attach anything to or lean anything against the dashboard, steering wheel pad or lower portion of the instrument panel, because the driver, front passenger and knee airbags deploy there.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light each tray and look at its floor and edges.",
+        "Do not pry the tray surrounds or the instrument panel."
+      ],
+      "normalIndicators": [
+        "Open molded trays with no loose panels"
+      ],
+      "anomalyIndicators": [
+        "Tray floor or surround loose, cut or re-glued"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2019 RAV4 Owner's Manual (OM0R009U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R009U/topics/chapter6/ch06se030401.html",
+        "reference": "Interior features: List of storage features, Open tray (digital edition, no printed page)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 RAV4 Owner's Manual (OM0R009U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R009U/topics/chapter1/ch01se010404.html",
+          "reference": "For safety and security: SRS airbags (digital edition, no printed page)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM42C07U/topics/chapter6/ch06se030401.html",
+          "reference": "Interior features: List of storage features, Open tray (digital edition, no printed page)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-New 2019 Toyota RAV4 Breaks the Mold for the Segment It Created",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://pressroom.toyota.com/all-new-2019-toyota-rav4-breaks-the-mold-for-the-segment-it-created/",
+          "reference": "Interior: in-dash trays for the driver and passenger",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rav4-overhead-console-box",
+      "title": "Overhead console box",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Headliner, front",
+        "Overhead console box"
+      ],
+      "summary": "Toyota's launch release describes an overhead console for small objects such as sunglasses. The manuals list a small auxiliary box with a push-to-open lid and a load limit of 0.4 lb (0.2 kg); their figures show it in the overhead console.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the lid to open the box.",
+        "Light the box and look inside.",
+        "Check that the lid closes and latches normally."
+      ],
+      "normalIndicators": [
+        "Shallow molded box with a hinged lid"
+      ],
+      "anomalyIndicators": [
+        "Lid that does not latch",
+        "Box floor or sides loose or re-glued"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2019 RAV4 Owner's Manual (OM0R009U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R009U/topics/chapter6/ch06se030401.html",
+        "reference": "Interior features: List of storage features, Auxiliary boxes, Type A (digital ed., no printed page)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM42C07U/topics/chapter6/ch06se030401.html",
+          "reference": "Interior features: List of storage features, Auxiliary box (digital edition, no printed page)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Owner's Manual USA and Canada Only (OM0R063U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R063U/topics/chapter5/ch05se030401.html",
+          "reference": "Interior features: List of storage features, Auxiliary box (digital edition, no printed page)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-New 2019 Toyota RAV4 Breaks the Mold for the Segment It Created",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://pressroom.toyota.com/all-new-2019-toyota-rav4-breaks-the-mold-for-the-segment-it-created/",
+          "reference": "Overhead console for small objects such as sunglasses",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rav4-cargo-underfloor",
+      "title": "Cargo deck board, spare tire and tool storage",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the deck board",
+        "Spare tire, jack and tool bag"
+      ],
+      "summary": "Reversible deck board over the cargo floor that can be set at an upper or lower height, removed, or propped upright. Beneath it the 2019 manuals list the spare tire, held by a center fastener, the jack and its holder, and a tool bag (positions shown in the manual's figure). The 2025 manual also lists a deck under tray (if equipped) for tools or other items. With the deck board open, side deck covers come off to stow the luggage cover (if equipped).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "On Hybrid models the 12-volt battery is in the right-hand side of the luggage compartment, behind a side cover held by claws. Do not pry the side trim.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the tab to raise the deck board, then remove it or set it upright.",
+        "Light the well and look before reaching in.",
+        "Check that the jack, jack holder and tool bag are in their places.",
+        "Check that the spare tire is held by its center fastener.",
+        "Compare the floor with the deck board's upper and lower positions."
+      ],
+      "normalIndicators": [
+        "Jack, holder and tool bag in their places",
+        "Spare held by its center fastener"
+      ],
+      "anomalyIndicators": [
+        "Deck board sits higher than its set position",
+        "Jack or tool bag missing with the space filled",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ],
+        "trimNote": "Gas and RAV4 Hybrid; spare and tool locations from the 2019 manuals; Plug-in Hybrid has its own card"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2019 RAV4 Owner's Manual (OM0R009U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R009U/topics/chapter6/ch06se030402.html",
+        "reference": "Interior features: Luggage compartment features, Deck board; Luggage cover (digital ed., no page)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 RAV4 Owner's Manual (OM0R009U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R009U/topics/chapter8/ch08se020406.html",
+          "reference": "When trouble arises: If you have a flat tire, Location of the spare tire, jack and tools (digital ed.)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 RAV4 HV Owner's Manual (OM0R010U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R010U/topics/chapter8/ch08se020405.html",
+          "reference": "When trouble arises: If you have a flat tire, Location of the spare tire, jack and tools (digital ed.)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 RAV4 HV Owner's Manual (OM0R010U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R010U/topics/chapter7/ch07se030405.html",
+          "reference": "Maintenance and care: 12-volt battery, Location (digital edition, no printed page)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Owner's Manual USA and Canada Only (OM0R063U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R063U/topics/chapter5/ch05se030402.html",
+          "reference": "Interior features: Luggage compartment features, Deck under tray (if equipped)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rav4-cargo-side-boxes",
+      "title": "Cargo side auxiliary boxes",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Side walls",
+        "Side auxiliary boxes"
+      ],
+      "summary": "Toyota's launch release describes side pockets behind the wheel wells in the cargo area, with a removable partition on the LE grade and nets on higher grades. The manuals show two types of side auxiliary box (A and B); the partition plate comes out by disengaging its claws.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "On Hybrid models the 12-volt battery is in the right-hand side of the luggage compartment, behind a side cover held by claws. Do not pry the side trim.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and light each side box.",
+        "Look behind the net, or remove the partition plate by disengaging its claws.",
+        "Check the fit of the box against the surrounding side trim.",
+        "Do not pry the surrounding side trim."
+      ],
+      "normalIndicators": [
+        "Molded box with factory net or partition plate"
+      ],
+      "anomalyIndicators": [
+        "Box floor or back wall loose, cut or re-glued",
+        "Non-factory fasteners in the side trim"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE",
+          "Hybrid"
+        ],
+        "trimNote": "Gas and RAV4 Hybrid; not listed in the RAV4 Prime / Plug-in Hybrid manuals"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2019 RAV4 Owner's Manual (OM0R009U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R009U/topics/chapter6/ch06se030402.html",
+        "reference": "Interior features: Luggage compartment features, Side auxiliary box (digital ed., no printed page)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 RAV4 HV Owner's Manual (OM0R010U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R010U/topics/chapter6/ch06se030402.html",
+          "reference": "Interior features: Luggage compartment features, Side auxiliary box (digital ed., no printed page)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 HV Owner's Manual USA and Canada Only (OM0R193U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R193U/topics/chapter5/ch05se030402.html",
+          "reference": "Interior features: Luggage compartment features, Side auxiliary box (digital ed., no printed page)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 HV Owner's Manual USA and Canada Only (OM0R193U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R193U/topics/chapter6/ch06se030405.html",
+          "reference": "Maintenance and care: 12-volt battery, Location (digital edition, no printed page)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-New 2019 Toyota RAV4 Breaks the Mold for the Segment It Created",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://pressroom.toyota.com/all-new-2019-toyota-rav4-breaks-the-mold-for-the-segment-it-created/",
+          "reference": "Cargo area: side pockets behind the wheel wells; LE partition, higher grades nets",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rav4-phev-deck-under-tray",
+      "title": "Deck under tray and spare tire (Plug-in Hybrid)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the deck board",
+        "Deck under tray and spare tire"
+      ],
+      "summary": "On the RAV4 Prime / Plug-in Hybrid the deck board opens by its tab onto a deck under tray that holds the AC charging cable and the jack, secured by a strap. Taking out the tray exposes the spare tire, held by a center fastener.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual says never to try to open the service plug access hole in the luggage compartment: the service plug carries high voltage (system up to about 650 V). Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the tab and open the deck board.",
+        "Light the deck under tray and look before reaching in: the charging cable and the strapped jack are stored here.",
+        "Take out the deck under tray to view the spare tire and its center fastener.",
+        "Do not open, probe or pry any service plug access cover or high-voltage part in the luggage compartment."
+      ],
+      "normalIndicators": [
+        "Charging cable and strapped jack in the tray",
+        "Spare held by its center fastener"
+      ],
+      "anomalyIndicators": [
+        "Tray sits higher than normal",
+        "Fresh adhesive, tape or non-factory fasteners",
+        "Disturbed high-voltage caution labels or covers"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2021,
+          "end": 2025
+        },
+        "trimNote": "RAV4 Prime (2021–2024) / RAV4 Plug-in Hybrid (2025) only"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM42C07U/topics/chapter6/ch06se030402.html",
+        "reference": "Interior features: Luggage compartment features, Deck board; Deck under tray (digital ed., no page)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM42C07U/topics/chapter8/ch08se020405.html",
+          "reference": "When trouble arises: If you have a flat tire, taking out the jack and spare tire (digital ed.)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM42C07U/topics/chapter2/ch02se010402.html",
+          "reference": "Plug-in hybrid system precautions: high voltage precautions, service plug (digital ed.)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Plug-in Hybrid Owner's Manual USA and Canada Only (OM42K58U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM42K58U/topics/chapter6/ch06se030402.html",
+          "reference": "Interior features: Luggage compartment features, Deck under tray (digital ed., no printed page)",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rav4-hybrid-12v-battery-bay",
+      "title": "12-volt battery behind the right cargo side cover (Hybrid, Plug-in Hybrid)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Right-hand side",
+        "Behind the luggage side cover"
+      ],
+      "summary": "On Hybrid and Plug-in Hybrid models the 12-volt battery is in the right-hand side of the luggage compartment. With the deck board open, the side cover comes off by disengaging its claws (12 on the Hybrid, 13 on the 2021 Prime) and pulling it away.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 12-volt battery contains corrosive sulfuric acid and can give off flammable, explosive hydrogen gas; the manual says not to cause sparks by touching the terminals with tools. On the Plug-in Hybrid the manual places the high-voltage service plug access hole in the luggage compartment: never open it. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the deck board.",
+        "Check the right-hand side cover for fit and intact claws before removing it.",
+        "If the cover must come off, disengage its claws and pull it away, as the owner's manual describes.",
+        "Light the space and look; do not touch the battery terminals or reach past the battery."
+      ],
+      "normalIndicators": [
+        "Battery held by its hold-down clamp",
+        "Cover claws intact and seated"
+      ],
+      "anomalyIndicators": [
+        "Broken or missing cover claws",
+        "Items packed around the battery",
+        "Non-factory wiring at the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "RAV4 Hybrid and RAV4 Prime / Plug-in Hybrid"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2019 RAV4 HV Owner's Manual (OM0R010U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R010U/topics/chapter7/ch07se030405.html",
+        "reference": "Maintenance and care: 12-volt battery, Location; Removing the 12-volt battery cover (digital ed.)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM42C07U/topics/chapter7/ch07se030405.html",
+          "reference": "Maintenance and care: 12-volt battery, Location; Removing the 12-volt battery cover (digital ed.)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 HV Owner's Manual USA and Canada Only (OM0R193U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R193U/topics/chapter6/ch06se030405.html",
+          "reference": "Maintenance and care: 12-volt battery, Location; Removing the 12-volt battery cover (digital ed.)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM42C07U/topics/chapter2/ch02se010402.html",
+          "reference": "Plug-in hybrid system precautions: service plug access hole in the luggage compartment",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rav4-hybrid-rear-seat-hv-area",
+      "title": "High-voltage area under the rear seat (Hybrid, Plug-in Hybrid)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Underneath: high-voltage components"
+      ],
+      "summary": "No OEM storage here. On the RAV4 Hybrid the manual places a service plug access hole underneath the rear seats and the battery cooling air intake vent under the right side of the rear seat. On the Plug-in Hybrid the traction battery is in the under-floor area and a DC/DC converter air intake vent is under the rear seat; its service plug access hole is in the luggage compartment.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Toyota gives the system as about 650 V at maximum and says never to touch high-voltage parts, cables or connectors, and never to open the service plug access hole. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the rear seat base and the air intake vent grille without removing anything.",
+        "Do not lift, pry or probe under the rear seat, and do not push objects into the air intake vents.",
+        "Do not touch high-voltage cables or connectors; note any disturbed high-voltage caution labels."
+      ],
+      "normalIndicators": [
+        "Vent grilles clear and seated"
+      ],
+      "anomalyIndicators": [
+        "Vent grille loose or blocked with packed items",
+        "Disturbed high-voltage caution labels"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "RAV4 Hybrid and RAV4 Prime / Plug-in Hybrid"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2019 RAV4 HV Owner's Manual (OM0R010U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM0R010U/topics/chapter1/ch01se040402.html",
+        "reference": "Hybrid system precautions: system components, high voltage precautions, air intake vent (digital ed.)",
+        "accessedDate": "2026-12-08"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM42C07U/topics/chapter2/ch02se010402.html",
+          "reference": "Plug-in hybrid system precautions: system components, DC/DC converter air intake vent (digital ed.)",
+          "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "New Name, Same Great Powertrain for the 2025 Toyota RAV4 Plug-in Hybrid",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://pressroom.toyota.com/new-name-same-great-powertrain-for-the-2025-toyota-rav4-plug-in-hybrid/",
+          "reference": "Lithium-ion battery mounted under the floor",
+          "accessedDate": "2026-12-08"
+        }
+      ],
+      "lastVerified": "2026-12-08"
+    }
+  ],
+  "lastReviewed": "2026-12-08"
+}

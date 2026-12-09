@@ -12,6 +12,7 @@ const WRANGLER_JL = "vehicle:jeep/wrangler/2018-present-jl";
 const MODEL_Y_GEN1 = "vehicle:tesla/model-y/2020-2024-gen1";
 const MODEL_3_GEN1 = "vehicle:tesla/model-3/2017-2023-gen1";
 const CHARGER_GEN7 = "vehicle:dodge/charger/2011-2023-gen7";
+const RAV4_GEN5 = "vehicle:toyota/rav4/2019-2025-gen5";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -65,7 +66,7 @@ describe("alias search", () => {
     ["merc", "make:mercedes-benz"],
     ["f150", "model:ford/f-150"],
     ["crv", CRV_GEN6],
-    ["rav 4", "model:toyota/rav4"],
+    ["rav 4", RAV4_GEN5],
     ["4runner", "model:toyota/4runner"],
     ["ram 1500", RAM_1500_DT],
     ["caravan", GRAND_CARAVAN],
@@ -296,6 +297,13 @@ describe("vehicle profiles", () => {
     const later = catalog.search("2024 charger");
     expect(later.hits[0]?.doc.id).toBe("model:dodge/charger");
     expect(later.hits[0]?.yearNote).toBe("No verified profile for 2024. Profiles cover 2011–2023.");
+  });
+
+  it("resolves a RAV4 year to the fifth-generation profile and explains a later year", () => {
+    expect(topId("2021 toyota rav4")).toBe(RAV4_GEN5);
+    const later = catalog.search("2026 rav4");
+    expect(later.hits[0]?.doc.id).toBe("model:toyota/rav4");
+    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2026. Profiles cover 2019–2025.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
