@@ -72,6 +72,69 @@ describe("VoidSchema", () => {
     });
   });
 
+  describe("one citation per URL (V12)", () => {
+    const MANUAL_URL = "https://example.com/manuals/example-model.pdf";
+    const OTHER_URL = "https://example.com/press/example-model";
+    const manual = (reference: string) => oemSource({ url: MANUAL_URL, reference });
+
+    it.each([
+      ["distinct URLs", makeVoid({ source: manual("p. 1"), additionalSources: [oemSource({ url: OTHER_URL })] })],
+      ["citations without a URL", makeVoid({ additionalSources: [oemSource({ reference: "Storage, p. 40" })] })],
+      [
+        "field notes, which never carry a URL",
+        makeVoid({
+          verificationLevel: "community_verified",
+          source: fieldNoteSource(),
+          additionalSources: [fieldNoteSource({ noteId: "FN-D4E5F6" })],
+        }),
+      ],
+      ["URLs that differ only in the query", makeVoid({ source: manual("p. 1"), additionalSources: [oemSource({ url: `${MANUAL_URL}?year=2020` })] })],
+    ])("accepts %s", (_label, entry) => {
+      expect(VoidSchema.safeParse(entry).success).toBe(true);
+    });
+
+    it("rejects an additional source that repeats the primary URL, naming the void and the URL", () => {
+      const entry = makeVoid({ id: "example-bin", source: manual("p. 12"), additionalSources: [manual("p. 40")] });
+
+      const result = VoidSchema.safeParse(entry);
+
+      expect(rulesOf(result)).toEqual(["V12"]);
+      const issue = result.error?.issues[0];
+      expect(issue?.path).toEqual(["additionalSources", 0, "url"]);
+      expect(issue?.message).toContain('void "example-bin"');
+      expect(issue?.message).toContain(MANUAL_URL);
+    });
+
+    it("rejects two additional sources that share a URL", () => {
+      const entry = makeVoid({ additionalSources: [oemSource({ url: OTHER_URL }), manual("p. 3"), manual("p. 9")] });
+
+      const result = VoidSchema.safeParse(entry);
+
+      expect(rulesOf(result)).toEqual(["V12"]);
+      expect(result.error?.issues[0]?.path).toEqual(["additionalSources", 2, "url"]);
+    });
+
+    it("reports every repeat after the first citation", () => {
+      const entry = makeVoid({ source: manual("p. 1"), additionalSources: [manual("p. 2"), manual("p. 3")] });
+
+      const paths = VoidSchema.safeParse(entry).error?.issues.map((issue) => issue.path);
+
+      expect(paths).toEqual([
+        ["additionalSources", 0, "url"],
+        ["additionalSources", 1, "url"],
+      ]);
+    });
+
+    it.each([
+      ["only its #fragment", `${MANUAL_URL}#page=40`],
+      ["only the case of its host", "https://EXAMPLE.com/manuals/example-model.pdf"],
+    ])("treats a URL that differs in %s as the same document", (_label, url) => {
+      const entry = makeVoid({ source: manual("p. 1"), additionalSources: [oemSource({ url })] });
+
+      expect(rulesOf(VoidSchema.safeParse(entry))).toEqual(["V12"]);
+    });
+  });
+
   it("accepts card details: indicators, trim note and safety note", () => {
     const entry = makeVoid({
       safetyNote: "Per the owner's manual, keep the area clear of objects.",

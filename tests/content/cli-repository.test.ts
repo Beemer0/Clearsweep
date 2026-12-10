@@ -4,7 +4,7 @@ import { formatValidationReport } from "@/lib/content/report";
 import { ContentValidationError, getContent } from "@/lib/content/repository";
 import { summarizeContent } from "@/lib/content/summary";
 import { validateContent } from "@/lib/content/validate";
-import { VEHICLE_PATH, makeValidTree, makeVehicle, withFile } from "../support/factories";
+import { VEHICLE_PATH, makeValidTree, makeVehicle, makeVoid, oemSource, withFile } from "../support/factories";
 import { removeContentTrees, writeContentTree } from "../support/tmp-content";
 
 afterEach(removeContentTrees);
@@ -29,6 +29,25 @@ describe("runContentValidation", () => {
     expect(exitCode).toBe(1);
     expect(lines).toContain(`ERROR [V10] content/${VEHICLE_PATH} › powertrains: powertrains must be unique`);
     expect(lines.join("\n")).toContain("Cross-file checks were skipped");
+  });
+
+  it("names the file, the void and the repeated URL when a void cites one URL twice (V12)", () => {
+    const lines: string[] = [];
+    const url = "https://example.com/manuals/example-model.pdf";
+    const cited = makeVoid({
+      id: "example-bin",
+      source: oemSource({ url, reference: "Storage, p. 12" }),
+      additionalSources: [oemSource({ url, reference: "Storage, p. 40" })],
+    });
+    const tree = withFile(makeValidTree(), VEHICLE_PATH, makeVehicle({ voids: [cited] }));
+
+    const exitCode = runContentValidation(writeContentTree(tree), (line) => lines.push(line));
+
+    expect(exitCode).toBe(1);
+    const line = lines.find((entry) => entry.startsWith("ERROR [V12]"));
+    expect(line).toContain(`content/${VEHICLE_PATH} › voids[0].additionalSources[0].url`);
+    expect(line).toContain('void "example-bin"');
+    expect(line).toContain(url);
   });
 });
 

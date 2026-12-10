@@ -12,6 +12,7 @@ A free, open-source, read-only technical training reference of factory vehicle v
 
 - [Product requirements](docs/PRD.md)
 - [Content schema and validation rules](docs/SCHEMA.md)
+- [Content research workflow](docs/CONTENT-WORKFLOW.md): downloading OEM documents and checking every quote against its page
 - [Contributor and agent guide](CLAUDE.md)
 - Report an inaccuracy or request a profile with the GitHub issue forms in [.github/ISSUE_TEMPLATE](.github/ISSUE_TEMPLATE); pull requests follow the review checklist in [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md).
 

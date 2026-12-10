@@ -4,6 +4,7 @@ ClearSweep is a free, open-source, **read-only, 100% static** browser app: a tec
 
 - Product requirements: [docs/PRD.md](docs/PRD.md)
 - Content data model and validation rules: [docs/SCHEMA.md](docs/SCHEMA.md)
+- Researching and checking OEM citations: [docs/CONTENT-WORKFLOW.md](docs/CONTENT-WORKFLOW.md)
 
 If a request conflicts with this file, stop and ask. Never work around a non-negotiable.
 
@@ -26,6 +27,7 @@ These hold even when a request casually asks for the opposite. Decline, and poin
 - **Never author vehicle-specific facts from memory.** This covers compartments, voids, panel and fastener/Torx sizes, trim levels, generation codes and year ranges, platform sharing, powertrain availability, and HV/SRS component locations.
 - Vehicle-specific content comes only from (a) public OEM documentation the user supplies or points to, or (b) notes the user provides. Every void needs `source` + `verificationLevel`; every profile needs `identitySources`.
 - Never fabricate URLs, document numbers, page numbers, or section titles. If a citation is incomplete, ask. Do not fill gaps.
+- Check every OEM quote against its page with `check:quotes` before writing it into a card (docs/CONTENT-WORKFLOW.md). Downloads and quotes files stay in the git-ignored `.sources/` and are never committed.
 - Unsure whether a fact is verified? Do not add it. Note `TODO(content): …` in the PR description (never inside content JSON) and ask the user.
 - `general_anatomy` is for Layer 1 baselines only and describes construction common to a body type, never a specific model.
 - `fastenerNotes` only on `oem_documented` voids. Elsewhere use the generic `tools` enum, never sizes.
@@ -53,6 +55,8 @@ Next.js (App Router, static export) · TypeScript `strict: true` · Tailwind CSS
 | `npm run test:coverage` | Vitest with coverage (≥ 80% required) |
 | `npm run check:csp` | Checks every page in `out/` has a complete CSP; run before any deploy |
 | `npm run check:offline` | Checks `out/sw.js` precaches exactly the exported files; run before any deploy |
+| `npm run fetch:source -- <url> [name]` | Dev-only: downloads an OEM document into the git-ignored `.sources/` with a provenance sidecar |
+| `npm run check:quotes -- <quotes.json>` | Dev-only: checks each research quote against its PDF page or HTML text (`--page <txt> <n>` prints a page) |
 | `npm run test:e2e` | Playwright (desktop + phone) against `out/` served by `scripts/serve-export.ts`; run after `build` |
 
 ## Layout
@@ -78,15 +82,18 @@ src/
   lib/hazards.ts, labels.ts      # hazard severity/tone/caution copy; user-facing labels
   lib/coverage.ts                # About page counts: profiles, voids by level, due for re-review
   lib/build/                     # postbuild steps: flatten-segments, csp, precache
+  lib/research/                  # dev-only citation tooling for scripts/ (download, quote checks); never imported by the app
   lib/page-metadata.ts, sitemap.ts   # page descriptions + Open Graph; static sitemap (NEXT_PUBLIC_SITE_URL)
 public/sw.js, manifest.webmanifest   # hand-written service worker (precaches the whole export, never caches on view) + PWA manifest
 public/.nojekyll                 # keeps GitHub Pages from dropping _next/
 public/_headers, robots.txt      # edge security headers (Cloudflare Pages, Netlify); crawler rules. Never precached
 public/icon-*.png, apple-touch-icon.png   # rendered from icon.svg by scripts/render-icons.ts (one-off)
-scripts/                         # validate-content (prebuild); flatten-export-segments, inject-csp, write-precache (postbuild); serve-export (E2E)
-tests/                           # schema, content, search/merge/filters/diagram, build (CSP, precache, sw.js) suites;
+scripts/                         # validate-content (prebuild); flatten-export-segments, inject-csp, write-precache (postbuild); serve-export (E2E);
+                                 # fetch-source, check-quotes (dev-only research)
+tests/                           # schema, content, search/merge/filters/diagram, build (CSP, precache, sw.js), research suites;
                                  # components/ (RTL, *.test.tsx); e2e/ (Playwright, *.spec.ts)
-docs/                            # PRD.md, SCHEMA.md, migrations/
+docs/                            # PRD.md, SCHEMA.md, CONTENT-WORKFLOW.md, migrations/
+.sources/                        # git-ignored research downloads and quotes files (untrusted, never committed)
 ```
 
 ## Static-export rules
