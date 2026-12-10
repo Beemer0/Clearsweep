@@ -18,3 +18,6 @@ playwright-report/
 .DS_Store
 Thumbs.db
 npm-debug.log*
+
+# research downloads and quotes files (untrusted, never committed; docs/CONTENT-WORKFLOW.md)
+.sources/

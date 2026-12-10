@@ -17,6 +17,8 @@
     "test:coverage": "vitest run --coverage",
     "check:csp": "tsx scripts/inject-csp.ts --check",
     "check:offline": "tsx scripts/write-precache.ts --check",
+    "fetch:source": "tsx scripts/fetch-source.ts",
+    "check:quotes": "tsx scripts/check-quotes.ts",
     "test:e2e": "playwright test",
     "prebuild": "npm run validate:content",
     "postbuild": "tsx scripts/flatten-export-segments.ts && tsx scripts/inject-csp.ts && tsx scripts/write-precache.ts"

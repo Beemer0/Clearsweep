@@ -198,7 +198,7 @@ Each requirement lists its acceptance criteria (AC).
 
 ## 11. Content operations
 
-**Authoring.** Content changes arrive only as GitHub pull requests that edit JSON under `content/`. CI runs Zod validation and the full test suite.
+**Authoring.** Content changes arrive only as GitHub pull requests that edit JSON under `content/`. CI runs Zod validation and the full test suite. Authors check every OEM quote against its cited page before writing a card, with the dev-only tools in [CONTENT-WORKFLOW.md](CONTENT-WORKFLOW.md); downloads and quotes stay local.
 
 **Verification levels**
 - `oem_documented`: stated in public OEM documentation (owner's manual, service or body-repair manual, emergency response guide, official press material). The citation identifies the document and a section/page or URL.

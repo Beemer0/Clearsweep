@@ -4,7 +4,7 @@
 
 ## Sources
 
-<!-- Content PRs: list every source (title, publisher, HTTPS URL, page or section) and how you checked that it supports each claim. -->
+<!-- Content PRs: list every source (title, publisher, HTTPS URL, page or section) and how you checked that it supports each claim, including the `npm run check:quotes` summary (docs/CONTENT-WORKFLOW.md). -->
 
 ## Content review checklist (docs/PRD.md §11)
 
