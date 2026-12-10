@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { InspectionView } from "@/components/InspectionView";
+import { VehicleInspectionView } from "@/components/VehicleInspectionView";
 import { PageHeader } from "@/components/PageHeader";
 import { SafetyBriefing } from "@/components/SafetyBriefing";
 import { SourceCitation } from "@/components/SourceCitation";
@@ -65,13 +65,12 @@ export default async function VehiclePage({ params }: { params: Promise<Params> 
         </details>
       </PageHeader>
       <SafetyBriefing highVoltage={highVoltage} />
-      <InspectionView
+      <VehicleInspectionView
         bodyType={profile.bodyType}
         highVoltage={highVoltage}
-        voids={entry.modelVoids}
+        modelVoids={entry.modelVoids}
         zoneLabels={zoneText((zone) => baseline?.zones[zone].label ?? ZONE_LABELS[zone])}
         zoneOverviews={zoneText((zone) => baseline?.zones[zone].overview ?? "")}
-        isVehiclePage
         powertrains={profile.powertrains}
       />
     </main>

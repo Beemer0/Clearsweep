@@ -1,5 +1,6 @@
 import { z } from "zod";
-import { BodyTypeSchema, PowertrainSchema, isOemSourceType } from "./enums";
+import { BodyTypeSchema, PowertrainSchema } from "./enum-schemas";
+import { isOemSourceType } from "./enums";
 import { addRuleIssue, findDuplicates, type RefineCtx } from "./issues";
 import { VERIFIED_LEVELS } from "./platform";
 import {

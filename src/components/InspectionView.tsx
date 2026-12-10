@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useMemo, useState, type ReactNode } from "react";
-import { baselineVoidsFor } from "@/lib/baseline-voids";
 import { DEFAULT_FILTERS, activeFilterCount, countByZone, inspectionStatus, matchesFilters, topHazardByZone, type VoidFilters } from "@/lib/filters";
 import { orderVoids, type ResolvedVoid } from "@/lib/resolve";
 import { ZONE_IDS, hasHighVoltage, type BodyType, type Powertrain, type ZoneId } from "@/schemas/enums";
@@ -9,12 +8,12 @@ import { VehicleDiagram } from "./VehicleDiagram";
 import { VoidCard } from "./VoidCard";
 import { ZoneFilters } from "./ZoneFilters";
 
-interface Props {
+export interface InspectionViewProps {
   readonly bodyType: BodyType;
   readonly highVoltage: boolean;
   /**
-   * The cards serialized with the page: a guide's own cards, or a vehicle's model-specific (vehicle
-   * and platform) cards. Vehicle pages add the inherited guide cards here, from the bundled baselines.
+   * Every card on the page: a guide's own cards, or a vehicle's model-specific cards followed by the
+   * guide cards it inherits (VehicleInspectionView adds those from the bundled baselines).
    */
   readonly voids: readonly ResolvedVoid[];
   readonly zoneLabels: Readonly<Record<ZoneId, string>>;
@@ -62,11 +61,7 @@ function filtersForHash(hash: string, voids: readonly ResolvedVoid[], current: V
 }
 
 /** Sticky diagram and filters on the left (laptop and desktop), scrolling cards on the right; stacked on phones. */
-export function InspectionView({ bodyType, highVoltage, voids: pageVoids, zoneLabels, zoneOverviews, isVehiclePage, powertrains }: Props) {
-  const voids = useMemo(
-    () => (isVehiclePage ? [...pageVoids, ...baselineVoidsFor(bodyType, powertrains)] : pageVoids),
-    [pageVoids, isVehiclePage, bodyType, powertrains],
-  );
+export function InspectionView({ bodyType, highVoltage, voids, zoneLabels, zoneOverviews, isVehiclePage, powertrains }: InspectionViewProps) {
   const [filters, setFilters] = useState<VoidFilters>(DEFAULT_FILTERS);
   const counts = useMemo(() => countByZone(voids, filters), [voids, filters]);
   const topHazards = useMemo(() => topHazardByZone(voids, filters), [voids, filters]);

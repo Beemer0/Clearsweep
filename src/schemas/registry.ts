@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { BodyTypeSchema } from "./enums";
+import { BodyTypeSchema } from "./enum-schemas";
 import { SchemaVersionSchema, ShortTextSchema, SlugSchema } from "./primitives";
 
 /**

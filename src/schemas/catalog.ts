@@ -7,6 +7,7 @@
  */
 export * from "./aliases";
 export * from "./baseline";
+export * from "./enum-schemas";
 export * from "./enums";
 export * from "./issues";
 export * from "./platform";

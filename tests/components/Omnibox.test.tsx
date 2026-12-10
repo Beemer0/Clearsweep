@@ -1,13 +1,20 @@
 // @vitest-environment jsdom
-import { render, screen, within } from "@testing-library/react";
+import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { describe, expect, it } from "vitest";
-import { NO_PROFILE_MESSAGE, Omnibox } from "@/components/Omnibox";
+import { beforeEach, describe, expect, it, vi } from "vitest";
+import { NO_PROFILE_MESSAGE, Omnibox, SEARCH_LOAD_ERROR } from "@/components/Omnibox";
 import { validateContent } from "@/lib/content/validate";
 import { baselineHref } from "@/lib/routes";
+import { createCatalogSearch } from "@/lib/search";
 import { buildSearchDataset, type SearchDataset } from "@/lib/search-dataset";
 import { makeRegistry, makeValidTree, withFile } from "../support/factories";
 import "../support/dom";
+
+// The real search, wrapped in a spy: the Omnibox loads it with import() on first use.
+vi.mock("@/lib/search", async (importOriginal) => {
+  const actual = await importOriginal<typeof import("@/lib/search")>();
+  return { ...actual, createCatalogSearch: vi.fn(actual.createCatalogSearch) };
+});
 
 /** The valid fixture tree plus a registry model with no profile. Placeholders only. */
 function dataset(): SearchDataset {
@@ -29,12 +36,54 @@ function dataset(): SearchDataset {
   return buildSearchDataset(result.content);
 }
 
+/** Types a query and waits for the search engine, which loads on first use, to answer it. */
 async function search(text: string) {
   render(<Omnibox dataset={dataset()} />);
   await userEvent.setup().type(screen.getByRole("searchbox"), text);
+  await screen.findByText(/^\d+ results$/);
 }
 
+beforeEach(() => {
+  vi.mocked(createCatalogSearch).mockClear();
+});
+
 describe("Omnibox", () => {
+  it("loads the search engine only when the search box is used", async () => {
+    render(<Omnibox dataset={dataset()} />);
+    expect(createCatalogSearch).not.toHaveBeenCalled();
+
+    await userEvent.setup().click(screen.getByRole("searchbox"));
+
+    await waitFor(() => expect(createCatalogSearch).toHaveBeenCalledTimes(1));
+  });
+
+  it("shows that search is loading while the engine arrives, then the results", async () => {
+    render(<Omnibox dataset={dataset()} />);
+    fireEvent.change(screen.getByRole("searchbox"), { target: { value: "other model" } });
+
+    const status = screen.getByRole("status");
+    expect(status).toHaveTextContent("Loading search…");
+    expect(status).not.toHaveClass("sr-only");
+
+    expect(await screen.findByText("Example Make Other Model")).toBeInTheDocument();
+    expect(status).toHaveClass("sr-only");
+  });
+
+  it("says so when the search engine cannot load, and tries again when typing", async () => {
+    vi.mocked(createCatalogSearch).mockImplementationOnce(() => {
+      throw new Error("chunk failed to load");
+    });
+    render(<Omnibox dataset={dataset()} />);
+    fireEvent.focus(screen.getByRole("searchbox"));
+
+    expect(await screen.findByText(SEARCH_LOAD_ERROR)).toBeInTheDocument();
+
+    await userEvent.setup().type(screen.getByRole("searchbox"), "other model");
+
+    expect(await screen.findByText("Example Make Other Model")).toBeInTheDocument();
+    expect(screen.queryByText(SEARCH_LOAD_ERROR)).not.toBeInTheDocument();
+  });
+
   it("points a model with no profile to its body-type guide, with the EV / Hybrid reminder", async () => {
     await search("other model");
 

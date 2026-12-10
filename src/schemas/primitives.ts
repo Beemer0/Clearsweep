@@ -1,11 +1,7 @@
 import { z } from "zod";
+import { BODY_TEXT_MAX, MAX_MODEL_YEAR, MIN_MODEL_YEAR, SCHEMA_VERSION, SHORT_TEXT_MAX } from "./limits";
 
-export const SCHEMA_VERSION = 1;
-export const MIN_MODEL_YEAR = 1980;
-export const MAX_MODEL_YEAR = 2100;
-export const SHORT_TEXT_MAX = 120;
-export const BODY_TEXT_MAX = 600;
-export const URL_MAX = 2048;
+export { BODY_TEXT_MAX, MAX_MODEL_YEAR, MIN_MODEL_YEAR, SCHEMA_VERSION, SHORT_TEXT_MAX, URL_MAX } from "./limits";
 
 export const SchemaVersionSchema = z.literal(SCHEMA_VERSION);
 

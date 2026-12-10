@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { BaselineIdSchema } from "./enums";
+import { BaselineIdSchema } from "./enum-schemas";
 import { addRuleIssue } from "./issues";
 import { SchemaVersionSchema, ShortTextSchema, SlugSchema } from "./primitives";
 

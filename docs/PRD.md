@@ -184,7 +184,7 @@ Each requirement lists its acceptance criteria (AC).
 |---|---|
 | Architecture | Next.js App Router static export (`output: "export"`, `images: { unoptimized: true }`, `trailingSlash: true`). Deployable to any static host; `basePath` configurable by env |
 | Stack | TypeScript `strict: true`, Tailwind CSS, Zod, MiniSearch, Vitest; Playwright dev-only |
-| Performance | Lighthouse mobile ≥ 95 for Performance, Accessibility and Best Practices. First-load JS ≤ ~150 KB gzipped per route. Search data embedded in the home page |
+| Performance | Lighthouse mobile ≥ 95 for Performance, Accessibility and Best Practices. First-load JS ≤ ~150 KB gzipped per route, except vehicle profile pages at ≤ ~160 KB: they carry the six bundled baselines (about 12 KB gzipped) instead of a copy in every page's HTML. The Next.js and React runtime alone is about 138 KB. First-load JS is the gzipped size of the scripts a page loads, without the `noModule` polyfill that modern browsers skip. Search data embedded in the home page; the search engine loads on first use |
 | Accessibility | WCAG 2.2 AA minimum; AAA contrast for body text in dark mode |
 | Privacy | Zero third-party requests, cookies, analytics or fingerprinting. Only the theme is stored, in `localStorage` |
 | Security | CSP via `<meta>`, written into every exported page after the build: `default-src 'self'`, inline scripts allowed only by per-page SHA-256 hash, `object-src 'none'`, `frame-src 'none'`, `base-uri 'self'`, `form-action 'none'`. Hosts that can send headers should add `frame-ancestors 'none'`. No `dangerouslySetInnerHTML`; all content renders as text |

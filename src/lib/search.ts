@@ -1,5 +1,5 @@
 import MiniSearch, { type SearchOptions, type SearchResult } from "minisearch";
-import { MAX_MODEL_YEAR, MIN_MODEL_YEAR } from "@/schemas/primitives";
+import { MAX_MODEL_YEAR, MIN_MODEL_YEAR } from "@/schemas/limits";
 import { formatYears } from "./labels";
 import type { SearchDataset, SearchDoc, SearchDocKind } from "./search-dataset";
 

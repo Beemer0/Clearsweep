@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { BodyTypeSchema } from "./enums";
+import { BodyTypeSchema } from "./enum-schemas";
 import { addRuleIssue, findDuplicates } from "./issues";
 import { BodyTextSchema, IsoDateSchema, SchemaVersionSchema, ShortTextSchema, SlugSchema } from "./primitives";
 import { VoidSchema, checkUniqueVoidIds, checkVoidLevels } from "./void";

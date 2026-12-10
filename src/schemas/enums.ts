@@ -1,7 +1,10 @@
 /**
  * Content enums. Values are copied exactly from docs/SCHEMA.md §3: never re-spell them.
+ *
+ * Plain `as const` arrays, with no Zod, so client components can import them: Zod adds about 30 KB
+ * gzipped to every page that loads it (docs/PRD.md §10). The Zod enums built from these arrays live
+ * in ./enum-schemas, and tests/schema/enums.test.ts checks each type here equals its z.infer type.
  */
-import { z } from "zod";
 
 /** The six zones, 1:1 with SVG schematic regions. Array order is the render order. */
 export const ZONE_IDS = [
@@ -12,8 +15,7 @@ export const ZONE_IDS = [
   "cargo_trunk_quarters",
   "undercarriage_bumpers",
 ] as const;
-export const ZoneIdSchema = z.enum(ZONE_IDS);
-export type ZoneId = z.infer<typeof ZoneIdSchema>;
+export type ZoneId = (typeof ZONE_IDS)[number];
 
 export const SAFETY_HAZARDS = [
   "none_noted",
@@ -24,16 +26,13 @@ export const SAFETY_HAZARDS = [
   "blind_reach_sharps",
   "hot_components",
 ] as const;
-export const SafetyHazardSchema = z.enum(SAFETY_HAZARDS);
-export type SafetyHazard = z.infer<typeof SafetyHazardSchema>;
+export type SafetyHazard = (typeof SAFETY_HAZARDS)[number];
 
 export const VERIFICATION_LEVELS = ["oem_documented", "general_anatomy", "community_verified"] as const;
-export const VerificationLevelSchema = z.enum(VERIFICATION_LEVELS);
-export type VerificationLevel = z.infer<typeof VerificationLevelSchema>;
+export type VerificationLevel = (typeof VERIFICATION_LEVELS)[number];
 
 export const POWERTRAINS = ["ICE", "Hybrid", "EV"] as const;
-export const PowertrainSchema = z.enum(POWERTRAINS);
-export type Powertrain = z.infer<typeof PowertrainSchema>;
+export type Powertrain = (typeof POWERTRAINS)[number];
 
 /** Powertrains that bring in the `ev_hybrid` high-voltage overlay. */
 export const HIGH_VOLTAGE_POWERTRAINS: readonly Powertrain[] = ["Hybrid", "EV"];
@@ -43,25 +42,21 @@ export function hasHighVoltage(powertrains: readonly Powertrain[]): boolean {
 }
 
 export const BASELINE_IDS = ["sedan", "suv", "pickup", "minivan", "cargo_van", "ev_hybrid"] as const;
-export const BaselineIdSchema = z.enum(BASELINE_IDS);
-export type BaselineId = z.infer<typeof BaselineIdSchema>;
+export type BaselineId = (typeof BASELINE_IDS)[number];
 
 /** The high-voltage overlay baseline; every other baseline is a body type. */
 export const OVERLAY_BASELINE_ID = "ev_hybrid" satisfies BaselineId;
 
 export const BODY_TYPES = ["sedan", "suv", "pickup", "minivan", "cargo_van"] as const;
-export const BodyTypeSchema = z.enum(BODY_TYPES);
-export type BodyType = z.infer<typeof BodyTypeSchema>;
+export type BodyType = (typeof BODY_TYPES)[number];
 
 /** What kind of place a void is (card category and filter). */
 export const VOID_CATEGORIES = ["oem_storage", "oem_cavity", "common_inspection_area"] as const;
-export const VoidCategorySchema = z.enum(VOID_CATEGORIES);
-export type VoidCategory = z.infer<typeof VoidCategorySchema>;
+export type VoidCategory = (typeof VOID_CATEGORIES)[number];
 
 /** Array order is the sort order on cards: least intrusive first. */
 export const ACCESS_LEVELS = ["visual_only", "no_tools", "trim_removal", "specialist"] as const;
-export const AccessLevelSchema = z.enum(ACCESS_LEVELS);
-export type AccessLevel = z.infer<typeof AccessLevelSchema>;
+export type AccessLevel = (typeof ACCESS_LEVELS)[number];
 
 export const GENERIC_TOOLS = [
   "flashlight",
@@ -74,8 +69,7 @@ export const GENERIC_TOOLS = [
   "torx_set",
   "creeper_or_mat",
 ] as const;
-export const GenericToolSchema = z.enum(GENERIC_TOOLS);
-export type GenericTool = z.infer<typeof GenericToolSchema>;
+export type GenericTool = (typeof GENERIC_TOOLS)[number];
 
 export const OEM_SOURCE_TYPES = [
   "oem_owners_manual",
@@ -85,8 +79,7 @@ export const OEM_SOURCE_TYPES = [
   "oem_press_material",
 ] as const;
 export const SOURCE_TYPES = [...OEM_SOURCE_TYPES, "general_reference", "field_note"] as const;
-export const SourceTypeSchema = z.enum(SOURCE_TYPES);
-export type SourceType = z.infer<typeof SourceTypeSchema>;
+export type SourceType = (typeof SOURCE_TYPES)[number];
 
 const OEM_SOURCE_TYPE_SET: ReadonlySet<SourceType> = new Set(OEM_SOURCE_TYPES);
 

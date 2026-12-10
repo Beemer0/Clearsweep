@@ -1,6 +1,5 @@
 import { z } from "zod";
 import {
-  ALLOWED_SOURCE_TYPES,
   AccessLevelSchema,
   GenericToolSchema,
   PowertrainSchema,
@@ -8,8 +7,8 @@ import {
   VerificationLevelSchema,
   VoidCategorySchema,
   ZoneIdSchema,
-  type VerificationLevel,
-} from "./enums";
+} from "./enum-schemas";
+import { ALLOWED_SOURCE_TYPES, type VerificationLevel } from "./enums";
 import { addRuleIssue, findDuplicates, type RefineCtx, type RuleCode } from "./issues";
 import { BodyTextSchema, IsoDateSchema, ModelYearSchema, ShortTextSchema, SlugSchema } from "./primitives";
 import { SourceSchema } from "./source";

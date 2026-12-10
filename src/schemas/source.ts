@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { SourceTypeSchema } from "./enums";
+import { SourceTypeSchema } from "./enum-schemas";
 import { addRuleIssue, type RefineCtx } from "./issues";
 import { IsoDateSchema, NoteIdSchema, ShortTextSchema, URL_MAX } from "./primitives";
 

@@ -3,6 +3,7 @@ import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { describe, expect, it, vi } from "vitest";
 import { InspectionView } from "@/components/InspectionView";
+import { VehicleInspectionView } from "@/components/VehicleInspectionView";
 import { ZONE_LABELS } from "@/lib/labels";
 import type { ResolvedVoid } from "@/lib/resolve";
 import type { Baseline } from "@/schemas/baseline";
@@ -38,13 +39,12 @@ const VOIDS: readonly ResolvedVoid[] = [resolved(makeVoid({ id: "vehicle-glove-b
 
 function renderView(powertrains: readonly Powertrain[] = ["ICE", "Hybrid"]) {
   return render(
-    <InspectionView
+    <VehicleInspectionView
       bodyType="sedan"
       highVoltage
-      voids={VOIDS}
+      modelVoids={VOIDS}
       zoneLabels={ZONE_LABELS}
       zoneOverviews={ZONE_LABELS}
-      isVehiclePage
       powertrains={powertrains}
     />,
   );

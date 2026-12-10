@@ -454,7 +454,7 @@ The home page search and picker cover what per-make and per-model pages would sh
 
 Deep links: `#<void-id>` for a card and `#zone-<zoneId>` for a zone, on guide and profile pages; `#inspection-diagram` returns to the schematic.
 
-Profile pages serialize only their model-specific (vehicle and platform) cards. The six baselines are bundled once into the client JavaScript (`src/lib/baseline-voids.ts`), and the page adds the inherited guide cards with `resolveGuideVoids` from `src/lib/resolve.ts`, the same function the build uses, so the static HTML still holds every card. Every dynamic route uses `generateStaticParams` with `dynamicParams = false`.
+Profile pages serialize only their model-specific (vehicle and platform) cards. The six baselines are bundled once into the client JavaScript (`src/lib/baseline-voids.ts`), and the page's `VehicleInspectionView` adds the inherited guide cards with `resolveGuideVoids` from `src/lib/resolve.ts`, the same function the build uses, so the static HTML still holds every card. Only `VehicleInspectionView` imports that bundle: guide pages serialize their own cards and do not load it. Every dynamic route uses `generateStaticParams` with `dynamicParams = false`.
 
 ## 10. Validation
 

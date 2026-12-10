@@ -4,12 +4,40 @@ import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { BODY_TYPE_LABELS } from "@/lib/labels";
 import { baselineHref } from "@/lib/routes";
-import { createCatalogSearch, type SearchHit } from "@/lib/search";
+import type { CatalogSearch, SearchHit } from "@/lib/search";
 import type { SearchDataset } from "@/lib/search-dataset";
 import { EvHybridReminder } from "./EvHybridReminder";
 
 export const NO_PROFILE_MESSAGE =
   "No model-specific profile yet — choose the matching body type below for a standard OEM void checklist";
+
+export const SEARCH_LOAD_ERROR = "Search could not load. Reload the page, or use the picker and body-type guides below.";
+
+/**
+ * The search engine (MiniSearch and the index over the dataset) is a separate chunk, loaded the
+ * first time the box is focused or typed in: the home page does not pay for it up front.
+ */
+type Engine =
+  | { readonly status: "idle" | "loading" | "failed" }
+  | { readonly status: "ready"; readonly search: CatalogSearch };
+
+function useSearchEngine(dataset: SearchDataset): { readonly engine: Engine; readonly load: () => void } {
+  const [engine, setEngine] = useState<Engine>({ status: "idle" });
+  const load = () => {
+    if (engine.status === "loading" || engine.status === "ready") return;
+    setEngine({ status: "loading" });
+    import("@/lib/search")
+      .then(({ createCatalogSearch }) => setEngine({ status: "ready", search: createCatalogSearch(dataset) }))
+      .catch(() => setEngine({ status: "failed" }));
+  };
+  return { engine, load };
+}
+
+/** The screen-reader status under the box: the result count, or that the engine is still loading. */
+function liveStatus(hitCount: number | null, waitingForEngine: boolean): string {
+  if (hitCount !== null) return `${hitCount} results`;
+  return waitingForEngine ? "Loading search…" : "";
+}
 
 const KIND_BADGE: Readonly<Record<SearchHit["doc"]["kind"], string>> = {
   vehicle: "Verified profile",
@@ -74,11 +102,13 @@ function HitCard({ hit }: { readonly hit: SearchHit }) {
 
 /** Instant search over the static catalog. Press "/" anywhere to focus it. */
 export function Omnibox({ dataset }: { readonly dataset: SearchDataset }) {
-  const search = useMemo(() => createCatalogSearch(dataset), [dataset]);
+  const { engine, load } = useSearchEngine(dataset);
   const [query, setQuery] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
-  const response = useMemo(() => search.search(query), [search, query]);
-  const hasQuery = response.query.tokens.length > 0;
+  const response = useMemo(() => (engine.status === "ready" ? engine.search.search(query) : null), [engine, query]);
+  const hasQuery = response !== null && response.query.tokens.length > 0;
+  // Shown, not only announced, while the engine loads: a blank area would read as "no results".
+  const waitingForEngine = engine.status === "loading" && query.trim() !== "";
 
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
@@ -103,17 +133,26 @@ export function Omnibox({ dataset }: { readonly dataset: SearchDataset }) {
         id="omnibox"
         type="search"
         value={query}
-        onChange={(event) => setQuery(event.target.value)}
+        onFocus={load}
+        onChange={(event) => {
+          load();
+          setQuery(event.target.value);
+        }}
         onKeyDown={(event) => event.key === "Escape" && setQuery("")}
         placeholder="e.g. 2016 grand caravan, chevy, f150, truck"
         autoComplete="off"
         spellCheck={false}
         className="min-h-14 w-full rounded-xl border-2 border-line bg-surface px-4 text-lg text-ink placeholder:text-muted focus:border-accent"
       />
-      <p className="sr-only" role="status" aria-live="polite">
-        {hasQuery ? `${response.hits.length} results` : ""}
+      <p className={waitingForEngine ? "mt-3 text-muted" : "sr-only"} role="status" aria-live="polite">
+        {liveStatus(hasQuery ? response.hits.length : null, waitingForEngine)}
       </p>
-      {!hasQuery && response.query.year !== null && (
+      {engine.status === "failed" && (
+        <p role="alert" className="mt-3 rounded-xl border-2 border-warn bg-warn-bg p-4 font-semibold text-warn-ink">
+          {SEARCH_LOAD_ERROR}
+        </p>
+      )}
+      {!hasQuery && response !== null && response.query.year !== null && (
         <p className="mt-3 text-muted">Add a make or model to the year, for example “{response.query.year} grand caravan”.</p>
       )}
       {hasQuery && (

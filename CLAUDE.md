@@ -67,12 +67,12 @@ content/
 src/
   app/                           # routes: /, /about/, /baselines/[bodyType]/, /vehicles/[make]/[model]/[gen]/ (docs/SCHEMA.md §9)
   app/globals.css                # theme tokens (dark default, light opt-in) + print field-sheet styles
-  components/                    # Omnibox, VehiclePicker, ProfileDirectory, VehicleDiagram, VoidCard, ZoneFilters, InspectionView, …
-  schemas/                       # Zod schemas, one module per entity; catalog.ts re-exports all
+  components/                    # Omnibox, VehiclePicker, ProfileDirectory, VehicleDiagram, VoidCard, ZoneFilters, InspectionView, VehicleInspectionView, …
+  schemas/                       # Zod schemas, one module per entity; catalog.ts re-exports all. enums.ts and limits.ts hold no Zod (client-safe); enum-schemas.ts builds the Zod enums
   lib/content/                   # reading + validation (V/X rules); repository.ts is the server-only loader
   lib/catalog.ts                 # build-time catalog: merged voids per page + client search dataset (server-only)
   lib/resolve.ts                 # merge precedence vehicle → platform → baseline
-  lib/baseline-voids.ts          # the 6 baselines bundled once for the client; vehicle pages add guide cards in the browser
+  lib/baseline-voids.ts          # the 6 baselines bundled once for the client; only VehicleInspectionView imports it, so guide pages skip it
   lib/search.ts, search-dataset.ts, normalize.ts   # client search (MiniSearch), dataset builder, compact()
   lib/filters.ts, diagram.ts     # card filters; schematic geometry
   lib/hazards.ts, labels.ts      # hazard severity/tone/caution copy; user-facing labels
@@ -96,10 +96,11 @@ docs/                            # PRD.md, SCHEMA.md, migrations/
 - Never use `next/headers`, `cookies()`, server actions, middleware, `revalidate`, or `next/image` optimization.
 - Respect `NEXT_PUBLIC_BASE_PATH` in every hand-built URL, the service worker scope, and the search-index fetch.
 - No external fonts, CDNs, or scripts. System font stack. CSP via `<meta>` with `default-src 'self'`, written into every exported page by `postbuild` (`src/lib/build/csp.ts`). Inline scripts (the theme script and Next's per-page RSC payload) are allowed only by SHA-256 hash, and any other inline script fails the build. No `'unsafe-inline'`, no inline `style` attributes or `<style>` tags. Deploy only the output of `npm run build`.
+- First-load JS budget (docs/PRD.md §10): client components never import Zod (about 30 KB gzipped, and its object schemas trip the CSP) or MiniSearch statically. Take enum values and types from `@/schemas/enums` and limits from `@/schemas/limits`; the Omnibox loads `@/lib/search` with `import()` on first use. `tests/build/client-imports.test.ts` enforces this.
 
 ## Coding conventions
 
-- Strict TypeScript; no `any`; no non-null `!` on content data. Types come from Zod (`z.infer`), never hand-duplicated.
+- Strict TypeScript; no `any`; no non-null `!` on content data. Types come from Zod (`z.infer`), never hand-duplicated. The one exception is the enum types in `src/schemas/enums.ts`, which derive from their `as const` arrays so client code can use them without Zod; `tests/schema/enums.test.ts` checks each equals its `z.infer` type.
 - Validate at every boundary: content at build time, the search-index JSON when the client loads it.
 - Immutable data: never mutate loaded content; return new objects.
 - Files 200–400 lines typical, 800 max. Functions < 50 lines. Nesting ≤ 4 levels; prefer early returns.

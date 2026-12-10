@@ -1,5 +1,6 @@
 import { z } from "zod";
-import { BaselineIdSchema, BodyTypeSchema, OVERLAY_BASELINE_ID, ZONE_IDS, type ZoneId } from "./enums";
+import { BaselineIdSchema, BodyTypeSchema } from "./enum-schemas";
+import { OVERLAY_BASELINE_ID, ZONE_IDS, type ZoneId } from "./enums";
 import { addRuleIssue, type RefineCtx } from "./issues";
 import { BodyTextSchema, IsoDateSchema, SchemaVersionSchema, ShortTextSchema } from "./primitives";
 import { VoidSchema, checkUniqueVoidIds, checkVoidLevels } from "./void";
