@@ -18,10 +18,14 @@ export default defineConfig({
   retries: 0,
   reporter: isCI ? "github" : "list",
   use: { baseURL: BASE_URL, trace: "retain-on-failure" },
+  // Every spec runs on every project: laptop layout (split pane) and phone layout (stacked, filters
+  // collapsed), in each engine docs/PRD.md §10 promises (Chrome/Edge, Safari/iOS Safari, Firefox).
   projects: [
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },
-    // Every spec runs on both: laptop layout (split pane) and phone layout (stacked, filters collapsed).
     { name: "phone", use: { ...devices["Pixel 7"] } },
+    { name: "firefox", use: { ...devices["Desktop Firefox"] } },
+    { name: "webkit", use: { ...devices["Desktop Safari"] } },
+    { name: "iphone", use: { ...devices["iPhone 15"] } },
   ],
   webServer: {
     command: "npx tsx scripts/serve-export.ts",

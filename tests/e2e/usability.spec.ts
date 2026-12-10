@@ -3,6 +3,16 @@ import { expect, test, type Page } from "@playwright/test";
 /** Home directory chips, the phone filter disclosure, the live breakdown and the back link. */
 const VEHICLE_PAGE = "/vehicles/ford/maverick/2022-present-my2022/";
 const LG_MIN_PX = 1024;
+/**
+ * Clipboard permissions as each engine names them. Writing on a click needs no grant in Firefox or
+ * WebKit, and Playwright's Firefox knows neither name: it lets the page read back text that a click
+ * on the same origin wrote. WebKit needs clipboard-read to read it back.
+ */
+const CLIPBOARD_PERMISSIONS: Readonly<Record<string, readonly string[]>> = {
+  chromium: ["clipboard-read", "clipboard-write"],
+  firefox: [],
+  webkit: ["clipboard-read"],
+};
 
 const isWide = (page: Page) => (page.viewportSize()?.width ?? 0) >= LG_MIN_PX;
 const profileLinks = (page: Page) => page.getByRole("list", { name: "Verified vehicle profiles" }).getByRole("link");
@@ -40,6 +50,7 @@ test("filters sit open in the sidebar on laptops and behind a summary on phones"
   if (isWide(page)) {
     await expect(summary).toBeHidden();
     await expect(reset).toBeVisible();
+    await expect(page.locator(".filter-disclosure")).toHaveCSS("border-top-width", "0px");
     return;
   }
   await expect(page.getByRole("group", { name: /Zone schematic/ })).toBeVisible();
@@ -50,6 +61,35 @@ test("filters sit open in the sidebar on laptops and behind a summary on phones"
   await expect(reset).toBeVisible();
   await page.getByRole("checkbox", { name: "Safety alerts only" }).check();
   await expect(summary).toContainText("1 active");
+});
+
+test("without ::details-content (Safari before 18.4), the filters stay behind a bordered summary at every width", async ({ page }) => {
+  await page.goto(VEHICLE_PAGE);
+  // Every engine Playwright ships supports ::details-content, so play an older one: drop the
+  // globals.css @supports block that opens the panel on laptops.
+  const removed = await page.evaluate(() => {
+    const strip = (owner: CSSStyleSheet | CSSGroupingRule): number =>
+      [...owner.cssRules].reduceRight((count, rule, index) => {
+        if (rule instanceof CSSSupportsRule && rule.conditionText.includes("::details-content")) {
+          owner.deleteRule(index);
+          return count + 1;
+        }
+        return rule instanceof CSSGroupingRule ? count + strip(rule) : count;
+      }, 0);
+    return [...document.styleSheets].reduce((count, sheet) => count + strip(sheet), 0);
+  });
+  expect(removed).toBe(1);
+  const disclosure = page.locator(".filter-disclosure");
+  const summary = disclosure.locator("summary", { hasText: "Filter inspection areas" });
+  const reset = page.getByRole("button", { name: "Reset filters" });
+
+  await expect(summary).toBeVisible();
+  await expect(reset).toBeHidden();
+  expect((await summary.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+  expect(parseFloat(await disclosure.evaluate((element) => getComputedStyle(element).borderTopWidth))).toBeGreaterThanOrEqual(2);
+
+  await summary.click();
+  await expect(reset).toBeVisible();
 });
 
 test("the live count splits model-specific from baseline areas and follows the diagram", async ({ page }) => {
@@ -132,8 +172,9 @@ test("Find on this page narrows the cards and the count, and Clear brings them b
   await expect(find).toBeFocused();
 });
 
-test("Copy link on a card copies its full URL and moves the address to the card", async ({ page, context }) => {
-  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+test("Copy link on a card copies its full URL and moves the address to the card", async ({ page, context, browserName }) => {
+  const permissions = CLIPBOARD_PERMISSIONS[browserName] ?? [];
+  if (permissions.length > 0) await context.grantPermissions([...permissions]);
   await page.goto(VEHICLE_PAGE);
   const card = page.locator("article").first();
   const id = await card.getAttribute("id");

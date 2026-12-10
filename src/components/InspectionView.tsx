@@ -29,11 +29,12 @@ const DIAGRAM_ID = "inspection-diagram";
 
 /**
  * The filters, collapsed behind a summary on phones. From lg up the sidebar has room: globals.css
- * hides the summary and shows the content (where the browser supports ::details-content).
+ * drops the card, hides the summary and shows the content, where the browser supports
+ * ::details-content. Elsewhere the phone panel stays at every width.
  */
 function FilterDisclosure({ active, children }: { readonly active: number; readonly children: ReactNode }) {
   return (
-    <details className="filter-disclosure no-print group rounded-xl border-2 border-line bg-surface lg:border-0 lg:bg-transparent">
+    <details className="filter-disclosure no-print group rounded-xl border-2 border-line bg-surface">
       <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 px-3 font-semibold text-ink [&::-webkit-details-marker]:hidden">
         <span className="flex flex-wrap items-center gap-2">
           <span>Filter inspection areas</span>{" "}
@@ -43,7 +44,7 @@ function FilterDisclosure({ active, children }: { readonly active: number; reado
           <path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       </summary>
-      <div className="p-3 pt-1 lg:p-0">{children}</div>
+      <div className="filter-disclosure-body p-3 pt-1">{children}</div>
     </details>
   );
 }

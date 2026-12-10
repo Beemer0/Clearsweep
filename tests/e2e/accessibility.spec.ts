@@ -5,7 +5,12 @@ import { expect, test, type Page } from "@playwright/test";
  * WCAG 2.2 A/AA audit of the static export (CLAUDE.md UI rules): axe on representative pages in
  * the default dark theme and in light, keyboard operation of the schematic, and the 44 px
  * touch-target rule for controls.
+ *
+ * The offline worker is blocked here: it is tested in csp-and-offline.spec.ts, and Playwright's
+ * Firefox crashes the page when axe runs while the worker is still saving the offline copy.
  */
+test.use({ serviceWorkers: "block" });
+
 const DUAL_POWERTRAIN_PROFILE = "/vehicles/ford/maverick/2022-present-my2022/";
 const PAGES = [
   { path: "/", name: "home page" },
@@ -21,6 +26,24 @@ const MIN_TARGET_PX = 44;
 /** FR-13 landmarks: axe files these under best practice, not WCAG, so they are run by name. */
 const LANDMARK_RULES = ["landmark-one-main", "landmark-unique", "landmark-no-duplicate-main", "page-has-heading-one", "region", "bypass"];
 const FOCUS_RING_MIN_PX = 2;
+
+/**
+ * The key that moves focus to the next link, or null when this engine has none. Safari (WebKit)
+ * leaves links out of plain Tab unless "Press Tab to highlight each item" is on, and Option+Tab
+ * adds them, but Playwright's WebKit honors Option+Tab on macOS only (its own focus tests run that
+ * case on darwin alone); on Windows it reaches links with neither key. Elements with tabindex="0",
+ * such as the schematic zones, are on plain Tab in every engine.
+ */
+async function linkTabKey(page: Page, browserName: string): Promise<string | null> {
+  if (browserName !== "webkit") return "Tab";
+  for (const key of ["Tab", "Alt+Tab"]) {
+    await page.setContent('<input aria-label="start"><a href="#probe">probe</a>');
+    await page.focus("input");
+    await page.keyboard.press(key);
+    if (await page.evaluate(() => document.activeElement?.tagName === "A")) return key;
+  }
+  return null;
+}
 
 /** Moderate, serious and critical WCAG A/AA violations, one readable line each. */
 async function wcagViolations(page: Page): Promise<string[]> {
@@ -54,10 +77,12 @@ async function smallTargets(page: Page): Promise<string[]> {
 
 test("the audit is live: it reports a planted violation", async ({ page }) => {
   await page.goto("/");
+  // Planted on <body>, which React 19 hydration skips over. WebKit can fire load before React
+  // hydrates, and a node planted inside <main> then fails hydration and is rendered away.
   await page.evaluate(() => {
     const image = document.createElement("img");
     image.src = "/icon.svg";
-    document.getElementById("main")?.append(image);
+    document.body.append(image);
   });
 
   expect((await wcagViolations(page)).some((line) => line.startsWith("image-alt"))).toBe(true);
@@ -107,9 +132,16 @@ for (const { path, name } of PAGES) {
   });
 }
 
-test("the skip link is the first stop, at least 44 × 44 px once visible, and moves focus to the content", async ({ page }) => {
+test("the skip link is the first stop, at least 44 × 44 px once visible, and moves focus to the content", async ({ page, browserName }) => {
+  const next = await linkTabKey(page, browserName);
+  test.skip(
+    next === null && process.platform === "win32",
+    "Playwright's WebKit on Windows keeps links out of keyboard focus order (Safari's default) and has no Option+Tab, so no key can reach the skip link",
+  );
+  // Anywhere else an unreachable link is a failure, not a skip.
+  if (next === null) throw new Error(`no key moves focus to a link in ${browserName} on ${process.platform}`);
   await page.goto(DUAL_POWERTRAIN_PROFILE);
-  await page.keyboard.press("Tab");
+  await page.keyboard.press(next);
   const skip = page.getByRole("link", { name: "Skip to content" });
   await expect(skip).toBeFocused();
 
@@ -123,7 +155,7 @@ test("the skip link is the first stop, at least 44 × 44 px once visible, and mo
 
   await page.keyboard.press("Enter");
   await expect(page).toHaveURL(/#main$/);
-  await page.keyboard.press("Tab");
+  await page.keyboard.press(next);
   expect(await page.evaluate(() => document.getElementById("main")?.contains(document.activeElement))).toBe(true);
 });
 

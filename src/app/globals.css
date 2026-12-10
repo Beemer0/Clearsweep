@@ -79,14 +79,24 @@
 }
 
 /*
- * Filter panel (InspectionView): a closed <details> on phones. From lg (64rem) the sidebar has room,
- * so the summary goes and the content shows. Browsers without ::details-content keep the summary,
- * so the filters stay one tap away instead of becoming unreachable.
+ * Filter panel (InspectionView): a closed, bordered <details> on phones. From lg (64rem) the sidebar
+ * has room, so the card, the summary and the padding go and the content shows. Browsers without
+ * ::details-content (Safari before 18.4) keep the phone panel at every width, so the filters stay
+ * one tap away behind a summary that still looks like a control.
  */
 @supports selector(::details-content) {
   @media (min-width: 64rem) {
+    .filter-disclosure {
+      border-width: 0;
+      background-color: transparent;
+    }
+
     .filter-disclosure > summary {
       display: none;
+    }
+
+    .filter-disclosure-body {
+      padding: 0;
     }
 
     .filter-disclosure::details-content {
