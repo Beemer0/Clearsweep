@@ -26,11 +26,49 @@ jobs:
       - run: npm run build
       - run: npm run check:csp
       - run: npm run check:offline
-      - run: npx playwright install --with-deps chromium
-      - run: npm run test:e2e
+      # The E2E jobs test this exact export, so every engine sees the same files.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: export
+          path: out/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 1
+
+  e2e:
+    # One job per engine (docs/PRD.md §10 browsers), in parallel once the export is built: each runs
+    # the whole suite on its own projects, and only its own browser is installed, so the wall time
+    # is the slowest engine's run rather than all five projects in a row.
+    name: e2e (${{ matrix.browser }})
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - browser: chromium
+            projects: --project=desktop --project=phone
+          - browser: firefox
+            projects: --project=firefox
+          - browser: webkit
+            projects: --project=webkit --project=iphone
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - uses: actions/download-artifact@v4
+        with:
+          name: export
+          path: out/
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - run: npm run test:e2e -- ${{ matrix.projects }}
       - if: failure()
         uses: actions/upload-artifact@v4
         with:
-          name: playwright-results
+          name: playwright-results-${{ matrix.browser }}
           path: test-results/
           retention-days: 7

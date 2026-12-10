@@ -38,7 +38,7 @@ These hold even when a request casually asks for the opposite. Decline, and poin
 Next.js (App Router, static export) · TypeScript `strict: true` · Tailwind CSS · Zod · MiniSearch · Vitest + React Testing Library · Playwright (dev-only E2E). Exact versions are pinned in `package.json`.
 
 - TypeScript stays below 6.1 and ESLint on 9.x until `eslint-config-next` (via `typescript-eslint` and its React/import plugins) supports newer versions. Check peer ranges before bumping.
-- Component tests use React Testing Library on jsdom (`// @vitest-environment jsdom` per `*.test.tsx` file, setup in `tests/support/dom.ts`). E2E uses Playwright's Chromium (`npx playwright install chromium` once).
+- Component tests use React Testing Library on jsdom (`// @vitest-environment jsdom` per `*.test.tsx` file, setup in `tests/support/dom.ts`). E2E runs every spec in Chromium (desktop, Pixel 7), Firefox (desktop) and WebKit (desktop Safari, iPhone 15), the docs/PRD.md §10 browsers (`npx playwright install chromium firefox webkit` once; `--project=<name>` runs one). CI runs one job per engine. Skip a test for one engine only where Playwright cannot emulate the behavior there, with the reason in the skip.
 
 ## Commands
 
@@ -53,7 +53,7 @@ Next.js (App Router, static export) · TypeScript `strict: true` · Tailwind CSS
 | `npm run test:coverage` | Vitest with coverage (≥ 80% required) |
 | `npm run check:csp` | Checks every page in `out/` has a complete CSP; run before any deploy |
 | `npm run check:offline` | Checks `out/sw.js` precaches exactly the exported files; run before any deploy |
-| `npm run test:e2e` | Playwright (desktop + phone) against `out/` served by `scripts/serve-export.ts`; run after `build` |
+| `npm run test:e2e` | Playwright (Chromium, Firefox, WebKit; laptop and phone) against `out/` served by `scripts/serve-export.ts`; run after `build` |
 
 ## Layout
 
@@ -83,7 +83,7 @@ public/sw.js, manifest.webmanifest   # hand-written service worker (precaches th
 public/.nojekyll                 # keeps GitHub Pages from dropping _next/
 public/_headers, robots.txt      # edge security headers (Cloudflare Pages, Netlify); crawler rules. Never precached
 public/icon-*.png, apple-touch-icon.png   # rendered from icon.svg by scripts/render-icons.ts (one-off)
-scripts/                         # validate-content (prebuild); flatten-export-segments, inject-csp, write-precache (postbuild); serve-export (E2E)
+scripts/                         # validate-content (prebuild); flatten-export-segments, inject-csp, write-precache (postbuild); serve-export + export-server (E2E)
 tests/                           # schema, content, search/merge/filters/diagram, build (CSP, precache, sw.js) suites;
                                  # components/ (RTL, *.test.tsx); e2e/ (Playwright, *.spec.ts)
 docs/                            # PRD.md, SCHEMA.md, migrations/

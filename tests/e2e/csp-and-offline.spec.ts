@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
-import { HOME_HEADING, PROFILE_PATH, endsWith } from "./paths";
+import { startExportServer } from "../../scripts/export-server";
+import { HOME_HEADING, PROFILE_PATH } from "./paths";
 
 const PAGES = ["/", "/about/", "/baselines/sedan/", "/baselines/ev_hybrid/", PROFILE_PATH, "/no-such-page/"] as const;
 
@@ -39,38 +40,47 @@ test("searching and filtering on the client cause no violations", async ({ page 
 });
 
 test("works offline after one visit, including pages never opened", async ({ page, context }) => {
-  const heading = page.getByRole("heading", { level: 1 });
-  await page.goto("/");
-  await page.evaluate(async () => {
-    await navigator.serviceWorker.ready;
-    return true;
-  });
-  await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
-  const status = page.getByTestId("offline-status");
-  await expect(status).toHaveText("Available offline.");
+  // A server of its own, stopped once the copy is saved: a real network failure in every engine.
+  // context.setOffline alone is not enough: in Playwright's Firefox a fetch the service worker
+  // forwards still reaches the server, so an unsaved page would load from the network there.
+  // setOffline still runs, for navigator.onLine and the footer's offline line.
+  const server = await startExportServer(0);
+  const at = (path: string) => `${server.origin}${path}`;
+  try {
+    const heading = page.getByRole("heading", { level: 1 });
+    await page.goto(at("/"));
+    await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
+    const status = page.getByTestId("offline-status");
+    await expect(status).toHaveText("Available offline.");
 
-  await context.setOffline(true);
-  await expect(status).toHaveText("Offline — using saved copy.");
-  await page.reload();
-  await expect(heading).toHaveText(HOME_HEADING);
-  await expect(status).toHaveText("Offline — using saved copy.");
+    await server.close();
+    await context.setOffline(true);
+    await expect(status).toHaveText("Offline — using saved copy.");
+    await page.reload();
+    await expect(heading).toHaveText(HOME_HEADING);
+    await expect(status).toHaveText("Offline — using saved copy.");
 
-  await page.goto("/baselines/pickup/");
-  await expect(heading).toHaveText("Pickup Truck");
+    await page.goto(at("/baselines/pickup/"));
+    await expect(heading).toHaveText("Pickup Truck");
 
-  await page.getByRole("link", { name: "About", exact: true }).click();
-  await expect(heading).toHaveText("How ClearSweep works and where its data comes from");
+    await page.getByRole("link", { name: "About", exact: true }).click();
+    await expect(heading).toHaveText("How ClearSweep works and where its data comes from");
 
-  await page.goto(PROFILE_PATH);
-  await expect(page.locator("article").first()).toBeVisible();
+    await page.goto(at(PROFILE_PATH));
+    await expect(page.locator("article").first()).toBeVisible();
 
-  await page.goto("/about");
-  await expect(page).toHaveURL(endsWith("/about/"));
-  await expect(heading).toHaveText("How ClearSweep works and where its data comes from");
+    await page.goto(at("/about"));
+    await expect(page).toHaveURL(at("/about/"));
+    await expect(heading).toHaveText("How ClearSweep works and where its data comes from");
 
-  await page.goto("/no-such-page/");
-  await expect(heading).toHaveText("This page is not available offline");
-  await context.setOffline(false);
+    await page.goto(at("/no-such-page/"));
+    await expect(heading).toHaveText("This page is not available offline");
+    await page.getByRole("link", { name: "Go to the home page" }).click();
+    await expect(heading).toHaveText(HOME_HEADING);
+  } finally {
+    await context.setOffline(false);
+    await server.close();
+  }
 });
 
 test("the footer says the offline copy is being saved on a first visit, then that it is ready", async ({ page }) => {

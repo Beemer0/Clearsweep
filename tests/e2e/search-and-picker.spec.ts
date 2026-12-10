@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
 import { PROFILE_HEADING, PROFILE_PATH, endsWith } from "./paths";
 
-// Runs on the desktop and phone projects (playwright.config.ts). Uses the committed content.
+// Runs on every project in playwright.config.ts (each engine, laptop and phone). Uses the committed content.
 
 test("search leads to a verified profile", async ({ page }) => {
   await page.goto("/");
