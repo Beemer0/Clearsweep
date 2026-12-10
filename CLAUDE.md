@@ -57,6 +57,7 @@ Next.js (App Router, static export) · TypeScript `strict: true` · Tailwind CSS
 | `npm run check:offline` | Checks `out/sw.js` precaches exactly the exported files; run before any deploy |
 | `npm run fetch:source -- <url> [name]` | Dev-only: downloads an OEM document into the git-ignored `.sources/` with a provenance sidecar |
 | `npm run check:quotes -- <quotes.json>` | Dev-only: checks each research quote against its PDF page or HTML text (`--page <txt> <n>` prints a page) |
+| `npm run check:sources` | Checks every source URL cited in `content/` still serves its document (dev and CI only, needs network). Fails on BROKEN or STUB; REDIRECTED and BLOCKED need a manual check. Runs weekly in `.github/workflows/sources.yml`, never on push or PR. Never edits content: replacement URLs come from the maintainer |
 | `npm run test:e2e` | Playwright (desktop + phone) against `out/` served by `scripts/serve-export.ts`; run after `build` |
 
 ## Layout
@@ -83,14 +84,15 @@ src/
   lib/coverage.ts                # About page counts: profiles, voids by level, due for re-review
   lib/build/                     # postbuild steps: flatten-segments, csp, precache
   lib/research/                  # dev-only citation tooling for scripts/ (download, quote checks); never imported by the app
+  lib/sources/                   # check:sources only (never imported by the app): collect cited URLs, classify, fetch with an injected fetch, report
   lib/page-metadata.ts, sitemap.ts   # page descriptions + Open Graph; static sitemap (NEXT_PUBLIC_SITE_URL)
 public/sw.js, manifest.webmanifest   # hand-written service worker (precaches the whole export, never caches on view) + PWA manifest
 public/.nojekyll                 # keeps GitHub Pages from dropping _next/
 public/_headers, robots.txt      # edge security headers (Cloudflare Pages, Netlify); crawler rules. Never precached
 public/icon-*.png, apple-touch-icon.png   # rendered from icon.svg by scripts/render-icons.ts (one-off)
 scripts/                         # validate-content (prebuild); flatten-export-segments, inject-csp, write-precache (postbuild); serve-export (E2E);
-                                 # fetch-source, check-quotes (dev-only research)
-tests/                           # schema, content, search/merge/filters/diagram, build (CSP, precache, sw.js), research suites;
+                                 # fetch-source, check-quotes (dev-only research); check-sources (weekly)
+tests/                           # schema, content, search/merge/filters/diagram, build (CSP, precache, sw.js), research, sources (link check, no network) suites;
                                  # components/ (RTL, *.test.tsx); e2e/ (Playwright, *.spec.ts)
 docs/                            # PRD.md, SCHEMA.md, CONTENT-WORKFLOW.md, migrations/
 .sources/                        # git-ignored research downloads and quotes files (untrusted, never committed)

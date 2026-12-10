@@ -29,9 +29,12 @@ npm run test:coverage     # tests with the 80% coverage gate
 npm run build             # validate content, static export to out/, then CSP and offline precache
 npm run check:csp         # verify every page's Content-Security-Policy (run before deploying)
 npm run check:offline     # verify the offline precache list (run before deploying)
+npm run check:sources     # check every cited source URL still serves its document (needs network)
 npx playwright install chromium   # once, for the end-to-end tests
 npm run test:e2e          # Playwright against the built out/ (run after npm run build)
 ```
+
+`npm run check:sources` requests every https URL cited in `content/` (HEAD, then a small ranged GET), a few hosts at a time and paced per host. It fails on BROKEN URLs (any 4xx/5xx other than 401/403/429, a DNS or TLS error, a web page URL that now serves something other than a page or PDF, or a host that timed out on 3 URLs in a row) and STUB ones (a `.pdf` URL that returns anything but a PDF, usually a JavaScript redirect page). It also fails if it finds no URLs at all. REDIRECTED and BLOCKED (401/403/429: the site refuses scripted requests) URLs are listed for a manual check. Add `-- --report sources-report.txt` to save the report. `.github/workflows/sources.yml` runs it every Monday and on demand, never on push or pull request, and uploads the report. It never edits `content/`: a replacement URL must come from the maintainer.
 
 Set `NEXT_PUBLIC_BASE_PATH` (for example `/clearsweep`) when hosting under a sub-path.
 
