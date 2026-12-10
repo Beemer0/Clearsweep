@@ -10,6 +10,9 @@ import { buildSearchDataset, type SearchDataset } from "@/lib/search-dataset";
 import { makeRegistry, makeValidTree, withFile } from "../support/factories";
 import "../support/dom";
 
+const router = vi.hoisted(() => ({ push: vi.fn() }));
+vi.mock("next/navigation", () => ({ useRouter: () => router }));
+
 // The real search, wrapped in a spy: the Omnibox loads it with import() on first use.
 vi.mock("@/lib/search", async (importOriginal) => {
   const actual = await importOriginal<typeof import("@/lib/search")>();
@@ -45,6 +48,7 @@ async function search(text: string) {
 
 beforeEach(() => {
   vi.mocked(createCatalogSearch).mockClear();
+  router.push.mockClear();
 });
 
 describe("Omnibox", () => {
@@ -120,5 +124,90 @@ describe("Omnibox", () => {
     expect(screen.getAllByRole("listitem").length).toBeGreaterThan(0);
     expect(screen.queryByText(/If you see orange high-voltage cables/)).not.toBeInTheDocument();
     expect(screen.queryByRole("link", { name: "Open the EV / Hybrid guide" })).not.toBeInTheDocument();
+  });
+});
+
+describe("Omnibox Clear button", () => {
+  it("appears only with a query, clears it and puts focus back in the box", async () => {
+    const user = userEvent.setup();
+    render(<Omnibox dataset={dataset()} />);
+    const box = screen.getByRole("searchbox");
+    expect(screen.queryByRole("button", { name: "Clear search" })).toBeNull();
+
+    await user.type(box, "sedan");
+    const clear = screen.getByRole("button", { name: "Clear search" });
+    expect(clear).toHaveTextContent("Clear");
+    expect(clear).toHaveClass("min-h-11", "min-w-11");
+    await user.click(clear);
+
+    expect(box).toHaveValue("");
+    expect(box).toHaveFocus();
+    expect(screen.queryByRole("button", { name: "Clear search" })).toBeNull();
+  });
+});
+
+describe("Omnibox keyboard navigation", () => {
+  const box = () => screen.getByRole("searchbox");
+  const activeLink = () => {
+    const id = box().getAttribute("aria-activedescendant");
+    return id === null ? null : document.getElementById(id);
+  };
+
+  it("highlights results with the arrow keys, pointing the box at the highlighted link", async () => {
+    await search("baseline");
+    expect(box()).not.toHaveAttribute("aria-activedescendant");
+
+    await userEvent.keyboard("{ArrowDown}");
+
+    const first = screen.getAllByRole("link", { name: /Baseline/ })[0];
+    expect(activeLink()).toBe(first);
+    expect(first).toHaveAttribute("data-active", "true");
+    expect(screen.getByRole("status")).toHaveTextContent("Baseline suv, 1 of 6. Press Enter to open.");
+  });
+
+  it("wraps from the first result to the last and back", async () => {
+    await search("baseline");
+    const links = screen.getAllByRole("link", { name: /Baseline/ });
+
+    await userEvent.keyboard("{ArrowUp}");
+    expect(activeLink()).toBe(links.at(-1));
+    await userEvent.keyboard("{ArrowDown}");
+    expect(activeLink()).toBe(links[0]);
+  });
+
+  it("skips results that have no page of their own", async () => {
+    await search("example");
+
+    await userEvent.keyboard("{ArrowDown}{ArrowDown}");
+
+    expect(activeLink()).toHaveAttribute("href", "/vehicles/example-make/example-model/2019-2024-gen3/");
+  });
+
+  it("opens the highlighted result on Enter", async () => {
+    await search("baseline");
+
+    await userEvent.keyboard("{ArrowDown}{ArrowDown}{Enter}");
+
+    expect(router.push).toHaveBeenCalledWith("/baselines/sedan/");
+  });
+
+  it("opens the first result with a page on Enter when nothing is highlighted", async () => {
+    await search("example");
+
+    await userEvent.keyboard("{Enter}");
+
+    expect(router.push).toHaveBeenCalledWith("/vehicles/example-make/example-model/2019-2024-gen3/");
+  });
+
+  it("drops the highlight when the query changes, and on Escape", async () => {
+    await search("baseline");
+    await userEvent.keyboard("{ArrowDown}");
+
+    await userEvent.type(box(), "s");
+    expect(box()).not.toHaveAttribute("aria-activedescendant");
+
+    await userEvent.keyboard("{ArrowDown}{Escape}");
+    expect(box()).not.toHaveAttribute("aria-activedescendant");
+    expect(box()).toHaveValue("");
   });
 });

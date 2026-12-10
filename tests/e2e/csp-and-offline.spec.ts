@@ -46,10 +46,14 @@ test("works offline after one visit, including pages never opened", async ({ pag
     return true;
   });
   await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
+  const status = page.getByTestId("offline-status");
+  await expect(status).toHaveText("Available offline.");
 
   await context.setOffline(true);
+  await expect(status).toHaveText("Offline — using saved copy.");
   await page.reload();
   await expect(heading).toHaveText(HOME_HEADING);
+  await expect(status).toHaveText("Offline — using saved copy.");
 
   await page.goto("/baselines/pickup/");
   await expect(heading).toHaveText("Pickup Truck");
@@ -68,3 +72,36 @@ test("works offline after one visit, including pages never opened", async ({ pag
   await expect(heading).toHaveText("This page is not available offline");
   await context.setOffline(false);
 });
+
+test("the footer says the offline copy is being saved on a first visit, then that it is ready", async ({ page }) => {
+  const seen: string[] = [];
+  await page.exposeFunction("recordOfflineStatus", (text: string) => seen.push(text));
+  await page.addInitScript(() => {
+    const record = (window as unknown as { recordOfflineStatus: (text: string) => void }).recordOfflineStatus;
+    new MutationObserver(() => {
+      const text = document.querySelector("[data-testid=offline-status]")?.textContent ?? "";
+      if (text !== "") record(text);
+    }).observe(document, { subtree: true, childList: true, characterData: true });
+  });
+
+  await page.goto("/");
+
+  await expect(page.getByTestId("offline-status")).toHaveText("Available offline.");
+  expect(seen[0]).toBe("Saving offline copy…");
+  expect(seen.at(-1)).toBe("Available offline.");
+});
+
+for (const path of ["/", "/about/", "/baselines/sedan/", PROFILE_PATH] as const) {
+  test(`${path} hydrates with no console errors, so no hydration mismatch`, async ({ page }) => {
+    const errors: string[] = [];
+    page.on("console", (message) => {
+      if (message.type() === "error") errors.push(message.text());
+    });
+    page.on("pageerror", (error) => errors.push(error.message));
+
+    await page.goto(path);
+    await expect(page.getByTestId("offline-status")).not.toBeEmpty();
+
+    expect(errors).toEqual([]);
+  });
+}

@@ -1,0 +1,59 @@
+name: Report an inaccuracy or broken source
+description: Flag a wrong factual detail, a safety hazard that needs correcting, or a broken OEM link in a vehicle profile or body-type guide.
+title: "Accuracy: "
+labels: ["content", "accuracy"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep ClearSweep accurate. ClearSweep is a technical reference of factory vehicle anatomy, and every vehicle-specific fact must come from public OEM documentation: owner's manuals, service or body-repair manuals, emergency response guides, or official press material. How sources are cited is described in `docs/SCHEMA.md` in this repository.
+
+        **Include no personal data:** no names, emails, phone numbers, locations, license plates or VINs.
+  - type: input
+    id: page
+    attributes:
+      label: Affected vehicle profile or guide
+      description: The page URL, or the profile or guide ID. For a single card, add its ID after `#`.
+      placeholder: "/vehicles/example-make/example-model/2020-present-gen1/#example-card, or suv"
+    validations:
+      required: true
+  - type: dropdown
+    id: correction-type
+    attributes:
+      label: What needs correction
+      options:
+        - Factual detail (location, access level, inspection steps, model years, powertrains)
+        - Safety hazard (missing, wrong or understated)
+        - Broken or wrong OEM source link
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What the page says now, and what it should say according to the OEM document.
+    validations:
+      required: true
+  - type: input
+    id: oem-url
+    attributes:
+      label: Public OEM documentation URL
+      description: An HTTPS link to the public OEM document that supports the correction. For a broken link, paste the broken URL, and a working replacement in Details if you have one.
+      placeholder: "https://example.com/owners-manual.pdf"
+    validations:
+      required: true
+  - type: input
+    id: oem-reference
+    attributes:
+      label: Page or section reference
+      description: Where in that document the fact appears.
+      placeholder: "Storage Compartments, p. 123"
+    validations:
+      required: false
+  - type: checkboxes
+    id: no-personal-data
+    attributes:
+      label: Personal data
+      options:
+        - label: This report contains no personal data (no names, emails, phone numbers, locations, plates or VINs).
+          required: true

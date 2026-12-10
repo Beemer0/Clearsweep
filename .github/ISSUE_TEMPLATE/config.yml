@@ -1,0 +1,5 @@
+# Issue chooser. Blank issues stay open for anything the forms do not cover.
+# Before filing, see docs/PRD.md (product scope and the content review checklist, §11)
+# and docs/SCHEMA.md (data model, enums and validation rules) in this repository.
+# Add contact_links here once the repository has a public URL: GitHub needs absolute links.
+blank_issues_enabled: true

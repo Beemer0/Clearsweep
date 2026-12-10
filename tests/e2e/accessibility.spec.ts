@@ -12,6 +12,7 @@ const PAGES = [
   { path: "/about/", name: "about page" },
   { path: "/baselines/suv/", name: "SUV guide" },
   { path: DUAL_POWERTRAIN_PROFILE, name: "Maverick profile (gas and hybrid)" },
+  { path: "/vehicles/chevrolet/tahoe/2021-present-my2021/", name: "Tahoe profile (shared platform)" },
 ] as const;
 
 const WCAG_TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22a", "wcag22aa"];

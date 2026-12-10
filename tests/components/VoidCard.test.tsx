@@ -1,6 +1,6 @@
 // @vitest-environment jsdom
-import { render, screen } from "@testing-library/react";
-import { describe, expect, it } from "vitest";
+import { act, fireEvent, render, screen, within } from "@testing-library/react";
+import { afterEach, describe, expect, it, vi } from "vitest";
 import { VoidCard } from "@/components/VoidCard";
 import type { ResolvedVoid } from "@/lib/resolve";
 import { VoidSchema } from "@/schemas/void";
@@ -60,5 +60,84 @@ describe("VoidCard", () => {
     render(<VoidCard entry={ENTRY} hidden />);
 
     expect(screen.getByRole("article", { hidden: true })).toHaveClass("hidden", "print:block");
+  });
+});
+
+describe("VoidCard Copy link", () => {
+  const link = () => screen.getByRole("link", { name: /link to Rear cargo underfloor bin$/ });
+  const cardUrl = () => `${window.location.origin}${window.location.pathname}#${ENTRY.id}`;
+
+  function stubClipboard(writeText: (text: string) => Promise<void>) {
+    Object.defineProperty(navigator, "clipboard", { configurable: true, value: { writeText: vi.fn(writeText) } });
+  }
+
+  afterEach(() => {
+    vi.useRealTimers();
+    Reflect.deleteProperty(navigator, "clipboard");
+    window.history.replaceState(null, "", "/");
+  });
+
+  it("is a real 44 px anchor to the card, kept off paper, so right-click and no-JS still work", () => {
+    render(<VoidCard entry={ENTRY} hidden={false} />);
+
+    expect(link()).toHaveAttribute("href", `#${ENTRY.id}`);
+    expect(link()).toHaveAccessibleName("Copy link to Rear cargo underfloor bin");
+    expect(link()).toHaveTextContent("Copy link");
+    expect(link()).toHaveClass("no-print", "min-h-11", "min-w-11");
+  });
+
+  it("copies the full card URL, moves to the card and says Copied for about two seconds", async () => {
+    vi.useFakeTimers();
+    stubClipboard(async () => undefined);
+    render(<VoidCard entry={ENTRY} hidden={false} />);
+
+    await act(async () => {
+      fireEvent.click(link());
+    });
+
+    expect(navigator.clipboard.writeText).toHaveBeenCalledWith(cardUrl());
+    expect(link()).toHaveTextContent("Copied");
+    expect(link()).toHaveAccessibleName("Copied link to Rear cargo underfloor bin");
+
+    act(() => {
+      vi.advanceTimersByTime(2000);
+    });
+    // jsdom moves to the fragment in a timer task, so the hash shows once timers have run.
+    expect(window.location.hash).toBe(`#${ENTRY.id}`);
+    expect(link()).toHaveTextContent("Copy link");
+  });
+
+  it("still follows the anchor, without claiming a copy, when the clipboard is unavailable or refuses", async () => {
+    render(<VoidCard entry={ENTRY} hidden={false} />);
+    await act(async () => {
+      fireEvent.click(link());
+    });
+    expect(window.location.hash).toBe(`#${ENTRY.id}`);
+    expect(link()).toHaveTextContent("Copy link");
+
+    stubClipboard(async () => {
+      throw new Error("denied");
+    });
+    await act(async () => {
+      fireEvent.click(link());
+    });
+    expect(link()).toHaveTextContent("Copy link");
+  });
+
+  it("leaves modified clicks (new tab, new window) to the browser", async () => {
+    stubClipboard(async () => undefined);
+    render(<VoidCard entry={ENTRY} hidden={false} />);
+
+    await act(async () => {
+      fireEvent.click(link(), { ctrlKey: true });
+    });
+
+    expect(navigator.clipboard.writeText).not.toHaveBeenCalled();
+  });
+
+  it("adds no status region to the card", () => {
+    render(<VoidCard entry={ENTRY} hidden={false} />);
+
+    expect(within(screen.getByRole("article")).queryByRole("status")).toBeNull();
   });
 });

@@ -3,7 +3,7 @@ import { buildCatalog, findBaselineEntry, findProfile, getCatalog } from "@/lib/
 import { orderVoids, resolveProfileVoids, type ResolvedVoid } from "@/lib/resolve";
 import { validateContent } from "@/lib/content/validate";
 import type { ContentSet } from "@/lib/content/types";
-import { VEHICLE_PATH, makeBaseline, makeBaselineVoid, makeValidTree, makeVehicle, makeVoid, withFile, type VehicleInput } from "../support/factories";
+import { VEHICLE_PATH, makeBaseline, makeBaselineVoid, makeRegistry, makeValidTree, makeVehicle, makeVoid, omit, withFile, type VehicleInput } from "../support/factories";
 
 function contentWith(profile = makeVehicle()): ContentSet {
   const result = validateContent(withFile(makeValidTree(), VEHICLE_PATH, profile));
@@ -139,5 +139,69 @@ describe("buildCatalog", () => {
     expect(catalog.search.docs.map((doc) => doc.kind).sort()).toEqual(
       ["baseline", "baseline", "baseline", "baseline", "baseline", "baseline", "make", "model", "vehicle"],
     );
+  });
+});
+
+describe("platformSiblings", () => {
+  /** Placeholders only: three models of one make, two of them on the example platform. */
+  function siblingContent(): ContentSet {
+    const registry = makeRegistry({
+      makes: [
+        {
+          id: "example-make",
+          name: "Example Make",
+          models: [
+            { id: "example-model", name: "Example Model", bodyType: "suv" },
+            { id: "sibling-model", name: "Sibling Model", bodyType: "suv" },
+            { id: "solo-model", name: "Solo Model", bodyType: "suv" },
+          ],
+        },
+      ],
+    });
+    const sibling = makeVehicle({
+      id: "example-make/sibling-model/2020-present-gen1",
+      model: "sibling-model",
+      generation: { label: "1st generation", yearStart: 2020, yearEnd: null },
+    });
+    const solo = omit(makeVehicle({ id: "example-make/solo-model/2018-2022-gen2", model: "solo-model", generation: { label: "2nd generation", yearStart: 2018, yearEnd: 2022 } }), "platformId");
+    let tree = withFile(makeValidTree(), "registry/makes.json", registry);
+    tree = withFile(tree, "vehicles/example-make/sibling-model/2020-present-gen1.json", sibling);
+    tree = withFile(tree, "vehicles/example-make/solo-model/2018-2022-gen2.json", solo);
+    const result = validateContent(tree);
+    if (result.content === null) throw new Error(`fixture invalid: ${JSON.stringify(result.errors)}`);
+    return result.content;
+  }
+
+  const entryFor = (catalog: ReturnType<typeof buildCatalog>, id: string) => {
+    const entry = catalog.profiles.find(({ profile }) => profile.id === id);
+    if (entry === undefined) throw new Error(`no profile ${id}`);
+    return entry;
+  };
+
+  it("lists the other profiles on the same platform, with name and years", () => {
+    const catalog = buildCatalog(siblingContent());
+
+    expect(entryFor(catalog, "example-make/example-model/2019-2024-gen3").platformSiblings).toEqual([
+      { id: "example-make/sibling-model/2020-present-gen1", name: "Example Make Sibling Model", years: "2020–present" },
+    ]);
+    expect(entryFor(catalog, "example-make/sibling-model/2020-present-gen1").platformSiblings).toEqual([
+      { id: "example-make/example-model/2019-2024-gen3", name: "Example Make Example Model", years: "2019–2024" },
+    ]);
+  });
+
+  it("is empty for a profile with no platform", () => {
+    expect(entryFor(buildCatalog(siblingContent()), "example-make/solo-model/2018-2022-gen2").platformSiblings).toEqual([]);
+  });
+
+  it("links every real profile on a shared platform to each of the others, both ways", () => {
+    const { profiles } = getCatalog();
+    for (const entry of profiles) {
+      const expected = profiles
+        .filter(({ profile }) => profile.platformId !== undefined && profile.platformId === entry.profile.platformId && profile.id !== entry.profile.id)
+        .map(({ profile }) => profile.id)
+        .sort();
+      expect(entry.platformSiblings.map((sibling) => sibling.id).sort(), entry.profile.id).toEqual(expected);
+    }
+    expect(profiles.filter((entry) => entry.platformSiblings.length > 0).length).toBeGreaterThan(0);
   });
 });

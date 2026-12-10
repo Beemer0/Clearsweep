@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import { ACCESS_LABELS, CATEGORY_LABELS, ORIGIN_LABELS, TOOL_LABELS, VERIFICATION_LABELS } from "@/lib/labels";
 import type { ResolvedVoid } from "@/lib/resolve";
 import { Badge, NEUTRAL_BADGE_CLASS, ORIGIN_BADGE_CLASS } from "./Badge";
+import { CopyCardLink } from "./CopyCardLink";
 import { HazardBanner } from "./HazardBanner";
 import { SourceCitation } from "./SourceCitation";
 
@@ -58,9 +59,7 @@ export function VoidCard({ entry, hidden }: { readonly entry: ResolvedVoid; read
         <header>
           <div className="flex flex-wrap items-start justify-between gap-2">
             <h3 id={headingId} className="text-xl font-bold text-ink">{entry.title}</h3>
-            <a href={`#${entry.id}`} className="no-print inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-line px-3 text-sm font-semibold text-accent" aria-label={`Link to ${entry.title}`}>
-              #
-            </a>
+            <CopyCardLink id={entry.id} title={entry.title} />
           </div>
           <p className="mt-1 font-semibold text-muted">{entry.locationPath.join(" › ")}</p>
           <div className="mt-2 flex flex-wrap gap-2">

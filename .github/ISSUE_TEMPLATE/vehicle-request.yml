@@ -1,0 +1,68 @@
+name: Request a vehicle profile
+description: Ask for a verified profile of a US or Canada market vehicle generation.
+title: "Profile request: "
+labels: ["content", "vehicle-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Profiles are built only from public US or Canada OEM documentation, so links to the owner's manual or emergency response guide help most. Search the site first: the vehicle may already have a profile, or a shared-platform sibling may cover it. The data model is described in `docs/SCHEMA.md` in this repository.
+
+        **Include no personal data:** no names, emails, phone numbers, locations, license plates or VINs.
+  - type: input
+    id: make
+    attributes:
+      label: Make
+      placeholder: "Example Make"
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      placeholder: "Example Model"
+    validations:
+      required: true
+  - type: input
+    id: years
+    attributes:
+      label: Model years or generation
+      placeholder: "2020–present, or 2015–2019 (2nd generation)"
+    validations:
+      required: true
+  - type: dropdown
+    id: body-type
+    attributes:
+      label: Body type
+      options:
+        - Sedan
+        - SUV / Crossover
+        - Pickup Truck
+        - Minivan
+        - Cargo Van
+    validations:
+      required: true
+  - type: checkboxes
+    id: powertrains
+    attributes:
+      label: Powertrains
+      description: Tick every powertrain offered in these model years, if you know.
+      options:
+        - label: ICE
+        - label: Hybrid
+        - label: EV
+  - type: textarea
+    id: sources
+    attributes:
+      label: Public OEM documentation (optional)
+      description: Links to public US or Canada OEM owner's manuals or emergency response guides for these model years, one per line.
+      placeholder: "https://example.com/owners-manual.pdf"
+    validations:
+      required: false
+  - type: checkboxes
+    id: no-personal-data
+    attributes:
+      label: Personal data
+      options:
+        - label: This request contains no personal data (no names, emails, phone numbers, locations, plates or VINs).
+          required: true

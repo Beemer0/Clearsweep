@@ -63,3 +63,22 @@ test("a hidden checklist stays hidden on the next page of the visit, and returns
   await page.reload();
   await expect(page.getByText(CHECKLIST_ITEM)).toBeVisible();
 });
+
+test("the printed footer carries the data version, the print date and this page's URL", async ({ page }) => {
+  await page.goto(`${PROFILE_PATH}#zone-dash_console`);
+  const printed = page.getByTestId("print-footer-meta");
+  await expect(printed).toBeHidden();
+  const today = await page.evaluate(() => {
+    const now = new Date();
+    const pad = (value: number) => String(value).padStart(2, "0");
+    return `${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}`;
+  });
+
+  await page.emulateMedia({ media: "print" });
+
+  const footer = page.getByRole("contentinfo");
+  await expect(footer.getByText(/^Data as of /)).toBeVisible();
+  await expect(printed).toBeVisible();
+  await expect(printed).toHaveText(`Printed ${today} · ${page.url()}`);
+  await expect(page.getByTestId("offline-status")).toBeHidden();
+});

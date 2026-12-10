@@ -85,3 +85,78 @@ test("a vehicle page's static HTML already holds its guide cards, scoped to its 
   expect(html).toContain('id="hv-battery-center-console"');
   expect(html).not.toContain('id="hv-frunk"');
 });
+
+test("search: arrow keys pick a result, Enter opens it, and Clear empties the box", async ({ page }) => {
+  await page.goto("/");
+  const box = page.getByRole("searchbox", { name: /Search make, model/ });
+  await box.fill("maverick");
+  await expect(page.getByRole("status").filter({ hasText: /results$/ })).toBeVisible();
+
+  const clear = page.getByRole("button", { name: "Clear search" });
+  expect((await clear.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+  await box.press("ArrowDown");
+  const activeId = await box.getAttribute("aria-activedescendant");
+  expect(activeId).not.toBeNull();
+  await expect(page.locator(`[id="${activeId}"]`)).toHaveAttribute("data-active", "true");
+
+  await box.press("Enter");
+  await expect(page).toHaveURL(/\/vehicles\/ford\/maverick\/2022-present-my2022\/$/);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText("Ford Maverick 2022–present");
+
+  await page.goBack();
+  const backBox = page.getByRole("searchbox", { name: /Search make, model/ });
+  await backBox.fill("sedan");
+  await page.getByRole("button", { name: "Clear search" }).click();
+  await expect(backBox).toHaveValue("");
+  await expect(backBox).toBeFocused();
+});
+
+test("Find on this page narrows the cards and the count, and Clear brings them back", async ({ page }) => {
+  await page.goto(VEHICLE_PAGE);
+  const summary = page.locator("summary", { hasText: "Filter inspection areas" });
+  if (await summary.isVisible()) await summary.click();
+  const status = page.getByRole("status").filter({ hasText: /inspection areas/ });
+  const before = await status.textContent();
+  const find = page.getByRole("searchbox", { name: "Find on this page" });
+  expect((await find.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+
+  await find.fill("exhaust");
+
+  await expect(status).not.toHaveText(before ?? "");
+  const visibleCards = page.locator("article").filter({ visible: true });
+  await expect(visibleCards.first()).toBeVisible();
+  for (const text of await visibleCards.allTextContents()) expect(text.toLowerCase()).toContain("exhaust");
+
+  await page.getByRole("button", { name: "Clear find on this page" }).click();
+  await expect(status).toHaveText(before ?? "");
+  await expect(find).toBeFocused();
+});
+
+test("Copy link on a card copies its full URL and moves the address to the card", async ({ page, context }) => {
+  await context.grantPermissions(["clipboard-read", "clipboard-write"]);
+  await page.goto(VEHICLE_PAGE);
+  const card = page.locator("article").first();
+  const id = await card.getAttribute("id");
+  const copy = card.getByRole("link", { name: /^Copy link to / });
+  expect((await copy.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+
+  await copy.click();
+
+  await expect(page).toHaveURL(new RegExp(`#${id}$`));
+  await expect(card.getByRole("link", { name: /^Copied link to / })).toHaveText("Copied");
+  const copied = await page.evaluate(() => navigator.clipboard.readText());
+  expect(copied).toBe(`${new URL(page.url()).origin}${VEHICLE_PAGE}#${id}`);
+  await expect(card.getByRole("link", { name: /^Copy link to / })).toHaveText("Copy link", { timeout: 4000 });
+});
+
+test("a profile on a shared platform links to the other profile on it", async ({ page }) => {
+  await page.goto("/vehicles/chevrolet/tahoe/2021-present-my2021/");
+  const sibling = page.getByRole("link", { name: "Chevrolet Suburban 2021–present" });
+  await expect(page.getByText(/^Also on this platform:/)).toBeVisible();
+  expect((await sibling.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
+
+  await sibling.click();
+
+  await expect(page).toHaveURL(/\/vehicles\/chevrolet\/suburban\/2021-present-my2021\/$/);
+  await expect(page.getByRole("link", { name: "Chevrolet Tahoe 2021–present" })).toBeVisible();
+});

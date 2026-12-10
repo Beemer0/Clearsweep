@@ -152,3 +152,55 @@ describe("InspectionView on guide pages", () => {
     expect(document.getElementById("overlay-battery")).toBeNull();
   });
 });
+
+describe("InspectionView Find on this page", () => {
+  const find = () => screen.getByRole("searchbox", { name: "Find on this page" });
+
+  it("sits at the top of the filters, 44 px tall, with the suggested placeholder", () => {
+    renderView();
+
+    expect(find()).toHaveClass("min-h-11");
+    expect(find()).toHaveAttribute("placeholder", "e.g. battery, spare, jack, console");
+    expect(find().closest(".no-print")).not.toBeNull();
+  });
+
+  it("hides cards that do not contain every term, updates the count and the active badge", async () => {
+    const user = userEvent.setup();
+    renderView();
+
+    // Only the overlay card's title ("General cabin_seats_floor cavity") holds "general".
+    await user.type(find(), "GENERAL cavity");
+
+    expect(isHidden("vehicle-glove-box")).toBe(true);
+    expect(isHidden("overlay-battery")).toBe(false);
+    expect(screen.getByRole("status")).toHaveTextContent("Showing 1 of 2 inspection areas (0 model-specific · 1 baseline).");
+    expect(screen.getByText("Filter inspection areas").closest("summary")).toHaveTextContent("1 active");
+  });
+
+  it("has a 44 px Clear button while it holds text, which empties it and keeps focus there", async () => {
+    const user = userEvent.setup();
+    renderView();
+    expect(screen.queryByRole("button", { name: "Clear find on this page" })).toBeNull();
+
+    await user.type(find(), "zzz");
+    expect(isHidden("vehicle-glove-box")).toBe(true);
+    const clear = screen.getByRole("button", { name: "Clear find on this page" });
+    expect(clear).toHaveClass("min-h-11", "min-w-11");
+    await user.click(clear);
+
+    expect(find()).toHaveValue("");
+    expect(find()).toHaveFocus();
+    expect(isHidden("vehicle-glove-box")).toBe(false);
+  });
+
+  it("is emptied by Reset filters", async () => {
+    const user = userEvent.setup();
+    renderView();
+
+    await user.type(find(), "zzz");
+    await user.click(screen.getAllByRole("button", { name: "Reset filters" })[0] as HTMLElement);
+
+    expect(find()).toHaveValue("");
+    expect(isHidden("vehicle-glove-box")).toBe(false);
+  });
+});

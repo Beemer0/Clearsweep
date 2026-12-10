@@ -198,8 +198,8 @@ describe("activeFilterCount", () => {
   it("counts each filter that differs from its default, hiding baseline areas included", () => {
     expect(activeFilterCount({ ...DEFAULT_FILTERS, zone: "dash_console", safetyOnly: true })).toBe(2);
     expect(
-      activeFilterCount({ zone: "dash_console", category: "oem_storage", noToolsOnly: true, safetyOnly: true, showBaseline: false, powertrain: "EV" }),
-    ).toBe(6);
+      activeFilterCount({ zone: "dash_console", category: "oem_storage", noToolsOnly: true, safetyOnly: true, showBaseline: false, powertrain: "EV", query: "jack" }),
+    ).toBe(7);
   });
 });
 
@@ -225,5 +225,55 @@ describe("inspectionStatus", () => {
 
   it("keeps the plain count on guide pages, where every area is general anatomy", () => {
     expect(inspectionStatus(voids, DEFAULT_FILTERS, false)).toBe("Showing 3 of 3 inspection areas.");
+  });
+});
+
+describe("keyword filter (Find on this page)", () => {
+  const card = (id: string, overrides: Parameters<typeof makeVoid>[0]) => resolved({ id, ...overrides });
+  const voids: ResolvedVoid[] = [
+    card("title-hit", { title: "Spare wheel well", summary: "Below the cargo floor." }),
+    card("summary-hit", { title: "Side bin", summary: "Holds the JACK and its handle." }),
+    card("location-hit", { title: "Bin", locationPath: ["Cargo area", "Console extension"] }),
+    card("step-hit", { title: "Panel", inspectionSteps: ["Check behind the battery cover."] }),
+    card("normal-hit", { title: "Tray", normalIndicators: ["Factory foam insert"] }),
+    card("anomaly-hit", { title: "Pocket", anomalyIndicators: ["Fresh adhesive residue"] }),
+    card("note-hit", { title: "Well", safetyHazards: ["hot_components"], safetyNote: "Exhaust heat shield nearby." }),
+  ];
+  const shown = (query: string) => voids.filter((entry) => matchesFilters(entry, { ...DEFAULT_FILTERS, query })).map((entry) => entry.id);
+
+  it("defaults to no query", () => {
+    expect(DEFAULT_FILTERS.query).toBe("");
+  });
+
+  it.each([
+    ["spare", ["title-hit"]],
+    ["jack", ["summary-hit"]],
+    ["console extension", ["location-hit"]],
+    ["battery", ["step-hit"]],
+    ["foam", ["normal-hit"]],
+    ["adhesive", ["anomaly-hit"]],
+    ["heat shield", ["note-hit"]],
+  ])("finds %j in one field of one card", (query, expected) => {
+    expect(shown(query)).toEqual(expected);
+  });
+
+  it("ignores case and needs every term, in any field and order", () => {
+    expect(shown("WHEEL spare")).toEqual(["title-hit"]);
+    expect(shown("spare cargo")).toEqual(["title-hit"]);
+    expect(shown("spare battery")).toEqual([]);
+  });
+
+  it("matches everything when the query is blank or only spaces", () => {
+    expect(shown("")).toHaveLength(voids.length);
+    expect(shown("   ")).toHaveLength(voids.length);
+  });
+
+  it("narrows the zone counts too", () => {
+    expect(countByZone(voids, { ...DEFAULT_FILTERS, query: "jack" }).cargo_trunk_quarters).toBe(1);
+  });
+
+  it("counts as an active filter only when it has a non-space character", () => {
+    expect(activeFilterCount({ ...DEFAULT_FILTERS, query: "jack" })).toBe(1);
+    expect(activeFilterCount({ ...DEFAULT_FILTERS, query: "  " })).toBe(0);
   });
 });

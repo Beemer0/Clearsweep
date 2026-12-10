@@ -1,5 +1,6 @@
 "use client";
 
+import { useId, useRef } from "react";
 import type { VoidFilters } from "@/lib/filters";
 import { CATEGORY_LABELS, ZONE_SHORT_LABELS } from "@/lib/labels";
 import { VOID_CATEGORIES, ZONE_IDS, type Powertrain, type ZoneId } from "@/schemas/enums";
@@ -25,13 +26,59 @@ function Toggle({ label, checked, onChange }: { label: string; checked: boolean;
   );
 }
 
-/** Zone, category and quick filters. Every control is at least 44 px tall. */
+/**
+ * "Find on this page": a keyword box over the cards' text, with a 44 px Clear button while it holds
+ * text (the browser's own clear icon is hidden in globals.css). Escape also empties it.
+ */
+function FindOnPage({ value, onChange }: { readonly value: string; readonly onChange: (value: string) => void }) {
+  const id = useId();
+  const inputRef = useRef<HTMLInputElement>(null);
+  return (
+    <div>
+      <label htmlFor={id} className="mb-2 block font-bold text-ink">
+        Find on this page
+      </label>
+      <div className="flex gap-2">
+        <input
+          ref={inputRef}
+          id={id}
+          type="search"
+          value={value}
+          onChange={(event) => onChange(event.target.value)}
+          onKeyDown={(event) => {
+            if (event.key === "Escape" && value !== "") onChange("");
+          }}
+          placeholder="e.g. battery, spare, jack, console"
+          autoComplete="off"
+          spellCheck={false}
+          className="min-h-11 min-w-0 flex-1 rounded-lg border-2 border-line bg-surface px-3 text-ink placeholder:text-muted focus:border-accent"
+        />
+        {value !== "" && (
+          <button
+            type="button"
+            aria-label="Clear find on this page"
+            onClick={() => {
+              onChange("");
+              inputRef.current?.focus();
+            }}
+            className={`${CHIP_CLASS} min-w-11 shrink-0 border-line bg-raised text-ink hover:border-accent`}
+          >
+            Clear
+          </button>
+        )}
+      </div>
+    </div>
+  );
+}
+
+/** Keyword, zone, category and quick filters. Every control is at least 44 px tall. */
 export function ZoneFilters({ filters, onChange, onReset, counts, zoneLabels, showBaselineToggle, powertrains }: Props) {
   const total = ZONE_IDS.reduce((sum, zone) => sum + counts[zone], 0);
   const set = (patch: Partial<VoidFilters>) => onChange({ ...filters, ...patch });
 
   return (
     <div className="no-print space-y-4">
+      <FindOnPage value={filters.query} onChange={(query) => set({ query })} />
       <fieldset>
         <legend className="mb-2 font-bold text-ink">Zone</legend>
         <div className="flex flex-wrap gap-2">

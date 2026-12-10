@@ -164,3 +164,9 @@ html {
     word-break: break-all;
   }
 }
+
+/* Search fields bring their own 44 px Clear button, so hide the browser's small built-in one. */
+input[type="search"]::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}

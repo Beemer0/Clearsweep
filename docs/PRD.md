@@ -113,6 +113,7 @@ Each requirement lists its acceptance criteria (AC).
 - AC: Tolerates one typo in words of 5+ characters (`silverdo` finds Silverado).
 - AC: Results update within 50 ms of a keystroke on a mid-range phone once the index is loaded. The search data ships inside the home page (built at build time), so it works offline with the page.
 - AC: Each result is labeled as a verified profile, a model without a profile, a make, or a body-type guide.
+- AC: With text in the box, a Clear button (at least 44 px) empties it and returns focus to it. Down and Up move a visible highlight through the results that open a page (wrapping at both ends, announced through the box's `aria-activedescendant` and the status line); Enter opens the highlighted result, or the first one when none is highlighted. Typing and Escape drop the highlight.
 - AC: Queries never leave the device and are never stored.
 
 ### FR-2 Cascading picker (Make → Model → Year/Generation)
@@ -126,11 +127,11 @@ Each requirement lists its acceptance criteria (AC).
 - AC: Each guide page has the zone schematic, zone overviews, and baseline void cards for all six zones.
 
 ### FR-4 Vehicle profile page
-- AC: Header shows make, model, generation label, model-year range, body type, powertrains, platform (if any), `lastReviewed` date, and the profile's identity sources.
+- AC: Header shows make, model, generation label, model-year range, body type, powertrains, platform (if any), `lastReviewed` date, and the profile's identity sources. A profile on a shared platform links to the other profiles on it ("Also on this platform", 44 px links).
 - AC: The "Before you start" panel (FR-7) sits above the schematic.
 - AC: A powertrain toggle appears when a profile has more than one powertrain; voids that do not apply to the selected powertrain are hidden.
 - AC: Interactive zone schematic + zone chips. Selecting a zone shows its cards. Zones deep-link with `#zone-<zoneId>` and cards with `#<void-id>`.
-- AC: Filters: zone, category (OEM Storage, OEM Cavity, Common Inspection Area), No tools only, Safety alerts only. Below `lg` they sit in a collapsed "Filter inspection areas" disclosure (at least 44 px tall) that counts active filters; the schematic stays visible above it. From `lg` up they are always shown.
+- AC: Filters: a "Find on this page" keyword box (every whitespace-separated term must appear, ignoring case, in a card's title, summary, location, inspection steps, normal or anomaly indicators, or safety note; Clear button; counted as an active filter; emptied by Reset filters), zone, category (OEM Storage, OEM Cavity, Common Inspection Area), No tools only, Safety alerts only. Below `lg` they sit in a collapsed "Filter inspection areas" disclosure (at least 44 px tall) that counts active filters; the schematic stays visible above it. From `lg` up they are always shown.
 - AC: A live count reads "Showing N of M inspection areas (X model-specific · Y baseline)." A "Back to diagram" link (44 px, not printed) follows the last zone.
 - AC: Inherited body-type baseline cards follow the model-specific and platform cards, tagged "Body-Type Baseline"; a toggle shows or hides them.
 - AC: When `Hybrid` or `EV` is selected, the `ev_hybrid` overlay cards appear in their zones and a high-voltage alert strip tops each affected zone. When `ICE` is selected, every overlay card and the schematic's high-voltage band are hidden. The front trunk card applies to `EV` only.
@@ -148,6 +149,7 @@ Each requirement lists its acceptance criteria (AC).
 - AC: An origin tag tells the reader where the card comes from: Vehicle, Platform, Universal (body type), or EV/Hybrid overlay.
 - AC: The source line shows type, title, publisher, reference/section, URL (if any) and the date it was checked.
 - AC: Within a zone, cards sort by access level (least intrusive first), then by title.
+- AC: Each card has a Copy link control (at least 44 px, not printed): a real `#<void-id>` anchor, so it works without JavaScript and from the context menu, which on a plain click or tap also copies the card's full URL and reads "Copied" for about two seconds.
 
 ### FR-7 "Before you start" safety panel
 - AC: Shown on every profile and guide page, and on print. Content: identify the powertrain (orange high-voltage cabling means EV or hybrid); treat SRS and high-voltage systems as live unless the OEM emergency response guide says otherwise; wear cut-resistant gloves; look before you reach.
@@ -165,13 +167,14 @@ Each requirement lists its acceptance criteria (AC).
 - AC: Body text contrast ≥ 7:1 in dark mode; ≥ 4.5:1 everywhere.
 
 ### FR-11 Print field sheet
-- AC: Printing a profile or guide page gives a clean, black-on-white sheet: header (vehicle, generation, powertrains), "Before you start" panel, grayscale schematic with zone labels, **all zones expanded**, every card with its hazards boxed at the top, source citations, disclaimer, and a footer with data version, print date and page URL.
+- AC: Printing a profile or guide page gives a clean, black-on-white sheet: header (vehicle, generation, powertrains), "Before you start" panel, grayscale schematic with zone labels, **all zones expanded**, every card with its hazards boxed at the top, source citations, disclaimer, and a footer with data version, print date and page URL ("Printed <YYYY-MM-DD> · <URL>", local date, filled in by the browser and refreshed just before printing).
 - AC: No navigation, search, toggles or buttons in print. Zones avoid splitting across pages where possible.
 
 ### FR-12 Offline (installable PWA)
 - AC: Web app manifest + hand-written service worker. After one online visit, every exported page, the search index, and static assets work offline.
 - AC: The worker saves the whole export when it installs and never caches a page because it was opened, so the offline copy is identical on every device and records nothing about which vehicles were viewed.
 - AC: The footer shows "Data as of <date>" from the build. When a newer build is available, a non-blocking "Update available — reload" prompt appears.
+- AC: An understated footer line (screen only, worked out in the browser, nothing stored) reports offline readiness and updates live: "Saving offline copy…" while the first worker installs, "Available offline." once a worker is active or controls the page, and "Offline — using saved copy." (or "Offline." with no worker) when the connection drops.
 - AC: No background sync, push notifications, or other permissions.
 
 ### FR-13 Accessibility and input

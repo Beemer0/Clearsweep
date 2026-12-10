@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { PrintFooterMeta } from "@/components/PrintFooterMeta";
 import { ServiceWorkerRegistration } from "@/components/ServiceWorkerRegistration";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { DATA_VERSION } from "@/lib/data-version";
@@ -61,9 +62,10 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
                 About, sources and privacy
               </Link>
             </p>
+            <PrintFooterMeta />
+            <ServiceWorkerRegistration basePath={BASE_PATH} />
           </div>
         </footer>
-        <ServiceWorkerRegistration basePath={BASE_PATH} />
       </body>
     </html>
   );

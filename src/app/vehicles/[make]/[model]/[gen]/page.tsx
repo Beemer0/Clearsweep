@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { VehicleInspectionView } from "@/components/VehicleInspectionView";
 import { PageHeader } from "@/components/PageHeader";
+import { PlatformSiblings } from "@/components/PlatformSiblings";
 import { SafetyBriefing } from "@/components/SafetyBriefing";
 import { SourceCitation } from "@/components/SourceCitation";
 import { findBaselineEntry, findProfile, getCatalog } from "@/lib/catalog";
@@ -54,7 +55,7 @@ export default async function VehiclePage({ params }: { params: Promise<Params> 
         <dl className="grid gap-x-6 gap-y-2 text-ink sm:grid-cols-2 lg:grid-cols-4">
           <div><dt className="text-sm text-muted">Generation</dt><dd className="font-semibold">{profile.generation.label}</dd></div>
           <div><dt className="text-sm text-muted">Powertrains</dt><dd className="font-semibold">{profile.powertrains.join(", ")}</dd></div>
-          <div><dt className="text-sm text-muted">Platform</dt><dd className="font-semibold">{entry.platformName ?? "None listed"}</dd></div>
+          <div><dt className="text-sm text-muted">Platform</dt><dd className="font-semibold">{entry.platformName ?? "None listed"}<PlatformSiblings siblings={entry.platformSiblings} /></dd></div>
           <div><dt className="text-sm text-muted">Last reviewed</dt><dd className="font-semibold">{profile.lastReviewed}</dd></div>
         </dl>
         <details className="rounded-xl border border-line bg-surface p-3">
