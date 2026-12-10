@@ -20,7 +20,8 @@ export default defineConfig({
   use: { baseURL: BASE_URL, trace: "retain-on-failure" },
   projects: [
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },
-    { name: "phone", use: { ...devices["Pixel 7"] }, testMatch: "**/search-and-picker.spec.ts" },
+    // Every spec runs on both: laptop layout (split pane) and phone layout (stacked, filters collapsed).
+    { name: "phone", use: { ...devices["Pixel 7"] } },
   ],
   webServer: {
     command: "npx tsx scripts/serve-export.ts",

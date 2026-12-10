@@ -3,6 +3,7 @@
 import type { VoidFilters } from "@/lib/filters";
 import { CATEGORY_LABELS, ZONE_SHORT_LABELS } from "@/lib/labels";
 import { VOID_CATEGORIES, ZONE_IDS, type Powertrain, type ZoneId } from "@/schemas/enums";
+import { CHIP_CLASS, chipClass } from "./chip";
 
 interface Props {
   readonly filters: VoidFilters;
@@ -14,10 +15,6 @@ interface Props {
   readonly showBaselineToggle: boolean;
   readonly powertrains: readonly Powertrain[];
 }
-
-const CHIP = "min-h-11 rounded-lg border-2 px-3 text-sm font-semibold";
-const chipClass = (pressed: boolean) =>
-  `${CHIP} ${pressed ? "border-accent bg-accent text-accent-ink" : "border-line bg-surface text-ink hover:border-accent"}`;
 
 function Toggle({ label, checked, onChange }: { label: string; checked: boolean; onChange: (checked: boolean) => void }) {
   return (
@@ -88,7 +85,7 @@ export function ZoneFilters({ filters, onChange, onReset, counts, zoneLabels, sh
           </select>
         </label>
       )}
-      <button type="button" className={`${CHIP} border-line bg-raised text-ink`} onClick={onReset}>
+      <button type="button" className={`${CHIP_CLASS} border-line bg-raised text-ink`} onClick={onReset}>
         Reset filters
       </button>
     </div>

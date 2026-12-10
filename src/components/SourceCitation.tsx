@@ -10,6 +10,12 @@ const TYPE_LABELS: Readonly<Record<Source["type"], string>> = {
   field_note: "Field note",
 };
 
+/**
+ * A 44 px tall tap target on screen (FR-13 has no inline exemption). In print it goes back to an
+ * inline link so the URL appended by `.print-url` wraps with the citation text.
+ */
+const LINK_CLASS = "print-url inline-flex min-h-11 items-center break-all text-accent underline print:inline print:min-h-0";
+
 /** One citation line: type, title, publisher, reference, link and the date it was checked. */
 export function SourceCitation({ source }: { readonly source: Source }) {
   return (
@@ -21,7 +27,7 @@ export function SourceCitation({ source }: { readonly source: Source }) {
       {source.url !== undefined && (
         <>
           {" "}
-          <a href={source.url} className="print-url break-all text-accent underline" rel="noopener noreferrer" target="_blank">
+          <a href={source.url} className={LINK_CLASS} rel="noopener noreferrer" target="_blank">
             Open source<span className="sr-only"> (opens in a new tab)</span>
           </a>
         </>

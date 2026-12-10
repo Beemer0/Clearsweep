@@ -2,10 +2,13 @@ import type { ReactNode } from "react";
 import Link from "next/link";
 import { BodySilhouette } from "@/components/BodySilhouette";
 import { Omnibox } from "@/components/Omnibox";
+import { ProfileDirectory, type DirectoryRow } from "@/components/ProfileDirectory";
 import { VehiclePicker } from "@/components/VehiclePicker";
 import { getCatalog } from "@/lib/catalog";
 import { BODY_TYPE_LABELS, countLabel, formatYears } from "@/lib/labels";
-import { baselineHref, vehicleHref } from "@/lib/routes";
+import type { ProfileEntry } from "@/lib/catalog";
+import { modelSpecificCount } from "@/lib/page-metadata";
+import { baselineHref } from "@/lib/routes";
 
 function SectionHeading({ id, children }: { id: string; children: ReactNode }) {
   return (
@@ -13,6 +16,18 @@ function SectionHeading({ id, children }: { id: string; children: ReactNode }) {
       {children}
     </h2>
   );
+}
+
+function directoryRow({ profile, makeName, modelName, voids }: ProfileEntry): DirectoryRow {
+  return {
+    id: profile.id,
+    name: `${makeName} ${modelName}`,
+    years: formatYears(profile.generation.yearStart, profile.generation.yearEnd),
+    generationLabel: profile.generation.label,
+    bodyType: profile.bodyType,
+    powertrains: profile.powertrains,
+    modelSpecificAreas: modelSpecificCount(voids),
+  };
 }
 
 export default function HomePage() {
@@ -58,23 +73,7 @@ export default function HomePage() {
         {catalog.profiles.length === 0 ? (
           <p className="text-muted">No verified profiles yet. Use the body-type guides above.</p>
         ) : (
-          <ul className="divide-y divide-line rounded-xl border border-line bg-surface">
-            {catalog.profiles.map(({ profile, makeName, modelName, voids }) => (
-              <li key={profile.id}>
-                <Link href={vehicleHref(profile.id)} className="flex min-h-14 flex-wrap items-center justify-between gap-2 p-4 hover:bg-raised">
-                  <span>
-                    <span className="block text-lg font-semibold text-ink">
-                      {makeName} {modelName} · {formatYears(profile.generation.yearStart, profile.generation.yearEnd)}
-                    </span>
-                    <span className="text-muted">{profile.generation.label}</span>
-                  </span>
-                  <span className="text-muted">
-                    {countLabel(voids.filter((entry) => entry.origin !== "baseline").length, "model-specific area")}
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
+          <ProfileDirectory rows={catalog.profiles.map(directoryRow)} />
         )}
       </section>
     </main>

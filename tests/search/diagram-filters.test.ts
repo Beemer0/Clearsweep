@@ -12,7 +12,7 @@ import {
   type LabelPlacement,
   type Point,
 } from "@/lib/diagram";
-import { DEFAULT_FILTERS, countByZone, matchesFilters, topHazardByZone } from "@/lib/filters";
+import { DEFAULT_FILTERS, activeFilterCount, countByZone, inspectionStatus, matchesFilters, topHazardByZone } from "@/lib/filters";
 import { ZONE_DIAGRAM_LABELS } from "@/lib/labels";
 import type { ResolvedVoid } from "@/lib/resolve";
 import { BODY_TYPES, ZONE_IDS } from "@/schemas/enums";
@@ -187,5 +187,43 @@ describe("filters", () => {
     expect(counts.dash_console).toBe(1);
     expect(counts.cargo_trunk_quarters).toBe(1);
     expect(counts.engine_bay_firewall).toBe(0);
+  });
+});
+
+describe("activeFilterCount", () => {
+  it("is zero for the defaults", () => {
+    expect(activeFilterCount(DEFAULT_FILTERS)).toBe(0);
+  });
+
+  it("counts each filter that differs from its default, hiding baseline areas included", () => {
+    expect(activeFilterCount({ ...DEFAULT_FILTERS, zone: "dash_console", safetyOnly: true })).toBe(2);
+    expect(
+      activeFilterCount({ zone: "dash_console", category: "oem_storage", noToolsOnly: true, safetyOnly: true, showBaseline: false, powertrain: "EV" }),
+    ).toBe(6);
+  });
+});
+
+describe("inspectionStatus", () => {
+  const voids: ResolvedVoid[] = [
+    resolved({ id: "a", zone: "dash_console", safetyHazards: ["none_noted"] }),
+    resolved({ id: "b", zone: "dash_console", safetyHazards: ["none_noted"] }, "platform"),
+    resolved({ id: "c", zone: "cargo_trunk_quarters", safetyHazards: ["blind_reach_sharps"] }, "baseline"),
+  ];
+
+  it("splits a vehicle page's visible areas into model-specific and baseline", () => {
+    expect(inspectionStatus(voids, DEFAULT_FILTERS, true)).toBe("Showing 3 of 3 inspection areas (2 model-specific · 1 baseline).");
+  });
+
+  it("follows the filters", () => {
+    expect(inspectionStatus(voids, { ...DEFAULT_FILTERS, zone: "cargo_trunk_quarters" }, true)).toBe(
+      "Showing 1 of 3 inspection areas (0 model-specific · 1 baseline).",
+    );
+    expect(inspectionStatus(voids, { ...DEFAULT_FILTERS, showBaseline: false }, true)).toBe(
+      "Showing 2 of 3 inspection areas (2 model-specific · 0 baseline).",
+    );
+  });
+
+  it("keeps the plain count on guide pages, where every area is general anatomy", () => {
+    expect(inspectionStatus(voids, DEFAULT_FILTERS, false)).toBe("Showing 3 of 3 inspection areas.");
   });
 });

@@ -67,18 +67,22 @@ content/
 src/
   app/                           # routes: /, /about/, /baselines/[bodyType]/, /vehicles/[make]/[model]/[gen]/ (docs/SCHEMA.md §9)
   app/globals.css                # theme tokens (dark default, light opt-in) + print field-sheet styles
-  components/                    # Omnibox, VehiclePicker, VehicleDiagram, VoidCard, ZoneFilters, InspectionView, …
+  components/                    # Omnibox, VehiclePicker, ProfileDirectory, VehicleDiagram, VoidCard, ZoneFilters, InspectionView, …
   schemas/                       # Zod schemas, one module per entity; catalog.ts re-exports all
   lib/content/                   # reading + validation (V/X rules); repository.ts is the server-only loader
   lib/catalog.ts                 # build-time catalog: merged voids per page + client search dataset (server-only)
   lib/resolve.ts                 # merge precedence vehicle → platform → baseline
+  lib/baseline-voids.ts          # the 6 baselines bundled once for the client; vehicle pages add guide cards in the browser
   lib/search.ts, search-dataset.ts, normalize.ts   # client search (MiniSearch), dataset builder, compact()
   lib/filters.ts, diagram.ts     # card filters; schematic geometry
   lib/hazards.ts, labels.ts      # hazard severity/tone/caution copy; user-facing labels
   lib/coverage.ts                # About page counts: profiles, voids by level, due for re-review
   lib/build/                     # postbuild steps: flatten-segments, csp, precache
+  lib/page-metadata.ts, sitemap.ts   # page descriptions + Open Graph; static sitemap (NEXT_PUBLIC_SITE_URL)
 public/sw.js, manifest.webmanifest   # hand-written service worker (precaches the whole export, never caches on view) + PWA manifest
 public/.nojekyll                 # keeps GitHub Pages from dropping _next/
+public/_headers, robots.txt      # edge security headers (Cloudflare Pages, Netlify); crawler rules. Never precached
+public/icon-*.png, apple-touch-icon.png   # rendered from icon.svg by scripts/render-icons.ts (one-off)
 scripts/                         # validate-content (prebuild); flatten-export-segments, inject-csp, write-precache (postbuild); serve-export (E2E)
 tests/                           # schema, content, search/merge/filters/diagram, build (CSP, precache, sw.js) suites;
                                  # components/ (RTL, *.test.tsx); e2e/ (Playwright, *.spec.ts)
@@ -120,7 +124,7 @@ docs/                            # PRD.md, SCHEMA.md, migrations/
 - The content validation suite (every rule in docs/SCHEMA.md §10) must pass before any merge.
 - Unit: schema refinements, resolver, search normalization and aliases, hazard ordering.
 - Component: hazard-first card order, schematic keyboard and selection, theme toggle, no-profile fallback.
-- E2E (Playwright on static `out/`): search → profile, picker cascade, no-profile → baseline, print field sheet, offline reload.
+- E2E (Playwright on static `out/`): search → profile, picker cascade, no-profile → baseline, print field sheet, offline reload, and the accessibility audit (`tests/e2e/accessibility.spec.ts`: axe WCAG 2.2 A/AA in dark and light, landmarks, keyboard-only schematic, 44 px targets, reduced motion).
 
 ## Git
 

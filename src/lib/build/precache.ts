@@ -32,8 +32,9 @@ const SAFE_SEGMENT = /^[A-Za-z0-9._~$-]+$/;
  * Files a host may not serve as-is at their own URL: host configuration (read, never served) and
  * 404.html (some hosts answer a direct request with a 404 status or a redirect). Precaching any of
  * them would fail every install. Offline, the worker has its own page for unknown addresses.
+ * robots.txt and sitemap.xml are for crawlers: no page uses them, so caching them wastes requests.
  */
-const NOT_PRECACHED: ReadonlySet<string> = new Set(["_headers", "_redirects", "404.html"]);
+const NOT_PRECACHED: ReadonlySet<string> = new Set(["_headers", "_redirects", "404.html", "robots.txt", "sitemap.xml"]);
 /**
  * Top-level folders a trailingSlash export also writes for the not-found page (`404/index.html`,
  * `_not-found/` with its RSC files). The app never links to them, so they are left out like 404.html.

@@ -6,6 +6,7 @@ import { SafetyBriefing } from "@/components/SafetyBriefing";
 import { SourceCitation } from "@/components/SourceCitation";
 import { findBaselineEntry, findProfile, getCatalog } from "@/lib/catalog";
 import { BODY_TYPE_LABELS, ZONE_LABELS, formatYears } from "@/lib/labels";
+import { pageMetadata, vehicleDescription } from "@/lib/page-metadata";
 import { ZONE_IDS, hasHighVoltage, type ZoneId } from "@/schemas/enums";
 
 interface Params {
@@ -27,8 +28,11 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { make, model, gen } = await params;
   const entry = findProfile(make, model, gen);
   if (entry === undefined) return {};
-  const { yearStart, yearEnd } = entry.profile.generation;
-  return { title: `${entry.makeName} ${entry.modelName} ${formatYears(yearStart, yearEnd)}` };
+  const { profile } = entry;
+  const { yearStart, yearEnd } = profile.generation;
+  const name = `${entry.makeName} ${entry.modelName}`;
+  const description = vehicleDescription({ name, yearStart, yearEnd, bodyType: profile.bodyType, powertrains: profile.powertrains, voids: entry.voids });
+  return pageMetadata(`${name} ${formatYears(yearStart, yearEnd)}`, description);
 }
 
 export default async function VehiclePage({ params }: { params: Promise<Params> }) {
@@ -64,7 +68,7 @@ export default async function VehiclePage({ params }: { params: Promise<Params> 
       <InspectionView
         bodyType={profile.bodyType}
         highVoltage={highVoltage}
-        voids={entry.voids}
+        voids={entry.modelVoids}
         zoneLabels={zoneText((zone) => baseline?.zones[zone].label ?? ZONE_LABELS[zone])}
         zoneOverviews={zoneText((zone) => baseline?.zones[zone].overview ?? "")}
         isVehiclePage

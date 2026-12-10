@@ -130,7 +130,8 @@ Each requirement lists its acceptance criteria (AC).
 - AC: The "Before you start" panel (FR-7) sits above the schematic.
 - AC: A powertrain toggle appears when a profile has more than one powertrain; voids that do not apply to the selected powertrain are hidden.
 - AC: Interactive zone schematic + zone chips. Selecting a zone shows its cards. Zones deep-link with `#zone-<zoneId>` and cards with `#<void-id>`.
-- AC: Filters: zone, category (OEM Storage, OEM Cavity, Common Inspection Area), No tools only, Safety alerts only.
+- AC: Filters: zone, category (OEM Storage, OEM Cavity, Common Inspection Area), No tools only, Safety alerts only. Below `lg` they sit in a collapsed "Filter inspection areas" disclosure (at least 44 px tall) that counts active filters; the schematic stays visible above it. From `lg` up they are always shown.
+- AC: A live count reads "Showing N of M inspection areas (X model-specific · Y baseline)." A "Back to diagram" link (44 px, not printed) follows the last zone.
 - AC: Inherited body-type baseline cards follow the model-specific and platform cards, tagged "Body-Type Baseline"; a toggle shows or hides them.
 - AC: When `Hybrid` or `EV` is selected, the `ev_hybrid` overlay cards appear in their zones and a high-voltage alert strip tops each affected zone. When `ICE` is selected, every overlay card and the schematic's high-voltage band are hidden. The front trunk card applies to `EV` only.
 

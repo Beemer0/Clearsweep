@@ -4,6 +4,7 @@ import { InspectionView } from "@/components/InspectionView";
 import { PageHeader } from "@/components/PageHeader";
 import { SafetyBriefing } from "@/components/SafetyBriefing";
 import { findBaselineEntry, getCatalog } from "@/lib/catalog";
+import { baselineDescription, pageMetadata } from "@/lib/page-metadata";
 import { ZONE_IDS, type ZoneId } from "@/schemas/enums";
 
 interface Params {
@@ -19,7 +20,10 @@ export function generateStaticParams(): Params[] {
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const { bodyType } = await params;
   const entry = findBaselineEntry(bodyType);
-  return entry === undefined ? {} : { title: `${entry.baseline.name} guide` };
+  if (entry === undefined) return {};
+  const { baseline, voids } = entry;
+  const description = baselineDescription({ name: baseline.name, isOverlay: baseline.overlay !== undefined, voidCount: voids.length });
+  return pageMetadata(`${baseline.name} guide`, description);
 }
 
 export default async function BaselinePage({ params }: { params: Promise<Params> }) {

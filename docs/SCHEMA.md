@@ -442,15 +442,19 @@ The dataset is plain JSON built at build time and passed as props to the home pa
 
 | Route | Generated from | Shows |
 |---|---|---|
-| `/` | — | Omnibox search, Make → Model → Year picker, six body-type guide cards, verified profile list |
+| `/` | — | Omnibox search, Make → Model → Year picker, six body-type guide cards, verified profile list with body-type filter chips and powertrain badges |
 | `/about/` | all content (counts) | About and data integrity (PRD FR-9): knowledge model, card badges, verification levels, sourcing policy, data version and coverage counts, scope, privacy, disclaimer, licenses |
 | `/baselines/[bodyType]/` | the 6 baselines | Body-type guide: diagram, filters, cards |
 | `/vehicles/[make]/[model]/[gen]/` | vehicle profiles | Profile page; `[gen]` = file basename, e.g. `2011-2020-gen5` |
-| `/manifest.webmanifest`, `/sw.js`, `/icon.svg` | — | PWA |
+| `/manifest.webmanifest`, `/sw.js`, `/icon.svg`, `/icon-192.png`, `/icon-512.png`, `/apple-touch-icon.png` | — | PWA |
+| `/sitemap.xml` | `src/app/sitemap.ts` (`force-static`) | Home, About, the 6 guides and every profile, under `NEXT_PUBLIC_SITE_URL`; empty when that is unset |
+| `/robots.txt`, `/_headers` | `public/` | Crawler rules (allow all); edge security headers for Cloudflare Pages and Netlify |
 
 The home page search and picker cover what per-make and per-model pages would show. Unknown paths get the app's own 404 page.
 
-Deep links: `#<void-id>` for a card and `#zone-<zoneId>` for a zone, on guide and profile pages. Every dynamic route uses `generateStaticParams` with `dynamicParams = false`.
+Deep links: `#<void-id>` for a card and `#zone-<zoneId>` for a zone, on guide and profile pages; `#inspection-diagram` returns to the schematic.
+
+Profile pages serialize only their model-specific (vehicle and platform) cards. The six baselines are bundled once into the client JavaScript (`src/lib/baseline-voids.ts`), and the page adds the inherited guide cards with `resolveGuideVoids` from `src/lib/resolve.ts`, the same function the build uses, so the static HTML still holds every card. Every dynamic route uses `generateStaticParams` with `dynamicParams = false`.
 
 ## 10. Validation
 

@@ -53,3 +53,20 @@ export function topHazardByZone(voids: readonly ResolvedVoid[], filters: VoidFil
     ZONE_IDS.map((zone) => [zone, orderHazards(visible.filter((entry) => entry.zone === zone).flatMap((entry) => entry.safetyHazards))[0] ?? null]),
   ) as Record<ZoneId, SafetyHazard | null>;
 }
+
+/** How many filters differ from their defaults: the badge on the collapsed phone filter panel. */
+export function activeFilterCount(filters: VoidFilters): number {
+  return (Object.keys(DEFAULT_FILTERS) as Array<keyof VoidFilters>).filter((key) => filters[key] !== DEFAULT_FILTERS[key]).length;
+}
+
+/**
+ * The live count above the cards. Vehicle pages split it into model-specific (vehicle and platform)
+ * and body-type baseline areas; guide pages are all general anatomy, so they keep the plain count.
+ */
+export function inspectionStatus(voids: readonly ResolvedVoid[], filters: VoidFilters, isVehiclePage: boolean): string {
+  const shown = voids.filter((entry) => matchesFilters(entry, filters));
+  const summary = `Showing ${shown.length} of ${voids.length} inspection areas`;
+  if (!isVehiclePage) return `${summary}.`;
+  const baseline = shown.filter((entry) => entry.origin === "baseline").length;
+  return `${summary} (${shown.length - baseline} model-specific · ${baseline} baseline).`;
+}

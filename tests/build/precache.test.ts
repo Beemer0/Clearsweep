@@ -139,6 +139,19 @@ describe("buildPrecacheManifest", () => {
     expect(urlsOf(buildPrecacheManifest(out))).toEqual(EXPORT_URLS);
   });
 
+  it("never precaches the edge headers file, which hosts read and do not serve", () => {
+    const out = makeOut({ ...EXPORT, "_headers": "/*\n  X-Content-Type-Options: nosniff\n/sw.js\n  Cache-Control: no-cache" });
+
+    expect(urlsOf(buildPrecacheManifest(out))).not.toContain("_headers");
+    expect(urlsOf(buildPrecacheManifest(out))).toEqual(EXPORT_URLS);
+  });
+
+  it("leaves out the crawler files robots.txt and sitemap.xml, which no offline page uses", () => {
+    const out = makeOut({ ...EXPORT, "robots.txt": "User-agent: *\nAllow: /\n", "sitemap.xml": "<urlset/>" });
+
+    expect(urlsOf(buildPrecacheManifest(out))).toEqual(EXPORT_URLS);
+  });
+
   it("leaves out the folders a trailingSlash export writes for the not-found page: 404/ and _not-found/", () => {
     const out = makeOut({
       ...EXPORT,

@@ -6,7 +6,7 @@ A free, open-source, read-only technical training reference of factory vehicle v
 - Hazards first: every entry leads with its safety hazards.
 - Verified or absent: every vehicle-specific fact cites its source and verification level.
 
-**Status:** pre-release (0.1). In place: the six guides (five body types plus the EV/Hybrid guide), search and the make/model/year picker, 47 verified vehicle generation profiles across all five body types, 4 shared platforms, the About page, the print field sheet, offline use after one visit, and the Playwright end-to-end suite (M1–M4, M6, most of M5). In progress: the rest of the M5 accessibility pass. Not yet deployed.
+**Status:** pre-release (0.1). In place: the six guides (five body types plus the EV/Hybrid guide), search and the make/model/year picker, 47 verified vehicle generation profiles across all five body types, 4 shared platforms, the About page, the print field sheet, offline use after one visit, and the Playwright end-to-end suite with an axe WCAG 2.2 A/AA audit in dark and light mode. M1–M6 are complete, including the M5 accessibility pass. Ready for deployment; not yet deployed.
 
 ## Docs
 
@@ -33,11 +33,16 @@ npm run test:e2e          # Playwright against the built out/ (run after npm run
 
 Set `NEXT_PUBLIC_BASE_PATH` (for example `/clearsweep`) when hosting under a sub-path.
 
+Set `NEXT_PUBLIC_SITE_URL` to the site's origin (for example `https://example.com`, no path) at build time to fill `sitemap.xml` with every page. A sitemap needs absolute URLs, so without it the build writes a valid but empty sitemap; a value that is not an http(s) origin fails the build.
+
+The install icons (`public/icon-192.png`, `icon-512.png`, `apple-touch-icon.png`) are rendered from `public/icon.svg`. After changing the SVG, run `npx tsx scripts/render-icons.ts` (it uses Playwright's Chromium) and commit the PNGs.
+
 ## Deployment
 
 Deploy only the `out/` folder from `npm run build`, after `npm run check:csp` and `npm run check:offline` pass.
 
 - **Serve `out/` unmodified.** The service worker checks every file it saves for offline use against a SHA-256 hash, and each page's Content-Security-Policy allows only the inline scripts it was built with. Turn off any host feature that rewrites or injects into responses, such as Cloudflare's Rocket Loader and Email Address Obfuscation (or Auto Minify on setups that still have it). Otherwise offline install fails on every device, and injected scripts are blocked.
+- **Edge headers:** `out/_headers` (from `public/`) sets `nosniff`, `no-referrer`, `X-Frame-Options: DENY`, a Permissions-Policy that denies camera, microphone and geolocation, same-origin COOP and CORP, and `Cache-Control: no-cache` on `sw.js` so browsers find a new offline manifest promptly. Cloudflare Pages and Netlify read it; on other hosts, set the same headers in their configuration.
 - **GitHub Pages:** `out/.nojekyll` (from `public/`) turns off Jekyll, which would otherwise drop the `_next/` folder.
 
 ## License

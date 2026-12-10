@@ -36,6 +36,20 @@ test("every card in print still leads with its hazard banner", async ({ page }) 
   for (const line of firstLines) expect(line).toMatch(/^(Safety hazard|Caution|No hazard)/);
 });
 
+test("in print, source links are plain inline text with their URL written out", async ({ page }) => {
+  await page.goto(PROFILE_PATH);
+  await page.emulateMedia({ media: "print" });
+
+  const links = await page.getByRole("link", { name: /^Open source/ }).evaluateAll((anchors) =>
+    anchors.map((anchor) => ({ display: getComputedStyle(anchor).display, after: getComputedStyle(anchor, "::after").content, href: anchor.getAttribute("href") ?? "" })),
+  );
+  expect(links.length).toBeGreaterThan(0);
+  for (const link of links) {
+    expect(link.display).toBe("inline");
+    expect(link.after).toContain(link.href);
+  }
+});
+
 test("a hidden checklist stays hidden on the next page of the visit, and returns on reload", async ({ page }) => {
   await page.goto(PROFILE_PATH);
   await page.getByRole("button", { name: "Before you start" }).click();

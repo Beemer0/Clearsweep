@@ -4,7 +4,7 @@ import type { Baseline } from "@/schemas/baseline";
 import type { VehicleProfile } from "@/schemas/vehicle";
 import { getContent } from "./content/repository";
 import type { ContentSet } from "./content/types";
-import { resolveBaselineVoids, resolveProfileVoids, type ResolvedVoid } from "./resolve";
+import { resolveBaselineVoids, resolveModelVoids, resolveProfileVoids, type ResolvedVoid } from "./resolve";
 import { buildSearchDataset, type SearchDataset } from "./search-dataset";
 
 /**
@@ -17,7 +17,10 @@ export interface ProfileEntry {
   readonly makeName: string;
   readonly modelName: string;
   readonly platformName: string | null;
+  /** Every card the page shows: model-specific, then the inherited guide cards. */
   readonly voids: readonly ResolvedVoid[];
+  /** Vehicle and platform cards only: what the page serializes (the browser adds the guide cards). */
+  readonly modelVoids: readonly ResolvedVoid[];
 }
 
 export interface BaselineEntry {
@@ -60,6 +63,7 @@ function profileEntry(content: ContentSet, profile: VehicleProfile): ProfileEntr
     modelName,
     platformName: platform?.name ?? null,
     voids: resolveProfileVoids(profile, content, `${makeName} ${modelName}`),
+    modelVoids: resolveModelVoids(profile, content, `${makeName} ${modelName}`),
   };
 }
 

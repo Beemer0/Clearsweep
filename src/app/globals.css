@@ -78,6 +78,24 @@
   stroke-width: 12;
 }
 
+/*
+ * Filter panel (InspectionView): a closed <details> on phones. From lg (64rem) the sidebar has room,
+ * so the summary goes and the content shows. Browsers without ::details-content keep the summary,
+ * so the filters stay one tap away instead of becoming unreachable.
+ */
+@supports selector(::details-content) {
+  @media (min-width: 64rem) {
+    .filter-disclosure > summary {
+      display: none;
+    }
+
+    .filter-disclosure::details-content {
+      display: block;
+      content-visibility: visible;
+    }
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

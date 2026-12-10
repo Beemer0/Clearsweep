@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   description:
     "Free, read-only technical training reference of factory vehicle voids, OEM storage compartments and safety-aware inspection guides.",
   manifest: `${BASE_PATH}/manifest.webmanifest`,
-  icons: { icon: `${BASE_PATH}/icon.svg` },
+  icons: { icon: `${BASE_PATH}/icon.svg`, apple: `${BASE_PATH}/apple-touch-icon.png` },
 };
 
 export const viewport: Viewport = {
@@ -32,7 +32,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
       <body className="flex min-h-dvh flex-col bg-bg font-sans text-ink antialiased">
         <a
           href="#main"
-          className="no-print sr-only rounded-lg bg-accent px-4 py-3 font-semibold text-accent-ink focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-50"
+          className="no-print sr-only rounded-lg bg-accent font-semibold text-accent-ink focus:not-sr-only focus:absolute focus:min-h-11 focus:px-4 focus:py-3 focus:left-3 focus:top-3 focus:z-50"
         >
           Skip to content
         </a>
