@@ -15,7 +15,7 @@ const SourceObject = z.strictObject({
 type SourceFields = z.infer<typeof SourceObject>;
 
 /** Literal "https://", a host, no embedded credentials, no surrounding whitespace. */
-function isHttpsUrl(value: string): boolean {
+export function isHttpsUrl(value: string): boolean {
   if (value !== value.trim() || !value.startsWith("https://")) return false;
   try {
     const url = new URL(value);
@@ -47,3 +47,18 @@ function checkCitation(source: SourceFields, ctx: RefineCtx): void {
 
 export const SourceSchema = SourceObject.superRefine(checkCitation);
 export type Source = z.infer<typeof SourceSchema>;
+
+/**
+ * The document a URL points to, for spotting a document cited twice (V12): the parsed URL
+ * (so the host's case does not matter) without its #fragment, which only picks a spot inside
+ * the same document. Unparseable values (already a V5 error) compare as written.
+ */
+export function citedDocumentKey(url: string): string {
+  try {
+    const parsed = new URL(url);
+    parsed.hash = "";
+    return parsed.href;
+  } catch {
+    return url;
+  }
+}

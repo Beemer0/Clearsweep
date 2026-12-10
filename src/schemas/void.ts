@@ -11,7 +11,7 @@ import {
 import { ALLOWED_SOURCE_TYPES, type VerificationLevel } from "./enums";
 import { addRuleIssue, findDuplicates, type RefineCtx, type RuleCode } from "./issues";
 import { BodyTextSchema, IsoDateSchema, ModelYearSchema, ShortTextSchema, SlugSchema } from "./primitives";
-import { SourceSchema } from "./source";
+import { SourceSchema, citedDocumentKey } from "./source";
 
 export const MAX_INSPECTION_STEPS = 8;
 export const MAX_INDICATORS = 8;
@@ -82,6 +82,35 @@ function checkSourceMatchesLevel(entry: VoidFields, ctx: RefineCtx): void {
   }
 }
 
+/**
+ * V12: one citation per document. A URL repeated across `source` and `additionalSources`
+ * must be merged into one citation whose `reference` lists every section and page.
+ * Each repeat after the first is reported at its own `url`.
+ */
+function checkRepeatedUrls(entry: VoidFields, ctx: RefineCtx): void {
+  const cited = [
+    { url: entry.source.url, path: ["source", "url"] },
+    ...(entry.additionalSources ?? []).map((source, index) => ({
+      url: source.url,
+      path: ["additionalSources", index, "url"],
+    })),
+  ];
+  const seen = new Set<string>();
+  for (const { url, path } of cited) {
+    if (url === undefined) continue;
+    const key = citedDocumentKey(url);
+    if (seen.has(key)) {
+      addRuleIssue(
+        ctx,
+        "V12",
+        `void "${entry.id}" cites ${url} more than once: merge them into one citation whose reference lists every page`,
+        path,
+      );
+    }
+    seen.add(key);
+  }
+}
+
 /** V6: fastener and tool sizes only on OEM-documented voids. */
 function checkFastenerNotes(entry: VoidFields, ctx: RefineCtx): void {
   if (entry.fastenerNotes !== undefined && entry.verificationLevel !== "oem_documented") {
@@ -120,6 +149,7 @@ function checkInternalConsistency(entry: VoidFields, ctx: RefineCtx): void {
 export const VoidSchema = VoidObject.superRefine((entry, ctx) => {
   checkHazards(entry, ctx);
   checkSourceMatchesLevel(entry, ctx);
+  checkRepeatedUrls(entry, ctx);
   checkFastenerNotes(entry, ctx);
   checkInternalConsistency(entry, ctx);
 });

@@ -6,7 +6,7 @@ import { parseContentFiles } from "./parse";
 import type { ContentIssue, RawContentFile, ValidationResult } from "./types";
 
 /**
- * Validates a content tree: nesting depth, per-file schemas (V1–V10) and the PII guard (X9)
+ * Validates a content tree: nesting depth, per-file schemas (V1–V12) and the PII guard (X9)
  * first, then the cross-file rules once every file is individually valid.
  * `readErrors` / `readWarnings` carry what was found while reading files from disk.
  */

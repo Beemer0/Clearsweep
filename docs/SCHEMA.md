@@ -186,6 +186,7 @@ export const Source = z.object({
 
 - `oem_*` and `general_reference` need `url` or `reference`, and must not have `noteId`.
 - `field_note` needs `noteId` and must not have `url`.
+- A void cites each document once: one citation per URL across `source` and `additionalSources`, with every page it relies on in `reference` (V12).
 
 ### 4.3 `Void`
 
@@ -460,7 +461,7 @@ Profile pages serialize only their model-specific (vehicle and platform) cards. 
 
 Per-file rules run as Zod `superRefine`s (`src/schemas/`). Cross-file rules run in `src/lib/content/checks/`, through `validate:content`, `build` and `tests/content/`. Each rule has a failing-fixture test.
 
-Order: every file is read and parsed against the schema for its location, and X9 scans the raw JSON (or the raw text, when the JSON is invalid). Cross-file rules run only once every file passes on its own, so one broken file does not cascade into misleading cross-file errors. Within one object, refinements (V3–V10) run only when its fields have the right basic types, though an unknown key (V1) does not stop them.
+Order: every file is read and parsed against the schema for its location, and X9 scans the raw JSON (or the raw text, when the JSON is invalid). Cross-file rules run only once every file passes on its own, so one broken file does not cascade into misleading cross-file errors. Within one object, refinements (V3–V12) run only when its fields have the right basic types, though an unknown key (V1) does not stop them.
 
 Besides the rule codes below, reports use:
 - `schema`: a basic type, length or enum failure. A missing zone key in a baseline is reported here, at `zones.<zoneId>`.
@@ -482,6 +483,7 @@ Besides the rule codes below, reports use:
 | V9 | Platforms and vehicles: every void is `oem_documented` or `community_verified` |
 | V10 | Vehicles: `powertrains` unique; `yearEnd` is `null` or ≥ `yearStart`; `identitySources` are all `oem_*`; `appliesTo.powertrains` ⊆ `powertrains`; `appliesTo.years` inside the generation range; `excludedPlatformVoids` only with `platformId` |
 | V11 | Aliases: each entry targets exactly one of a make, a make + model, or a baseline |
+| V12 | One citation per document: within one void, no two of `source` and `additionalSources` share a URL. URLs are compared after parsing, ignoring the `#fragment` and the case of the host. Merge a repeat into one citation whose `reference` lists every section and page (for example `"Storage, p. 12; Airbags, p. 64"`, within the 120-character limit). The error names the void id and the repeated URL |
 
 ### 10.2 Cross-file
 
