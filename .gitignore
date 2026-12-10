@@ -11,6 +11,7 @@ next-env.d.ts
 coverage/
 test-results/
 playwright-report/
+sources-report.txt
 
 # env and OS
 .env*

@@ -53,6 +53,7 @@ Next.js (App Router, static export) · TypeScript `strict: true` · Tailwind CSS
 | `npm run test:coverage` | Vitest with coverage (≥ 80% required) |
 | `npm run check:csp` | Checks every page in `out/` has a complete CSP; run before any deploy |
 | `npm run check:offline` | Checks `out/sw.js` precaches exactly the exported files; run before any deploy |
+| `npm run check:sources` | Checks every source URL cited in `content/` still serves its document (dev and CI only, needs network). Fails on BROKEN or STUB; REDIRECTED and BLOCKED need a manual check. Runs weekly in `.github/workflows/sources.yml`, never on push or PR. Never edits content: replacement URLs come from the maintainer |
 | `npm run test:e2e` | Playwright (desktop + phone) against `out/` served by `scripts/serve-export.ts`; run after `build` |
 
 ## Layout
@@ -78,13 +79,14 @@ src/
   lib/hazards.ts, labels.ts      # hazard severity/tone/caution copy; user-facing labels
   lib/coverage.ts                # About page counts: profiles, voids by level, due for re-review
   lib/build/                     # postbuild steps: flatten-segments, csp, precache
+  lib/sources/                   # check:sources only (never imported by the app): collect cited URLs, classify, fetch with an injected fetch, report
   lib/page-metadata.ts, sitemap.ts   # page descriptions + Open Graph; static sitemap (NEXT_PUBLIC_SITE_URL)
 public/sw.js, manifest.webmanifest   # hand-written service worker (precaches the whole export, never caches on view) + PWA manifest
 public/.nojekyll                 # keeps GitHub Pages from dropping _next/
 public/_headers, robots.txt      # edge security headers (Cloudflare Pages, Netlify); crawler rules. Never precached
 public/icon-*.png, apple-touch-icon.png   # rendered from icon.svg by scripts/render-icons.ts (one-off)
-scripts/                         # validate-content (prebuild); flatten-export-segments, inject-csp, write-precache (postbuild); serve-export (E2E)
-tests/                           # schema, content, search/merge/filters/diagram, build (CSP, precache, sw.js) suites;
+scripts/                         # validate-content (prebuild); flatten-export-segments, inject-csp, write-precache (postbuild); serve-export (E2E); check-sources (weekly)
+tests/                           # schema, content, search/merge/filters/diagram, build (CSP, precache, sw.js), sources (link check, no network) suites;
                                  # components/ (RTL, *.test.tsx); e2e/ (Playwright, *.spec.ts)
 docs/                            # PRD.md, SCHEMA.md, migrations/
 ```

@@ -1,0 +1,46 @@
+# Checks that every source URL cited in content/ still serves the document it cites
+# (npm run check:sources). Weekly and on demand only, never on push or pull request, so a slow
+# or flaky OEM site never blocks a merge. The report is uploaded as an artifact and added to
+# the run summary. Fix a BROKEN or STUB URL by hand with a source from the maintainer; this
+# workflow never edits content/.
+name: Source links
+
+on:
+  schedule:
+    - cron: "23 6 * * 1" # Mondays, 06:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: source-links
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Check cited source URLs
+        run: npm run check:sources -- --report sources-report.txt
+      - name: Add the report to the run summary
+        if: always()
+        run: |
+          if [ -f sources-report.txt ]; then
+            { echo '```text'; cat sources-report.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Upload the report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sources-report
+          path: sources-report.txt
+          if-no-files-found: warn
+          retention-days: 30
