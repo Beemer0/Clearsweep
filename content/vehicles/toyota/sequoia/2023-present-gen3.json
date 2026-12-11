@@ -1,0 +1,394 @@
+{
+  "schemaVersion": 1,
+  "id": "toyota/sequoia/2023-present-gen3",
+  "make": "toyota",
+  "model": "sequoia",
+  "generation": {
+    "label": "3rd generation, 2023–present (i-FORCE MAX hybrid only; updated for 2027)",
+    "yearStart": 2023,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Standing Tall: All-New 2023 Sequoia Full-Size SUV is Ready to Make its Mark",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/standing-tall-all-new-2023-sequoia-full-size-suv-is-ready-to-make-its-mark/",
+      "reference": "Jan. 25, 2022: third-generation Sequoia; all 2023 Sequoias use the i-FORCE MAX hybrid",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Live Legendary with the All-New 2023 Sequoia Full-Size SUV",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/live-legendary-with-the-all-new-2023-sequoia-full-size-suv/",
+      "reference": "June 8, 2022: the third-generation Sequoia, completely redesigned",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Toyota Updates 2027 Sequoia with Elevated Style, Advanced Technology and Newly Available Trailhunter Package",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/toyota-updates-2027-sequoia-with-elevated-style-advanced-technology-and-newly-available-trailhunter-package/",
+      "reference": "July 23, 2026: Toyota is enhancing Sequoia for 2027; no new generation named",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Toyota Sequoia: Forging New Paths with the First-Ever Sequoia Trailhunter, Upgraded TRD Pro, and…",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2027-toyota-sequoia-forging-new-paths-with-the-first-ever-sequoia-trailhunter-upgraded-trd-pro-and-next-generation-towing-technology/",
+      "reference": "Nov. 4, 2026: every 2027 Sequoia is powered exclusively by the i-FORCE MAX hybrid",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Toyota Sequoia HV rescue sheet (T-ERG-089-D)",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-089-D/pdf/T-ERG-089-D.pdf?sisuffix=ff&locale=en",
+      "reference": "Cover: Toyota Sequoia HV, MY: 2023 - Present",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "seq-hv-battery-rear-seats",
+      "title": "Hybrid battery under the rear seats and its air intake vents behind the second seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seats",
+        "Hybrid battery and air intake vents"
+      ],
+      "summary": "The manuals place the hybrid battery (traction battery) under the rear seats, with the service plug access hole under the right side of the rear seat. Its cooling air intake vents are on both sides behind the second seat (2026 manual: on each side of the rear seatback). They say not to block the vents with anything such as a seat cover, plastic cover or luggage, and not to get water or foreign materials in them.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors, and never to try to open the service plug access hole. Toyota's rescue sheets say never to breach or remove the battery assembly cover, and that a silent vehicle may still be on. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the rear seats of every Sequoia as high voltage.",
+        "Light the air intake vents on both sides behind the second seat and look only: no hand, tool or probe inside, and do not remove vent covers.",
+        "Note anything blocking the vents, such as a seat cover, plastic cover or luggage.",
+        "Do not open or probe the service plug access hole under the right side of the rear seat.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vent covers in place and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside a vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Sequoia HV Owner's Manual (OM0C043U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C043U/pdf/OM0C043U.pdf",
+        "reference": "Hybrid system: sounds, p. 77; high voltage precautions, p. 79; air intake vents, p. 81",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sequoia Owner's Manual (OM0C087U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C087U/pdf/OM0C087U.pdf",
+          "reference": "Hybrid system: sounds, p. 84; high voltage precautions, p. 88; air intake vents, pp. 89–90",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Sequoia HV rescue sheet (T-ERG-089-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-089-D/pdf/T-ERG-089-D.pdf?sisuffix=ff&locale=en",
+          "reference": "MY 2023 - Present, pp. 2, 4: vehicle may be on when silent; never breach the battery assembly cover",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rescue sheet: Toyota Sequoia (HV) 2026",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-Sequoia-HV-2026.pdf",
+          "reference": "p. 4: never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "seq-luggage-side-trim-covers",
+      "title": "Luggage side trim covers: 12-volt battery and jack (left), tool bag (right)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Side trim covers",
+        "Behind the left and right covers"
+      ],
+      "summary": "The 12-volt battery is in the left-hand side of the luggage compartment, reached by sliding the third seats fully forward and removing the left-hand luggage trim cover. The manuals take out the jack (held by a belt) from behind the left side trim cover and the tool bag (held by a belt) from behind the right side trim cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Slide the third seats to the frontmost position.",
+        "Remove the left and right luggage trim covers as the manual shows; look only at the 12-volt battery and do not disconnect anything.",
+        "Light behind each cover and look before reaching in; check that the belts hold only the jack and the tool bag.",
+        "Refit both covers and check that they sit flush."
+      ],
+      "normalIndicators": [
+        "Jack and tool bag held by their belts"
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the 12-volt battery",
+        "Tool marks or broken clips on the trim covers",
+        "Jack or tool bag missing with the space filled"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Sequoia HV Owner's Manual (OM0C043U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C043U/pdf/OM0C043U.pdf",
+        "reference": "12-volt battery: Location, p. 471; Taking out the jack and tool bag, pp. 525–526",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sequoia Owner's Manual (OM0C087U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C087U/pdf/OM0C087U.pdf",
+          "reference": "12-volt battery: Location, p. 591; Taking out the jack and tool bag, p. 663",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "seq-adjustable-deck-board",
+      "title": "Adjustable deck board (cargo shelf) and the space beneath it",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Floor",
+        "Adjustable deck board"
+      ],
+      "summary": "The deck board lifts out by pulling up its strap, and its position can be changed: the manuals' drawings show low, middle and high positions and a stowing position, with support parts installed on the deck. Toyota's 2027 release calls it the adjustable cargo shelf system.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the strap and lift out the deck board.",
+        "Light the space under the board and around the support parts, and look before reaching in.",
+        "Refit the board and check that it sits level on its supports."
+      ],
+      "anomalyIndicators": [
+        "Space under the board shallower than expected",
+        "Non-factory fasteners, tape or adhesive under the board"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Sequoia HV Owner's Manual (OM0C043U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C043U/pdf/OM0C043U.pdf",
+        "reference": "Luggage compartment features: Deck board, pp. 426–427",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sequoia Owner's Manual (OM0C087U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C087U/pdf/OM0C087U.pdf",
+          "reference": "Luggage compartment features: Deck board, pp. 526–527",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Toyota Sequoia: Forging New Paths with the First-Ever Sequoia Trailhunter, Upgraded TRD Pro, and…",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/2027-toyota-sequoia-forging-new-paths-with-the-first-ever-sequoia-trailhunter-upgraded-trd-pro-and-next-generation-towing-technology/",
+          "reference": "Nov. 4, 2026: the adjustable cargo shelf system",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "seq-console-box",
+      "title": "Console box (sliding auxiliary box, removable partition)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Console box"
+      ],
+      "summary": "Press either button to open the console box. When the auxiliary box is slid, the console box can be accessed, and its partition can be removed. The manuals say to keep the console box closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press either button and open the lid.",
+        "Slide the auxiliary box to reach the console box and lift out the partition by hand.",
+        "Light the box and look at its floor and walls before reaching in."
+      ],
+      "normalIndicators": [
+        "Lid opens on either button and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Sequoia HV Owner's Manual (OM0C043U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C043U/pdf/OM0C043U.pdf",
+        "reference": "Console box, p. 424",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sequoia Owner's Manual (OM0C087U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C087U/pdf/OM0C087U.pdf",
+          "reference": "Console box, pp. 523–524",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "seq-glove-box",
+      "title": "Glove box (lockable, removable tray)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "Pull up the lever to open the glove box; it locks and unlocks with the mechanical key (drawing labels). The tray inside lifts and slides out. The manuals store the wheel lock key (if equipped) in the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag and knee airbags for the driver and front passenger, and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever; if it is locked, use the mechanical key.",
+        "Lift the tray and slide it out, then light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Tray lifts and slides out by hand"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Sequoia HV Owner's Manual (OM0C043U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C043U/pdf/OM0C043U.pdf",
+        "reference": "Glove box, p. 422; Wheel lock nut, p. 524; SRS airbags, pp. 37, 44",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sequoia Owner's Manual (OM0C087U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C087U/pdf/OM0C087U.pdf",
+          "reference": "Glove box, pp. 519–520; Wheel lock nut, p. 662; SRS airbags, pp. 42, 51",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "seq-underbody-spare",
+      "title": "Spare tire under the vehicle (lowering screw)",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Spare tire"
+      ],
+      "summary": "The Sequoia carries its spare tire under the vehicle. The manuals remove a cover, lower the tire with the jack handle extension in the lowering screw, completely to the ground before removing it from under the vehicle, then remove the holding bracket.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its carrier from behind and beneath the vehicle with a light.",
+        "A correctly stowed spare sits tight and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight under the vehicle"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Sequoia HV Owner's Manual (OM0C043U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C043U/pdf/OM0C043U.pdf",
+        "reference": "If you have a flat tire, pp. 523, 526, 528",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Sequoia Owner's Manual (OM0C087U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C087U/pdf/OM0C087U.pdf",
+          "reference": "If you have a flat tire, pp. 664, 666",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

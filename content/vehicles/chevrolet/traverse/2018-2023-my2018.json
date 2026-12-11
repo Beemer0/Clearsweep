@@ -1,0 +1,329 @@
+{
+  "schemaVersion": 1,
+  "id": "chevrolet/traverse/2018-2023-my2018",
+  "make": "chevrolet",
+  "model": "traverse",
+  "generation": {
+    "label": "2018–2023 (all-new for 2018; replaced by the redesigned 2024 Traverse)",
+    "yearStart": 2018,
+    "yearEnd": 2023
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Introduces the 2018 Traverse",
+      "publisher": "General Motors",
+      "url": "https://web.archive.org/web/20220127150358id_/https://media.gm.com/media/us/en/gm/news.detail.html/content/Pages/news/us/en/2017/jan/naias/0109-traverse-2018.html",
+      "reference": "Jan. 9, 2017 (Internet Archive copy): all-new, completely redesigned 2018 Traverse; 3.6L V-6, RS 2.0L turbo",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Introducing the 2024 Chevrolet Traverse",
+      "publisher": "General Motors (GM News)",
+      "url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/jul/0717-traverse.html",
+      "reference": "July 17, 2023: the all-new 2024 Traverse is redesigned from the ground up",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Traverse - 2023",
+      "publisher": "General Motors (Chevrolet Pressroom)",
+      "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/chevrolet/traverse/2023.html",
+      "reference": "2023 specifications: 3.6L DOHC V-6 engine",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2018 Chevrolet Traverse Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Traverse_OM_en_US_U_23168733C_2018FEB02_3P.pdf",
+      "reference": "U.S. and Canada edition (Introduction, p. 2)",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Chevrolet Traverse Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Traverse_OM_en_US_U_84999704B_2022AUG09_2P.pdf",
+      "reference": "U.S. and Canada edition (Introduction)",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "trav-radio-display-storage",
+      "title": "Storage behind the radio display (if equipped)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Behind the radio display",
+        "Storage compartment"
+      ],
+      "summary": "If equipped, a storage compartment sits behind the radio display. Pressing and holding the storage button opens it, and pressing and holding again closes it. A charging-only USB port is inside. The manuals say not to force the display to move by hand and to keep the storage closed when not in use.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press and hold the instrument panel storage button to open the storage behind the radio.",
+        "Do not push or pull the display by hand.",
+        "Light the compartment and look before reaching in, including around the USB port.",
+        "Press and hold the button again to close the storage."
+      ],
+      "normalIndicators": [
+        "Opens and closes on the button; charging-only USB port inside"
+      ],
+      "anomalyIndicators": [
+        "Display that will not open or close on the button",
+        "Tool marks, loose trim or non-factory wiring around the display"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Chevrolet Traverse Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Traverse_OM_en_US_U_23168733C_2018FEB02_3P.pdf",
+        "reference": "Instrument Panel Storage, p. 118",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Chevrolet Traverse Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Traverse_OM_en_US_U_84999704B_2022AUG09_2P.pdf",
+          "reference": "Instrument Panel Storage, p. 85",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "trav-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "The glove box in the passenger side of the instrument panel opens by lifting up on its lever. The front outboard passenger frontal airbag is in the passenger side instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger frontal airbag is in the passenger side instrument panel. Do not pry the instrument panel or probe behind the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift up on the glove box lever to open it.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the instrument panel or probe behind the glove box."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Chevrolet Traverse Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Traverse_OM_en_US_U_23168733C_2018FEB02_3P.pdf",
+        "reference": "Glove Box, p. 118; Where Are the Airbags?, p. 86",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Chevrolet Traverse Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Traverse_OM_en_US_U_84999704B_2022AUG09_2P.pdf",
+          "reference": "Glove Box, p. 85; Where Are the Airbags?, p. 58",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "trav-center-console",
+      "title": "Center console: armrest bin, forward bin and rear open bin",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "The center console has storage under the armrest (pull up the latch and lift) with a removable organizer on top of the storage bin, plus a forward bin and an open storage bin on the back of the console. The 2023 manual adds available wireless charging in the front storage bin.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals place a front center airbag in the inboard side of the driver seatback and say occupants should not lean on the front center armrest or console in vehicles with one. Do not strike or pry near the driver seatback.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the latch and lift the armrest lid; lift out the removable organizer.",
+        "Light the bin and look before reaching in.",
+        "Check the forward bin and the open storage bin on the back of the console the same way.",
+        "Do not strike or pry near the inboard side of the driver seatback."
+      ],
+      "normalIndicators": [
+        "Organizer sits flat on top of the bin"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners in a bin"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Chevrolet Traverse Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Traverse_OM_en_US_U_23168733C_2018FEB02_3P.pdf",
+        "reference": "Center Console Storage, p. 119; Airbag System, p. 86; Where Are the Airbags?, p. 87",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Chevrolet Traverse Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Traverse_OM_en_US_U_84999704B_2022AUG09_2P.pdf",
+          "reference": "Center Console Storage, pp. 85–86; Airbag System, p. 57; Where Are the Airbags?, p. 58",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "trav-cargo-management-bin",
+      "title": "Cargo management bin under the rear load floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the load floor",
+        "Cargo management system"
+      ],
+      "summary": "Lifting the load floor gives access to the cargo management system, a storage bin used to organize the cargo area, with two convenience hooks. The bin is held by four wing nuts and lifts out by handles on both sides; the spare tire is beneath it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and lift the load floor.",
+        "Light the bin and look before reaching in.",
+        "Check that the bin sits on its four wing nuts and that nothing is taped under the hooks or the load floor.",
+        "Close and properly latch the load floor."
+      ],
+      "normalIndicators": [
+        "Bin held by four wing nuts; load floor latches closed"
+      ],
+      "anomalyIndicators": [
+        "Bin sits higher or shallower than expected",
+        "Missing or non-factory fasteners in place of the wing nuts"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Chevrolet Traverse Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Traverse_OM_en_US_U_23168733C_2018FEB02_3P.pdf",
+        "reference": "Cargo Management System, pp. 119–120",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Chevrolet Traverse Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Traverse_OM_en_US_U_84999704B_2022AUG09_2P.pdf",
+          "reference": "Cargo Management System, pp. 86–87",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "trav-spare-tire-tools",
+      "title": "Spare tire, jack and wheel wrench under the cargo management bin",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the cargo management bin",
+        "Spare tire and tools"
+      ],
+      "summary": "The spare tire and tools are stored under the cargo management system, which must be removed to reach them (four wing nuts, then lift by the handles on both sides). A wing nut holds the jack and wheel wrench; the spare tire then lifts out.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the load floor and remove the cargo management bin as the manual describes (four wing nuts, then lift by the side handles).",
+        "Light the space and look before reaching in.",
+        "Check the jack and wheel wrench under their wing nut and the spare tire seating.",
+        "Reinstall the bin with its four wing nuts and latch the load floor."
+      ],
+      "normalIndicators": [
+        "Jack and wheel wrench held by their wing nut beside the spare"
+      ],
+      "anomalyIndicators": [
+        "Tools missing with the space filled",
+        "Packages, tape or non-factory fasteners around the spare"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Chevrolet Traverse Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Traverse_OM_en_US_U_23168733C_2018FEB02_3P.pdf",
+        "reference": "Cargo Management System removal, p. 120; Removing the Spare Tire and Tools, p. 341",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Chevrolet Traverse Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Traverse_OM_en_US_U_84999704B_2022AUG09_2P.pdf",
+          "reference": "Cargo Management System removal, pp. 86–87; Removing the Spare Tire and Tools, p. 303",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

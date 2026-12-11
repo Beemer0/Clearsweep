@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 1,
+  "id": "ford/f-150-lightning/2022-2026-bev",
+  "make": "ford",
+  "model": "f-150-lightning",
+  "generation": {
+    "label": "2022–2026 battery-electric (production concluded 2025; next generation announced as an EREV)",
+    "yearStart": 2022,
+    "yearEnd": 2026
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "EV"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "America's Best Selling Vehicle Now Electric: Production Begins For F-150 Lightning",
+      "publisher": "Ford Motor Company",
+      "url": "https://corporate.ford.com/articles/products/f-150-lightning/",
+      "reference": "Apr. 26, 2022: launch of the all-new, electric F-150 Lightning pickup",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2022 Ford F-150 Lightning Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2022/specs/F-150_Lightning_Tech_Specs.pdf",
+      "reference": "PDF p. 1: 2022 F-150 Lightning, available starting spring 2022; dual eMotor, four-wheel drive",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Ford F-150 Lightning 2022-2024 Emergency Response Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Lightning-2022-2024.pdf",
+      "reference": "Cover 2022-2024; p. 4: 8th VIN position identifies the engine type as electric; 2022-2023 codes",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2022 F-150 Lightning Owner's Manual (v1.1)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022_Ford_F-150_Lightning_Owners_Manual_version_1.1_om_EN-US.pdf",
+      "reference": "Footer: F-150 Lightning (TFD) Electric, edition 202112, First Printing",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2025 F-150 Lightning Owner's Manual",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2025_Ford_F150_Lightning_OM_ENG_v1.pdf",
+      "reference": "Footer: F-150 Lightning (TFD) Electric, edition 202407",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Ford F-150 Lightning Order Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_F-150_Lightning_Order_Guide.pdf",
+      "reference": "Dated 11/03/25: 2026 F-150 Lightning lineup, p. 1",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Ford F-150 Lightning 2026 Emergency Response Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Lightning-2026.pdf",
+      "reference": "Cover: F-150 Lightning 2026",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Next-Gen F-150 Lightning EREV Delivers Electric Torque, 700+ Mile Range, and Powerful Towing",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2025/next-gen-f-150-lightning-extended-range-electric-vehicle",
+      "reference": "Dec. 2025: next generation announced; production of the current F-150 Lightning ends this year",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Ford Follows Customers to Drive Profitable Growth; Reinvests in Trucks, Hybrids, Affordable EVs, Battery Storage",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2025/ford-reinvests-trucks-hybrids-affordable-electric-vehicles",
+      "reference": "Dec. 2025: production of the current generation F-150 Lightning has concluded",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "f150l-mega-power-frunk",
+      "title": "Mega Power Frunk (front trunk) with interior release and cover panels",
+      "zone": "engine_bay_firewall",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front",
+        "Under the power front hood",
+        "Mega Power Frunk"
+      ],
+      "summary": "The front luggage compartment (Mega Power Frunk) opens with power controls, including an instrument panel button. Ford describes it as lockable, with a drain hole to wash it out. A load floor divider sits in molded slots, and four removable covers clip in place; the right-hand side cover carries jumper-cable symbols over the 12-volt jump points. An interior release button, ringed with glow-in-the-dark material, opens it from inside. It has four 120V Pro Power Onboard outlets and two USB chargers; the 2025 manual puts the tire sealant kit here.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Ford's guide says high-voltage cabling, all orange, runs underneath the vehicle to the underhood compartments. Do not pry up the covers or probe beneath them. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the frunk with its power controls as the manual describes; keep hands clear while it moves.",
+        "Light the tub and look before reaching in; check the drain hole, the load floor divider slots and the area around the outlets.",
+        "Check that the four covers sit flush with every clip engaged; do not pry them up or reach beneath them.",
+        "Confirm the interior release button is present and uncovered."
+      ],
+      "normalIndicators": [
+        "Four covers flush, clips engaged",
+        "Interior release button glows after light exposure",
+        "Load floor divider seated in a molded slot"
+      ],
+      "anomalyIndicators": [
+        "Covers lifted, cracked or with tool marks",
+        "Non-factory wiring, tape or fasteners in the tub",
+        "Drain hole blocked or sealed over",
+        "Interior release button missing or covered"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 F-150 Lightning Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2025_Ford_F150_Lightning_OM_ENG_v1.pdf",
+        "reference": "Luggage Compartment, pp. 341–348; Jump Starting, pp. 409–410; tire kit, p. 462; outlets, pp. 175–176",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 F-150 Lightning Owner's Manual (v1.1)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022_Ford_F-150_Lightning_Owners_Manual_version_1.1_om_EN-US.pdf",
+          "reference": "Luggage Compartment, pp. 334–340; Jump Starting the Vehicle, p. 420; Locating the Outlets, p. 184",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "F-150 Lightning Product Frequently Asked Questions",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/support/how-tos/electric-vehicles/f-150-lightning/f-150-lightning-product-frequently-asked-questions/",
+          "reference": "Mega Power Frunk: lock and store items; drain hole; four outlets and two USB chargers",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford F-150 Lightning 2022-2024 Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Lightning-2022-2024.pdf",
+          "reference": "p. 22: HV cabling, all orange, runs underneath to the underhood compartments",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Ford F-150 Lightning Order Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_F-150_Lightning_Order_Guide.pdf",
+          "reference": "p. 3: Mega Power Frunk; tire kit in the frunk storage compartment; Frunk: 4 120V outlets",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "f150l-glove-compartments",
+      "title": "Upper and lower glove compartments",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Upper and lower glove compartments"
+      ],
+      "summary": "The lower glove compartment opens by pulling its latch to the left and can be locked with the key. Trucks so equipped also have an upper glove compartment that opens with a button on the instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals place the driver and passenger knee airbags under or within the instrument panel, and Ford's guide lists a passenger airbag. Do not pry the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the lower compartment by pulling the latch to the left; unlock it with the key if needed.",
+        "Open the upper compartment, if equipped, with its instrument panel button.",
+        "Light each compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the instrument panel."
+      ],
+      "anomalyIndicators": [
+        "Compartment walls cut, re-glued or loose",
+        "Non-factory screws, tape or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Upper glove compartment if equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 F-150 Lightning Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2025_Ford_F150_Lightning_OM_ENG_v1.pdf",
+        "reference": "Glove Compartment, p. 186; knee airbags, p. 57",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 F-150 Lightning Owner's Manual (v1.1)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022_Ford_F-150_Lightning_Owners_Manual_version_1.1_om_EN-US.pdf",
+          "reference": "Glove Compartment, p. 192; knee airbags, p. 56",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford F-150 Lightning 2022-2024 Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Lightning-2022-2024.pdf",
+          "reference": "p. 29: airbag locations (drawing): passenger airbag, passenger knee airbag if equipped",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "f150l-center-console",
+      "title": "Center console, media bin and fold-out work surface",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "Ford's manuals list the center console and the media bin below the instrument panel among the USB port and wireless charger locations, and show a Pro Power Onboard outlet at the rear of the center console. On trucks with the work surface, the selector lever stows so the surface can fold out of the console.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the console lid and the media bin; light them and look before reaching in.",
+        "If a work surface is fitted, open it as the manual describes and look underneath.",
+        "Check the outlet bezels at the rear of the console for fit and tool marks."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Loose or mismatched outlet bezels",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Work surface and wireless charger if equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 F-150 Lightning Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2025_Ford_F150_Lightning_OM_ENG_v1.pdf",
+        "reference": "USB Ports, p. 172; outlets, p. 176; Center Console Work Surface, p. 183; wireless charger, p. 184",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 F-150 Lightning Owner's Manual (v1.1)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022_Ford_F-150_Lightning_Owners_Manual_version_1.1_om_EN-US.pdf",
+          "reference": "Center Console Work Surface, p. 190; wireless charger, p. 191",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "f150l-rear-under-seat-bin",
+      "title": "Rear under-seat storage bin (collapsible, lockable cushion)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear seat",
+        "Under the cushion",
+        "Storage bin"
+      ],
+      "summary": "Lifting the rear seat cushion reveals an under-seat storage bin. Its front and side panels unfold and lock open, a storage divider latches inside, and the bin folds flat again. The cushion locks and unlocks with the key from the remote control.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock the cushion with the key if it is locked, then lift the rear seat cushion.",
+        "Light the bin and look before reaching in; check under the divider and the folded panels.",
+        "Lower the cushion and check that it latches and locks."
+      ],
+      "normalIndicators": [
+        "Panels fold flat or lock open as designed"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Non-factory fasteners, tape or adhesive",
+        "Cushion lock damaged or missing"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2024,
+          "end": 2026
+        },
+        "trimNote": "If equipped; in the 2024–2025 manuals and on the 2026 STX series"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 F-150 Lightning Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2025_Ford_F150_Lightning_OM_ENG_v1.pdf",
+        "reference": "Under Seat Storage; Locking the Rear Under Seat Storage, pp. 187–188",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 F-150 Lightning Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_Ford_F-150_Lightning_Owners_Manual_version_1_om_EN-US.pdf",
+          "reference": "Under Seat Storage, pp. 198–199",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Ford F-150 Lightning Order Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_F-150_Lightning_Order_Guide.pdf",
+          "reference": "p. 8: STX series, rear seat: under seat storage",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "f150l-jack-tool-bag",
+      "title": "Jack and tool bag behind the rear passenger-side seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cabin",
+        "Behind the rear passenger-side seat",
+        "Jack and tool bag"
+      ],
+      "summary": "The manuals stow the vehicle jack and tool bag behind the rear passenger-side seat.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the space behind the rear passenger-side seat and look before reaching in.",
+        "Check that the jack and tool bag are the only items stowed there and that the space behind them is empty."
+      ],
+      "anomalyIndicators": [
+        "Non-factory panels or fasteners behind the seat",
+        "Tool bag replaced by an unrelated container"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 F-150 Lightning Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2025_Ford_F150_Lightning_OM_ENG_v1.pdf",
+        "reference": "Changing a Road Wheel: Removing the Vehicle Jack and Tool Bag, p. 483",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 F-150 Lightning Owner's Manual (v1.1)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022_Ford_F-150_Lightning_Owners_Manual_version_1.1_om_EN-US.pdf",
+          "reference": "Removing the Vehicle Jack and Tool Bag, p. 474",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "f150l-underbody-spare",
+      "title": "Underbody spare tire, forward of the rear bumper",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Forward of the rear bumper",
+        "Spare tire carrier"
+      ],
+      "summary": "On trucks with a spare, the manuals place it under the vehicle just forward of the rear bumper. The 2026 order guide lists an 18-inch spare wheel and tire, with a spare tire winch, as an option; the 2025 manual keeps the tire sealant kit in the frunk.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Ford's guide places the high-voltage battery behind an underbody air shield under the vehicle; stay clear of it and of orange cabling. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "From behind the truck, light the spare and its carrier without reaching under the battery area.",
+        "Check that the spare sits tight against its carrier.",
+        "Do not touch the air shield or any orange cable."
+      ],
+      "anomalyIndicators": [
+        "Packages taped to the spare or carrier",
+        "Non-factory brackets or fasteners near the carrier",
+        "Spare hanging loose"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped with a spare (2026: optional 18-inch spare with winch)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 F-150 Lightning Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2025_Ford_F150_Lightning_OM_ENG_v1.pdf",
+        "reference": "Changing a Road Wheel: Removing the Spare Tire, p. 484; Tire Sealant and Inflator Kit, p. 462",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 F-150 Lightning Owner's Manual (v1.1)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022_Ford_F-150_Lightning_Owners_Manual_version_1.1_om_EN-US.pdf",
+          "reference": "Removing the Spare Tire, p. 474",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Ford F-150 Lightning Order Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_F-150_Lightning_Order_Guide.pdf",
+          "reference": "p. 6: 18-in spare wheel and tire option, includes spare tire winch",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford F-150 Lightning 2022-2024 Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Lightning-2022-2024.pdf",
+          "reference": "p. 9: high-voltage battery behind an underbody air shield",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "f150l-hv-battery-underbody",
+      "title": "High-voltage battery behind the underbody air shield (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Behind the air shield",
+        "High-voltage battery"
+      ],
+      "summary": "Ford's emergency response guides say the high-voltage battery is behind an underbody air shield under the vehicle, with a skid plate under it, and that high-voltage cabling, all orange, runs underneath to the underhood compartments. The manuals say not to come in contact with the orange-covered high-voltage wiring.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Ford's guides say to always assume the high-voltage system is powered up, that the battery pack stays live after depowering, and not to contact or load high-voltage components. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the whole underbody as high voltage.",
+        "Look at the underside from a distance with a light; do not touch, pry or remove the air shield or orange cables.",
+        "Note any shield or cable that is cut, re-routed or has tool marks.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Air shield with tool marks or non-factory fasteners",
+        "Orange cables cut, re-routed or spliced",
+        "Objects strapped against the air shield"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Ford F-150 Lightning 2022-2024 Emergency Response Guide",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Lightning-2022-2024.pdf",
+        "reference": "pp. 9, 11, 22, 34, 37: air shield; orange cabling; assume powered up; skid plate; do not load HV parts",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford F-150 Lightning 2026 Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Lightning-2026.pdf",
+          "reference": "pp. 9, 11, 22: same statements for 2026",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 F-150 Lightning Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2025_Ford_F150_Lightning_OM_ENG_v1.pdf",
+          "reference": "High Voltage Battery Precautions (orange wiring), p. 193",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 F-150 Lightning Owner's Manual (v1.1)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022_Ford_F-150_Lightning_Owners_Manual_version_1.1_om_EN-US.pdf",
+          "reference": "High Voltage Battery Precautions (orange wiring), p. 197",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

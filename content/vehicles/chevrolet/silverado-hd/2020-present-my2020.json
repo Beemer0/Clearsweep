@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 1,
+  "id": "chevrolet/silverado-hd/2020-present-my2020",
+  "make": "chevrolet",
+  "model": "silverado-hd",
+  "generation": {
+    "label": "2020–present Silverado 2500HD/3500HD (all-new for 2020)",
+    "yearStart": 2020,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "platformId": "gm-silverado-sierra-hd-2020",
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Silverado 2500HD - 2020",
+      "publisher": "General Motors (Chevrolet Pressroom)",
+      "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/chevrolet/silverado-2500-hd/2020.html",
+      "reference": "2020 Silverado HD is all-new; standard 6.6L V-8 gas engine, Duramax 6.6L V-8 Turbo-Diesel",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Silverado HD - 2027",
+      "publisher": "General Motors (Chevrolet Pressroom)",
+      "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/chevrolet/silverado-2500-hd/2027.html",
+      "reference": "What's New: enhanced 6.6L gas V8; available all-new Duramax 8.3L Turbo-Diesel V8",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Everything new on the 2027 Chevrolet Silverado HD",
+      "publisher": "General Motors (Chevrolet Newsroom)",
+      "url": "https://news.chevrolet.com/newsroom.detail.html/Pages/topic/us/en/2026/nov/1105-silverado-hd.html",
+      "reference": "FAQ: exterior may look familiar; two new engines and other updates for 2027",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Chevrolet Silverado Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CHEV_Silverado_OM_en_US_U_84186886C_2020JAN30_3P.pdf",
+      "reference": "Capacities and Specifications: 6.6L V8 gas, 2500 and 3500 Series (L8T), p. 454",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Chevrolet Silverado 2500HD/3500HD Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/silverado_hd/27_CHEV_Silverado_2500_3500_HD_OM_en_US_U_85042324B_2026OCT15_2P.pdf",
+      "reference": "Capacities and Specifications: 6.6L gasoline (L8S), 8.3L diesel (L6P), p. 425",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Chevrolet and 2020 GMC Duramax Diesel 6.6L Owner Manual Supplement",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_MUL_Duramax_Diesel_6_6L_SUP_en_US_U_84458631A_2019APR11.pdf",
+      "reference": "Introduction, p. 2; Chevrolet and GMC cluster illustrations, pp. 6–7",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Silverado/Sierra/Sierra Denali 2500 HD/3500 HD Trailer Towing Supplement",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/silverado_hd/27_MUL_Silverado_Sierra_2500HD_3500HD_Trailer_Towing_SUP_en_US_U_20582668A_2026SEP18.pdf",
+      "reference": "Cover: one supplement for Silverado, Sierra and Sierra Denali 2500 HD/3500 HD",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [],
+  "lastReviewed": "2026-12-10"
+}

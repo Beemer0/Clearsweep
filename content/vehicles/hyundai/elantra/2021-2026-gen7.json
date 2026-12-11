@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "id": "hyundai/elantra/2021-2026-gen7",
+  "make": "hyundai",
+  "model": "elantra",
+  "generation": {
+    "label": "7th generation, 2021–2026 (gas and Hybrid; before the eighth-generation 2027 Elantra)",
+    "yearStart": 2021,
+    "yearEnd": 2026
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2021 Hyundai Elantra and Elantra Hybrid Make World Premiere in Hollywood (via PR Newswire)",
+      "publisher": "Hyundai Motor America",
+      "url": "https://www.prnewswire.com/news-releases/all-new-2021-hyundai-elantra-and-elantra-hybrid-make-world-premiere-in-hollywood-301025793.html",
+      "reference": "Mar. 17, 2020: all-new seventh-generation 2021 Elantra and first Elantra Hybrid",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Hyundai Elantra N TCR Edition Offers Compelling Pricing (via PR Newswire)",
+      "publisher": "Hyundai Motor America",
+      "url": "https://www.prnewswire.com/news-releases/2026-hyundai-elantra-n-tcr-edition-offers-compelling-pricing-302740797.html",
+      "reference": "Apr. 16, 2026: pricing for a 2026 Elantra model",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Hyundai ELANTRA and 2028 ELANTRA Hybrid Revealed at Los Angeles Auto Show (via PR Newswire)",
+      "publisher": "Hyundai Motor America",
+      "url": "https://www.prnewswire.com/news-releases/2027-hyundai-elantra-and-2028-elantra-hybrid-revealed-at-los-angeles-auto-show-302945048.html",
+      "reference": "Nov. 19, 2026: all-new, eighth-generation 2027 Elantra replaces the previous generation",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Hyundai Elantra Hybrid Owner's Manual (CN7HEV)",
+      "publisher": "Hyundai Motor America",
+      "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2026/en_US",
+      "reference": "2026 Hybrid manual with the same hybrid component pages as the 2023 Elantra Hybrid manual (pp. 1-20, 1-23)",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "ela-trunk-spare-well",
+      "title": "Trunk compartment under the luggage box cover (jack, tools and spare)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the luggage box cover",
+        "Spare tire compartment"
+      ],
+      "summary": "The 2023 gas and Hybrid manuals store the jack, jack handle and wheel lug nut wrench in the luggage compartment under the luggage box cover, with the spare tire held in the same compartment by a winged hold-down bolt. The 2026 Hybrid manual covers a tire mobility kit (if equipped) instead.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the luggage box cover.",
+        "Light the compartment and look before reaching in; check under and around the spare.",
+        "Lower the cover and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Jack, jack handle, lug nut wrench and spare (or mobility kit) in place"
+      ],
+      "anomalyIndicators": [
+        "Compartment shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Hyundai Elantra Owner's Manual",
+        "publisher": "Hyundai Motor America",
+        "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra/2023-Elantra-Owners-Manual.pdf",
+        "reference": "Jack and Tools, p. 8-14",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Elantra Hybrid Owner's Manual",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra-hybrid/2023-Elantra-Hybrid-Owners-Manual.pdf",
+          "reference": "Jack and Tools, p. 8-15",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Hybrid Owner's Manual (CN7HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2026/en_US",
+          "reference": "If You Have a Flat Tire (with Tire Mobility Kit, if equipped), p. 8-15",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ela-hybrid-hv-battery",
+      "title": "Hybrid high-voltage battery under the rear seats (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Under the rear seats",
+        "High-voltage battery and cooling duct"
+      ],
+      "summary": "Hyundai's Elantra Hybrid manuals place the high-voltage battery under the rear seats, with its cooling duct on the middle side of the rear seats; the 12-volt battery is integrated into the high-voltage battery. The 2023 manual's duct warning calls it the battery located in the luggage compartment and warns against piling items behind it.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch orange or high-voltage-labeled components, wires, cables or connections, not to cover the cooling duct, and never to place liquids on or near it. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the rear seat area and the front of the trunk of an Elantra Hybrid as high voltage.",
+        "Light the rear seat base, the cooling duct and the trunk and look only; do not lift the seat cushion, probe the duct or touch orange cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Duct cover or seat-base trim with tool marks",
+        "Orange cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Hyundai Elantra Hybrid Owner's Manual",
+        "publisher": "Hyundai Motor America",
+        "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra-hybrid/2023-Elantra-Hybrid-Owners-Manual.pdf",
+        "reference": "Hybrid Vehicle Components, p. 1-20; Cooling Duct, pp. 1-22 to 1-23; 12 Volt Battery, p. 8-4",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Hybrid Owner's Manual (CN7HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2026/en_US",
+          "reference": "Hybrid Vehicle Components, p. 1-20; Hybrid Battery Cooling Duct, p. 1-23",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-New 2021 Hyundai Elantra and Elantra Hybrid Make World Premiere in Hollywood (via PR Newswire)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://www.prnewswire.com/news-releases/all-new-2021-hyundai-elantra-and-elantra-hybrid-make-world-premiere-in-hollywood-301025793.html",
+          "reference": "Mar. 17, 2020: battery positioned under the rear seats",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ela-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console storage"
+      ],
+      "summary": "To open the center console storage, grab and hold the latch on the armrest, then lift the lid.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Hold the latch on the armrest and lift the lid.",
+        "Light the storage and look at its floor and walls before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Hyundai Elantra Owner's Manual",
+        "publisher": "Hyundai Motor America",
+        "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra/2023-Elantra-Owners-Manual.pdf",
+        "reference": "Center Console Storage, p. 5-110",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Elantra Hybrid Owner's Manual",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra-hybrid/2023-Elantra-Hybrid-Owners-Manual.pdf",
+          "reference": "Center Console Storage, p. 5-102",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ela-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "To open the glove box, pull the lever. No lock is described. The passenger's front air bag is in the front panel pad above the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger's air bag is in the front panel pad above the glove box. Hyundai says no objects should be placed over or near the air bag modules on that panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever to open.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the panel above the glove box."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Hyundai Elantra Owner's Manual",
+        "publisher": "Hyundai Motor America",
+        "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra/2023-Elantra-Owners-Manual.pdf",
+        "reference": "Glove Box, p. 5-110; air bag locations and warnings, pp. 3-37 to 3-38",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Elantra Hybrid Owner's Manual",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra-hybrid/2023-Elantra-Hybrid-Owners-Manual.pdf",
+          "reference": "Glove Box, p. 5-102; air bag locations, p. 3-38",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

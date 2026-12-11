@@ -1,0 +1,661 @@
+{
+  "schemaVersion": 1,
+  "id": "ram-2500-3500-2019",
+  "name": "Ram 2500 and 3500 Heavy Duty pickups (2019–present)",
+  "description": "Voids documented in the combined Ram 2500/3500 owner's manuals for the Heavy Duty pickups redesigned for 2019 (2019 and 2026 editions cited), with Ram's 2019 and 2027 press material. Chassis Cab models are not covered.",
+  "bodyTypes": [
+    "pickup"
+  ],
+  "voids": [
+    {
+      "id": "ramhd-glove-compartments",
+      "title": "Upper and lower glove compartments",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Upper and lower glove compartments"
+      ],
+      "summary": "The glove compartment on the passenger side of the instrument panel has an upper and a lower storage area. Not every truck has a door over the upper area; where fitted, its release button opens it. The lower compartment opens with its release handle. Ram's 2019 press material calls the lower glove box locking and the upper one an open shelf on Tradesman and Big Horn.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment. The manuals say not to put anything on or around the air bag covers or try to open them.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the upper area with its release button if it has a door.",
+        "Pull the release handle to open the lower compartment.",
+        "Light both compartments and look before reaching in.",
+        "Do not pry or probe the instrument panel above the glove compartment: the passenger air bag is there."
+      ],
+      "normalIndicators": [
+        "Upper area is an open shelf, or closed by a door with a release button"
+      ],
+      "anomalyIndicators": [
+        "Compartment walls or floor that do not match the factory molding",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Ram 2500/3500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/2500/P127332_19_DJD2_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Getting To Know Your Vehicle: Glove Compartment, pp. 76–77; Safety: Front Air Bags, pp. 163–164",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Ram 2500/3500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC (published by FCA Canada)",
+          "url": "https://medias.fcacanada.ca/documents/owners_manuals/en/2026/26_DJ_D2_OM_EN_E1.pdf",
+          "reference": "Interior Storage And Features: Glove Compartment, pp. 83–84; Front Air Bags, pp. 49–50",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "New 2019 Ram Heavy Duty is Most Luxurious Ever",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20521",
+          "reference": "Interior: upper glove box (open shelf on Tradesman and Big Horn) and locking lower glove box",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ramhd-center-console",
+      "title": "Center storage compartment and console bins",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center storage compartment"
+      ],
+      "summary": "Console between the front seats with an armrest lid over an upper storage area and a separate lower bin that holds a power inverter. A premium console adds two front bins, which may have tandem doors, and a cupholder tray that slides to reach front and rear lower bins. Ram's 2019 press material says the tray stows under the armrest to reveal a deep storage tub.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the upper handle on the front of the armrest to raise the lid and check the upper storage area.",
+        "Close the upper lid, then pull the lower handle to open the lower bin.",
+        "On a premium console, push the front or rear bin to open it. Press the release button at the front of the cupholder bin and slide the tray rearward to reach the front lower bin, or forward to reach the rear lower bin.",
+        "Light each space and look before reaching in."
+      ],
+      "normalIndicators": [
+        "Power inverter in the lower bin"
+      ],
+      "anomalyIndicators": [
+        "Cupholder tray that will not slide its full travel",
+        "Bin walls or floor that do not match the factory molding"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (center console; premium console if equipped)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Ram 2500/3500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/2500/P127332_19_DJD2_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Getting To Know Your Vehicle: Center Storage Compartment; Premium Center Console, pp. 77–79",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Ram 2500/3500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC (published by FCA Canada)",
+          "url": "https://medias.fcacanada.ca/documents/owners_manuals/en/2026/26_DJ_D2_OM_EN_E1.pdf",
+          "reference": "Center Storage Compartment; Premium Center Console, pp. 84–85",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "New 2019 Ram Heavy Duty is Most Luxurious Ever",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20521",
+          "reference": "Interior: three-position sliding cup-holder tray stows under the armrest over a deep storage tub",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ramhd-lower-panel-drawer",
+      "title": "Storage drawer in the lower center instrument panel",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Lower center",
+        "Storage drawer"
+      ],
+      "summary": "The 2019 manual places a storage drawer in the lower center of the instrument panel. Pushing the access button above it releases the drawer, which is then pulled out to its fully open position. Ram's 2019 press material ties this lower center-stack drawer to the three-across front bench configurations.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the access button above the drawer to release it.",
+        "Pull the drawer out to its fully open position.",
+        "Light the drawer and look before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Drawer that will not open to its full travel",
+        "Non-factory fasteners or tool marks around the drawer"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2019
+        },
+        "trimNote": "If equipped (front bench seat configurations)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Ram 2500/3500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/2500/P127332_19_DJD2_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Getting To Know Your Vehicle: Storage (storage drawer), p. 79",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "New 2019 Ram Heavy Duty is Most Luxurious Ever",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20521",
+          "reference": "Interior: front-bench configurations have a toolbox-slide lower-center-stack drawer",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ramhd-front-bench-storage",
+      "title": "Front bench center-seat storage",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front bench seat",
+        "Center seat section"
+      ],
+      "summary": "On trucks with a front bench seat, folding down the center seatback gives a console storage area and cupholders. With the seatback upright, lifting the center seat bottom reveals more storage underneath.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Fold down the center seatback to reach the console storage and cupholders.",
+        "Return the seatback upright, then lift the center seat bottom to see the storage underneath.",
+        "Light each space and look before reaching in."
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (front bench seat)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Ram 2500/3500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/2500/P127332_19_DJD2_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Getting To Know Your Vehicle: Front Bench Seat Storage, p. 79",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Ram 2500/3500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC (published by FCA Canada)",
+          "url": "https://medias.fcacanada.ca/documents/owners_manuals/en/2026/26_DJ_D2_OM_EN_E1.pdf",
+          "reference": "Front Bench Seat Storage, p. 86",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ramhd-second-row-floor-bins",
+      "title": "Second-row in-floor storage bins",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Floor in front of the 2nd-row seats",
+        "In-floor storage bins"
+      ],
+      "summary": "Lidded storage bins in the floor in front of the second-row seats, each with a removable liner; the 2019 manual adds two cargo hooks in each bin. Ram's 2019 press material calls them Ram Bins, two of them bookending the Crew Cab floor.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the floor mat if fitted, and move the front seat forward if needed so the lid can open fully.",
+        "Lift the latch handle and open each lid.",
+        "Light the bin and look before reaching in.",
+        "Lift out the removable liner, check beneath it, and compare the two bins."
+      ],
+      "normalIndicators": [
+        "Removable liner in each bin",
+        "Two cargo hooks in each bin (2019 manual)"
+      ],
+      "anomalyIndicators": [
+        "Liner that will not lift out",
+        "One bin shallower than the other",
+        "Non-factory fasteners or fresh adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Ram 2500/3500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/2500/P127332_19_DJD2_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Getting To Know Your Vehicle: Second Row In-Floor Storage Bin, p. 80",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Ram 2500/3500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC (published by FCA Canada)",
+          "url": "https://medias.fcacanada.ca/documents/owners_manuals/en/2026/26_DJ_D2_OM_EN_E1.pdf",
+          "reference": "Second Row In-Floor Storage Bin, p. 86",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "New 2019 Ram Heavy Duty is Most Luxurious Ever",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20521",
+          "reference": "Interior: two Ram Bins bookend the Crew Cab floor",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ramhd-regular-cab-storage-bin",
+      "title": "Storage bin behind the front seats (Regular Cab)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Behind the front seats",
+        "Storage bin"
+      ],
+      "summary": "On Regular Cab trucks, a storage bin behind the front seats runs the length of the cab. The manuals do not describe how it opens.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Find the storage bin behind the front seats.",
+        "Light the bin along its full length and look before reaching in.",
+        "Compare the bin's depth from one end of the cab to the other."
+      ],
+      "anomalyIndicators": [
+        "Bin shallower at one end than the other",
+        "Non-factory fasteners, tape or panels in the bin"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (Regular Cab)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Ram 2500/3500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/2500/P127332_19_DJD2_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Getting To Know Your Vehicle: Storage Bin (Regular Cab), p. 81",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Ram 2500/3500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC (published by FCA Canada)",
+          "url": "https://medias.fcacanada.ca/documents/owners_manuals/en/2026/26_DJ_D2_OM_EN_E1.pdf",
+          "reference": "Storage Bin (Regular Cab), p. 86",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ramhd-under-rear-seat-storage",
+      "title": "Storage under the rear seats and fold-flat load floor (Crew Cab)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat cushions"
+      ],
+      "summary": "Crew Cab trucks have storage under the rear seats, reached by lifting the seats. Crew Cabs with a 60/40 rear seat may have a folding load floor: with the cushions raised, unsnapping the securing snap at either side and lifting the load floor opens the storage under it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the 60/40 rear seat cushions to the upward position.",
+        "If a load floor is fitted, unsnap the securing snap at either side and lift the load floor up.",
+        "Light the storage compartments and look before reaching in.",
+        "Return the load floor to its secured down position before the truck moves."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory fasteners, tape or wiring under the seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (Crew Cab; load floor with 60/40 rear seat)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Ram 2500/3500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/2500/P127332_19_DJD2_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Getting To Know Your Vehicle: Fold Flat Load Floor, p. 81; Below Rear Seat Storage (Crew Cab), p. 82",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Ram 2500/3500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC (published by FCA Canada)",
+          "url": "https://medias.fcacanada.ca/documents/owners_manuals/en/2026/26_DJ_D2_OM_EN_E1.pdf",
+          "reference": "Fold Flat Load Floor, pp. 87–88; Below Rear Seat Storage (Crew Cab), p. 88",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "New 2019 Ram Heavy Duty is Most Luxurious Ever",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20521",
+          "reference": "Interior: folding up the rear bench reveals under-seat compartments",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ramhd-mega-cab-rear-bins",
+      "title": "Mega Cab storage bins behind the rear seats",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Behind the rear seats",
+        "Storage bins"
+      ],
+      "summary": "Ram's 2019 press material says the Mega Cab's interior storage includes two bins behind the rear seats. The owner's manuals cited here do not describe these bins or how they open.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look behind the rear seats for the two storage bins.",
+        "Light each bin and look before reaching in; do not force any panel.",
+        "Compare the two bins with each other."
+      ],
+      "anomalyIndicators": [
+        "One bin shallower than the other",
+        "Non-factory fasteners, tape or panels"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2019
+        },
+        "trimNote": "Mega Cab"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "New 2019 Ram Heavy Duty is the Benchmark for Performance, Capability, Technology and Luxury",
+        "publisher": "Stellantis Media",
+        "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20518",
+        "reference": "Interior: Mega Cab storage includes two bins behind the rear seats",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "New 2019 Ram Heavy Duty is Most Luxurious Ever",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20521",
+          "reference": "Interior: Mega Cab storage includes two bins behind the rear seats",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ramhd-jack-under-passenger-seat",
+      "title": "Jack and tool storage under the front passenger seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Under the seat, behind a side access cover"
+      ],
+      "summary": "The jack and jack tools are stored under the front passenger seat in a bracket held to the floor pan by a wing bolt. A plastic access cover on the side of the seat must come off first.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals place seat-mounted side air bags in the outboard side of the front seats. Remove only the jack access cover; do not pry at the seat trim.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the front of the access cover on the side of the passenger seat toward you to release its tab, then slide it forward off the seat frame.",
+        "Light the space under the seat and look before reaching in.",
+        "Check that the jack and tools bracket sits in place, held by the wing bolt.",
+        "Reinstall the jack, wing bolt and plastic cover as found."
+      ],
+      "normalIndicators": [
+        "Jack and tools bracket held to the floor pan by the wing bolt"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing and the space filled",
+        "Access cover that will not seat on the seat frame",
+        "Non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Ram 2500/3500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/2500/P127332_19_DJD2_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Jack Location; Removal Of Jack And Tools, p. 317; Reinstalling The Jack And Tools, p. 327; Side Air Bags, p. 165",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Ram 2500/3500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC (published by FCA Canada)",
+          "url": "https://medias.fcacanada.ca/documents/owners_manuals/en/2026/26_DJ_D2_OM_EN_E1.pdf",
+          "reference": "Jack Location; Removal Of Jack And Tools, pp. 271–272; Reinstalling The Jack And Tools, p. 277; Side Air Bags, p. 51",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ramhd-rambox-bins",
+      "title": "RamBox bed-side storage bins",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Pickup bed",
+        "Both bed sides",
+        "RamBox storage bins"
+      ],
+      "summary": "Lockable, lit, watertight storage bins built into both sides of the pickup bed. With the RamBox unlocked, the button on each lid opens it. Each bin has two removable drain plugs and a glow-in-the-dark emergency release lever on the lid latch (2019: if equipped); a 115-volt inverter may be inside.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock the RamBox with the key fob, or with the vehicle key in the lid keyhole.",
+        "Push and release the button on the lid, then lift the lid fully open.",
+        "Light the bin and look before reaching in.",
+        "Compare the left and right bins, and check the drain plugs and the lid latch."
+      ],
+      "normalIndicators": [
+        "Two removable drain plugs in each bin",
+        "Glow-in-the-dark emergency release lever on the lid latch",
+        "Bin light comes on when the lid opens"
+      ],
+      "anomalyIndicators": [
+        "One bin shallower than the other",
+        "Non-factory fasteners, sealant or panels in the bin"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (RamBox)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Ram 2500/3500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/2500/P127332_19_DJD2_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Getting To Know Your Vehicle: RamBox, pp. 90–92",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Ram 2500/3500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC (published by FCA Canada)",
+          "url": "https://medias.fcacanada.ca/documents/owners_manuals/en/2026/26_DJ_D2_OM_EN_E1.pdf",
+          "reference": "RamBox; RamBox Emergency Release Lever, pp. 103–105",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "New 2019 Ram Heavy Duty is the Benchmark for Performance, Capability, Technology and Luxury",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20518",
+          "reference": "Exterior: RamBox weatherproof, lockable, illuminated and drainable bins in the bed rails",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "What's New for 2027: Ram Heavy Duty",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27920",
+          "reference": "New for 2027: Laramie gains expanded RamBox availability",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ramhd-underbody-spare",
+      "title": "Spare tire on the underbody winch",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Spare tire winch carrier"
+      ],
+      "summary": "The spare tire is held against the underside of the truck by a cable winch. The winch is turned with the truck's own jack tools through an access hole between the lower tailgate and the top of the rear bumper; the 2019 manual has a protective cover over the hole that slides upward. Some trucks have a Tire Service Kit instead of a spare.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "The manuals say the winch is for the supplied extension tubes only, not air or power tools, and never to put any part of your body under a vehicle that is on a jack.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "From the ground, light the spare and the winch cable under the truck.",
+        "Find the winch access hole between the lower tailgate and the rear bumper.",
+        "Check that the spare sits tight against the underside of the truck.",
+        "Lowering the spare uses the truck's own extension tubes and lug wrench per the owner's manual; the manual advises against air or power tools, which can damage the winch."
+      ],
+      "normalIndicators": [
+        "Spare drawn tight against the underside of the truck"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low or loose",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (some trucks have a Tire Service Kit instead)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Ram 2500/3500 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/2500/P127332_19_DJD2_OM_EN_USC_DIGITAL.pdf",
+        "reference": "In Case Of Emergency: Jacking And Tire Changing, pp. 317–321, 326; Servicing: Spare Tires, p. 373",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Ram 2500/3500 Owner's Manual (Canada)",
+          "publisher": "FCA US LLC (published by FCA Canada)",
+          "url": "https://medias.fcacanada.ca/documents/owners_manuals/en/2026/26_DJ_D2_OM_EN_E1.pdf",
+          "reference": "Jacking And Tire Changing, p. 271; To Stow The Flat Or Spare, p. 277",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

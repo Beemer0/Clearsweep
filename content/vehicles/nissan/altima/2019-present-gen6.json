@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "nissan/altima/2019-present-gen6",
+  "make": "nissan",
+  "model": "altima",
+  "generation": {
+    "label": "6th generation, 2019–present (refreshed for 2023)",
+    "yearStart": 2019,
+    "yearEnd": null
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2019 Nissan Altima Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-altima-press-kit",
+      "reference": "Mar. 28, 2018: all-new, sixth-generation 2019 Altima; 2.5-liter 4-cylinder and 2.0-liter VC-Turbo",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Nissan Altima heritage: five generations, 5.6 million sold",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/nissan-altima-heritage-five-generations-5-6-million-sold",
+      "reference": "Mar. 28, 2018: fifth generation 2013–2018; all-new 2019 Altima launches in fall 2018",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2023 Nissan Altima Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/2023-nissan-altima-press-kit",
+      "reference": "June 9, 2022: 2023 Altima refresh; 2.0-liter VC-Turbo or 2.5-liter DOHC 4-cylinder",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Nissan Altima Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/2027-nissan-altima-press-kit",
+      "reference": "Oct. 14, 2026: 2027 Altima, SV and SR grades; standard 2.5-liter direct-injection engine",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 Nissan Altima Owner's Manual and Maintenance Information",
+      "publisher": "Nissan North America, Inc.",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+      "reference": "Cover: 2019 ALTIMA SEDAN; back cover L34-D, as on the 2027 manual",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Nissan Altima Owner's Manual and Maintenance Information",
+      "publisher": "Nissan North America, Inc.",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2027/2027-nissan-altima-owner-manual.pdf",
+      "reference": "Cover: 2027 ALTIMA; back cover L34-D, as on the 2019 manual",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "alt-trunk-spare-tools",
+      "title": "Luggage floor, tool storage cover and spare tire (trunk)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the luggage floor",
+        "Tool storage cover and spare tire"
+      ],
+      "summary": "Under the trunk's luggage floor, the jack and wheel nut wrench sit in a tool storage cover. Removing the tool storage cover gives access to the spare tire, which is held down by a clamp.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk and lift the luggage floor.",
+        "Check that the jack and wheel nut wrench sit in the tool storage cover, then lift them out.",
+        "Remove the tool storage cover and light the spare tire area before reaching in.",
+        "Check that the spare is held by its clamp, and look under and around it.",
+        "Refit the cover, tools and luggage floor and check that they sit flat."
+      ],
+      "normalIndicators": [
+        "Jack and wheel nut wrench in the tool storage cover",
+        "Spare held down by its clamp"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Luggage floor that does not sit flat",
+        "Non-factory fasteners, tape or adhesive under the floor"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Nissan Altima Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+        "reference": "Changing a flat tire: Getting the spare tire and tools, p. 6-5",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2027/2027-nissan-altima-owner-manual.pdf",
+          "reference": "Changing a flat tire: Getting the spare tire and tools, pp. 322–323",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "alt-console-box",
+      "title": "Center console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console box"
+      ],
+      "summary": "To open the console box, press in on the lever and raise the lid; to close, push the lid down until the lock latches.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press in on the lever and raise the lid.",
+        "Light the console box and look at its floor and walls before reaching in.",
+        "Push the lid down until the lock latches."
+      ],
+      "normalIndicators": [
+        "Lid opens on the lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Nissan Altima Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+        "reference": "Console box, p. 2-57",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2027/2027-nissan-altima-owner-manual.pdf",
+          "reference": "Console box, p. 122",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "alt-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "Open the glove box by pulling the handle; the manuals say to keep the lid closed while driving. The 2019 manual describes locking and unlocking it with the master key; the 2027 manual describes no lock.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger front-impact air bag is mounted in the dashboard above the glove box, and knee air bags are in the knee bolster on the driver's and passenger's sides. The manuals say not to place any objects between the knee bolster and the seats.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box; if it is locked, use the master key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard above the glove box or the knee bolster."
+      ],
+      "normalIndicators": [
+        "Lid opens on its handle and closes fully"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Nissan Altima Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+        "reference": "Glove box, p. 2-57; front air bags, p. 1-54; knee air bags, pp. 1-63 to 1-64",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2027/2027-nissan-altima-owner-manual.pdf",
+          "reference": "Glove box, p. 122; front air bags, p. 52; knee air bags, p. 60",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

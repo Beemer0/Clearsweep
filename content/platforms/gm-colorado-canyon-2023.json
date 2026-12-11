@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "id": "gm-colorado-canyon-2023",
+  "name": "Chevrolet Colorado and GMC Canyon (2023–present)",
+  "description": "Voids documented with the same wording in the Chevrolet Colorado and GMC Canyon owner manuals for the generation introduced for 2023 (2023 and 2027 manuals checked). Each void cites both brands' manuals. GM also publishes one combined Colorado/Canyon trailer towing supplement.",
+  "bodyTypes": [
+    "pickup"
+  ],
+  "voids": [
+    {
+      "id": "gmmt-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "Glove box in the passenger side of the instrument panel; lift up on the glove box lever to open it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger frontal airbag is in the passenger side instrument panel. Do not put anything on or near an airbag covering.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift up on the glove box lever to open it.",
+        "Light the glove box and look before reaching in.",
+        "Do not pry the instrument panel or disturb the airbag area."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chevrolet Colorado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Colorado_OM_en_US_U_16510626B_2023MAY09_2P_INS1.pdf",
+        "reference": "Glove Box, p. 70; Where Are the Airbags?, p. 43",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 GMC Canyon/Canyon Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_GMC_Canyon_Canyon_Denali_OM_en_US_U_16510661B_2023MAY09_2P_INS1.pdf",
+          "reference": "Glove Box, p. 70; Where Are the Airbags?, p. 43",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Colorado Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/colorado-/27_CHEV_Colorado_OM_en_US_U_86287911A_2026AUG14.pdf",
+          "reference": "Glove Box, p. 74; Where Are the Airbags?, pp. 44–45",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Canyon/Canyon Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/canyon/27_GMC_Canyon_Canyon_Denali_OM_en_US_U_86287910A_2026AUG14.pdf",
+          "reference": "Glove Box, p. 73; Where Are the Airbags?, pp. 43–44",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gmmt-center-console",
+      "title": "Center console storage under the armrest",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "There is storage under the armrest in the center console: press the button and lift the armrest to open it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button and lift the armrest.",
+        "Light the storage and look before reaching in.",
+        "Check the floor and walls of the storage for a factory fit."
+      ],
+      "anomalyIndicators": [
+        "Storage floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chevrolet Colorado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Colorado_OM_en_US_U_16510626B_2023MAY09_2P_INS1.pdf",
+        "reference": "Center Console Storage, p. 71",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 GMC Canyon/Canyon Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_GMC_Canyon_Canyon_Denali_OM_en_US_U_16510661B_2023MAY09_2P_INS1.pdf",
+          "reference": "Center Console Storage, p. 71",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Colorado Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/colorado-/27_CHEV_Colorado_OM_en_US_U_86287911A_2026AUG14.pdf",
+          "reference": "Center Console Storage, p. 75",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Canyon/Canyon Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/canyon/27_GMC_Canyon_Canyon_Denali_OM_en_US_U_86287910A_2026AUG14.pdf",
+          "reference": "Center Console Storage, p. 74",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gmmt-underseat-storage",
+      "title": "Storage under the rear seat cushion",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat cushion"
+      ],
+      "summary": "If equipped, there is storage under the rear seat: pull the release lever and raise the seat cushion; pull the lever again to lower the cushion.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the release lever and raise the rear seat cushion.",
+        "Light the storage and look before reaching in.",
+        "Pull the lever again to lower the cushion."
+      ],
+      "anomalyIndicators": [
+        "Storage floor higher than expected",
+        "Non-factory fasteners, tape or wiring under the cushion"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chevrolet Colorado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Colorado_OM_en_US_U_16510626B_2023MAY09_2P_INS1.pdf",
+        "reference": "Underseat Storage, p. 70",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 GMC Canyon/Canyon Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_GMC_Canyon_Canyon_Denali_OM_en_US_U_16510661B_2023MAY09_2P_INS1.pdf",
+          "reference": "Underseat Storage, p. 70",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Colorado Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/colorado-/27_CHEV_Colorado_OM_en_US_U_86287911A_2026AUG14.pdf",
+          "reference": "Underseat Storage, p. 74",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Canyon/Canyon Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/canyon/27_GMC_Canyon_Canyon_Denali_OM_en_US_U_86287910A_2026AUG14.pdf",
+          "reference": "Underseat Storage, p. 73",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gmmt-jack-tools",
+      "title": "Jack, tool bag and wheel blocks under the rear seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Jack and tool bag"
+      ],
+      "summary": "Lifting the rear seat gives access to the jack, the tool bag and the wheel blocks (the 2027 manuals add a jack spacer, if equipped). Straps secure the tool bag; the jack and tools are stored by reversing the removal steps.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the rear seat.",
+        "Light the area and look before reaching in.",
+        "Check that only the jack, tool bag and wheel blocks (and jack spacer, if equipped) are stowed."
+      ],
+      "normalIndicators": [
+        "Jack, tool bag and wheel blocks in place, tool bag strapped down"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing with the space filled",
+        "Non-factory fasteners or tape at the mounts"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chevrolet Colorado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Colorado_OM_en_US_U_16510626B_2023MAY09_2P_INS1.pdf",
+        "reference": "Removing the Spare Tire and Tools, p. 304; Storing a Flat or Spare Tire and Tools, p. 312",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 GMC Canyon/Canyon Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_GMC_Canyon_Canyon_Denali_OM_en_US_U_16510661B_2023MAY09_2P_INS1.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 304; Storing a Flat or Spare Tire and Tools, p. 312",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Colorado Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/colorado-/27_CHEV_Colorado_OM_en_US_U_86287911A_2026AUG14.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 291",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Canyon/Canyon Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/canyon/27_GMC_Canyon_Canyon_Denali_OM_en_US_U_86287910A_2026AUG14.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 292",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gmmt-tailgate-storage",
+      "title": "Storage bin in the tailgate",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo bed",
+        "Tailgate",
+        "Storage bin"
+      ],
+      "summary": "If equipped, there is a storage bin in the tailgate. With the tailgate open, press down on the lid, rotate its handles and raise it by the lift tabs. The bin holds up to 9 kg (20 lb) and has a drain plug that can be removed by hand; the 2027 manuals note it is not waterproof. Cargo is secured by closing and locking the tailgate.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Clear away debris and let any collected water drain.",
+        "Open the tailgate, press down on the storage lid, rotate the handles and raise the lid by the lift tabs.",
+        "Light the bin and look before reaching in; check that the drain plug is in place.",
+        "To close, set the handles to unlocked, press the lid down and rotate the handles closed."
+      ],
+      "normalIndicators": [
+        "Empty bin with the drain plug in place"
+      ],
+      "anomalyIndicators": [
+        "Bin shallower than expected",
+        "Drain plug missing or sealed over",
+        "Non-factory fasteners, tape or adhesive at the lid"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chevrolet Colorado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Colorado_OM_en_US_U_16510626B_2023MAY09_2P_INS1.pdf",
+        "reference": "Tailgate Storage, pp. 70–71",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 GMC Canyon/Canyon Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_GMC_Canyon_Canyon_Denali_OM_en_US_U_16510661B_2023MAY09_2P_INS1.pdf",
+          "reference": "Tailgate Storage, pp. 70–71",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Colorado Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/colorado-/27_CHEV_Colorado_OM_en_US_U_86287911A_2026AUG14.pdf",
+          "reference": "Tailgate Storage, p. 75",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Canyon/Canyon Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/canyon/27_GMC_Canyon_Canyon_Denali_OM_en_US_U_86287910A_2026AUG14.pdf",
+          "reference": "Tailgate Storage, p. 74",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gmmt-underbody-spare",
+      "title": "Spare tire in the under-vehicle carrier",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire carrier"
+      ],
+      "summary": "The spare tire is stored under the rear of the truck in the spare tire carrier, on a hoist reached through the hoist shaft access hole (with a cover) on the bumper. A correctly stored tire sits flush in the spare tire support bracket. The 2027 manuals also cover a bed-mounted spare tire.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and carrier from behind the truck with a light.",
+        "A correctly stored spare sits flush in the support bracket and does not move when pushed, pulled or turned.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare flush in the support bracket",
+        "Hoist shaft access hole cover in place on the bumper"
+      ],
+      "anomalyIndicators": [
+        "Spare loose, hanging low or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "trimNote": "Under-vehicle spare (2027 manuals also cover a bed-mounted spare)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chevrolet Colorado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Colorado_OM_en_US_U_16510626B_2023MAY09_2P_INS1.pdf",
+        "reference": "Removing the Spare Tire and Tools, pp. 304–305; Storing a Flat or Spare Tire and Tools, pp. 310–311",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 GMC Canyon/Canyon Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_GMC_Canyon_Canyon_Denali_OM_en_US_U_16510661B_2023MAY09_2P_INS1.pdf",
+          "reference": "Removing the Spare Tire and Tools, pp. 304–305; Storing a Flat or Spare Tire and Tools, pp. 310, 312",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Chevrolet Colorado Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/colorado-/27_CHEV_Colorado_OM_en_US_U_86287911A_2026AUG14.pdf",
+          "reference": "Tire Changing, pp. 291–292; Storing a Flat or Spare Tire and Tools, pp. 297–299",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Canyon/Canyon Denali Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/canyon/27_GMC_Canyon_Canyon_Denali_OM_en_US_U_86287910A_2026AUG14.pdf",
+          "reference": "Tire Changing, pp. 292–293; Storing a Flat or Spare Tire and Tools, pp. 299–300",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

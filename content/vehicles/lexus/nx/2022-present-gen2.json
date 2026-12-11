@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 1,
+  "id": "lexus/nx/2022-present-gen2",
+  "make": "lexus",
+  "model": "nx",
+  "generation": {
+    "label": "2nd generation, 2022–present (NX 250, NX 350 gas; NX 350h; NX 450h+ plug-in; hybrid-only from 2027)",
+    "yearStart": 2022,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Lexus Brings the Next Chapter of the Brand to Life in the All-New 2022 Lexus NX",
+      "publisher": "Lexus (Toyota Motor North America)",
+      "url": "https://pressroom.lexus.com/lexus-brings-the-next-chapter-of-the-brand-to-life-in-the-all-new-2022-lexus-nx/",
+      "reference": "Oct. 7, 2021: second generation NX; NX 250, NX 350 (2.4L turbo), NX 350h and NX 450h+ plug-in",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "The New 2027 Lexus NX: Advancing Hybrid & Plug-In Performance, Refined Design, and Elevated In-Cabin Experience",
+      "publisher": "Lexus (Toyota Motor North America)",
+      "url": "https://pressroom.lexus.com/the-new-2027-lexus-nx-advancing-hybrid-plug-in-performance-refined-design-and-elevated-in-cabin-experience/",
+      "reference": "Sept. 1, 2026: 2027 NX greatly enhanced, extensively updated; Hybrid or Plug-in Hybrid only",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "nx2-hv-battery-rear-seat",
+      "title": "Hybrid battery, service plug and air intake vents at the rear seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Underneath and behind, hybrid battery and air intake vents"
+      ],
+      "summary": "The NX 350h and NX 450h+ manuals place the hybrid battery behind the rear seats, the service plug access hole underneath the rear seats, and air intake vents under the rear seats (NX 350h: a battery vent under the right side of the rear seat). On the NX 450h+ the onboard charger and a DC/DC converter air intake vent are also under the rear seat. They say not to block the vents.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors, and never to try to open the service plug access hole underneath the rear seats. Lexus's emergency response sheets say never to breach or remove the battery assembly cover. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under and behind the rear seat of every NX 350h and NX 450h+ as high voltage.",
+        "Light the air intake vents under the rear seat and look only: do not put a hand, tool or probe into them, and do not remove covers.",
+        "Note anything blocking or packed against the vents.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vent covers in place and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside a vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2022 NX350H Owners Manual (OM78472U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78472U/pdf/OM78472U.pdf",
+        "reference": "Hybrid system: sounds, p. 28; precautions, p. 32; air intake vent, pp. 33–34",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 NX450H+ Owners Manual (OM78483U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78483U/pdf/OM78483U.pdf",
+          "reference": "Sounds, p. 27; precautions, p. 37; DC/DC converter air intake vent, p. 39; onboard charger, p. 69",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2025 NX350h (Canada Prod.) from Dec. 2024 Prod. Owners Manual USA and Canada Only (OMF6066U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OMF6066U/pdf/OMF6066U.pdf",
+          "reference": "Hybrid system: sounds, p. 27; precautions, p. 32; air intake vent, p. 33",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Lexus NX350h 2022- (L-ERG-039-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/L-ERG-039-D/pdf/L-ERG-039-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 4: never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Lexus NX450h+ 2022 - 2025 (L-ERG-040-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/L-ERG-040-D/pdf/L-ERG-040-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 4: never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "nx2-hybrid-12v-battery-luggage",
+      "title": "12-volt battery, left side of the luggage compartment (NX 350h, NX 450h+; look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Luggage compartment",
+        "Left side",
+        "Under the deck board, 12-volt battery cover"
+      ],
+      "summary": "The NX 350h and NX 450h+ manuals state that the 12-volt battery is located on the left side of the luggage compartment. In their battery check they open the deck board and then remove a 12-volt battery cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the deck board and find the 12-volt battery cover on the left side.",
+        "Look only: do not remove the cover or disconnect anything.",
+        "Light around the cover and look for anything non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery area",
+        "Battery cover missing, cracked or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2022 NX350H Owners Manual (OM78472U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78472U/pdf/OM78472U.pdf",
+        "reference": "8-4. Inspection of consumables: 12-volt battery, p. 566",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 NX450H+ Owners Manual (OM78483U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78483U/pdf/OM78483U.pdf",
+          "reference": "8-4. Inspection of consumables: 12-volt battery, p. 594",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2025 NX350h (Canada Prod.) from Dec. 2024 Prod. Owners Manual USA and Canada Only (OMF6066U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OMF6066U/pdf/OMF6066U.pdf",
+          "reference": "8-4. Inspection of consumables: 12-volt battery, p. 574",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "nx2-deck-under-tray-tools",
+      "title": "Deck under tray and tire tools under the deck board (run-flat, repair kit or spare)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Floor",
+        "Deck board"
+      ],
+      "summary": "Under the deck board is a deck under tray with a place for a warning reflector (not supplied). Equipment varies: with run-flat tires (Lexus says these remove the need for a spare) the jack and tools are not included; vehicles with the emergency tire puncture repair kit have no spare and take the kit out from under the deck board; the NX 250/350 manual also covers vehicles with a spare held by a center fastener, with the jack under the deck board.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open or remove the deck board as the manual shows.",
+        "Light the deck under tray and the area beneath it and look before reaching in.",
+        "Check that only the factory items for this vehicle's tire equipment are stowed there.",
+        "Return the deck board to its original position."
+      ],
+      "normalIndicators": [
+        "Tray and stowed kit or tools in their molded places"
+      ],
+      "anomalyIndicators": [
+        "Tray shallower than expected",
+        "Non-factory fasteners, tape or adhesive under the deck board"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2022 NX350H Owners Manual (OM78472U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78472U/pdf/OM78472U.pdf",
+        "reference": "Deck board, pp. 298–299; Jack and tools, pp. 592–593; repair kit, pp. 651, 654",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 NX250, NX350 Owners Manual (OM78457U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78457U/pdf/OM78457U.pdf",
+          "reference": "Deck under tray, p. 303; repair kit, p. 601; spare tire and jack, pp. 611–613",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 NX450H+ Owners Manual (OM78483U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78483U/pdf/OM78483U.pdf",
+          "reference": "Deck under tray, p. 321; Jack and tools (run-flat tires), p. 620",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2025 NX350h (Canada Prod.) from Dec. 2024 Prod. Owners Manual USA and Canada Only (OMF6066U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OMF6066U/pdf/OMF6066U.pdf",
+          "reference": "Deck under tray, p. 292; Jack and tools, pp. 601, 603; repair kit, p. 661",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Lexus Brings the Next Chapter of the Brand to Life in the All-New 2022 Lexus NX",
+          "publisher": "Lexus (Toyota Motor North America)",
+          "url": "https://pressroom.lexus.com/lexus-brings-the-next-chapter-of-the-brand-to-life-in-the-all-new-2022-lexus-nx/",
+          "reference": "Oct. 7, 2021: run-flat tires remove the need for a spare tire; more underdeck storage",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "nx2-console-box",
+      "title": "Console box (opens from either side)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Console box"
+      ],
+      "summary": "To open the console box, lift the lid while pushing the button; the manuals say it can be opened from either side.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the button and lift the lid; try opening it from both sides.",
+        "Light the box and look before reaching in.",
+        "Close the lid and check it latches."
+      ],
+      "normalIndicators": [
+        "Lid latches and opens from both sides"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2022 NX350H Owners Manual (OM78472U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78472U/pdf/OM78472U.pdf",
+        "reference": "Location of the storage features, p. 278; Using the console box, p. 282",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 NX250, NX350 Owners Manual (OM78457U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78457U/pdf/OM78457U.pdf",
+          "reference": "Using the console box, p. 286",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 NX450H+ Owners Manual (OM78483U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78483U/pdf/OM78483U.pdf",
+          "reference": "Using the console box, p. 304",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2025 NX350h (Canada Prod.) from Dec. 2024 Prod. Owners Manual USA and Canada Only (OMF6066U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OMF6066U/pdf/OMF6066U.pdf",
+          "reference": "Using the console box, p. 274",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "nx2-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "To open the glove box, pull the lever; it can be locked and unlocked with the mechanical key. The manuals list a front passenger airbag, knee airbags for the driver and front passenger, and a front passenger seat cushion airbag.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to attach anything to or lean anything against the dashboard, steering wheel pad or lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever; if it is locked, use the mechanical key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2022 NX350H Owners Manual (OM78472U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78472U/pdf/OM78472U.pdf",
+        "reference": "Storage features, p. 278; Using the glove box, p. 280; SRS airbags, pp. 505, 511",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 NX250, NX350 Owners Manual (OM78457U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78457U/pdf/OM78457U.pdf",
+          "reference": "Using the glove box, p. 284; SRS airbags, pp. 465, 471",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 NX450H+ Owners Manual (OM78483U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78483U/pdf/OM78483U.pdf",
+          "reference": "Using the glove box, p. 302; SRS airbags, pp. 535, 541",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2025 NX350h (Canada Prod.) from Dec. 2024 Prod. Owners Manual USA and Canada Only (OMF6066U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OMF6066U/pdf/OMF6066U.pdf",
+          "reference": "Using the glove box, p. 272; SRS airbags, pp. 511, 517",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "nx2-srs-doors-pillars",
+      "title": "Doors, pillars and roof side rails: side and curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails"
+      ],
+      "summary": "The manuals list SRS side airbags and curtain shield airbags. They say not to attach anything to the doors, windshield, side windows, front or rear pillars, roof side rails or assist grips, and not to strike or apply significant force to SRS components, the front doors or their surrounding area.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry door trim, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side rails and door trim with a light.",
+        "Check for anything attached to these areas or the assist grips.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Trim seams even and fully clipped"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or grips",
+        "Pried, gapped or re-glued trim seams"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2022 NX350H Owners Manual (OM78472U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78472U/pdf/OM78472U.pdf",
+        "reference": "SRS airbags, p. 505; SRS airbag precautions, p. 512",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 NX250, NX350 Owners Manual (OM78457U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78457U/pdf/OM78457U.pdf",
+          "reference": "SRS airbags, pp. 465, 472",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 NX450H+ Owners Manual (OM78483U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78483U/pdf/OM78483U.pdf",
+          "reference": "SRS airbags, pp. 535, 542",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2025 NX350h (Canada Prod.) from Dec. 2024 Prod. Owners Manual USA and Canada Only (OMF6066U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OMF6066U/pdf/OMF6066U.pdf",
+          "reference": "SRS airbags, pp. 511, 518",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

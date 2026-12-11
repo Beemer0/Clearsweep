@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "gmc/canyon/2023-present-my2023",
+  "make": "gmc",
+  "model": "canyon",
+  "generation": {
+    "label": "2023–present Canyon (next generation for 2023)",
+    "yearStart": 2023,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "platformId": "gm-colorado-canyon-2023",
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Introducing the 2023 GMC Canyon AT4X - The Most Advanced Off-Road Midsize Truck",
+      "publisher": "General Motors (GMC Pressroom)",
+      "url": "https://pressroom.gmc.com/gmbx/us/en/gmc/pressroom/news.detail.html/content/Pages/news/us/en/2022/aug/0811-canyon.html",
+      "reference": "Aug. 11, 2022: launch of the next-generation 2023 Canyon lineup, built from the ground up",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "GMC Canyon - 2027",
+      "publisher": "General Motors (GMC Pressroom)",
+      "url": "https://pressroom.gmc.com/gmbx/us/en/gmc/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/gmc/canyon/2027.html",
+      "reference": "What's New in 2027: L4B TurboMax Engine, 350 hp and 450 lb.-ft.",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 GMC Canyon/Canyon Denali Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_GMC_Canyon_Canyon_Denali_OM_en_US_U_16510661B_2023MAY09_2P_INS1.pdf",
+      "reference": "Engine Specifications: 2.7L L4 (L3B), p. 338",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 GMC Canyon/Canyon Denali Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/canyon/27_GMC_Canyon_Canyon_Denali_OM_en_US_U_86287910A_2026AUG14.pdf",
+      "reference": "Engine Specifications: 2.7L L4 (L4B), p. 329",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Colorado/Canyon/Canyon Denali Trailer Towing Supplement",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/colorado-/27_MUL_Colorado_Canyon_Canyon_Denali_Trailer_Towing_SUP_en_US_U_20164627A_2026AUG14.pdf",
+      "reference": "Cover: one supplement for Colorado, Canyon and Canyon Denali",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [],
+  "lastReviewed": "2026-12-10"
+}

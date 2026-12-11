@@ -13,7 +13,7 @@ function readBasePath(): string {
   return value;
 }
 
-/** "YYYY-MM-DD+<short commit>" (date only outside git). Shown as "Data as of" in the footer. */
+/** "YYYY-MM-DD+<short commit>" (date only outside git), with the UTC build date. Shown as "Data as of … (UTC)" in the footer. */
 function readDataVersion(): string {
   const preset = process.env.NEXT_PUBLIC_DATA_VERSION;
   if (preset !== undefined && preset !== "") return preset;

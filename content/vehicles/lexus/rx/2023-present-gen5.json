@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "id": "lexus/rx/2023-present-gen5",
+  "make": "lexus",
+  "model": "rx",
+  "generation": {
+    "label": "5th generation, 2023–present (RX 350 gas; RX 350h, RX 500h and RX 450h+ plug-in hybrid)",
+    "yearStart": 2023,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Redefining the Luxury Crossover That Launched a Segment: The All-New 2023 Lexus RX",
+      "publisher": "Lexus (Toyota Motor North America)",
+      "url": "https://pressroom.lexus.com/redefining-the-luxury-crossover-that-launched-a-segment-the-all-new-2023-lexus-rx/",
+      "reference": "May 31, 2022: 2023 RX is the fifth generation; four powertrains incl. a PHEV; RX 350 2.4L turbo",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "The Evolution of an Icon: The All-New 2023 Lexus RX",
+      "publisher": "Lexus (Toyota Motor North America)",
+      "url": "https://pressroom.lexus.com/the-evolution-of-an-icon-the-all-new-2023-lexus-rx/",
+      "reference": "Sept. 9, 2022: fifth generation RX; RX 350h battery below the rear seat; RX 450h+ plug-in",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Lexus RX Hits the Streets This Fall",
+      "publisher": "Lexus (Toyota Motor North America)",
+      "url": "https://pressroom.lexus.com/2027-lexus-rx-hits-the-streets-this-fall/",
+      "reference": "Sept. 17, 2026: 2027 RX in 350, 350h, 450h+ and 500h; styling updates, no new generation named",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "rx5-hv-battery-rear-seat",
+      "title": "Hybrid battery and air intake vents under the rear seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Underneath, hybrid battery and air intake vents"
+      ],
+      "summary": "On the RX 350h and RX 500h the manual places the hybrid battery's air intake vents and the service plug access hole under the rear seat, and Lexus says the RX 350h battery is below the rear seat. The 2024 RX 450h+ quick guide also places an air intake vent under the rear seat. The manual says not to block the vents with anything, such as seat covers or luggage.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manual says never to touch, disassemble, remove or replace high-voltage parts, cables or connectors, and never to try to open the service plug access hole under the rear seat. Lexus's emergency response sheets say never to breach or remove the battery assembly cover. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the rear seat of every RX hybrid and plug-in hybrid as high voltage.",
+        "Light the air intake vents under the rear seat and look only: do not put a hand, tool or probe into them, and do not remove covers.",
+        "Note anything blocking or packed against the vents.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vent covers in place and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside a vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2023 RX350h, RX500h Owner's Manual (OM0E095U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E095U/pdf/OM0E095U.pdf",
+        "reference": "Hybrid system: sounds, p. 75; components, p. 77; precautions, p. 79; air intake vents, p. 80",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2024 RX450H+ Owner's Manual Quick Guide (OM48N48U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM48N48U/pdf/OM48N48U.pdf",
+          "reference": "Plug-in Hybrid System: air intake vent under the rear seat, p. 13",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Lexus RX350h/RX500h MY: 2023 - (L-ERG-043-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/L-ERG-043-D/pdf/L-ERG-043-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 4: never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Lexus RX450h+ MY: 2024 - (L-ERG-045-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/L-ERG-045-D/pdf/L-ERG-045-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 4: never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Lexus RX Hits the Streets This Fall",
+          "publisher": "Lexus (Toyota Motor North America)",
+          "url": "https://pressroom.lexus.com/2027-lexus-rx-hits-the-streets-this-fall/",
+          "reference": "Sept. 17, 2026: RX 350h 216-cell battery located below the rear seat",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "rx5-hybrid-12v-battery-luggage",
+      "title": "12-volt battery, right-hand side of the luggage compartment (RX 350h/500h; look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Luggage compartment",
+        "Right-hand side",
+        "12-volt battery"
+      ],
+      "summary": "The RX 350h and RX 500h manual states that the 12-volt battery is located in the right-hand side of the luggage compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Find the right-hand side of the luggage compartment.",
+        "Look only: do not remove trim or disconnect anything.",
+        "Light around the trim and look for anything non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery area",
+        "Tool marks or loose trim on the right-hand side"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "RX 350h and RX 500h (stated in the 2023 manual)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2023 RX350h, RX500h Owner's Manual (OM0E095U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E095U/pdf/OM0E095U.pdf",
+        "reference": "12-volt battery: Location, p. 481",
+        "accessedDate": "2026-12-10"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "rx5-deck-board-spare-tire",
+      "title": "Deck board, deck under tray and spare tire with jack",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Floor",
+        "Deck board"
+      ],
+      "summary": "Pull the lever up and fold the flap of the deck board, then lift the board and hook it to the back door opening. The manuals show a deck under tray beneath it and warn that the board and stored items can strike occupants if left open. The 2023 and 2025 manuals say the vehicle has a spare tire: with the deck board hooked up, loosen the center fastener that secures it. The jack is taken out the same way (location shown in their drawing).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever up, fold the flap, lift the deck board and secure it with its hook.",
+        "Light the deck under tray and the spare tire area and look before reaching in.",
+        "Check the spare, its center fastener and the jack sit in their molded places.",
+        "Lower the deck board and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Spare held down by its center fastener"
+      ],
+      "anomalyIndicators": [
+        "Tray or floor shallower than expected",
+        "Non-factory fasteners, tape or adhesive under the deck board"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2023 RX350 Owner's Manual (OM0E093U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E093U/pdf/OM0E093U.pdf",
+        "reference": "Deck board, p. 403; If you have a flat tire, pp. 500, 502",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2023 RX350h, RX500h Owner's Manual (OM0E095U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E095U/pdf/OM0E095U.pdf",
+          "reference": "Deck board, p. 433; If you have a flat tire, p. 538; Location of the spare tire, jack and tools, pp. 539–540",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2025 RX350 Owner's Manual USA and Canada Only (OM0E114U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E114U/pdf/OM0E114U.pdf",
+          "reference": "Deck board, p. 410; If you have a flat tire, pp. 507, 509",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "rx5-console-box",
+      "title": "Console box (opens from either side on Type B)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Console box"
+      ],
+      "summary": "Console box between the front seats. On the version the manuals call Type B, press the button and lift the lid; the box can be opened from either side.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button and lift the lid; try opening it from both sides.",
+        "Light the box and look before reaching in.",
+        "Close the lid and check it latches."
+      ],
+      "normalIndicators": [
+        "Lid latches and opens from both sides"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2023 RX350h, RX500h Owner's Manual (OM0E095U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E095U/pdf/OM0E095U.pdf",
+        "reference": "List of storage features, p. 427; Console box, p. 428",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2023 RX350 Owner's Manual (OM0E093U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E093U/pdf/OM0E093U.pdf",
+          "reference": "Console box, p. 398",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2025 RX350 Owner's Manual USA and Canada Only (OM0E114U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E114U/pdf/OM0E114U.pdf",
+          "reference": "Console box, p. 405",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "rx5-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "The glove box opens by pulling its lever and locks and unlocks with the mechanical key (drawing labels in the manuals). The manuals list a front passenger airbag and front passenger seat cushion airbag.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to attach anything to or lean anything against the dashboard, steering wheel pad or lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever; if it is locked, use the mechanical key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2023 RX350h, RX500h Owner's Manual (OM0E095U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E095U/pdf/OM0E095U.pdf",
+        "reference": "Glove box, p. 428; SRS airbags, pp. 32, 37",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2023 RX350 Owner's Manual (OM0E093U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E093U/pdf/OM0E093U.pdf",
+          "reference": "Glove box, p. 398; SRS airbags, pp. 30, 35",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2025 RX350 Owner's Manual USA and Canada Only (OM0E114U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E114U/pdf/OM0E114U.pdf",
+          "reference": "Glove box, p. 405; SRS airbags, pp. 32, 37",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "rx5-srs-doors-pillars",
+      "title": "Doors, pillars and roof side rails: side and curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails"
+      ],
+      "summary": "The manuals list SRS side airbags and curtain shield airbags. They say not to attach anything to the doors, windshield, side windows, front or rear pillars, roof side rails or assist grips, and not to strike or apply significant force to SRS components, the front doors or their surrounding area.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry door trim, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side rails and door trim with a light.",
+        "Check for anything attached to these areas or the assist grips.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Trim seams even and fully clipped"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or grips",
+        "Pried, gapped or re-glued trim seams"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2023 RX350h, RX500h Owner's Manual (OM0E095U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E095U/pdf/OM0E095U.pdf",
+        "reference": "SRS airbags: SRS airbag system, p. 32; precautions, p. 37",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2023 RX350 Owner's Manual (OM0E093U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E093U/pdf/OM0E093U.pdf",
+          "reference": "SRS airbags, pp. 30, 35",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2025 RX350 Owner's Manual USA and Canada Only (OM0E114U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E114U/pdf/OM0E114U.pdf",
+          "reference": "SRS airbags, pp. 32, 37",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

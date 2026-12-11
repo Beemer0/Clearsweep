@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "id": "ford/bronco-sport/2021-present-my2021",
+  "make": "ford",
+  "model": "bronco-sport",
+  "generation": {
+    "label": "2021–present (first Bronco Sport; upgraded for 2025)",
+    "yearStart": 2021,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "For 12 consecutive years, Ford is the top-selling auto brand in Canada",
+      "publisher": "Ford Motor Company of Canada",
+      "url": "https://www.fromtheroad.ford.com/ca/en/articles/2021/ford-top-selling-auto-brand-in-canada",
+      "reference": "Jan. 5, 2021: the first all-new Bronco Sport SUVs delivered to customers the month before",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2021 Bronco Sport Owner's Manual (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Sport-Owners-Manual-version-2_om_EN-US_01_2021.pdf",
+      "reference": "Cover: 2021 Bronco Sport; footer Bronco Sport (CHD), Canada/United States of America",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2022 Ford Bronco Sport Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2022/specs/2022-Ford-Bronco-Sport-Technical-Specifications.pdf",
+      "reference": "PDF p. 1: 1.5L EcoBoost and 2.0L EcoBoost",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "New Bronco Sport Gets Big Off-Road Boost, Sasquatch Capability, New Tech",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2024/new-bronco-sport-gets-big-off-road-boost--sasquatch-capability-",
+      "reference": "Bronco Sport is upgraded for 2025",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Ford Bronco Sport Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Bronco-Sport-Technical-Specs.pdf",
+      "reference": "PDF p. 1: 1.5L EcoBoost and 2.0L EcoBoost",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "Bronco Sport Owner's Manual (edition 202609, 2027 catalog file)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Bronco-Sport-OM-EN-US-v1.pdf",
+      "reference": "Footer: Bronco Sport (CHD), Canada/United States of America, edition 202609, as on the 2021 manual",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "bsp-rear-under-seat-storage",
+      "title": "Rear under-seat storage bin",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat cushion"
+      ],
+      "summary": "A storage compartment under the rear seat cushion, if equipped: push the latch and lift the seat cushion to reach it. It has a rubber bin that the manual says to keep in place when the vehicle is moving.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2021 manual puts side airbags on the outermost side of each front and rear seat backrest. Do not pry at the seatback or its trim.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the latch and lift the rear seat cushion.",
+        "Light the bin and look before reaching in.",
+        "Check that the rubber bin sits in place and look along its edges.",
+        "Lower the cushion until it latches."
+      ],
+      "normalIndicators": [
+        "Rubber bin sits in its recess"
+      ],
+      "anomalyIndicators": [
+        "Bin missing or replaced by a non-factory insert",
+        "Floor under the bin raised, cut or re-glued",
+        "Non-factory fasteners or tape"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (2021 manual)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Bronco Sport Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Sport-Owners-Manual-version-2_om_EN-US_01_2021.pdf",
+        "reference": "Under Seat Storage, p. 146; Side Airbags, p. 47",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Bronco Sport Owner's Manual (edition 202609, 2027 catalog file)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Bronco-Sport-OM-EN-US-v1.pdf",
+          "reference": "Under Seat Storage, p. 139",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "bsp-cargo-floor-spare-well",
+      "title": "Cargo load floor and spare tire compartment",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the carpeted load floor",
+        "Spare tire compartment"
+      ],
+      "summary": "The cargo load floor can be set in a higher position for a flat load area. Lifting and removing the carpeted cargo floor reaches the spare tire compartment, where the spare is held by a wing nut and the jack and wrench sit with it. The 2021 manual puts the fuel filler funnel under the luggage compartment floor covering.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift and remove the carpeted cargo area floor.",
+        "Light the spare tire compartment and look before reaching in.",
+        "Check that the spare is held by its wing nut and that the jack and wrench are the factory items.",
+        "Look under and around the spare with a mirror without removing it.",
+        "Refit the floor and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Spare, jack and wrench in the spare tire compartment"
+      ],
+      "anomalyIndicators": [
+        "Compartment shallower than expected",
+        "Non-factory fasteners, tape or adhesive under the floor",
+        "Jack or wrench missing and the space filled"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Bronco Sport Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Sport-Owners-Manual-version-2_om_EN-US_01_2021.pdf",
+        "reference": "Load Floor, p. 233; Fuel Filler Funnel Location, p. 156; Tire Change Procedure, pp. 318–319",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Bronco Sport Owner's Manual (edition 202609, 2027 catalog file)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Bronco-Sport-OM-EN-US-v1.pdf",
+          "reference": "Load Floor, p. 252; Tire Change Procedure, p. 361",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "bsp-center-console-media-bin",
+      "title": "Center console bin and media bin",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console and lower instrument panel",
+        "Console bin and media bin"
+      ],
+      "summary": "The 2021 manual puts a power outlet inside the main center console bin and another inside the media bin below the instrument panel; the wireless charging area is on the center console or in the media bin.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the main center console bin and light it before reaching in.",
+        "Light the media bin below the instrument panel and look at its floor and back wall.",
+        "Check the power outlets and any charging area for loose or non-factory trim."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners",
+        "Loose trim around the power outlets"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Media bin as described in the 2021 manual; not described in the 2027 manual"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Bronco Sport Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Sport-Owners-Manual-version-2_om_EN-US_01_2021.pdf",
+        "reference": "Locating the Power Outlet, p. 142; Wireless Accessory Charger, p. 144",
+        "accessedDate": "2026-12-10"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "bsp-glove-compartment",
+      "title": "Glove compartment and cabin air filter behind it",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "summary": "Pull the latch to the left to open the glove compartment (2027 manual). The cabin air filter is behind the glove box; the 2027 manual says to have a dealer or qualified technician replace it, as incorrect handling may damage interior parts.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the latch to the left to open the glove compartment.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Look only: do not remove the compartment to reach the filter area."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Bronco Sport Owner's Manual (edition 202609, 2027 catalog file)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Bronco-Sport-OM-EN-US-v1.pdf",
+        "reference": "Opening the Glove Compartment, p. 139; Locating and Replacing the Cabin Air Filter, p. 119",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Bronco Sport Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Sport-Owners-Manual-version-2_om_EN-US_01_2021.pdf",
+          "reference": "Locating the Cabin Air Filter, p. 132",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "bsp-driver-knee-airbag-under-dash",
+      "title": "Driver knee airbag under the instrument panel (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side",
+        "Under the instrument panel"
+      ],
+      "summary": "The manuals place the driver knee airbag under the instrument panel. Treat the lower driver-side dash as an airbag area.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Follow the OEM emergency response guide; if unknown, treat the airbag as live. Do not pry, strike or remove lower dash trim.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the lower driver-side instrument panel with a light from the footwell.",
+        "Use a mirror to look under the panel; do not touch, pry or unplug anything.",
+        "Note loose, cut or re-fastened lower trim."
+      ],
+      "anomalyIndicators": [
+        "Lower dash trim loose, cut or held with non-factory fasteners",
+        "Tool marks on the lower dash panel"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Bronco Sport Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Sport-Owners-Manual-version-2_om_EN-US_01_2021.pdf",
+        "reference": "Driver Knee Airbag, p. 47",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Bronco Sport Owner's Manual (edition 202609, 2027 catalog file)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Bronco-Sport-OM-EN-US-v1.pdf",
+          "reference": "How Do the Knee Airbags Work, p. 49",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

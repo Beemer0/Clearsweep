@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "id": "toyota/grand-highlander/2024-present-gen1",
+  "make": "toyota",
+  "model": "grand-highlander",
+  "generation": {
+    "label": "First-ever Grand Highlander, 2024–present (2.4L turbo gas, Hybrid and Hybrid MAX)",
+    "yearStart": 2024,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "The Ultimate Family SUV: Toyota Grand Highlander Makes World Premiere",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/the-ultimate-family-suv-toyota-grand-highlander-makes-world-premiere/",
+      "reference": "Feb. 8, 2023: the 2024, first-ever Grand Highlander; 2.4L turbo gas, 2.5L hybrid or Hybrid MAX",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Room with a View: Toyota Grand Highlander Adds Woodland Edition for 2027",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/room-with-a-view-toyota-grand-highlander-adds-woodland-edition-for-2027/",
+      "reference": "Oct. 1, 2026: the 2027 lineup continues with gas, Hybrid or Hybrid MAX; no new generation named",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Toyota Grand Highlander HV rescue sheet (T-ERG-097-D)",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-097-D/pdf/T-ERG-097-D.pdf?sisuffix=ff&locale=en",
+      "reference": "Cover: Toyota Grand Highlander HV, MY: 2024 - Present",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "gh-hv-battery-second-row",
+      "title": "Hybrid battery and air intake vents under the second seats (Hybrid; look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Second-row seats",
+        "Underneath, hybrid battery and air intake vents"
+      ],
+      "summary": "On hybrid models the manual places the hybrid battery (traction battery) under the second seats, with the air intake vents that cool it and the service plug access hole also under the second seats. It says not to block the vents with anything such as a seat cover, plastic cover or luggage, and not to get water or foreign materials in them.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manual says never to touch, disassemble, remove or replace high-voltage parts, cables or connectors, and never to try to open the service plug access hole. Toyota's rescue sheets say never to breach or remove the battery assembly cover, and that a silent vehicle may still be on. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the second seats of every Grand Highlander hybrid as high voltage.",
+        "Light the air intake vents under the second seats and look only: no hand, tool or probe inside, and do not remove vent covers.",
+        "Note anything blocking the vents, such as a seat cover, plastic cover or luggage.",
+        "Do not open or probe the service plug access hole under the second seat.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vent covers in place and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside a vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Grand Highlander HV Owner's Manual (OM0E127U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E127U/pdf/OM0E127U.pdf",
+        "reference": "Hybrid system: sounds, p. 75; high voltage precautions, p. 80; air intake vents, pp. 81–82",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Grand Highlander HV rescue sheet (T-ERG-097-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-097-D/pdf/T-ERG-097-D.pdf?sisuffix=ff&locale=en",
+          "reference": "MY 2024 - Present, pp. 2, 4: vehicle may be on when silent; never breach the battery assembly cover",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rescue sheet: Toyota Grand Highlander Hybrid 2026",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-GrandHighlanderHV-2026.pdf",
+          "reference": "p. 4: never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gh-hybrid-12v-battery-luggage",
+      "title": "12-volt battery, right side of the luggage compartment (Hybrid; look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Luggage compartment",
+        "Right-hand side",
+        "Under the side deck board"
+      ],
+      "summary": "On hybrid models the manual states that the 12-volt battery is located in the right-hand side of the luggage compartment. It reaches the battery by opening the deck board, then removing the side deck board (7 claws) and a cover (4 claws).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the deck board and find the side deck board on the right-hand side.",
+        "Look only: do not unclip the side deck board or cover, and do not disconnect anything.",
+        "Light around the board and look for anything non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery area",
+        "Tool marks or broken claws on the side deck board"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Grand Highlander HV Owner's Manual (OM0E127U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E127U/pdf/OM0E127U.pdf",
+        "reference": "12-volt battery: Location, p. 477; checking the 12-volt battery, p. 479",
+        "accessedDate": "2026-12-10"
+      },
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gh-center-deck-under-tray",
+      "title": "Center deck board and deck under tray (jack and luggage cover)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Floor",
+        "Center deck board"
+      ],
+      "summary": "Pull the strap upwards to open the center deck board over the deck under tray. The manuals take the jack out from under the center deck board (held by a tightening strap), stow the luggage cover unit there, and warn to keep the deck board closed while driving. The wheel lock key (if equipped) is stored in the tray inside the luggage compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the strap up and open the center deck board.",
+        "Light the deck under tray and look before reaching in; check the jack and the luggage cover unit.",
+        "Close the deck board and check that it sits flat."
+      ],
+      "normalIndicators": [
+        "Jack held by its tightening strap"
+      ],
+      "anomalyIndicators": [
+        "Tray shallower than expected",
+        "Non-factory fasteners, tape or adhesive under the deck board"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Grand Highlander Owner's Manual (OM0E126U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E126U/pdf/OM0E126U.pdf",
+        "reference": "Luggage cover, pp. 394–395; Deck board, p. 396; Spare tire, jack and tools, pp. 496–498",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Grand Highlander HV Owner's Manual (OM0E127U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E127U/pdf/OM0E127U.pdf",
+          "reference": "Luggage cover, p. 422; Deck board, p. 424; Spare tire, jack and tools, pp. 540–541",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gh-compact-spare-under-tray",
+      "title": "Compact spare tire beneath the deck under tray",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Under the deck under tray",
+        "Compact spare tire"
+      ],
+      "summary": "The manuals reach the compact spare tire by removing the center deck board, the side deck board (7 claws), a cover (5 claws) and the center deck under tray, then loosening the center fastener that secures the tire. They warn not to catch fingers between the spare tire and the body when storing it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the center deck board, side deck board and cover as the manual describes.",
+        "Lift out the center deck under tray, light the spare tire area and look before reaching in.",
+        "Check that the center fastener holds only the compact spare tire.",
+        "Refit the tray, cover and boards, keeping fingers clear between the spare and the body."
+      ],
+      "normalIndicators": [
+        "Compact spare held by its center fastener"
+      ],
+      "anomalyIndicators": [
+        "Spare missing with the space filled",
+        "Non-factory fasteners, tape or adhesive around the spare",
+        "Broken claws on the side deck board or cover"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Grand Highlander Owner's Manual (OM0E126U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E126U/pdf/OM0E126U.pdf",
+        "reference": "Location of the spare tire, jack and tools, p. 496; Taking out the spare tire, p. 498",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Grand Highlander HV Owner's Manual (OM0E127U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E127U/pdf/OM0E127U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 539; Taking out the spare tire, p. 541",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gh-console-box",
+      "title": "Console box (sliding lid, removable tray)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Console box"
+      ],
+      "summary": "Push the tab and slide the console box lid to open it. The tray inside slides forward or backward and can be stowed inside the console box when not in use; Toyota's launch release says the console fits a tablet with the internal tray removed.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the tab and slide the lid open.",
+        "Slide the tray, or lift it out as the manual shows, to see beneath it.",
+        "Light the box and look at its floor and walls before reaching in."
+      ],
+      "normalIndicators": [
+        "Tray slides; lid latches"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Grand Highlander Owner's Manual (OM0E126U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E126U/pdf/OM0E126U.pdf",
+        "reference": "Console box; Tray inside console box, p. 388",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Grand Highlander HV Owner's Manual (OM0E127U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E127U/pdf/OM0E127U.pdf",
+          "reference": "Console box; Tray inside console box, p. 416",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "The Ultimate Family SUV: Toyota Grand Highlander Makes World Premiere",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/the-ultimate-family-suv-toyota-grand-highlander-makes-world-premiere/",
+          "reference": "Feb. 8, 2023: the configurable center console fits a tablet with the internal tray removed",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gh-instrument-panel-trays",
+      "title": "Open trays and driver's side instrument panel auxiliary box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Open trays and auxiliary box"
+      ],
+      "summary": "The manuals list open trays on the instrument panel and at the front of the console, plus a driver's side instrument panel auxiliary box opened by pushing the tab, which they say to keep closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light each open tray and look before reaching in.",
+        "Push the tab to open the driver's side auxiliary box; light it and look inside.",
+        "Do not pry the instrument panel around the trays."
+      ],
+      "anomalyIndicators": [
+        "Tray or box floor higher than expected",
+        "Non-factory wiring, tape or fasteners in a tray"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Grand Highlander Owner's Manual (OM0E126U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E126U/pdf/OM0E126U.pdf",
+        "reference": "List of storage features, p. 387; Open tray and Auxiliary boxes, pp. 391–392",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Grand Highlander HV Owner's Manual (OM0E127U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E127U/pdf/OM0E127U.pdf",
+          "reference": "Open tray and Auxiliary boxes, p. 419",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gh-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "The glove box opens by pulling its lever and locks and unlocks with the mechanical key (drawing labels in the manuals). Its light turns on when the tail lights are on.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag, a driver knee airbag and a front passenger seat cushion airbag, and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever; if it is locked, use the mechanical key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Grand Highlander Owner's Manual (OM0E126U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E126U/pdf/OM0E126U.pdf",
+        "reference": "Glove box, p. 388; SRS airbags, pp. 37, 42",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Grand Highlander HV Owner's Manual (OM0E127U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E127U/pdf/OM0E127U.pdf",
+          "reference": "Glove box, p. 416; SRS airbags, pp. 37, 42",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

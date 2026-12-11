@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 1,
+  "id": "kia/sorento/2021-present-gen4",
+  "make": "kia",
+  "model": "sorento",
+  "generation": {
+    "label": "4th generation, 2021–present (gas, Hybrid and Plug-in Hybrid; refreshed for 2024)",
+    "yearStart": 2021,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2021 Kia Sorento Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/sorento/2021",
+      "reference": "Sept. 22, 2020: the all-new fourth-generation Sorento; Turbo-Hybrid; available Plug-in Hybrid",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2024 Kia Sorento Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/sorento/2024",
+      "reference": "Mar. 12, 2024: refreshed 2024 Sorento; Hybrid and PHEV as 2025 models",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Kia Sorento Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/sorento/2027",
+      "reference": "Oct. 1, 2026: 2027 Sorento ICE pricing; changes are minimal, carrying over earlier updates",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "sor-luggage-box",
+      "title": "Luggage box under the cargo floor cover (jack and tools)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the luggage box cover",
+        "Luggage box"
+      ],
+      "summary": "The jack, jack handle and wheel lug nut wrench are stored in the luggage compartment: pull up the luggage box cover to reach them. The gas and Hybrid / Plug-in Hybrid manuals say the same.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the luggage box cover.",
+        "Light the box and look before reaching in; check the jack and tools.",
+        "Lower the cover and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Jack, jack handle and wheel lug nut wrench in place"
+      ],
+      "anomalyIndicators": [
+        "Box shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia Sorento Owner's Manual (web edition, MQ4a)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/MQ4a/2021/en_US/topics/chapter6_7_1.html",
+        "reference": "Jack and tools (web topic, no printed page)",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Sorento Hybrid / Plug-in Hybrid Owner's Manual (web edition, MQ4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2022/en_US/topics/chapter7_7_1.html",
+          "reference": "Jack and tools (web topic)",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "sor-underbody-spare",
+      "title": "Spare tire under the vehicle, below the cargo area (if equipped)",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Below the cargo area",
+        "Spare tire"
+      ],
+      "summary": "On vehicles with a spare tire (if equipped), it is stored underneath the vehicle, directly below the cargo area, in both the gas and the Hybrid / Plug-in Hybrid manuals. The 2021 gas manual also covers a tire mobility kit (if equipped).",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its carrier from behind the vehicle with a light.",
+        "A correctly stowed spare sits tight and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight below the cargo area"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped with a spare tire"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia Sorento Owner's Manual (web edition, MQ4a)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/MQ4a/2021/en_US/topics/chapter6_7_2.html",
+        "reference": "Removing and storing the spare tire (web topic, no printed page)",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Sorento Hybrid / Plug-in Hybrid Owner's Manual (web edition, MQ4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2022/en_US/topics/chapter7_7_2.html",
+          "reference": "Removing and storing the spare tire (web topic)",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "sor-hybrid-hv-battery",
+      "title": "Hybrid / plug-in hybrid high-voltage battery under the front seats (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Under the passenger-side seat floor (Hybrid) or 1st-row seats (Plug-in Hybrid)",
+        "High-voltage battery"
+      ],
+      "summary": "Kia's 2022 Sorento Hybrid / Plug-in Hybrid manual places the high-voltage battery system under the passenger side seat floor on the Hybrid, with its cooling duct below the right side of the front seats, and under the 1st-row seats on the Plug-in Hybrid.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manual says never to touch orange or high-voltage-labeled components, wires, cables or connections, to take care with flammable liquids on the passenger side seat floor, and not to let water into the air intake. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the floor under the front seats of a Sorento Hybrid or Plug-in Hybrid as high voltage.",
+        "Light the seat bases and footwells and look only; do not reach under the seats, probe the cooling duct or touch orange cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Duct cover or seat-base trim with tool marks",
+        "Orange cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Sorento Hybrid / Plug-in Hybrid Owner's Manual (web edition, MQ4KH)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2022/en_US/topics/chapter1_5_2.html",
+        "reference": "Hybrid vehicle components; Hybrid battery cooling duct (web topic, no printed page)",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Sorento Hybrid / Plug-in Hybrid Owner's Manual (web edition, MQ4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2022/en_US/topics/chapter1_5_1.html",
+          "reference": "Plug-in hybrid vehicle components (web topic)",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "sor-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console storage"
+      ],
+      "summary": "To open the center console storage, pull up the lever.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever and open the lid.",
+        "Light the storage and look at its floor and walls before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia Sorento Owner's Manual (web edition, MQ4a)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/MQ4a/2021/en_US/topics/chapter4_32_1.html",
+        "reference": "Center console storage (web topic, no printed page)",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Sorento Hybrid / Plug-in Hybrid Owner's Manual (web edition, MQ4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2022/en_US/topics/chapter5_31_1.html",
+          "reference": "Center console storage (web topic)",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "sor-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "The glove box locks and unlocks with the mechanical key; pull the handle and it opens automatically. The front passenger air bag is in the front passenger's panel above the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger air bag module is in the front passenger's panel above the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock with the mechanical key if needed and pull the handle.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the panel above the glove box."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia Sorento Owner's Manual (web edition, MQ4a)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/MQ4a/2021/en_US/topics/chapter4_32_2.html",
+        "reference": "Glove box (web topic, no printed page)",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Kia Sorento Owner's Manual (web edition, MQ4a)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/MQ4a/2021/en_US/topics/chapter3_5_3.html",
+          "reference": "SRS components and functions (web topic)",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Sorento Hybrid / Plug-in Hybrid Owner's Manual (web edition, MQ4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2022/en_US/topics/chapter5_31_2.html",
+          "reference": "Glove box (web topic)",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

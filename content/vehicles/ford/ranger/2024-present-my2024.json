@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "id": "ford/ranger/2024-present-my2024",
+  "make": "ford",
+  "model": "ranger",
+  "generation": {
+    "label": "2024–present (fully redesigned for 2024; SuperCrew, including Raptor)",
+    "yearStart": 2024,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New Ford Ranger is The Most Connected and Capable Ranger Ever",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2023/all-new-ford-ranger-is-the-most-connected-and-capable-ranger-eve",
+      "reference": "May 10, 2023: a fully redesigned 2024 Ford Ranger; the previous generation 2023 Ranger",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2024 Ford Ranger Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-Ranger-Technical-Specs.pdf",
+      "reference": "SuperCrew; 2.3-liter EcoBoost I-4 and 2.7-liter EcoBoost V6",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2024 Ford Ranger Raptor Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/specs/2024-Ford-Ranger-Raptor-Technical-Specs.pdf",
+      "reference": "3.0-liter EcoBoost V6",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Ford Ranger Pickup Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Ford_Ranger%20Technical_Specs.pdf",
+      "reference": "01/13/26 V1.0, PDF pp. 1–2: SuperCrew; 2.3L EcoBoost I-4, 2.7L and 3.0L EcoBoost V6",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 Ranger Owner's Manual",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_P703_Ranger_TRD_OM_ENG.pdf",
+      "reference": "Footer: 2024 Ranger (TRD), Canada/United States of America, edition 202310",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "Ranger Owner's Manual (edition 202511, 2026 catalog file)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Ranger-TRD-enUSA-V1.pdf",
+      "reference": "Footer: Ranger (TRD), Canada/United States of America, edition 202511",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "rngr-glove-compartments",
+      "title": "Glove compartment (lockable) and upper glovebox",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartments"
+      ],
+      "summary": "Pull the latch to open the glove compartment; it locks with the key. Ford's launch release lists an available second, upper glovebox. The cabin air filter is behind the glove compartment; the manual's filter procedure lowers the lower glove compartment by pressing the tab on each side. The manuals place the passenger knee airbag within or under the glove box door and the driver knee airbag under or within the instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say to close the glove box door when the vehicle is moving, or the passenger knee airbag may be less effective. Do not pry at the glove box door or instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock with the key if needed and pull the latch to open the glove compartment.",
+        "Open the upper glovebox too, if the truck has one.",
+        "Light each compartment and look at its floor, sides and back wall before reaching in.",
+        "To see behind the lower compartment, press the tab on each side and lower it as the manual does for the cabin air filter; do not pry.",
+        "Refit the compartment as found and close the doors."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks",
+        "Tabs broken or the compartment hanging loose"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Upper glovebox if equipped (launch release: available)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ranger Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_P703_Ranger_TRD_OM_ENG.pdf",
+        "reference": "Glove Compartment, p. 169; Replacing the Cabin Air Filter, p. 144; Knee Airbags, p. 61",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Ranger Owner's Manual (edition 202511, 2026 catalog file)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Ranger-TRD-enUSA-V1.pdf",
+          "reference": "Glove Compartment, p. 164; Replacing the Cabin Air Filter, p. 137; Knee Airbags, p. 59",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-New Ford Ranger is The Most Connected and Capable Ranger Ever",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/us/en/articles/2023/all-new-ford-ranger-is-the-most-connected-and-capable-ranger-eve",
+          "reference": "Interior storage: available second, upper glovebox",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "rngr-center-console",
+      "title": "Center console storage bin",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "Pull the latch to open the center console, which Ford's launch release describes as a large storage bin.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the latch and open the console.",
+        "Light the bin and look at its floor and walls before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ranger Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_P703_Ranger_TRD_OM_ENG.pdf",
+        "reference": "Opening the Center Console, p. 170",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Ranger Owner's Manual (edition 202511, 2026 catalog file)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Ranger-TRD-enUSA-V1.pdf",
+          "reference": "Opening the Center Console, p. 165",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-New Ford Ranger is The Most Connected and Capable Ranger Ever",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/us/en/articles/2023/all-new-ford-ranger-is-the-most-connected-and-capable-ranger-eve",
+          "reference": "Interior storage: a large center console storage bin",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "rngr-rear-under-seat-storage",
+      "title": "Rear under-seat storage",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat cushion"
+      ],
+      "summary": "Storage under the rear seat: lift the seat to reach it, using one of the straps to fold the seat cushion up. Ford's launch release describes under-seat rear cargo bins.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull one of the straps and fold the rear seat cushion up.",
+        "Light the storage bins and look before reaching in.",
+        "Check the bin floors and walls for added panels or fresh adhesive.",
+        "Lower the cushion until it sits as found."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Non-factory fasteners, tape or adhesive",
+        "Cut or re-glued bin walls"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (2024 manual); listed without that note in the 2026 manual"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ranger Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_P703_Ranger_TRD_OM_ENG.pdf",
+        "reference": "Under Seat Storage, p. 170; Folding the Seats, p. 153",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Ranger Owner's Manual (edition 202511, 2026 catalog file)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Ranger-TRD-enUSA-V1.pdf",
+          "reference": "Under Seat Storage, p. 165; Folding the Seats, p. 146",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-New Ford Ranger is The Most Connected and Capable Ranger Ever",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/us/en/articles/2023/all-new-ford-ranger-is-the-most-connected-and-capable-ranger-eve",
+          "reference": "Interior storage: under-seat rear cargo bins",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "rngr-jack-tools-behind-rear-seat",
+      "title": "Jack, tool bag and fuel funnel behind the rear seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Behind the seatback"
+      ],
+      "summary": "The jack, wheel brace and jack handle are in the cab. The 2026 manual puts the fuel filler funnel behind the right-hand rear seat with the jack. The manual's Double Cab steps reach the jack by lowering the rear seat back with its release strap, or by lifting the seat bottom and holding it with the tether strap; the jack sits on a foam block held by a bolt, and the tool bag has securing straps. Ford's launch release says there is room behind the fold-flat rear seatbacks for tools.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the release strap and lower the rear seat back, or lift the seat bottom and secure it with the tether strap.",
+        "Light the space behind the seat and look before reaching in.",
+        "Check that the jack sits on its foam block, held by the bolt, with the tool bag and funnel beside it.",
+        "Return the seat until it latches as found."
+      ],
+      "normalIndicators": [
+        "Jack on its foam block with the tool bag and funnel"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing and the space filled",
+        "Foam block cut or replaced",
+        "Non-factory fasteners or trim damage behind the seat"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Manual covers several cab types; the 2024 manual also lists the funnel under the left rear seat"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Ranger Owner's Manual (edition 202511, 2026 catalog file)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Ranger-TRD-enUSA-V1.pdf",
+        "reference": "Locating the Fuel Filler Funnel, p. 181; Removing the Vehicle Jack and Tool Bag, pp. 483–484",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Ranger Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_P703_Ranger_TRD_OM_ENG.pdf",
+          "reference": "Locating the Fuel Filler Funnel, p. 184; Removing the Vehicle Jack and Tool Bag, pp. 458–459",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-New Ford Ranger is The Most Connected and Capable Ranger Ever",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/us/en/articles/2023/all-new-ford-ranger-is-the-most-connected-and-capable-ranger-eve",
+          "reference": "Interior storage: fold-flat rear seatbacks; room behind the seats for tools",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "rngr-underbody-spare",
+      "title": "Spare wheel under the rear of the truck",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear of the vehicle",
+        "Spare wheel winch"
+      ],
+      "summary": "The spare wheel is located underneath the rear of the vehicle on a cable winch. It is lowered by inserting the assembled jack handle into the guide hole and turning it counterclockwise.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "The manual says not to use power tools on the spare wheel winch input drive.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and the winch cable from the ground with a light.",
+        "Check the guide hole for the jack handle for damage or tool marks.",
+        "Do not use power tools on the winch input drive.",
+        "Check that the spare sits tight and level under the truck."
+      ],
+      "normalIndicators": [
+        "Spare sits tight and level under the rear of the truck"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low or tilted",
+        "Non-factory straps, brackets or fasteners at the winch",
+        "Damage or tool marks at the guide hole"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Ranger Owner's Manual (edition 202511, 2026 catalog file)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2026-Ranger-TRD-enUSA-V1.pdf",
+        "reference": "Removing the Spare Tire, pp. 484–485",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Ranger Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_P703_Ranger_TRD_OM_ENG.pdf",
+          "reference": "Removing the Spare Tire, pp. 459–460",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

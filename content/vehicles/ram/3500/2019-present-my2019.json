@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "ram/3500/2019-present-my2019",
+  "make": "ram",
+  "model": "3500",
+  "generation": {
+    "label": "Redesigned for 2019, 2019–present",
+    "yearStart": 2019,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "platformId": "ram-2500-3500-2019",
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "New 2019 Ram Heavy Duty is the Benchmark for Performance, Capability, Technology and Luxury",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=20518",
+      "reference": "Jan. 14, 2019: redesigned 2019 Ram 2500 and 3500 Heavy Duty; all-new frames; 6.4L HEMI V-8 and 6.7L Cummins diesel",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "What's New for 2027: Ram Heavy Duty",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27920",
+      "reference": "2027 updates over 2026; 6.4L HEMI V8 and 6.7L Cummins HO diesel; Regular, Crew and Mega Cab",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 Ram 2500/3500 Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/2500/P127332_19_DJD2_OM_EN_USC_DIGITAL.pdf",
+      "reference": "Cover: 2019 RAM 2500/3500; one manual covers the 2500 and 3500 (back cover 19_Djd2_om_EN_USC)",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Ram 2500/3500 Owner's Manual (Canada)",
+      "publisher": "FCA US LLC (published by FCA Canada)",
+      "url": "https://medias.fcacanada.ca/documents/owners_manuals/en/2026/26_DJ_D2_OM_EN_E1.pdf",
+      "reference": "Cover: 2026 RAM 2500/3500; gas and diesel models (back cover 26_DJD2_OM_EN_USC)",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [],
+  "lastReviewed": "2026-12-10"
+}

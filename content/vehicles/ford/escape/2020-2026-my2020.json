@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "id": "ford/escape/2020-2026-my2020",
+  "make": "ford",
+  "model": "escape",
+  "generation": {
+    "label": "2020–2026 (all-new for 2020; gas, Hybrid and Plug-in Hybrid; discontinued)",
+    "yearStart": 2020,
+    "yearEnd": 2026
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Ford Sustainability Report 2019/20",
+      "publisher": "Ford Motor Company",
+      "url": "https://corporate.ford.com/content/dam/na/ford/en_us/documents/corporate/reports/2020-integrated-sustainability-and-financial-report.pdf",
+      "reference": "p. 18: advertising campaign for the all-new 2020 Escape",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Escape Owner's Manual (Third Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Escape-Gas-HEV-PHEV-Owners-Manual-version-3_om_EN_08_2020.pdf",
+      "reference": "Footer: Escape (CTC), built from 17-06-2019; 1.5L EcoBoost and 2.5L HEV/PHEV under hood, pp. 314, 316",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 Escape Owner's Manual (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Escape-Owners-Manual-version-2_OM_EN-US_03_2019.pdf",
+      "reference": "Footer: Escape (TM2), edition 201807: a different vehicle code from the 2020 manual",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 Escape Owner's Manual",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_Ford_Escape_Owners_Manual_version_1_om_EN-US.pdf",
+      "reference": "Footer: 2024 Escape (CTC); 12V battery sections for EcoBoost and FHEV/PHEV, pp. 368–369",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Ford Escape Hybrid 2020-2025 Emergency Response Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-EscapeHybrid-2020-2025.pdf",
+      "reference": "Cover: Escape Hybrid 2020-2025",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Ford Escape Plug-In Hybrid 2020-2025 Emergency Response Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-EscapePHEV-2020-2025.pdf",
+      "reference": "Cover: Escape Plug-In Hybrid 2020-2025",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Ford Escape Hybrid 2026 Emergency Response Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-EscapeHybrid-2026.pdf",
+      "reference": "Cover: Escape Hybrid 2026",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Ford Escape Plug-In Hybrid 2026 Emergency Response Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-EscapePHEV-2026.pdf",
+      "reference": "Cover: Escape Plug-In Hybrid 2026",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Ford Escape Order Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_Escape_Order_Guide.pdf",
+      "reference": "Dated 07/01/25, pp. 1–2, 12: 1.5L EcoBoost (200A), PHEV (700A), 2.5L hybrid",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Ford Large SUVs, F-Series Fuel H1 2026 Growth; Bronco, Maverick Hybrid Set Records",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-2026-second-quarter-sales-results",
+      "reference": "July 2026: planned phase-out of the Ford Escape; Louisville Assembly Plant retooling underway",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Ford Escape SUV page (ford.com)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.ford.com/suvs-crossovers/escape/",
+      "reference": "Accessed Dec. 10, 2026: Ford is discontinuing the Ford Escape SUV",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "esc4-cargo-underfloor",
+      "title": "Cargo floor: under-floor storage, spare tire or inflator kit",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the load floor",
+        "Storage, spare tire or inflator kit"
+      ],
+      "summary": "The 2020 manual describes a cargo management system in the cargo-area floor (if equipped) that opens by lifting a handle, and an adjustable load floor with two positions on vehicles with the standard-size spare. The spare tire, jack and wheel nut wrench sit under the carpeted cargo floor, and the tire sealant and inflator kit, if equipped, is under the load floor. The 2026 order guide lists the spare tire and jack as an option that does not replace the inflator kit.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the cargo floor, and the cargo management lid if equipped, by its handle.",
+        "Light the well and look before reaching in; check around and under the spare or the inflator kit.",
+        "Lower the floor and check that it sits level in its set position."
+      ],
+      "normalIndicators": [
+        "Spare and jack, or the inflator kit, under the floor"
+      ],
+      "anomalyIndicators": [
+        "Floor sits higher than its set position",
+        "Non-factory fasteners, tape or adhesive",
+        "Extra panels or boxes in the well"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Cargo management system and spare if equipped; otherwise the inflator kit"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Escape Owner's Manual (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Escape-Gas-HEV-PHEV-Owners-Manual-version-3_om_EN_08_2020.pdf",
+        "reference": "Rear Under Floor Storage, p. 268; Tire Sealant and Inflator Kit, p. 345",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Escape Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_Ford_Escape_Owners_Manual_version_1_om_EN-US.pdf",
+          "reference": "Changing a Road Wheel (spare, jack and wrench under the cargo floor), p. 407",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Ford Escape Order Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_Escape_Order_Guide.pdf",
+          "reference": "p. 6: spare tire and jack option; does not replace the tire inflator and sealant kit",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "esc4-hybrid-12v-battery",
+      "title": "Hybrid and Plug-in Hybrid 12-volt battery in the luggage compartment (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Luggage compartment",
+        "12-volt battery (Hybrid / Plug-in Hybrid)"
+      ],
+      "summary": "On the Hybrid and Plug-in Hybrid, the 2024 manual places the 12-volt battery in the luggage compartment; on EcoBoost models it is in the engine compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open only the cargo floor and covers that open by hand, and light the area before reaching in.",
+        "Look at the battery, its cover and its cables; do not disconnect or move them.",
+        "Note non-factory wiring, taps or boxes near the battery."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wires or taps on the battery cables",
+        "Battery cover missing or forced",
+        "Objects packed around the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "Hybrid (FHEV) and Plug-in Hybrid (PHEV)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Escape Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_Ford_Escape_Owners_Manual_version_1_om_EN-US.pdf",
+        "reference": "Changing the 12V Battery: FHEV/PHEV, p. 369; 1.5L/2.0L EcoBoost, p. 368",
+        "accessedDate": "2026-12-10"
+      },
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "esc4-hybrid-hv-underbody",
+      "title": "Hybrid high-voltage battery and orange cabling under the vehicle (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Hybrid / Plug-in Hybrid",
+        "High-voltage battery and orange cabling"
+      ],
+      "summary": "On the Hybrid and Plug-in Hybrid, the 2020 manual says the lithium-ion high-voltage battery pack is underneath the vehicle. Ford's emergency response guides say high-voltage cabling under the vehicle and under the hood is all orange, and the manuals say not to come in contact with the orange-covered high-voltage wiring.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Ford's guides say to always assume the high-voltage system is powered up and not to cut the orange under-vehicle or under-hood cabling. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the underbody of a Hybrid or Plug-in Hybrid as high voltage.",
+        "Look at the underside from a distance with a light; do not touch, pry or remove shields or orange cables.",
+        "Note any cable or cover that is cut, re-routed or has tool marks.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Underbody covers with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "Hybrid and Plug-in Hybrid"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Escape Owner's Manual (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Escape-Gas-HEV-PHEV-Owners-Manual-version-3_om_EN_08_2020.pdf",
+        "reference": "High Voltage Battery - HEV/PHEV: General Information, p. 196",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford Escape Hybrid 2020-2025 Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-EscapeHybrid-2020-2025.pdf",
+          "reference": "pp. 11, 17: orange HV cabling under the vehicle and hood; assume powered up",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford Escape Plug-In Hybrid 2020-2025 Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-EscapePHEV-2020-2025.pdf",
+          "reference": "pp. 12, 18: same statements for the Plug-In Hybrid",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford Escape Hybrid 2026 Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-EscapeHybrid-2026.pdf",
+          "reference": "p. 17: assume the high-voltage system is powered up (2026)",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Escape Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_Ford_Escape_Owners_Manual_version_1_om_EN-US.pdf",
+          "reference": "High Voltage Battery Precautions (orange wiring), p. 200",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "esc4-center-console",
+      "title": "Center floor console, armrest bin and media bins",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "The 2026 order guide lists a center floor console with armrest, with front-row storage in the center console armrest and two media bins, in front and in the center of the console. It also lists an optional Console Vault in-vehicle safe for the center console. The 2020 manual lists a 12-volt power point that may be inside the center console and puts the wireless charging area on the console or lower instrument panel.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the armrest and open the console bin; light it and look before reaching in.",
+        "Check both media bins at the front and in the center of the console.",
+        "If a locked in-vehicle safe is fitted, note it; do not force it."
+      ],
+      "normalIndicators": [
+        "Armrest bin and two media bins, as listed by Ford"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners",
+        "Non-factory lockbox or wiring in the console"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_press_material",
+        "title": "2026 Ford Escape Order Guide",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_Escape_Order_Guide.pdf",
+        "reference": "p. 3: center floor console with armrest; armrest, glove box, two media bins; p. 6: Console Vault",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Escape Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Escape-Gas-HEV-PHEV-Owners-Manual-version-3_om_EN_08_2020.pdf",
+          "reference": "12 Volt DC Power Point, p. 163; Wireless Accessory Charger, p. 165",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "esc4-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove compartment"
+      ],
+      "summary": "The glove compartment (glove box) is in the instrument panel, with the cabin air filter behind it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals place the driver knee airbag under or within the instrument panel and describe driver and front passenger airbags. Do not pry the instrument panel or remove the compartment.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove compartment.",
+        "Light it and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the instrument panel or remove the compartment."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Escape Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_Ford_Escape_Owners_Manual_version_1_om_EN-US.pdf",
+        "reference": "Cabin air filter behind the glove compartment, p. 143; front airbags, p. 50; knee airbag, p. 51",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Escape Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Escape-Gas-HEV-PHEV-Owners-Manual-version-3_om_EN_08_2020.pdf",
+          "reference": "Instrument panel overview (glove compartment), p. 20; Driver Knee Airbag, p. 49",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Ford Escape Order Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_Escape_Order_Guide.pdf",
+          "reference": "p. 3: front-row storage includes the glove box",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "gmc/sierra-hd/2020-present-my2020",
+  "make": "gmc",
+  "model": "sierra-hd",
+  "generation": {
+    "label": "2020–present Sierra 2500HD/3500HD (all-new for 2020)",
+    "yearStart": 2020,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "platformId": "gm-silverado-sierra-hd-2020",
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "GMC Sierra HD - 2020",
+      "publisher": "General Motors (GMC Pressroom)",
+      "url": "https://pressroom.gmc.com/gmbx/us/en/gmc/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/gmc/sierra-hd-2500/2020.html",
+      "reference": "2020 Sierra HD lineup is all-new; standard 6.6L V-8 gas engine, Duramax 6.6L V-8 turbo-diesel",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "GMC Sierra HD - 2027",
+      "publisher": "General Motors (GMC Pressroom)",
+      "url": "https://pressroom.gmc.com/gmbx/us/en/gmc/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/gmc/sierra-2500-hd-3500-hd/2027.html",
+      "reference": "Upgraded 6.6L V8; available all-new 8.3L Duramax Turbo-Diesel V8",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 GMC Sierra/Sierra Denali Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_GMC_Sierra_OM_en_US_U_84186890A_2019APR11.pdf",
+      "reference": "Capacities and Specifications: 6.6L V8 gas, 2500 and 3500 Series (L8T), p. 459",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 GMC Sierra/Sierra Denali 2500HD/3500HD Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/sierra_hd/27_GMC_Sierra_Sierra_Denali_2500_3500_HD_OM_en_US_U_85042329B_2026OCT15_2P.pdf",
+      "reference": "Capacities and Specifications: 6.6L gasoline (L8S), 8.3L diesel (L6P), p. 425",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Chevrolet and 2020 GMC Duramax Diesel 6.6L Owner Manual Supplement",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_MUL_Duramax_Diesel_6_6L_SUP_en_US_U_84458631A_2019APR11.pdf",
+      "reference": "Introduction, p. 2; Chevrolet and GMC cluster illustrations, pp. 6–7",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Silverado/Sierra/Sierra Denali 2500 HD/3500 HD Trailer Towing Supplement",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/silverado_hd/27_MUL_Silverado_Sierra_2500HD_3500HD_Trailer_Towing_SUP_en_US_U_20582668A_2026SEP18.pdf",
+      "reference": "Cover: one supplement for Silverado, Sierra and Sierra Denali 2500 HD/3500 HD",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [],
+  "lastReviewed": "2026-12-10"
+}

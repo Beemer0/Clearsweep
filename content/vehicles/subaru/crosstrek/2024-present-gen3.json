@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "id": "subaru/crosstrek/2024-present-gen3",
+  "make": "subaru",
+  "model": "crosstrek",
+  "generation": {
+    "label": "3rd generation, 2024–present (Hybrid from 2026)",
+    "yearStart": 2024,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Subaru Debuts the All-New 2024 Crosstrek Compact SUV",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/2013/1/subaru-debuts-all-new-2024-crosstrek-compact-suv",
+      "reference": "Feb. 9, 2023: third-generation Crosstrek is all-new for 2024; 2.0-liter and 2.5-liter BOXER engines",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Subaru Announces New 2026 Crosstrek Hybrid with Next-Generation Hybrid Powertrain",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/2268/1/subaru-announces-new-2026-crosstrek-hybrid-next-generation",
+      "reference": "Jan. 16, 2025: the third-generation Crosstrek returns with a hybrid model for 2026",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Subaru Announces Pricing on 2026 Crosstrek Including New 2026 Crosstrek Hybrid with Next-Generation Powertrain",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/2335/1/subaru-announces-pricing-2026-crosstrek-including-new-2026",
+      "reference": "July 16, 2025: third-generation Crosstrek; Hybrid with 2.5-liter BOXER, electric motors, lithium-ion battery",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Subaru Crosstrek Pricing Holds Steady at $26,995 MSRP for 2027 Model Year",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/2473/1/subaru-crosstrek-pricing-holds-steady-26995-msrp-2027",
+      "reference": "July 9, 2026: 2027 gas-only trims and Sport Hybrid and Limited Hybrid",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2407A)",
+      "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+      "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2024-crosstrek-owners-manual/0245158001686340145",
+      "reference": "Cover: Crosstrek 2024; back cover A1520BE-A, issued January 2023; Subaru Canada's Owner's Manuals page links it",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Crosstrek Hybrid Owner's Manual (Subaru Canada online edition, MSA5M2608A)",
+      "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+      "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2026-crosstrek-hybrid-owners-manual/0287552001761140421",
+      "reference": "Cover: Crosstrek Hybrid 2026; back cover A1670BE-A, issued August 2025",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2707A)",
+      "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+      "url": "https://viewer.joomag.com/2027-crosstrek-owners-manual/0323373001792697178",
+      "reference": "Cover: Crosstrek 2027; back cover issued August 2026",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "ct3-under-floor-storage",
+      "title": "Under-floor storage compartment with the spare tire and tools",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the floor",
+        "Under-floor storage compartment"
+      ],
+      "summary": "On gasoline models, an under-floor storage compartment under the cargo area floor opens by pulling the strap up on its lid. The maintenance tools are stored under it, and the spare tire comes out after the compartment is taken out and the attaching bolt is turned. The 2027 manual's drawing labels an under-floor storage and a subfloor storage.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the strap up to open the lid, and light the compartment before reaching in.",
+        "Lift out the under-floor storage compartment to see the tools and the spare beneath it; look before reaching in.",
+        "Refit the compartment and lid and check that the floor sits flat."
+      ],
+      "normalIndicators": [
+        "Maintenance tools under the under-floor storage compartment; spare held by its attaching bolt"
+      ],
+      "anomalyIndicators": [
+        "Compartment shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2407A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2024-crosstrek-owners-manual/0245158001686340145",
+        "reference": "Under-Floor Storage Compartment, p. 302; Maintenance Tools, p. 428; Flat Tires, pp. 430–431",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2707A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/2027-crosstrek-owners-manual/0323373001792697178",
+          "reference": "Under-Floor Storage Compartment, p. 304; Maintenance Tools, p. 432; Flat Tires, pp. 434–435",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ct3-cargo-side-pockets",
+      "title": "Apron trim side pockets in the cargo area",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Both sides",
+        "Apron trim side pockets"
+      ],
+      "summary": "The gasoline-model manuals list apron trim side pockets on both sides of the cargo area. They do not describe how the pockets open, and the 2026 hybrid manual does not list them.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light each side pocket and look before reaching in.",
+        "Compare the left and right pockets and their trim."
+      ],
+      "anomalyIndicators": [
+        "One pocket shallower than the other",
+        "Trim panel loose or held by non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2407A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2024-crosstrek-owners-manual/0245158001686340145",
+        "reference": "Storage Compartment, p. 286",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2707A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/2027-crosstrek-owners-manual/0323373001792697178",
+          "reference": "Storage Compartment, p. 289",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ct3-center-console",
+      "title": "Center console box and console tray",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console box"
+      ],
+      "summary": "The center console box has a storage compartment; its lid opens with the lock release lever. A center console tray is on the front side of the console.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the lock release lever and open the console lid.",
+        "Light the box and look before reaching in.",
+        "Check the center console tray at the front of the console.",
+        "Compare the box's depth with the outside of the console."
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2407A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2024-crosstrek-owners-manual/0245158001686340145",
+        "reference": "Storage Compartment: Center Console; Center Console Tray, p. 286",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2707A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/2027-crosstrek-owners-manual/0323373001792697178",
+          "reference": "Storage Compartment: Center Console; Center Console Tray, p. 288",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Crosstrek Hybrid Owner's Manual (Subaru Canada online edition, MSA5M2608A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2026-crosstrek-hybrid-owners-manual/0287552001761140421",
+          "reference": "Storage Compartment: Center Console, p. 278",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ct3-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "The glove box opens with its handle. An airbag tag is attached to the glove box lid.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals place the front passenger's SRS frontal airbag near the top of the dashboard. Do not pry the dashboard.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard."
+      ],
+      "normalIndicators": [
+        "Airbag tag attached to the glove box lid (factory)"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2407A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2024-crosstrek-owners-manual/0245158001686340145",
+        "reference": "Storage Compartment: Glove Box, p. 285; SRS Airbag: Components, p. 81; airbag tag, p. 83",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2707A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/2027-crosstrek-owners-manual/0323373001792697178",
+          "reference": "Storage Compartment: Glove Box, p. 287; SRS Airbag: Components, p. 84; airbag tag, p. 86",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Crosstrek Hybrid Owner's Manual (Subaru Canada online edition, MSA5M2608A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2026-crosstrek-hybrid-owners-manual/0287552001761140421",
+          "reference": "Storage Compartment: Glove Box, p. 277; SRS Airbag: Components, p. 99; airbag tag, p. 101",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ct3-driver-knee-airbag-area",
+      "title": "Under the driver's side of the instrument panel (knee airbag)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Driver's side",
+        "Under the steering column"
+      ],
+      "summary": "The driver's SRS knee airbag is under the steering column. The manuals say not to put any objects under the driver's side of the instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. Do not reach behind, pry or probe the lower panel under the steering column.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the driver's side of the instrument panel from the footwell.",
+        "Check for objects placed or fixed under the panel; the manuals say none should be there.",
+        "Compare the lower panel's fit and fasteners with the passenger side."
+      ],
+      "anomalyIndicators": [
+        "Objects, brackets or wiring fixed under the panel",
+        "Lower panel loose, gapped or misaligned"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2407A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2024-crosstrek-owners-manual/0245158001686340145",
+        "reference": "SRS Airbag: General precautions for accessories and any objects, p. 76; Components, p. 81",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2707A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/2027-crosstrek-owners-manual/0323373001792697178",
+          "reference": "SRS Airbag: General precautions for accessories and any objects, p. 79; Components, p. 84",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Crosstrek Hybrid Owner's Manual (Subaru Canada online edition, MSA5M2608A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2026-crosstrek-hybrid-owners-manual/0287552001761140421",
+          "reference": "SRS Airbag: General precautions for accessories and any objects, p. 94; Components, p. 99",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ct3-passenger-seat-cushion-airbag",
+      "title": "Front passenger seat cushion (seat cushion airbag)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Seat cushion"
+      ],
+      "summary": "An SRS seat cushion airbag is in the front passenger's seat cushion, and an SRS side airbag is in the door side of each front seatback. The manuals say not to kick the front passenger seat or subject it to severe impact.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. Do not cut, pry, press into or strike the passenger seat cushion, and do not reach under the seat.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Inspect the passenger seat cushion and its trim by sight with a light.",
+        "Look under the seat from the footwells without reaching in or moving anything.",
+        "Compare the cushion's shape and seams with the driver's seat."
+      ],
+      "anomalyIndicators": [
+        "Cushion seams opened, re-stitched or glued",
+        "Cushion raised or uneven compared with the driver's seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2407A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2024-crosstrek-owners-manual/0245158001686340145",
+        "reference": "SRS Airbag: Components, p. 81; Front passenger's SRS seat cushion airbag, p. 85",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2707A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/2027-crosstrek-owners-manual/0323373001792697178",
+          "reference": "SRS Airbag: Components, p. 84; Front passenger's SRS seat cushion airbag, p. 88",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Crosstrek Hybrid Owner's Manual (Subaru Canada online edition, MSA5M2608A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2026-crosstrek-hybrid-owners-manual/0287552001761140421",
+          "reference": "SRS Airbag: Components, p. 99; Front passenger's SRS seat cushion airbag, p. 103",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ct3-hybrid-hv-battery",
+      "title": "High-voltage battery at the rear of the cargo area (Hybrid)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cargo area",
+        "Rear of the vehicle",
+        "High-voltage battery"
+      ],
+      "summary": "On the Crosstrek Hybrid, the manual's component drawing places the high-voltage battery, its cooling fan and the service plug at the rear of the vehicle, and the manual says relay sounds come from the high-voltage battery in the cargo area. An orange high-voltage cable runs from the front to the rear. The hybrid has no spare tire: the flat tire repair kit is kept in the cargo area, and the screwdriver and towing hook are stored under the rear floor.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manual gives up to about 650 volts, says never to touch, disassemble or remove high-voltage parts, cables or connectors, and says the hybrid system becomes hot after starting. Follow the OEM emergency response guide; if unknown, treat the system as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the cargo area with a light; do not lift, open or remove any cover, trim or component over the high-voltage battery.",
+        "If you raise the cargo floor board the way the manual describes, look only: do not touch cables, connectors or components beneath it.",
+        "Check that the flat tire repair kit, screwdriver and towing hook are where the manual stores them."
+      ],
+      "normalIndicators": [
+        "Flat tire repair kit secured in the cargo area",
+        "No spare tire (factory)"
+      ],
+      "anomalyIndicators": [
+        "Orange cables or connectors disturbed, taped or cut",
+        "Non-factory panels, fasteners or items around the battery area"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2026,
+          "end": 2026
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Crosstrek Hybrid Owner's Manual (Subaru Canada online edition, MSA5M2608A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2026-crosstrek-hybrid-owners-manual/0287552001761140421",
+        "reference": "Hybrid System, pp. 28, 35–37; Cargo Area Cover, p. 293; Maintenance Tools, p. 421; Flat Tires, pp. 422–423",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Subaru Announces Pricing on 2026 Crosstrek Including New 2026 Crosstrek Hybrid with Next-Generation Powertrain",
+          "publisher": "Subaru of America, Inc. (Subaru Media)",
+          "url": "https://media.subaru.com/pressrelease/2335/1/subaru-announces-pricing-2026-crosstrek-including-new-2026",
+          "reference": "July 16, 2025: Crosstrek Hybrid pairs a 2.5-liter BOXER with electric motors and a lithium-ion battery",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ct3-hybrid-hv-air-intake",
+      "title": "High-voltage battery air intake beside the left rear seat (Hybrid)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Left rear seat",
+        "High-voltage battery air intake"
+      ],
+      "summary": "On the Crosstrek Hybrid, an air intake that cools the high-voltage battery is on the left side of the vehicle next to the rear seat. The manual says not to cover it or let water or foreign substances into it.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Do not insert anything into the intake or remove its cover: the manual warns that foreign substances may cause a short circuit. Follow the OEM emergency response guide; if unknown, treat the system as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the air intake beside the left rear seat and look at it without touching.",
+        "Check that nothing covers or blocks it and nothing has been pushed into it."
+      ],
+      "normalIndicators": [
+        "Intake clear and uncovered"
+      ],
+      "anomalyIndicators": [
+        "Objects or packaging inside or behind the intake",
+        "Intake cover loose, removed or taped over"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2026,
+          "end": 2026
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Crosstrek Hybrid Owner's Manual (Subaru Canada online edition, MSA5M2608A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2026-crosstrek-hybrid-owners-manual/0287552001761140421",
+        "reference": "Hybrid System Precautions, p. 37; High Voltage Battery and High Voltage Battery Air Intake, p. 39",
+        "accessedDate": "2026-12-10"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "ct3-hybrid-tool-box-under-seat",
+      "title": "Maintenance tool box under the left front seat (Hybrid)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Left front seat",
+        "Maintenance tool box"
+      ],
+      "summary": "On the Crosstrek Hybrid, a maintenance tool box under the left side front seat holds the jack handle and wheel nut wrench, and the jack if one was bought from a dealer; its cover is removed to reach them. The manual also says not to put objects under the front seats.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the maintenance tool box cover under the left side front seat.",
+        "Light the box and look before reaching in.",
+        "Check that only the jack handle, wheel nut wrench and (if bought) the jack are stored, then refit the cover."
+      ],
+      "normalIndicators": [
+        "Jack handle and wheel nut wrench in the tool box; a jack only if bought from a dealer"
+      ],
+      "anomalyIndicators": [
+        "Tool box cover that will not seat",
+        "Items other than the factory tools under the seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2026,
+          "end": 2026
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Crosstrek Hybrid Owner's Manual (Subaru Canada online edition, MSA5M2608A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2026-crosstrek-hybrid-owners-manual/0287552001761140421",
+        "reference": "Maintenance Tools, pp. 420–421; Front Seats, p. 44",
+        "accessedDate": "2026-12-10"
+      },
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

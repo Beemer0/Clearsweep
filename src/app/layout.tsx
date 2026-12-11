@@ -57,7 +57,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
           <div className="mx-auto max-w-6xl space-y-2">
             <p>{DISCLAIMER}</p>
             <p>
-              Data as of {DATA_VERSION}. Code MIT; content CC BY-SA 4.0. Read-only: no accounts, no tracking.{" "}
+              Data as of {DATA_VERSION} (UTC). Code MIT; content CC BY-SA 4.0. Read-only: no accounts, no tracking.{" "}
               <Link href={ABOUT_HREF} className="no-print inline-flex min-h-11 items-center font-semibold text-accent underline">
                 About, sources and privacy
               </Link>

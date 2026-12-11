@@ -50,6 +50,19 @@ const TACOMA_GEN3 = "vehicle:toyota/tacoma/2016-2023-gen3";
 const FOURRUNNER_GEN5 = "vehicle:toyota/4runner/2010-2024-gen5";
 const GLADIATOR_2020 = "vehicle:jeep/gladiator/2020-present-my2020";
 const DURANGO_GEN3 = "vehicle:dodge/durango/2011-present-gen3";
+const SILVERADO_HD_2020 = "vehicle:chevrolet/silverado-hd/2020-present-my2020";
+const SIERRA_HD_2020 = "vehicle:gmc/sierra-hd/2020-present-my2020";
+const RAM_2500_2019 = "vehicle:ram/2500/2019-present-my2019";
+const RAM_3500_2019 = "vehicle:ram/3500/2019-present-my2019";
+const GRAND_HIGHLANDER_2024 = "vehicle:toyota/grand-highlander/2024-present-gen1";
+const BRONCO_SPORT_2021 = "vehicle:ford/bronco-sport/2021-present-my2021";
+const F150_LIGHTNING_2022 = "vehicle:ford/f-150-lightning/2022-2026-bev";
+const BOLT_2017 = "vehicle:chevrolet/bolt/2017-2023-my2017";
+const EXPEDITION_2018 = "vehicle:ford/expedition/2018-2024-tb8";
+const TUNDRA_GEN3 = "vehicle:toyota/tundra/2022-present-gen3";
+const LEXUS_RX_GEN5 = "vehicle:lexus/rx/2023-present-gen5";
+const LEXUS_NX_GEN2 = "vehicle:lexus/nx/2022-present-gen2";
+const LEXUS_GX_2024 = "vehicle:lexus/gx/2024-present-gx550";
 
 /** Searches the committed content, so these tests also pin the real alias table. */
 let catalog: CatalogSearch;
@@ -112,8 +125,8 @@ describe("alias search", () => {
     ["phev", "baseline:ev_hybrid"],
     ["burban", SUBURBAN_2021],
     ["express van", "model:chevrolet/express"],
-    ["silverado 2500", "model:chevrolet/silverado-hd"],
-    ["silverado 3500", "model:chevrolet/silverado-hd"],
+    ["silverado 2500", SILVERADO_HD_2020],
+    ["silverado 3500", SILVERADO_HD_2020],
     ["t&c", TOWN_COUNTRY_GEN5],
     ["town and country", TOWN_COUNTRY_GEN5],
     ["econoline", "model:ford/e-series"],
@@ -125,12 +138,21 @@ describe("alias search", () => {
     ["f-350", SUPER_DUTY_2023],
     ["transit van", TRANSIT_NA],
     ["savana van", "model:gmc/savana"],
-    ["sierra 2500", "model:gmc/sierra-hd"],
+    ["sierra", SIERRA_2019],
+    ["sierra 2500", SIERRA_HD_2020],
     ["hrv", "model:honda/hr-v"],
     ["cx5", "model:mazda/cx-5"],
     ["cx-9", "model:mazda/cx-9"],
     ["sprinter van", SPRINTER_GEN3],
-    ["ram 3500", "model:ram/3500"],
+    ["ram 3500", RAM_3500_2019],
+    ["dodge ram 2500", RAM_2500_2019],
+    ["bolt ev", BOLT_2017],
+    ["lightning", F150_LIGHTNING_2022],
+    ["expy", EXPEDITION_2018],
+    ["tundra hybrid", TUNDRA_GEN3],
+    ["rx350", LEXUS_RX_GEN5],
+    ["nx350h", LEXUS_NX_GEN2],
+    ["gx550", LEXUS_GX_2024],
     ["promaster van", PROMASTER],
     ["model3", MODEL_3_GEN1],
     ["models", "model:tesla/model-s"],
@@ -147,13 +169,10 @@ describe("alias search", () => {
 
 describe("everyday queries", () => {
   it.each([
-    ["chevy traverse", "model:chevrolet/traverse", "suv"],
     ["2019 elantra", "model:hyundai/elantra", "sedan"],
-    ["honda pilot", "model:honda/pilot", "suv"],
     ["chevy express", "model:chevrolet/express", "cargo_van"],
     ["jeep compass", "model:jeep/compass", "suv"],
     ["tesla model s", "model:tesla/model-s", "sedan"],
-    ["ram 2500", "model:ram/2500", "pickup"],
     ["nissan sentra", "model:nissan/sentra", "sedan"],
     // Discontinued models still common on the road.
     ["impala", "model:chevrolet/impala", "sedan"],
@@ -162,7 +181,6 @@ describe("everyday queries", () => {
     ["journey", "model:dodge/journey", "suv"],
     ["crown vic", "model:ford/crown-victoria", "sedan"],
     ["ford edge", "model:ford/edge", "suv"],
-    ["ford escape", "model:ford/escape", "suv"],
     ["ford focus", "model:ford/focus", "sedan"],
     ["fusion", "model:ford/fusion", "sedan"],
     ["ford taurus", "model:ford/taurus", "sedan"],
@@ -171,7 +189,6 @@ describe("everyday queries", () => {
     ["nissan titan", "model:nissan/titan", "pickup"],
     ["subaru legacy", "model:subaru/legacy", "sedan"],
     ["chrysler 300", "model:chrysler/300", "sedan"],
-    ["chevy bolt", "model:chevrolet/bolt", "suv"],
     ["chevy cruze", "model:chevrolet/cruze", "sedan"],
     ["nissan versa", "model:nissan/versa", "sedan"],
     ["kia soul", "model:kia/soul", "suv"],
@@ -184,7 +201,15 @@ describe("everyday queries", () => {
   });
 
   it("says a model year has no profile yet rather than implying coverage", () => {
-    expect(catalog.search("2019 elantra").hits[0]?.yearNote).toBe("No model-specific profile yet.");
+    expect(catalog.search("2019 sentra").hits[0]?.yearNote).toBe("No model-specific profile yet.");
+    expect(catalog.search("2019 elantra").hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2021–2026.");
+  });
+
+  it("keeps a predecessor's name from reaching its successor's profile: \"kia sedona\" is not the Carnival", () => {
+    const response = catalog.search("kia sedona");
+
+    expect(response.hits.map((hit) => hit.doc.id)).not.toContain("vehicle:kia/carnival/2022-present-my2022");
+    expect(response.hasProfileMatch).toBe(false);
   });
 });
 
@@ -236,7 +261,7 @@ describe("multi-word queries match every word", () => {
   it.each([
     ["silverado 1500", SILVERADO_2019],
     ["chevy silverado 1500", SILVERADO_2019],
-    ["chevy silverado 2500", "model:chevrolet/silverado-hd"],
+    ["chevy silverado 2500", SILVERADO_HD_2020],
   ])("%j → %s: a make, then a model alias", (query, id) => {
     expect(topId(query)).toBe(id);
   });
@@ -484,7 +509,7 @@ describe("vehicle profiles", () => {
   it("resolves Highlander years to the fourth-generation profile and keeps the Grand Highlander apart", () => {
     expect(topId("toyota highlander")).toBe(HIGHLANDER_GEN4);
     expect(topId("2022 highlander hybrid")).toBe(HIGHLANDER_GEN4);
-    expect(topId("grand highlander")).toBe("model:toyota/grand-highlander");
+    expect(topId("grand highlander")).toBe(GRAND_HIGHLANDER_2024);
     const earlier = catalog.search("2019 highlander");
     expect(earlier.hits[0]?.doc.id).toBe("model:toyota/highlander");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2020–2026.");
@@ -521,7 +546,7 @@ describe("vehicle profiles", () => {
   it("resolves Bronco years to the sixth-generation profile and keeps the Bronco Sport apart", () => {
     expect(topId("ford bronco")).toBe(BRONCO_GEN6);
     expect(topId("2023 bronco 4 door")).toBe(BRONCO_GEN6);
-    expect(topId("bronco sport")).toBe("model:ford/bronco-sport");
+    expect(topId("bronco sport")).toBe(BRONCO_SPORT_2021);
     const earlier = catalog.search("1996 bronco");
     expect(earlier.hits[0]?.doc.id).toBe("model:ford/bronco");
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 1996. Profiles cover 2021–present.");
@@ -604,10 +629,14 @@ describe("vehicle profiles", () => {
   it("resolves Silverado 1500 and Sierra 1500 years to their 2019–2026 profiles, keeping the HD trucks apart", () => {
     expect(topId("2021 chevy silverado")).toBe(SILVERADO_2019);
     expect(topId("2024 gmc sierra 1500")).toBe(SIERRA_2019);
-    expect(topId("silverado 2500")).toBe("model:chevrolet/silverado-hd");
+    expect(topId("silverado 2500")).toBe(SILVERADO_HD_2020);
+    expect(topId("2022 silverado")).toBe(SILVERADO_2019);
+    expect(topId("gmc sierra")).toBe(SIERRA_2019);
+    // The HD profile covers 2027 and may rank first; the 1500 model still explains its gap.
     const later = catalog.search("2027 silverado");
-    expect(later.hits[0]?.doc.id).toBe("model:chevrolet/silverado");
-    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2027. Profiles cover 2019–2026.");
+    const silverado = later.hits.find((hit) => hit.doc.id === "model:chevrolet/silverado");
+    expect(silverado?.yearNote).toBe("No verified profile for 2027. Profiles cover 2019–2026.");
+    expect(later.hits.map((hit) => hit.doc.id)).not.toContain(SILVERADO_2019);
   });
 
 
@@ -686,20 +715,20 @@ describe("year-to-generation matching", () => {
   });
 
   it("notes when a model has no profile at all", () => {
-    const hit = catalog.search("2019 ranger").hits[0];
+    const hit = catalog.search("2019 jeep compass").hits[0];
 
-    expect(hit?.doc.id).toBe("model:ford/ranger");
+    expect(hit?.doc.id).toBe("model:jeep/compass");
     expect(hit?.yearNote).toBe("No model-specific profile yet.");
   });
 
   it.each(["f150 lightning", "ford f-150 lightning", "2024 f150 lightning"])(
-    "%j finds the F-150 Lightning, which has no profile, rather than the gas/hybrid F-150",
+    "%j finds the F-150 Lightning profile rather than the gas/hybrid F-150",
     (query) => {
       const response = catalog.search(query);
 
-      expect(response.hits[0]?.doc.id).toBe("model:ford/f-150-lightning");
+      expect(response.hits[0]?.doc.id).toBe(F150_LIGHTNING_2022);
       expect(response.hits.map((hit) => hit.doc.id)).not.toContain(F150_2021);
-      expect(response.hasProfileMatch).toBe(false);
+      expect(response.hasProfileMatch).toBe(true);
     },
   );
 

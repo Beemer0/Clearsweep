@@ -77,7 +77,7 @@ test("the printed footer carries the data version, the print date and this page'
   await page.emulateMedia({ media: "print" });
 
   const footer = page.getByRole("contentinfo");
-  await expect(footer.getByText(/^Data as of /)).toBeVisible();
+  await expect(footer.getByText(/^Data as of \S+ \(UTC\)\. /)).toBeVisible();
   await expect(printed).toBeVisible();
   await expect(printed).toHaveText(`Printed ${today} · ${page.url()}`);
   await expect(page.getByTestId("offline-status")).toBeHidden();

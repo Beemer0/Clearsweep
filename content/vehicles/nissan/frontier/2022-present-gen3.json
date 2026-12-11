@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "id": "nissan/frontier/2022-present-gen3",
+  "make": "nissan",
+  "model": "frontier",
+  "generation": {
+    "label": "3rd generation, 2022–present (refreshed for 2025)",
+    "yearStart": 2022,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2022 Nissan Frontier Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/2022-frontier-press-kit",
+      "reference": "Feb. 4, 2021: all-new 2022 Frontier, re-invented for 2022; standard 3.8-liter direct injection V6",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "62 years and counting: All-new 2022 Frontier continues Nissan's history of truck innovations",
+      "publisher": "Nissan Canada Inc. (Nissan News)",
+      "url": "https://canada.nissannews.com/en-CA/releases/ca-62-years-and-counting-all-new-2022-frontier-continues-nissans-history-of-truck-innovations-and-segment-firsts-in-north-america",
+      "reference": "Feb. 4, 2021: third-generation Frontier introduced in 2021 (2022 Frontier)",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Nissan Frontier Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/2025-nissan-frontier-press-kit",
+      "reference": "Aug. 5, 2024: refreshed 2025 Frontier; 3.8-liter V6, 9-speed automatic",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Nissan Frontier Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/2027-nissan-frontier-sport-press-kit",
+      "reference": "May 15, 2026: 2027 Frontier midsize pickup; direct-injected 3.8-liter V6",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2022 Nissan Frontier Owner's Manual and Maintenance Information",
+      "publisher": "Nissan North America, Inc.",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2022/2022-nissan-frontier-owner-manual.pdf",
+      "reference": "Cover: 2022 FRONTIER; back cover D41-D, as on the 2027 manual",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Nissan Frontier Owner's Manual and Maintenance Information",
+      "publisher": "Nissan North America, Inc.",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2027/2027-nissan-frontier-owner-manual.pdf",
+      "reference": "Cover: 2027 FRONTIER; back cover D41-D, as on the 2022 manual",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "fro-rear-underseat-bins",
+      "title": "Rear under-seat storage bins (King Cab jump seats, Crew Cab rear bench)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under-seat storage bins"
+      ],
+      "summary": "Storage bins under the rear seat. On King Cab models, lift up the jump seat; on Crew Cab models, lift up the rear bench seat. To remove the bins, turn their knobs to UNLOCK; on King Cab, the tray (if equipped) lifts out of the bin. They are refitted with their holes lined up with the holes in the floorboard and the knobs turned to LOCK. The 2027 manual lists the bins as if so equipped.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to place sharp objects in the bins, and to store removed bins securely so they cannot injure passengers in a sudden stop.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift up the jump seat (King Cab) or the rear bench seat (Crew Cab).",
+        "Light the bins and look before reaching in.",
+        "Turn the knobs to UNLOCK, lift out the tray (King Cab, if equipped) and lift the bins out.",
+        "Light the floorboard beneath the bins and look for anything fixed to it.",
+        "Refit each bin with its holes over the floorboard holes and turn the knobs to LOCK."
+      ],
+      "normalIndicators": [
+        "Bins held by their knobs over the floorboard holes"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Non-factory fasteners, tape or adhesive on the bins or floorboard"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Layout differs between King Cab and Crew Cab; 2027: if so equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Frontier Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2022/2022-nissan-frontier-owner-manual.pdf",
+        "reference": "Under-seat storage bins, pp. 2-63 to 2-64",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Frontier Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2027/2027-nissan-frontier-owner-manual.pdf",
+          "reference": "Under-seat storage bins, pp. 140–141",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "fro-rear-tool-storage",
+      "title": "Jack and tool storage (between the King Cab jump seats, behind the Crew Cab rear bench)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat area",
+        "Jack and tool storage"
+      ],
+      "summary": "On King Cab models, the tool storage compartment is between the two rear jump seats: turn its knob from lock to unlock and lift off the lid; the tool bag is held by a strap and the jack is collapsed to remove it. On Crew Cab models, the tools and tool bag are behind the rear bench seat, reached by removing the head restraints and folding the seat down.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "King Cab: turn the knob from lock to unlock and remove the lid of the tool storage compartment between the jump seats.",
+        "Crew Cab: remove the head restraints and fold the rear bench seat down.",
+        "Light the space and look before reaching in; check the jack and the tool bag in its strap.",
+        "Refit the lid or raise the seat, and check the jack and tools are held securely."
+      ],
+      "normalIndicators": [
+        "Jack and tool bag held in their storage location"
+      ],
+      "anomalyIndicators": [
+        "Jack or tool bag missing with the space filled",
+        "Lid that does not seat; non-factory fasteners or tape"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Location differs between King Cab and Crew Cab"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Frontier Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2022/2022-nissan-frontier-owner-manual.pdf",
+        "reference": "Changing a flat tire: Getting the spare tire and tools (King Cab, Crew Cab), pp. 6-4 to 6-5",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Frontier Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2027/2027-nissan-frontier-owner-manual.pdf",
+          "reference": "Changing a flat tire: Getting the spare tire and tools (King Cab, Crew Cab), pp. 336–337",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "fro-underbody-spare",
+      "title": "Spare tire under the rear of the truck (winch and retainer chain)",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire winch"
+      ],
+      "summary": "The spare tire is carried under the rear of the vehicle on a winch. The T-shaped end of the jacking rod seats in the T-shaped opening of the spare tire winch to lower it; the retainer chain is then removed and the tire slid out from under the rear. When stowed, the wheel is raised fully against the underside of the vehicle.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its winch from behind and below the truck with a light.",
+        "A correctly stowed spare sits fully against the underside and does not move when pushed.",
+        "Lowering the spare follows the owner's manual flat-tire procedure with the supplied jacking rod."
+      ],
+      "normalIndicators": [
+        "Spare held fully against the underside"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the winch"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Frontier Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2022/2022-nissan-frontier-owner-manual.pdf",
+        "reference": "Changing a flat tire: Getting the spare tire and tools (All models), p. 6-6",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Frontier Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2027/2027-nissan-frontier-owner-manual.pdf",
+          "reference": "Changing a flat tire: Getting the spare tire and tools (All models), p. 338",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "fro-ip-top-tray",
+      "title": "Top center tray on the instrument panel (if equipped)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Top center",
+        "Storage tray"
+      ],
+      "summary": "Nissan's 2022 press kit says storage is provided at the top of the instrument panel for the first time; the manuals' storage-tray drawings label a top center tray (if so equipped). The manuals say not to place sharp objects in the trays.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the tray along its full depth and look before reaching in.",
+        "Lift out loose items by hand.",
+        "Do not pry the instrument panel trim around the tray."
+      ],
+      "anomalyIndicators": [
+        "Tray floor higher than expected",
+        "Loose or re-glued trim; non-factory screws"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If so equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Frontier Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2022/2022-nissan-frontier-owner-manual.pdf",
+        "reference": "Storage trays: top center tray, p. 2-65",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Frontier Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2027/2027-nissan-frontier-owner-manual.pdf",
+          "reference": "Storage trays: top center tray, p. 142",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Nissan Frontier Press Kit",
+          "publisher": "Nissan North America, Inc. (Nissan News)",
+          "url": "https://usa.nissannews.com/en-US/releases/2022-frontier-press-kit",
+          "reference": "Feb. 4, 2021, Interior: storage at the top of the instrument panel for the first time",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "fro-console-box",
+      "title": "Center console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console box"
+      ],
+      "summary": "Pull up on the lever to open the console box lid. Nissan's 2022 press kit gives 4.0 liters of center console storage. The manuals' storage-tray drawings also show a tray in the center console (2027: if so equipped).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up on the lever and open the console box lid.",
+        "Light the box and look at its floor and walls before reaching in.",
+        "Look into the center console tray, where fitted.",
+        "Close the lid."
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Frontier Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2022/2022-nissan-frontier-owner-manual.pdf",
+        "reference": "Storage trays, p. 2-65; Console box, p. 2-66",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Frontier Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2027/2027-nissan-frontier-owner-manual.pdf",
+          "reference": "Storage trays; Console box, p. 142",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Nissan Frontier Press Kit",
+          "publisher": "Nissan North America, Inc. (Nissan News)",
+          "url": "https://usa.nissannews.com/en-US/releases/2022-frontier-press-kit",
+          "reference": "Feb. 4, 2021, Interior: 4.0 liters of center console storage",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "fro-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "Open the glove box by pulling the handle; on models with a mechanical key, it locks and unlocks with that key. The manuals say to keep the lid closed while driving.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger front-impact air bag is mounted in the dashboard above the glove box. The knee air bags are below the steering column on the driver's side and in the knee bolster on the front passenger's side; the manuals say not to place any objects between the knee bolster and the seats.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box; if it is locked, use the mechanical key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard above the glove box or the knee bolster."
+      ],
+      "normalIndicators": [
+        "Lid opens on its handle and closes fully"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Frontier Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2022/2022-nissan-frontier-owner-manual.pdf",
+        "reference": "Glove box, p. 2-65; front air bags, p. 1-81; knee air bags, pp. 1-90 to 1-91",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Frontier Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/frontier/2027/2027-nissan-frontier-owner-manual.pdf",
+          "reference": "Glove box, p. 142; front air bags, p. 69; knee air bags, p. 77",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

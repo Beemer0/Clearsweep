@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "id": "lexus/gx/2024-present-gx550",
+  "make": "lexus",
+  "model": "gx",
+  "generation": {
+    "label": "All-new 2024 GX 550, 2024–present (3.4L twin-turbo V6)",
+    "yearStart": 2024,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "A New Legend Is Born: The All-New 2024 Lexus GX",
+      "publisher": "Lexus (Toyota Motor North America)",
+      "url": "https://pressroom.lexus.com/a-new-legend-is-born-the-all-new-2024-lexus-gx/",
+      "reference": "Dec. 13, 2023: all-new GX, reimagined from the ground up; 2024 U.S. GX has the 3.4L V6, hybrid later",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Sophisticated Utility Vehicle: The All-New 2024 Lexus GX 550",
+      "publisher": "Lexus Canada (Toyota Canada Inc.)",
+      "url": "https://media.lexus.ca/en/releases/2023/sophisticated-utility-vehicle-the-all-new-2024-lexus-gx-550.html",
+      "reference": "June 8, 2023: all-new 2024 GX 550; V6 at launch in North America, hybrid at a later date",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Elevate Every Drive: The 2027 Lexus GX",
+      "publisher": "Lexus (Toyota Motor North America)",
+      "url": "https://pressroom.lexus.com/elevate-every-drive-the-2027-lexus-gx/",
+      "reference": "Sept. 16, 2026: 2027 GX largely carries over with minor updates; standard 3.4L twin-turbo V6",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "gx550-deck-under-tray",
+      "title": "Deck board, deck under tray, tool bag and auxiliary box (if equipped)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Floor",
+        "Deck board"
+      ],
+      "summary": "Pull the strap upwards to open the deck board over the deck under tray, which holds accessories and a place for a warning reflector (not supplied). The tool bag is taken out after lifting the deck board, and the luggage section lists an auxiliary box (if equipped) opened by removing its cover. Lexus says two storage spaces are under the cargo area. The jack is behind a cover with a rubber strap (location in the manual's drawing).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the strap up and open the deck board.",
+        "Light the deck under tray and the tool bag area and look before reaching in.",
+        "If an auxiliary box is fitted, remove its cover as the manual shows and light the box before reaching in.",
+        "Close the deck board and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Tool bag and stowed items in their molded places"
+      ],
+      "anomalyIndicators": [
+        "Tray or box shallower than expected",
+        "Non-factory fasteners, tape or adhesive under the deck board"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2024 GX550 Owner's Manual USA and Canada Only (OM60U77U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM60U77U/pdf/OM60U77U.pdf",
+        "reference": "Luggage compartment features, pp. 434–435; Location of the spare tire, jack and tools, pp. 531–534",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Elevate Every Drive: The 2027 Lexus GX",
+          "publisher": "Lexus (Toyota Motor North America)",
+          "url": "https://pressroom.lexus.com/elevate-every-drive-the-2027-lexus-gx/",
+          "reference": "Sept. 16, 2026: two additional storage spaces are located under the cargo area",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gx550-spare-tire-underbody",
+      "title": "Spare tire under the rear of the vehicle (lowered by its screw)",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire"
+      ],
+      "summary": "The manual says the vehicle is equipped with a spare tire. In its tire-change procedure the jack handle is inserted into the lowering screw (a rag protects the rear bumper), the spare is lowered completely to the ground, then pulled out and its holding bracket removed. Its drawing shows where the spare is carried.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its holding bracket from behind and beneath the vehicle with a light.",
+        "A correctly stowed spare sits tight and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare stowed with its holding bracket in place"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2024 GX550 Owner's Manual USA and Canada Only (OM60U77U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM60U77U/pdf/OM60U77U.pdf",
+        "reference": "If you have a flat tire, pp. 531–532; Taking out the spare tire, pp. 534–535",
+        "accessedDate": "2026-12-10"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gx550-console-or-cool-box",
+      "title": "Console box or cool box (if equipped)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Console box or cool box"
+      ],
+      "summary": "The manual says the vehicle has either a console box or a cool box between the front seats. The console box opens by pressing the button and lifting the lid. The cool box is cooled by the air conditioning while the engine runs. Lexus lists the Cool Box among the grade-dependent options.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "While pressing the button, lift the lid.",
+        "Light the box and look at its floor and walls before reaching in.",
+        "Close the lid and check it latches."
+      ],
+      "normalIndicators": [
+        "Lid latches; box floor sits flat"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2024 GX550 Owner's Manual USA and Canada Only (OM60U77U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM60U77U/pdf/OM60U77U.pdf",
+        "reference": "Location of the storage features, p. 429; Console box, p. 431; Cool box, p. 439",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Elevate Every Drive: The 2027 Lexus GX",
+          "publisher": "Lexus (Toyota Motor North America)",
+          "url": "https://pressroom.lexus.com/elevate-every-drive-the-2027-lexus-gx/",
+          "reference": "Sept. 16, 2026: Cool Box among the options, depending on grade",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gx550-glove-box",
+      "title": "Glove box (lockable, removable partition)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "The glove box opens by pressing its button and locks and unlocks with the mechanical key (drawing labels in the manual). The partition inside can be removed by pulling it. The manual lists a front passenger airbag, knee airbags for the driver and front passenger, and a front passenger seat cushion airbag.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual says not to attach anything to or lean anything against the dashboard, steering wheel pad or lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button; if it is locked, use the mechanical key.",
+        "Pull the partition to remove it.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Door opens on its button and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2024 GX550 Owner's Manual USA and Canada Only (OM60U77U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM60U77U/pdf/OM60U77U.pdf",
+        "reference": "Storage features, p. 429; Glove box, p. 431; SRS airbags, pp. 33, 38",
+        "accessedDate": "2026-12-10"
+      },
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "gx550-srs-doors-pillars",
+      "title": "Doors, pillars and roof side rails: side and curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails"
+      ],
+      "summary": "The manual lists SRS side airbags and curtain shield airbags. It says not to attach anything to the doors, windshield, side windows, front or rear pillars, roof side rails or assist grips, and not to strike or apply significant force to SRS components, the front doors or their surrounding area.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry door trim, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side rails and door trim with a light.",
+        "Check for anything attached to these areas or the assist grips.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Trim seams even and fully clipped"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or grips",
+        "Pried, gapped or re-glued trim seams"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2024 GX550 Owner's Manual USA and Canada Only (OM60U77U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM60U77U/pdf/OM60U77U.pdf",
+        "reference": "SRS airbags: Location of the SRS airbags, p. 33; precautions, pp. 38–39",
+        "accessedDate": "2026-12-10"
+      },
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

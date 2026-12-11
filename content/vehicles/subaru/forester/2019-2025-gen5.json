@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "id": "subaru/forester/2019-2025-gen5",
+  "make": "subaru",
+  "model": "forester",
+  "generation": {
+    "label": "5th generation, 2019–2025 (2025: Forester Wilderness only)",
+    "yearStart": 2019,
+    "yearEnd": 2025
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2019 Subaru Forester Debuts at New York International Auto Show",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/1262/1/all-new-2019-subaru-forester-debuts-new-york",
+      "reference": "Mar. 28, 2018: all-new 2019 Forester, the fifth generation; 2.5-liter SUBARU BOXER engine",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Subaru Announces Pricing on 2024 Forester",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/2085/1/subaru-announces-pricing-2024-forester",
+      "reference": "Aug. 10, 2023: all 2024 Forester models have the 2.5-liter SUBARU BOXER engine",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Subaru Debuts All-New 2025 Forester SUV with New Styling, Safety and in-Vehicle Technology",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/2123/1/subaru-debuts-all-new-2025-forester-suv-new",
+      "reference": "Nov. 16, 2023: all-new, sixth-generation 2025 Forester",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Subaru Announces Pricing on 2025 Forester Wilderness",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/2251/1/subaru-announces-pricing-2025-forester-wilderness",
+      "reference": "Nov. 22, 2024: 2025 Forester Wilderness is based on the previous-generation model; 2.5-liter BOXER",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Subaru Debuts New 2026 Forester Wilderness SUV with Increased Capability, Trail-Ready Performance and Refinements",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/2281/1/subaru-debuts-new-2026-subaru-forester-wilderness-suv-increased",
+      "reference": "Feb. 6, 2025: the 2026 Forester Wilderness is the next generation, like the sixth-generation Forester",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 Forester Owner's Manual (Subaru Canada online edition, A8240BE-E)",
+      "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+      "url": "https://viewer.joomag.com/subaru-forester-manuals-2019-forester-owners-manual/0589499001532700831",
+      "reference": "Cover: Forester 2019; back cover A8240BE-E, issued March 2019; Subaru Canada's Owner's Manuals page links it",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2025 Forester Wilderness Owner's Manual (Subaru Canada online edition)",
+      "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+      "url": "https://viewer.joomag.com/subaru-forester-manuals-2025-forester-wilderness-owners-manual/0731312001737483908",
+      "reference": "Cover: Forester Wilderness 2025; Subaru Canada's Owner's Manuals page links this edition",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "fo5-under-floor-storage",
+      "title": "Under-floor storage compartment with the spare tire and tools",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the floor",
+        "Under-floor storage compartment"
+      ],
+      "summary": "A storage compartment under the cargo area floor (2019: if equipped) opens by pulling the strap on the center part of the cargo floor lid and lifting the lid out. The jack, jack handle, maintenance tools, tool bucket and spare tire are stored under the cargo floor; the spare comes out after the tool bucket is taken out and its attaching bolt is turned.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the strap to open the center part of the cargo floor lid, then lift the lid out.",
+        "Light the compartment and look before reaching in; check the jack, jack handle and tools.",
+        "To see the spare, take out the tool bucket and look around the spare before reaching in.",
+        "Refit the tool bucket and lid and check that the floor sits flat."
+      ],
+      "normalIndicators": [
+        "Jack, jack handle, tools and tool bucket under the cargo floor; spare tire held by its attaching bolt"
+      ],
+      "anomalyIndicators": [
+        "Compartment shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Forester Owner's Manual (Subaru Canada online edition, A8240BE-E)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-forester-manuals-2019-forester-owners-manual/0589499001532700831",
+        "reference": "Under-floor storage compartment, p. 289; Maintenance tools, pp. 414–415; Flat tires, pp. 417, 419",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Forester Wilderness Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-forester-manuals-2025-forester-wilderness-owners-manual/0731312001737483908",
+          "reference": "Under-floor storage compartment, p. 296; Maintenance tools, pp. 424–425; Flat tires, pp. 427–428",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "fo5-center-console",
+      "title": "Center console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console box"
+      ],
+      "summary": "The center console box between the front seats provides a storage space, and its top serves as an armrest. The 2019 manual's drawing labels a coin tray and an accessory tray.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the center console box lid.",
+        "Light the box and look before reaching in; lift out any tray and check beneath it.",
+        "Compare the box's depth with the outside of the console."
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Forester Owner's Manual (Subaru Canada online edition, A8240BE-E)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-forester-manuals-2019-forester-owners-manual/0589499001532700831",
+        "reference": "Storage compartment: Center console, p. 278",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Forester Wilderness Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-forester-manuals-2025-forester-wilderness-owners-manual/0731312001737483908",
+          "reference": "Storage compartment: Center console, p. 283",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "fo5-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "The glove box opens with its handle and locks with the key; on models with keyless access with push-button start, the emergency key locks and unlocks it. An airbag tag is attached to the glove box lid.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals place the front passenger's SRS frontal airbag near the top of the dashboard and say not to put objects over the dashboard. Do not pry the dashboard.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock with the key (or the emergency key) if needed, then pull the handle to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard."
+      ],
+      "normalIndicators": [
+        "Airbag tag attached to the glove box lid (factory)"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Forester Owner's Manual (Subaru Canada online edition, A8240BE-E)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-forester-manuals-2019-forester-owners-manual/0589499001532700831",
+        "reference": "Storage compartment: Glove box, p. 278; SRS airbag: Components, p. 81; airbag tag, p. 83",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Forester Wilderness Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-forester-manuals-2025-forester-wilderness-owners-manual/0731312001737483908",
+          "reference": "Storage compartment: Glove box, p. 282; SRS airbag: Components, p. 84; airbag tag, p. 86",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "fo5-driver-knee-airbag-area",
+      "title": "Under the driver's side of the instrument panel (knee airbag)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Driver's side",
+        "Under the steering column"
+      ],
+      "summary": "The driver's SRS knee airbag is under the steering column. The manuals say not to put any objects under the driver's side of the instrument panel, where they could interfere with the knee airbag.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. Do not reach behind, pry or probe the lower panel under the steering column.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the driver's side of the instrument panel from the footwell.",
+        "Check for objects placed or fixed under the panel; the manuals say none should be there.",
+        "Compare the lower panel's fit and fasteners with the passenger side."
+      ],
+      "normalIndicators": [
+        "\"SRS AIRBAG\" mark on the knee airbag door (2019 manual)"
+      ],
+      "anomalyIndicators": [
+        "Objects, brackets or wiring fixed under the panel",
+        "Lower panel loose, gapped or misaligned"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Forester Owner's Manual (Subaru Canada online edition, A8240BE-E)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-forester-manuals-2019-forester-owners-manual/0589499001532700831",
+        "reference": "SRS airbag: General precautions for accessories and any objects, p. 76; Components, p. 81",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Forester Wilderness Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-forester-manuals-2025-forester-wilderness-owners-manual/0731312001737483908",
+          "reference": "SRS airbag: General precautions for accessories and any objects, p. 79; Components, p. 84",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

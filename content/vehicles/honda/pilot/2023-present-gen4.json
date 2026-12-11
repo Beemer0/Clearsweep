@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "id": "honda/pilot/2023-present-gen4",
+  "make": "honda",
+  "model": "pilot",
+  "generation": {
+    "label": "4th generation, 2023–present (refreshed for 2026)",
+    "yearStart": 2023,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2023 Honda Pilot Press Kit (Overview)",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/2023-honda-pilot-press-kit",
+      "reference": "Jan. 25, 2023: all-new 2023 Pilot; the fourth-generation Pilot; DOHC 3.5-liter V6, 10-speed automatic",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2023 Honda Pilot Arriving at Dealerships in December",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/americas-rugged-and-sophisticated-family-suv-all-new-2023-honda-pilot-arriving-at-dealerships-in-december",
+      "reference": "Nov. 22, 2022: completely redesigned fourth-generation Pilot; all-new 2023 Pilot on sale Dec. 12",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Rugged and Family-Friendly: Refreshed 2026 Honda Pilot Arriving at Dealers",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-31c2789ed27008c713cb157bde00718c-rugged-and-family-friendly-refreshed-2026-honda-pilot-arriving-at-dealers-with-improved-driving-experience-more-standard-technology-and-bold-new-styling",
+      "reference": "Dec. 15, 2025: refreshed 2026 Pilot; the fourth-generation Pilot; 3.5-liter DOHC V6 standard",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Honda Pilot Owner's Manual",
+      "publisher": "Honda Motor Co., Ltd.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT902323OMEN/enu/AT902323OMEN.PDF",
+      "reference": "Cover: \"Owner's Manual 2023 PILOT\"; Specifications, p. 790: 3,471 cm3 engine, unleaded gasoline",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Honda Pilot Owner's Manual",
+      "publisher": "Honda Motor Co., Ltd.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT902727OM/enu/AT902727OMEN.PDF",
+      "reference": "Cover: \"Owner's Manual 2027 PILOT\"; Fuel Information, p. 152: unleaded gasoline",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "plt-underfloor-storage",
+      "title": "Under-floor storage area beneath the cargo floor lid (stows the 2nd-row center seat, if equipped)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the cargo floor lid",
+        "Under-floor storage area"
+      ],
+      "summary": "Storage area under the rear cargo floor. Pull the handle to open the cargo floor lid; the lid can be flipped over and set in an upper or lower position, and the cargo dividers inside (not on all models) are detachable. On models with a removable second-row center seat, the seat is stored here, held by a seat storage strap kept in a pocket on the area's rear wall. Honda's 2023 press kit gives up to 3 cu. ft. with the floor panel in its upper position (EX-L, Touring, Elite).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle and open the cargo floor lid.",
+        "If the second-row center seat is stored here, light around and under it before reaching in; it is held by the seat storage strap.",
+        "Lift out the cargo dividers by hand, where fitted, and light the whole area before reaching in.",
+        "Check the strap pocket on the rear wall of the area.",
+        "Close the lid and check that it sits flush with the cargo floor."
+      ],
+      "normalIndicators": [
+        "Seat storage strap in its pocket on the rear wall",
+        "Lid sits flush with the cargo floor in its upper position"
+      ],
+      "anomalyIndicators": [
+        "Floor of the area higher than expected",
+        "Non-factory fasteners, tape or adhesive on the lid or dividers"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Center seat and dividers not on all models (2023 seat stowage: Touring and Elite)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda Pilot Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT902323OMEN/enu/AT902323OMEN.PDF",
+        "reference": "Storing the Second Row Center Seat, p. 247; Under-floor Storage Area, p. 269; Removable cargo dividers, p. 271",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Pilot Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT902727OM/enu/AT902727OMEN.PDF",
+          "reference": "Storing the second row center seat, p. 77; Under-Floor Storage Area, p. 195; Removable cargo dividers, p. 196",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Honda Pilot Press Kit (Overview)",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/2023-honda-pilot-press-kit",
+          "reference": "Jan. 25, 2023: underfloor storage up to 3 cu. ft.; stores the removable second-row center seat (Touring, Elite)",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "plt-tool-case",
+      "title": "Tool case in the cargo area (jack and wheel tools)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Tool case"
+      ],
+      "summary": "The manuals say the tools are stored in the cargo area, in a tool case whose cover comes off by turning its knobs counter-clockwise. It holds the jack, wheel nut wrench, jack handle bar and box wrench; on models with a compact spare, the tire storage bag is in the tool case too.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that loose items can fly around the interior in a crash: the wheel, jack and tools must be stored securely before driving.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find the tool case in the cargo area.",
+        "Turn the knobs counter-clockwise and remove the tool case cover.",
+        "Light the case and look before reaching in; check it holds the jack, wheel nut wrench, jack handle bar and box wrench (and the tire storage bag on compact-spare models).",
+        "Refit the cover and tighten the knobs so the tools are held securely."
+      ],
+      "normalIndicators": [
+        "Jack and wheel tools in the tool case"
+      ],
+      "anomalyIndicators": [
+        "Tools missing with the case filled",
+        "Cover that does not sit flush; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda Pilot Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT902323OMEN/enu/AT902323OMEN.PDF",
+        "reference": "Types of Tools, p. 750; Getting Ready to Replace the Flat Tire, p. 752; Storing the Flat Tire, p. 759",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Pilot Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT902727OM/enu/AT902727OMEN.PDF",
+          "reference": "Types of Tools, p. 401; Getting Ready to Replace the Flat Tire, p. 408; Storing the Flat Tire, pp. 412–413",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "plt-underbody-spare",
+      "title": "Spare tire under the vehicle, below the cargo area (cable hoist)",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Below the cargo area",
+        "Spare tire hoist"
+      ],
+      "summary": "The spare tire is located under the cargo area on a cable hoist. The hoist shaft is reached from the cargo area, under the floor lid, behind a cover and a rubber plug in the cargo area lining; the supplied wheel nut wrench turns it to lower the spare to the ground. Models carry a compact or a full-size spare (Honda's 2023 press kit: full-size on TrailSport); a full-size flat tire is hoisted back up against the underbody.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "The manuals say the supplied wheel nut wrench is specially adapted to fit the hoist shaft and no other tool should be used on it.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its hoist from behind and below the vehicle with a light.",
+        "A correctly stowed spare sits up against the underbody and does not move when pushed.",
+        "In the cargo area, check that the hoist access cover and rubber plug are in place.",
+        "Lowering the spare follows the owner's manual flat-tire procedure, with only the supplied wheel nut wrench on the hoist shaft."
+      ],
+      "normalIndicators": [
+        "Spare held up against the underbody"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the hoist",
+        "Hoist access cover or rubber plug missing"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "trimNote": "Compact or full-size spare by model (full-size on TrailSport, per Honda)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda Pilot Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT902323OMEN/enu/AT902323OMEN.PDF",
+        "reference": "Quick Reference Guide: Flat Tire, p. 33; Changing a Flat Tire, pp. 751–753; Storing the Flat Tire, p. 760",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Pilot Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT902727OM/enu/AT902727OMEN.PDF",
+          "reference": "Changing a Flat Tire, p. 407; Getting Ready to Replace the Flat Tire, pp. 408–409",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Honda Pilot Press Kit (Overview)",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/2023-honda-pilot-press-kit",
+          "reference": "Jan. 25, 2023, Pilot TrailSport: full-size spare tire, with the tow hitch behind it",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "plt-center-console",
+      "title": "Center console compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Console between the front seats",
+        "Console compartment"
+      ],
+      "summary": "Storage compartment in the console between the front seats; press the button to open it (the 2027 manual lists it as the center console box). Honda's 2023 press kit describes a massive console bin that can swallow a full-size tablet.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button to open the console compartment.",
+        "Light the bin and look at its floor and walls before reaching in.",
+        "Close the lid."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda Pilot Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT902323OMEN/enu/AT902323OMEN.PDF",
+        "reference": "Storage Items: Console Compartment, p. 263; Beverage Holders, p. 264",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Pilot Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT902727OM/enu/AT902727OMEN.PDF",
+          "reference": "Interior Convenience Items: Center Console Box, p. 186",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Honda Pilot Press Kit (Overview)",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/2023-honda-pilot-press-kit",
+          "reference": "Jan. 25, 2023, Expanded Cabin Storage: massive console bin that can swallow a full-size tablet",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "plt-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "summary": "Pull the handle to open the glove box; it locks with the built-in key. The manuals warn to keep it closed while driving.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the front passenger's knee airbag is stored under the glove box and the front passenger's airbag in the dashboard, both marked SRS AIRBAG; the driver's knee airbag is under the steering column. Do not attach or place objects on or near the airbag covers.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle; if it is locked, use the built-in key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the knee airbag panel under the glove box.",
+        "Close the glove box."
+      ],
+      "normalIndicators": [
+        "Door opens on its handle and closes fully"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda Pilot Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT902323OMEN/enu/AT902323OMEN.PDF",
+        "reference": "Glove Box, p. 263; Airbag System Components, pp. 60–61; Types of Airbags, p. 62; Knee Airbags, p. 67",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Pilot Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT902727OM/enu/AT902727OMEN.PDF",
+          "reference": "Glove Box, p. 186; About Your Airbags, p. 40; Airbag System Components, p. 41; Knee Airbags, p. 46",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Honda Pilot Press Kit (Overview)",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/2023-honda-pilot-press-kit",
+          "reference": "Jan. 25, 2023: each knee airbag is beneath a panel on the underside of the instrument panel",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "plt-ip-shelf",
+      "title": "Passenger-side instrument panel shelf",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Shelf"
+      ],
+      "summary": "Honda's 2023 press kit describes the return of a passenger-side instrument panel shelf, meant for small items such as sunglasses and earbuds. The owner's manuals checked do not describe it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the front passenger's airbag is stored in the dashboard and the passenger's knee airbag under the glove box, both marked SRS AIRBAG. Do not attach or place objects on the airbag covers.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the shelf along its full depth and look before reaching in.",
+        "Lift out loose items by hand.",
+        "Do not pry the instrument panel trim around the shelf."
+      ],
+      "anomalyIndicators": [
+        "Loose or re-glued trim around the shelf",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "2023 Honda Pilot Press Kit (Overview)",
+        "publisher": "American Honda Motor Co., Inc. (Honda News)",
+        "url": "https://hondanews.com/en-US/honda-automobiles/releases/2023-honda-pilot-press-kit",
+        "reference": "Jan. 25, 2023, Expanded Cabin Storage: passenger-side instrument panel shelf for small items",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Pilot Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT902323OMEN/enu/AT902323OMEN.PDF",
+          "reference": "Airbag System Components, pp. 60–61",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

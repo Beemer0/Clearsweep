@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "id": "chevrolet/equinox/2018-2024-my2018",
+  "make": "chevrolet",
+  "model": "equinox",
+  "generation": {
+    "label": "2018–2024 (all-new for 2018; replaced by the next-generation 2025 Equinox)",
+    "yearStart": 2018,
+    "yearEnd": 2024
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Introduces All-New 2018 Equinox",
+      "publisher": "General Motors (Chevrolet)",
+      "url": "https://web.archive.org/web/20160930152658id_/http://media.chevrolet.com/media/us/en/chevrolet/news.detail.html/content/Pages/news/us/en/2016/sep/0922-2018-equinox.html",
+      "reference": "Sept. 22, 2016 (Internet Archive copy): all-new 2018 Equinox; 1.5L turbo, 2.0L turbo, 1.6L turbo-diesel",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet next-generation 2025 Equinox",
+      "publisher": "General Motors (Chevrolet Pressroom)",
+      "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/news.detail.html/content/Pages/news/us/en/2024/jan/0123-equinox.html",
+      "reference": "Jan. 23, 2024: next-generation, all-new 2025 Equinox, wider than the outgoing model",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Equinox - 2024",
+      "publisher": "General Motors (Chevrolet Pressroom)",
+      "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/chevrolet/equinox/2024.html",
+      "reference": "2024 specifications: 1.5L turbo engine",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2018 Chevrolet Equinox Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Equinox_OM_U_en_US_23143657D_2017AUG18_4P.pdf",
+      "reference": "U.S. and Canada edition (Introduction, p. 2)",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 Chevrolet Equinox Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Equinox_OM_en_US_U_85150510B_2023JUL27_2P_INS1.pdf",
+      "reference": "U.S. and Canada edition (Introduction, p. 2)",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "eqx-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "The glove box opens by lifting up on the lever. The front outboard passenger frontal airbag is in the passenger side instrument panel. The passenger compartment air filter is reached behind it (see the air filter card).",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger frontal airbag is in the passenger side instrument panel. Do not pry the instrument panel or probe behind the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift up on the lever to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the instrument panel or probe behind the glove box."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Chevrolet Equinox Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Equinox_OM_U_en_US_23143657D_2017AUG18_4P.pdf",
+        "reference": "Glove Box, p. 108; Where Are the Airbags?, p. 80; Passenger Compartment Air Filter, pp. 196–197",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Chevrolet Equinox Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Equinox_OM_en_US_U_85150510B_2023JUL27_2P_INS1.pdf",
+          "reference": "Glove Box, p. 76; Where Are the Airbags?, p. 50; Passenger Compartment Air Filter, pp. 174–175",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "eqx-cabin-air-filter-access",
+      "title": "Passenger compartment air filter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box bin lowered",
+        "Air filter service door"
+      ],
+      "summary": "The manuals reach the passenger compartment air filter by opening the glove box, disconnecting the door damper, and squeezing both sides of the glove box bin inward to lower it beyond the stops. The filter is behind a service door released by latches on either side. The 2024 manual adds removing two screws that secure the door.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger frontal airbag is in the passenger side instrument panel. Do not probe or unplug anything behind the glove box bin.",
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Open the glove box and disconnect the door damper by squeezing its pivot.",
+        "Squeeze both sides of the bin inward to lower it beyond the stops.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "On models whose service door is secured by screws (2024 manual), remove the two screws; then press the latches on either side to open the service door.",
+        "Close the service door completely and reverse the steps to reinstall the glove box."
+      ],
+      "normalIndicators": [
+        "Service door closed and latched on both sides"
+      ],
+      "anomalyIndicators": [
+        "Service door missing, forced or with non-factory fasteners",
+        "Objects in the filter housing or behind the bin"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "screwdriver_set"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Chevrolet Equinox Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Equinox_OM_U_en_US_23143657D_2017AUG18_4P.pdf",
+        "reference": "Passenger Compartment Air Filter, pp. 196–197; Where Are the Airbags?, p. 80",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Chevrolet Equinox Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Equinox_OM_en_US_U_85150510B_2023JUL27_2P_INS1.pdf",
+          "reference": "Passenger Compartment Air Filter, pp. 174–175; Where Are the Airbags?, p. 50",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "eqx-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "There is storage in the center console, opened by lifting the lever on the front. The 2018 manual lists two USB ports for data and charging inside, if equipped.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the lever on the front of the console and open the lid.",
+        "Light the bin and look before reaching in.",
+        "Check the bin floor and walls by sight before handling anything."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Chevrolet Equinox Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Equinox_OM_U_en_US_23143657D_2017AUG18_4P.pdf",
+        "reference": "Center Console Storage, p. 108",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Chevrolet Equinox Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Equinox_OM_en_US_U_85150510B_2023JUL27_2P_INS1.pdf",
+          "reference": "Center Console Storage, p. 77",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "eqx-under-load-floor-storage",
+      "title": "Storage area under the rear load floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the load floor",
+        "Storage area"
+      ],
+      "summary": "There may be a storage area under the load floor, reached by lifting the load floor and folding it forward. The 2018 manual stores the cargo cover under the load floor and, on vehicles with a tire sealant and compressor kit, keeps the kit in a bag in the rear compartment storage area held by a retainer nut.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate, lift the load floor and fold it forward.",
+        "Light the storage area and look before reaching in.",
+        "Check the cargo cover and any sealant kit bag (held by a retainer nut) in place.",
+        "Properly secure the load floor afterwards."
+      ],
+      "normalIndicators": [
+        "Load floor folds forward and sits flat when closed"
+      ],
+      "anomalyIndicators": [
+        "Storage area shallower than expected",
+        "Non-factory fasteners, tape or adhesive under the floor"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Chevrolet Equinox Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Equinox_OM_en_US_U_85150510B_2023JUL27_2P_INS1.pdf",
+        "reference": "Rear Compartment/Storage Panel Cover, p. 77",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Chevrolet Equinox Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Equinox_OM_U_en_US_23143657D_2017AUG18_4P.pdf",
+          "reference": "Cargo Cover, p. 109; Storing the Tire Sealant and Compressor Kit, pp. 347–348",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "eqx-spare-tire-jack",
+      "title": "Spare tire well, with the jack and tools below the spare",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the load floor and spare tire cover",
+        "Spare tire, jack and tools"
+      ],
+      "summary": "The manuals reach the spare tire by folding the rear part of the load floor forward, pulling it rearward off its clips and lifting it out, then pulling the spare tire cover forward and up. A retainer nut holds the spare, and the jack and tools are stored below the spare tire in a container.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the load floor and the spare tire cover as the manual describes.",
+        "Light the well and look before reaching in.",
+        "Check that the spare is held by its retainer nut; the jack and tools sit below it in their container.",
+        "Replace the spare tire cover and the load floor."
+      ],
+      "normalIndicators": [
+        "Spare held by its retainer nut; tool container below it"
+      ],
+      "anomalyIndicators": [
+        "Tools missing with the space filled",
+        "Packages, tape or non-factory fasteners in the well"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Chevrolet Equinox Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Equinox_OM_U_en_US_23143657D_2017AUG18_4P.pdf",
+        "reference": "Removing the Spare Tire and Tools, p. 348",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Chevrolet Equinox Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Equinox_OM_en_US_U_85150510B_2023JUL27_2P_INS1.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 295",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

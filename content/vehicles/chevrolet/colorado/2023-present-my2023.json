@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "id": "chevrolet/colorado/2023-present-my2023",
+  "make": "chevrolet",
+  "model": "colorado",
+  "generation": {
+    "label": "2023–present Colorado (all-new for 2023)",
+    "yearStart": 2023,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "platformId": "gm-colorado-canyon-2023",
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "The All-New 2023 Chevrolet Colorado Takes Midsize Trucks to the Next Level",
+      "publisher": "General Motors (Chevrolet Pressroom)",
+      "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/news.detail.html/content/Pages/news/us/en/2022/jul/0728-colorado.html",
+      "reference": "July 28, 2022: the all-new 2023 Colorado; a 2.7L Turbo engine powers all five models",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Colorado - 2027",
+      "publisher": "General Motors (Chevrolet Pressroom)",
+      "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/chevrolet/colorado/2027.html",
+      "reference": "What's New in 2027: L4B TurboMax Engine",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Chevrolet Colorado Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Colorado_OM_en_US_U_16510626B_2023MAY09_2P_INS1.pdf",
+      "reference": "Engine Specifications: 2.7L L4 (L3B, L2R), p. 338",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Chevrolet Colorado Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/colorado-/27_CHEV_Colorado_OM_en_US_U_86287911A_2026AUG14.pdf",
+      "reference": "Engine Specifications: 2.7L L4 (L4B), p. 327",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Colorado/Canyon/Canyon Denali Trailer Towing Supplement",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/colorado-/27_MUL_Colorado_Canyon_Canyon_Denali_Trailer_Towing_SUP_en_US_U_20164627A_2026AUG14.pdf",
+      "reference": "Cover: one supplement for Colorado, Canyon and Canyon Denali",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [],
+  "lastReviewed": "2026-12-10"
+}

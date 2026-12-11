@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "id": "ford/expedition/2018-2024-tb8",
+  "make": "ford",
+  "model": "expedition",
+  "generation": {
+    "label": "2018–2024 (Expedition and Expedition MAX; replaced by the all-new fifth generation for 2025)",
+    "code": "TB8",
+    "yearStart": 2018,
+    "yearEnd": 2024
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_owners_manual",
+      "title": "2017 Expedition Owner's Manual (Third Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Expedition-Owners-Manual-version-3_om_EN-US-EN-CA_12_2016.pdf",
+      "reference": "Footer: Expedition (TB7), edition 201604: the code before TB8",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2018 Expedition Owner's Manual (First Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Expedition-Owners-Manual-version-1_om_EN-US_08_2017.pdf",
+      "reference": "Cover: 2018 Expedition; footer Expedition (TB8), edition 201707; Engine Specifications 3.5L EcoBoost, p. 370",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2022 Expedition Owner's Manual",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Expedition-Owners-Manual-version-1_om_EN-US_11_2021.pdf",
+      "reference": "Footer: 2022 Expedition (TB8), edition 202109",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2024 Expedition & Expedition MAX Order Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2024/order-guides/2024_Ford_Expedition_Order_Guide.pdf",
+      "reference": "PDF pp. 1, 5: 2024 Expedition and Expedition MAX, all with the 3.5L EcoBoost V6",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 Expedition Owner's Manual (online edition)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?Variantid=9671&languageCode=EN&countryCode=USA&userMarket=CAN&div=f&buildtype=web",
+      "reference": "Online, no page numbers: title 2024 Expedition Owner's Manual",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "All-New Ford Expedition Fully Redesigned for Families with Big Lives",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fromtheroad.ford.com/us/en/articles/2024/all-new-ford-expedition-fully-redesigned-for-families-with-big-l",
+      "reference": "The all-new 2025 Expedition is the fifth-generation Expedition",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "exped-rear-under-floor-storage",
+      "title": "Rear under-floor storage, jack and tools (cargo area)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Floor behind the third-row seat",
+        "Under-floor storage and jack compartment"
+      ],
+      "summary": "A storage area sits in the floor of the rear cargo area. The short-wheelbase system opens with a lift-up cover; the long-wheelbase system has two compartments under a bifolding cover, and the advanced long-wheelbase system adds a cover with an extra compartment. The jack and tool kit bag are under an access panel in the floor compartment behind the third-row seat, held on a bracket by a wing nut. The fuel filler funnel is under the luggage compartment floor covering.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the handle and open the floor cover; on long-wheelbase systems fold it back a second time to reach the second compartment.",
+        "Light each compartment and look before reaching in.",
+        "Lift the load floor behind the third-row seat and, if fitted, unlatch and remove the access panel.",
+        "Check the jack and tool kit bag on the bracket and the spare tire winch access plug at the bottom of the compartment.",
+        "Refit the panel and covers and check they sit flat."
+      ],
+      "normalIndicators": [
+        "Jack and tool kit bag held on the bracket by the wing nut",
+        "Winch access plug seated in the compartment floor"
+      ],
+      "anomalyIndicators": [
+        "Compartment shallower than expected",
+        "Non-factory fasteners, tape or adhesive under the covers",
+        "Jack or tools missing and the space filled"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Storage system varies by wheelbase and equipment; the 2022 manual lists under-floor storage if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Expedition Owner's Manual (First Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Expedition-Owners-Manual-version-1_om_EN-US_08_2017.pdf",
+        "reference": "Rear Under Floor Storage, pp. 254–255; Fuel Filler Funnel Location, p. 177; Spare Tire and Tools, pp. 364–366",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Expedition Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Expedition-Owners-Manual-version-1_om_EN-US_11_2021.pdf",
+          "reference": "Under Floor Storage, p. 182; Fuel Filler Funnel, p. 197; Removing the Jack and Tools, pp. 445–447",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Expedition Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?Variantid=9671&languageCode=EN&countryCode=USA&userMarket=CAN&div=f&buildtype=web",
+          "reference": "Online, no page numbers: contents list Locating the Rear Under Floor Storage",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "exped-underbody-spare",
+      "title": "Spare tire under the rear of the vehicle",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Just forward of the rear bumper",
+        "Spare tire carrier"
+      ],
+      "summary": "The spare tire is stowed under the vehicle just forward of the rear bumper on a cable winch. The winch is reached from inside: the swivel wrench goes through an access hole in the floor, under the winch access plug at the bottom of the jack and tools compartment.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "The manual says to use the spare wheel carrier only to stow the wheel provided with the vehicle.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and the carrier cable from the ground with a light.",
+        "Check from inside that the winch access plug in the cargo-floor compartment is in place.",
+        "Check that the spare sits tight against the underbody and is the factory wheel."
+      ],
+      "normalIndicators": [
+        "Spare sits tight and level under the rear of the vehicle"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier",
+        "Missing or damaged winch access plug"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Expedition Owner's Manual (First Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Expedition-Owners-Manual-version-1_om_EN-US_08_2017.pdf",
+        "reference": "Location of the Spare Tire and Tools, p. 364; carrier warning, p. 365; Removing the Spare Tire, p. 366",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Expedition Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Expedition-Owners-Manual-version-1_om_EN-US_11_2021.pdf",
+          "reference": "Location of the Spare Tire and Tools, p. 445; Removing the Spare Tire, p. 447",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "exped-center-console",
+      "title": "Center console (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "The center console has a front storage compartment, a storage compartment and a rear storage compartment (2018 manual drawing). Grab the handle and lift to open the console or its front compartment; it locks with the key (2022 manual). The 2018 manual puts an unlabeled brake-shift interlock access slot in the console storage bin.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock with the key if needed, then grab the handle and lift to open.",
+        "Light each compartment and look at the floor and walls before reaching in.",
+        "Check the rear storage compartment the same way."
+      ],
+      "normalIndicators": [
+        "Unlabeled access slot in the console bin (factory brake-shift interlock slot)"
+      ],
+      "anomalyIndicators": [
+        "Console floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Expedition Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Expedition-Owners-Manual-version-1_om_EN-US_11_2021.pdf",
+        "reference": "Center Console (Opening; Locking), p. 181",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Expedition Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Expedition-Owners-Manual-version-1_om_EN-US_08_2017.pdf",
+          "reference": "Center Console, p. 167; Brake-Shift Interlock access slot, p. 192",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "exped-glove-compartment",
+      "title": "Glove compartment and cabin air filter behind it",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "summary": "Pull the latch to the left to open the glove compartment. The cabin air filter is behind it; the manual's filter procedure lowers the glove compartment by pressing the tab on each side. The 2022 manual places the passenger knee airbag within or under the glove box door and the driver knee airbag under or within the instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2022 manual says to close the glove box door when the vehicle is moving, or the passenger knee airbag may be less effective. Do not pry at the glove box door or instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the latch to the left to open the glove compartment.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "To see behind it, press the tab on each side and lower the compartment as the manual does for the cabin air filter; do not pry.",
+        "Refit the compartment as found and close the door."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks",
+        "Tabs broken or the compartment hanging loose"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Expedition Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Expedition-Owners-Manual-version-1_om_EN-US_11_2021.pdf",
+        "reference": "Glove Compartment, p. 181; Replacing the Cabin Air Filter, p. 151; Knee Airbags, p. 56",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Expedition Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Expedition-Owners-Manual-version-1_om_EN-US_08_2017.pdf",
+          "reference": "Cabin Air Filter (behind the glove box), p. 143",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "exped-overhead-console",
+      "title": "Overhead console storage",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Headliner",
+        "Overhead console"
+      ],
+      "summary": "A storage compartment in the overhead console opens by pressing near the rear edge of its door.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press near the rear edge of the door to open it.",
+        "Light the compartment and look before reaching in.",
+        "Check the console sits flush with the headliner."
+      ],
+      "anomalyIndicators": [
+        "Console sits loose or away from the headliner",
+        "Non-factory fasteners or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Expedition Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Expedition-Owners-Manual-version-1_om_EN-US_11_2021.pdf",
+        "reference": "Opening the Overhead Storage Compartment, p. 181",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Expedition Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Expedition-Owners-Manual-version-1_om_EN-US_08_2017.pdf",
+          "reference": "Overhead Console, p. 167",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

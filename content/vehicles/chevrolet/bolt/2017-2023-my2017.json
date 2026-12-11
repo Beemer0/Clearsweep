@@ -1,0 +1,558 @@
+{
+  "schemaVersion": 1,
+  "id": "chevrolet/bolt/2017-2023-my2017",
+  "make": "chevrolet",
+  "model": "bolt",
+  "generation": {
+    "label": "Bolt EV 2017–2023 (redesigned for 2022); Bolt EUV not covered",
+    "yearStart": 2017,
+    "yearEnd": 2023
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "EV"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Introduces 2017 Bolt EV",
+      "publisher": "General Motors (Chevrolet)",
+      "url": "https://web.archive.org/web/20160628160113id_/http://media.chevrolet.com/media/us/en/chevrolet/news.detail.html/content/Pages/news/us/en/2016/Jan/boltev/0106-boltev-reveal.html",
+      "reference": "Jan. 2016 (Internet Archive copy): Chevrolet introduces the 2017 Bolt EV",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Chevrolet Grows EV Lineup with 2022 Bolt EUV and Bolt EV",
+      "publisher": "General Motors (Chevrolet)",
+      "url": "https://web.archive.org/web/20210215112101id_/https://media.chevrolet.com/media/us/en/chevrolet/news.detail.html/content/Pages/news/us/en/2021/feb/0214-boltev-bolteuv.html",
+      "reference": "Feb. 14, 2021 (Internet Archive copy): redesigned 2022 Bolt EV; new Bolt EUV shares its architecture",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "It's back: Introducing the 2027 Chevrolet Bolt",
+      "publisher": "General Motors (Chevrolet Pressroom)",
+      "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/news.detail.html/Pages/news/us/en/2025/oct/1009-2027-Chevrolet-Bolt.html",
+      "reference": "Oct. 9, 2025: Bolt introduced in model year 2017; brought back after production ended",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Chevrolet Bolt EV 5 Door Hatch Back 2017-2021 First Responder Rescue Sheet",
+      "publisher": "General Motors (GM Service Technical College)",
+      "url": "https://www.gmstc.com/wp-content/uploads/2021/10/2017-21_Chevrolet-Bolt-EV_Rescue-Sheet_english_v02.pdf",
+      "reference": "RSN 1G1-201701 (V02): covers model years 2017-2021",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Chevrolet Bolt EV 2022-2023 Rescue Sheet",
+      "publisher": "General Motors (GM Service Technical College)",
+      "url": "https://www.gmstc.com/wp-content/uploads/2024/02/Chevrolet-Bolt-EV-2022-2023-Rescue-Sheet-en_US.pdf",
+      "reference": "1G1-21201: covers model years 2022-2023",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Chevrolet Bolt EV 2022-2023 Emergency Response Guide",
+      "publisher": "General Motors (GM Service Technical College)",
+      "url": "https://www.gmstc.com/wp-content/uploads/2024/02/Chevrolet-Bolt-EV-2022-2023-Emergency-Response-Guide-en_US.pdf",
+      "reference": "p. 3: electric vehicle with a high-voltage lithium-ion battery pack",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2017 Chevrolet Bolt EV Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17boltev1stPrint.pdf",
+      "reference": "U.S. and Canada edition (Introduction)",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Chevrolet Bolt EV Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Bolt_EV_OM_en_US_U_84953304C_2023MAR10_3P.pdf",
+      "reference": "U.S. and Canada edition (Introduction)",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "bolt-ip-storage-2017-2021",
+      "title": "Instrument panel storage near the power outlet (2017–2021)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Near the power outlet",
+        "Storage"
+      ],
+      "summary": "The 2017 and 2021 manuals list instrument panel storage near the power outlet. The 2022 and 2023 manuals list open storage areas in and under the center console instead (separate card).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find the storage near the power outlet on the instrument panel.",
+        "Light the space and look before reaching in.",
+        "Do not pry the instrument panel trim around the opening."
+      ],
+      "anomalyIndicators": [
+        "Storage floor higher than expected",
+        "Loose trim, tool marks or non-factory wiring at the opening"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2017,
+          "end": 2021
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Chevrolet Bolt EV Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17boltev1stPrint.pdf",
+        "reference": "Instrument Panel Storage, p. 100",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Chevrolet Bolt EV Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Bolt_EV_OM_en_US_U_84486651A_2020OCT13.pdf",
+          "reference": "Instrument Panel Storage, p. 69",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Chevrolet Bolt EV Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2022/22_CHEV_Bolt_EV_OM_en_US_U_84814981B_2021JUL12_2P.pdf",
+          "reference": "Additional Storage Areas, p. 70",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "bolt-console-open-storage-2022-2023",
+      "title": "Open storage under the center console and under the climate controls (2022–2023)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Under the console and under the climate controls"
+      ],
+      "summary": "The 2022 and 2023 manuals list a storage area under the center console and another in the center console under the climate controls.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the open storage under the center console and look before reaching in, including toward the back of the space.",
+        "Check the storage area under the climate controls the same way.",
+        "Do not pry console trim panels."
+      ],
+      "anomalyIndicators": [
+        "Storage floor higher or shallower than expected",
+        "Loose console trim, tool marks or non-factory wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2023
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chevrolet Bolt EV Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Bolt_EV_OM_en_US_U_84953304C_2023MAR10_3P.pdf",
+        "reference": "Additional Storage Areas, p. 70",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Chevrolet Bolt EV Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2022/22_CHEV_Bolt_EV_OM_en_US_U_84814981B_2021JUL12_2P.pdf",
+          "reference": "Additional Storage Areas, p. 70",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "bolt-center-console-bin",
+      "title": "Center console storage bin",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console bin"
+      ],
+      "summary": "There is storage in the center console. The 2017 manual opens it with a lever on the front; the 2021 and 2023 manuals say to pull up the latch and lift. The 2017 and 2021 manuals add that there may be a small tray, with additional storage when the tray is detached.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the console with its lever or latch and lift the lid.",
+        "If a small tray is fitted, detach it to see the storage beneath.",
+        "Light the bin and look before reaching in."
+      ],
+      "normalIndicators": [
+        "Tray, where fitted, detaches by hand"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Chevrolet Bolt EV Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17boltev1stPrint.pdf",
+        "reference": "Center Console Storage, p. 101",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Chevrolet Bolt EV Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Bolt_EV_OM_en_US_U_84486651A_2020OCT13.pdf",
+          "reference": "Center Console Storage, p. 70",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Chevrolet Bolt EV Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Bolt_EV_OM_en_US_U_84953304C_2023MAR10_3P.pdf",
+          "reference": "Center Console Storage, p. 69",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "bolt-glove-box",
+      "title": "Glove box (passenger knee airbag below it)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "The 2022 and 2023 manuals open the glove box by pulling the handle up. The manuals place the front outboard passenger frontal airbag in the passenger side instrument panel and the front outboard passenger knee airbag below the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger knee airbag is below the glove box and the passenger frontal airbag is in the passenger side instrument panel. Do not pry, strike or probe the panel below or around the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle up to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry or probe the panel below the glove box (knee airbag)."
+      ],
+      "normalIndicators": [
+        "Door opens on its handle and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Tool marks on the lower panel below the glove box"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chevrolet Bolt EV Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Bolt_EV_OM_en_US_U_84953304C_2023MAR10_3P.pdf",
+        "reference": "Glove Box, p. 69; Where Are the Airbags?, p. 40",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Chevrolet Bolt EV Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2022/22_CHEV_Bolt_EV_OM_en_US_U_84814981B_2021JUL12_2P.pdf",
+          "reference": "Glove Box, p. 69",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chevrolet Bolt EV Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17boltev1stPrint.pdf",
+          "reference": "Where Are the Airbags?, p. 70",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "bolt-cabin-air-filter-access",
+      "title": "Passenger compartment air filter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box lowered",
+        "Air filter cover"
+      ],
+      "summary": "The manuals reach the passenger compartment air filter by opening the glove box, pulling the damper and pushing the side wall to unlock the stopper, and lowering the glove box completely. The filter cover is then removed by holding its right side and pulling.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger knee airbag is below the glove box and the passenger frontal airbag is in the instrument panel. Do not probe or unplug anything behind the lowered glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box, pull the damper and push the side wall to unlock the stopper.",
+        "Lower the glove box completely.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "To see the filter, hold the right side of the filter cover and pull it off.",
+        "Reinstall the filter cover, reconnect the damper and reinstall the glove box."
+      ],
+      "normalIndicators": [
+        "Filter cover seated; glove box returns to its stopper"
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing or forced",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Chevrolet Bolt EV Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17boltev1stPrint.pdf",
+        "reference": "Passenger Compartment Air Filter, p. 189; Where Are the Airbags?, p. 70",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Chevrolet Bolt EV Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Bolt_EV_OM_en_US_U_84953304C_2023MAR10_3P.pdf",
+          "reference": "Passenger Compartment Air Filter, p. 148; Where Are the Airbags?, p. 40",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "bolt-cargo-underfloor-storage",
+      "title": "Cargo management storage under the load floor (charge cord, sealant kit)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the load floor cover",
+        "Cargo management system"
+      ],
+      "summary": "Pulling up the load floor cover gives access to the cargo management system (if equipped, per the 2023 manual), which that manual describes as a carpeted open storage area with additional storage under the carpet and a cover. The 2017 manual stores the portable charge cord under the load floor in the rear cargo area (2023: it may be stored there), and the tire sealant and compressor kit is reached by removing the load floor.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and pull up the load floor cover.",
+        "Light the open storage area and look before reaching in.",
+        "Lift out the carpet and the cover to see the additional storage; check the charge cord and the sealant kit in place.",
+        "Place the load floor cover on its retainers and push down to secure it."
+      ],
+      "normalIndicators": [
+        "Charge cord and sealant kit under the floor; cover sits on its retainers"
+      ],
+      "anomalyIndicators": [
+        "Under-floor space shallower than expected",
+        "Non-factory fasteners, tape or adhesive under the carpet or cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chevrolet Bolt EV Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Bolt_EV_OM_en_US_U_84953304C_2023MAR10_3P.pdf",
+        "reference": "Cargo Management System, p. 71; Charge Cord, p. 204; Storing the Tire Sealant and Compressor Kit, p. 257",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chevrolet Bolt EV Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17boltev1stPrint.pdf",
+          "reference": "Cargo Management System, p. 102; Charge Cord, p. 239; Storing the Tire Sealant and Compressor Kit, p. 295",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "bolt-underhood-12v-battery",
+      "title": "12-volt battery and power modules under the hood (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Front compartment",
+        "Under the hood",
+        "12-volt battery and modules"
+      ],
+      "summary": "The manuals' underhood overview shows the 12-volt battery among callouts that include the HPDM (High Power Distribution Module) and the high voltage battery coolant reservoir. The manuals say high-voltage cable or wiring has orange covering. GM's 2022–2023 guide puts the battery warning label on the front compartment sight shield, right side.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say not to probe, tamper with, cut or modify orange high-voltage cable or wiring, and that underhood components can get hot. GM's guide says the high-voltage system can remain energized when the vehicle is off. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the hood as the owner's manual describes.",
+        "Look only: find the 12-volt battery and the modules around it with a light.",
+        "Do not touch, probe, disconnect or cut anything; keep hands and tools away from orange cables.",
+        "Note any non-factory wiring, tape or devices near the battery or modules.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring or devices near the 12-volt battery",
+        "Orange cables cut, re-routed or taped"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chevrolet Bolt EV Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CHEV_Bolt_EV_OM_en_US_U_84953304C_2023MAR10_3P.pdf",
+        "reference": "Underhood Compartment Overview (drawing callouts), p. 219; high-voltage and hood warnings, p. 216",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chevrolet Bolt EV Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17boltev1stPrint.pdf",
+          "reference": "Underhood Compartment Overview (drawing callouts), p. 254; high-voltage warning, p. 251",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Chevrolet Bolt EV 2022-2023 Emergency Response Guide",
+          "publisher": "General Motors (GM Service Technical College)",
+          "url": "https://www.gmstc.com/wp-content/uploads/2024/02/Chevrolet-Bolt-EV-2022-2023-Emergency-Response-Guide-en_US.pdf",
+          "reference": "p. 3: battery warning label on the front compartment sight shield; p. 5: may remain energized when off",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "bolt-hv-battery-underfloor",
+      "title": "High-voltage battery pack under the floor (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Beneath the cabin floor",
+        "High-voltage battery pack"
+      ],
+      "summary": "GM's launch material describes a flat battery pack mounted beneath the interior floor that spans the floor from the front foot well to the back of the rear seat. GM's 2022–2023 guide says the high-voltage lithium-ion pack is mounted under the vehicle, not to cut the orange high-voltage cables, and to always assume the cables and components contain high voltage.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "GM's guide says the high-voltage system can remain energized even when the vehicle is off. Do not contact, pry or cut the pack, its covers or orange cables. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the underbody beneath the cabin floor, from the front foot wells to behind the rear seat, as high voltage.",
+        "Look at the underside from a distance with a light; do not touch, pry or remove any shield, cover or orange cable.",
+        "Note any cover or cable that is cut, re-routed or has tool marks, and anything attached to the pack.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, magnets or packages on the pack",
+        "Orange cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Chevrolet Bolt EV 2022-2023 Emergency Response Guide",
+        "publisher": "General Motors (GM Service Technical College)",
+        "url": "https://www.gmstc.com/wp-content/uploads/2024/02/Chevrolet-Bolt-EV-2022-2023-Emergency-Response-Guide-en_US.pdf",
+        "reference": "p. 3: pack mounted under the vehicle; p. 5: may remain energized; p. 10: do not cut orange cables",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2017 Chevrolet Bolt EV Sets Benchmark for EV Design",
+          "publisher": "General Motors (Chevrolet)",
+          "url": "https://web.archive.org/web/20160402142316id_/http://media.chevrolet.com/media/us/en/chevrolet/news.detail.html/content/Pages/news/us/en/2016/Jan/boltev/0106-boltev-design.html",
+          "reference": "Jan. 2016 (Internet Archive copy): flat battery pack mounted beneath the interior floor",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Drive Unit and Battery at the Heart of Chevrolet Bolt EV",
+          "publisher": "General Motors (Chevrolet)",
+          "url": "https://web.archive.org/web/20160221042603id_/http://media.chevrolet.com/media/us/en/chevrolet/news.detail.html/content/Pages/news/us/en/2016/Jan/naias/chevy/0111-bolt-du.html",
+          "reference": "Jan. 2016 (Internet Archive copy): pack spans the floor from the front foot well to the back of the rear seat",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chevrolet Bolt EV Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17boltev1stPrint.pdf",
+          "reference": "High-voltage warning (orange covering), p. 251",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}

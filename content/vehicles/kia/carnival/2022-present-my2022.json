@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "id": "kia/carnival/2022-present-my2022",
+  "make": "kia",
+  "model": "carnival",
+  "generation": {
+    "label": "2022–present (all-new for 2022; refreshed for 2025, when a Hybrid was added)",
+    "yearStart": 2022,
+    "yearEnd": null
+  },
+  "bodyType": "minivan",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2022 Kia Carnival Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/carnival/2022",
+      "reference": "Feb. 23, 2021: the all-new 2022 Carnival MPV replaces the outgoing Sedona; next generation",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Kia Carnival Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/carnival/2025",
+      "reference": "Sept. 30, 2024: refreshed 2025 Carnival; optional turbo-hybrid",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Kia Carnival Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/carnival/2027",
+      "reference": "July 6, 2026: pricing and model-year updates for the 2027 Carnival; available hybrid powertrain",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "car-luggage-area",
+      "title": "Luggage compartment: 3rd-row stowing area and luggage box (jack and lug wrench)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Behind the 3rd row",
+        "Seat stowing area and luggage box"
+      ],
+      "summary": "The 3rd-row seat folds and stows in the luggage compartment. In the gas manuals, the jack and wheel lug nut wrench are stored in the luggage compartment: pull up the luggage box cover to reach them.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the 3rd-row seat upright, light the area where it stows and look before reaching in.",
+        "Pull up the luggage box cover; light the box and look before reaching in.",
+        "Lower the cover and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Jack and wheel lug nut wrench in place (gas)"
+      ],
+      "anomalyIndicators": [
+        "Box or stowing area shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Carnival Owner's Manual (web edition, KA4)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2022/en_US/topics/chapter6_7_1.html",
+        "reference": "Jack and tools (web topic, no printed page)",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Carnival Owner's Manual (web edition, KA4)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2022/en_US/topics/chapter3_2_6.html",
+          "reference": "Rear seat adjustment: Stowing the rear seat (3rd row) (web topic)",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Carnival Owner's Manual (web edition, KA4)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2025/en_US/topics/chapter7_7_1.html",
+          "reference": "Jack and tools (web topic)",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Carnival Hybrid Owner's Manual (web edition, KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4KH/2025/en_US/topics/chapter4_2_6.html",
+          "reference": "Rear seat adjustment: Stowing the rear seat (3rd row) (web topic)",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "car-underbody-spare",
+      "title": "Spare tire under the vehicle, below the 2nd-row seat area (gas)",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Below the 2nd-row seat area",
+        "Spare tire"
+      ],
+      "summary": "The gas manuals store the spare tire underneath the vehicle, directly below the 2nd-row seat area; its fixing bolt cover is reached through the right side sliding door. The Hybrid manual covers a tire mobility kit (if equipped) instead.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its carrier from the side of the vehicle with a light.",
+        "A correctly stowed spare sits tight and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight below the 2nd-row seat area"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Carnival Owner's Manual (web edition, KA4)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2022/en_US/topics/chapter6_7_2.html",
+        "reference": "Removing and storing the spare tire (web topic, no printed page)",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Carnival Owner's Manual (web edition, KA4)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2025/en_US/topics/chapter7_7_2.html",
+          "reference": "Removing and storing the spare tire (web topic)",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Carnival Hybrid Owner's Manual (web edition, KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4KH/2025/en_US/topics/chapter8_7_1.html",
+          "reference": "If you have a flat tire (with tire mobility kit) (if equipped) (web topic)",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "car-hybrid-hv-battery",
+      "title": "Hybrid high-voltage battery under the console floor (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Under the console floor, between the front seats",
+        "High-voltage battery and cooling ports"
+      ],
+      "summary": "Kia's 2025 Carnival Hybrid manual places the high-voltage battery under the console floor, with the 12-volt auxiliary battery integrated within it. The battery's air intake port is on the bottom of the front passenger seat and its exhaust port on the bottom of the driver's seat. Its duct warning refers to the battery as in the luggage compartment.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manual says never to touch orange or high-voltage-labeled components, wires, cables or connections, not to cover the cooling duct, and never to place liquids on or near it. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the floor under the center console and both front seats of a Carnival Hybrid as high voltage.",
+        "Light the seat bases, the console sides and the footwells and look only; do not reach under the seats, probe the ports or touch orange cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Console or seat-base trim with tool marks",
+        "Orange cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2025,
+          "end": 2027
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 Kia Carnival Hybrid Owner's Manual (web edition, KA4KH)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/KA4KH/2025/en_US/topics/chapter9_14_1.html",
+        "reference": "Battery: Hybrid vehicle (web topic, no printed page)",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Carnival Hybrid Owner's Manual (web edition, KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4KH/2025/en_US/topics/chapter1_3_1.html",
+          "reference": "Hybrid vehicle components; Hybrid battery cooling duct (web topic)",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2025 Kia Carnival Overview",
+          "publisher": "Kia America, Inc. (Kia Media)",
+          "url": "https://www.kiamedia.com/us/en/models/carnival/2025",
+          "reference": "Sept. 30, 2024: refreshed 2025 Carnival Hybrid",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "car-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console storage"
+      ],
+      "summary": "To open the center console storage, pull up the lever.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever and open the lid.",
+        "Light the storage and look at its floor and walls before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Carnival Owner's Manual (web edition, KA4)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2022/en_US/topics/chapter4_37_1.html",
+        "reference": "Center console storage (web topic, no printed page)",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Carnival Hybrid Owner's Manual (web edition, KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4KH/2025/en_US/topics/chapter5_35_1.html",
+          "reference": "Center console storage (web topic)",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "car-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "Pull the handle and the glove box opens automatically. No lock is described. The front passenger air bag is in the front passenger's panel above the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger air bag module is in the front passenger's panel above the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the panel above the glove box."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Carnival Owner's Manual (web edition, KA4)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2022/en_US/topics/chapter4_37_2.html",
+        "reference": "Glove box (web topic, no printed page)",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Carnival Owner's Manual (web edition, KA4)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2022/en_US/topics/chapter3_5_3.html",
+          "reference": "SRS components and functions (web topic)",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Carnival Owner's Manual (web edition, KA4)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2022/en_US/topics/chapter3_5_5.html",
+          "reference": "Driver's and passenger's front air bag (web topic)",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Carnival Hybrid Owner's Manual (web edition, KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4KH/2025/en_US/topics/chapter5_35_2.html",
+          "reference": "Glove box (web topic)",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-10"
+    }
+  ],
+  "lastReviewed": "2026-12-10"
+}
