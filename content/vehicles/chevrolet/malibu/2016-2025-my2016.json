@@ -1,0 +1,399 @@
+{
+  "schemaVersion": 1,
+  "id": "chevrolet/malibu/2016-2025-my2016",
+  "make": "chevrolet",
+  "model": "malibu",
+  "generation": {
+    "label": "9th generation, 2016–2025 (years verified from GM owner's manuals); gas, and Hybrid 2016–2020",
+    "yearStart": 2016,
+    "yearEnd": 2025
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New Malibu is Larger, More Technological and Efficient",
+      "publisher": "General Motors (Chevrolet)",
+      "url": "https://web.archive.org/web/20150403233538id_/http://media.chevrolet.com/media/us/en/chevrolet/news.detail.html/content/Pages/news/us/en/2015/apr/0401-nyas/0401/0401-malibu-2016.html",
+      "reference": "Apr. 1, 2015 (Internet Archive copy): all-new 2016 Malibu, ninth generation; 1.5L turbo and Hybrid model",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Chevrolet Malibu Hybrid 5 Door Sedan 2016 - 2020 First Responder Rescue Sheet",
+      "publisher": "General Motors (GM Service Technical College)",
+      "url": "https://www.gmstc.com/wp-content/uploads/2021/06/2016-2020_Chev_Malibu_HEV_RS_v03.pdf",
+      "reference": "RSN 1G1-201602 (V03): Malibu Hybrid, model years 2016 - 2020",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2016 Chevrolet Malibu Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16malibu2ndPrint.pdf",
+      "reference": "U.S. and Canada edition (Introduction, p. 2); Hybrid Features, p. 25; 12-volt battery, p. 303",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2025 Chevrolet Malibu Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/chevrolet/malibu/25_CHEV_Malibu_OM_en_US_U_85650750A_2024MAY14.pdf",
+      "reference": "Cover: 2025 Malibu; U.S. and Canada edition (Introduction, p. 2); Engine Specifications: 1.5L L4, p. 308",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "mal-glove-box",
+      "title": "Glove box (passenger knee airbag below it)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "summary": "The glove box opens by pulling the handle up. The manuals place the front outboard passenger frontal airbag in the passenger side instrument panel and the front outboard passenger knee airbag below the glove box. The passenger compartment air filter is reached behind it (see the air filter card).",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger knee airbag is below the glove box and the passenger frontal airbag is in the passenger side instrument panel. Do not pry, strike or probe the panel below or around the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle up to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry or probe the panel below the glove box (knee airbag)."
+      ],
+      "normalIndicators": [
+        "Door opens on its handle and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Tool marks on the lower panel below the glove box"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Chevrolet Malibu Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16malibu2ndPrint.pdf",
+        "reference": "Glove Box, p. 100; Where Are the Airbags?, p. 71; Passenger Compartment Air Filter, p. 214",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Chevrolet Malibu Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/chevrolet/malibu/25_CHEV_Malibu_OM_en_US_U_85650750A_2024MAY14.pdf",
+          "reference": "Glove Box, p. 74; Where Are the Airbags?, p. 48; Passenger Compartment Air Filter, p. 165",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "id": "mal-cabin-air-filter-access",
+      "title": "Passenger compartment air filter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box door lowered past its stops",
+        "Air filter service door"
+      ],
+      "summary": "The manuals reach the passenger compartment air filter by opening the glove box completely, disconnecting the door dampener arm and squeezing both sides of the glove box door to open it beyond the stops. The filter is behind a service door held by retainer clips.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger knee airbag is below the glove box and the passenger frontal airbag is in the passenger side instrument panel. Do not probe or unplug anything behind the lowered glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box completely and disconnect the door dampener arm.",
+        "Squeeze both sides of the glove box door to open it beyond the stops.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "To see the filter, release the retainer clips and open the service door.",
+        "Close the service door and its clips, then reverse the steps to reinstall the glove box."
+      ],
+      "normalIndicators": [
+        "Service door closed and held by its retainer clips"
+      ],
+      "anomalyIndicators": [
+        "Service door missing, forced or with non-factory fasteners",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Chevrolet Malibu Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16malibu2ndPrint.pdf",
+        "reference": "Passenger Compartment Air Filter, p. 214; Where Are the Airbags?, p. 71",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Chevrolet Malibu Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/chevrolet/malibu/25_CHEV_Malibu_OM_en_US_U_85650750A_2024MAY14.pdf",
+          "reference": "Passenger Compartment Air Filter, p. 165; Where Are the Airbags?, p. 48",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "id": "mal-center-console",
+      "title": "Center console storage under the armrest",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "summary": "The center console has storage under the armrest; pull up the latch and lift to open.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the latch and lift the armrest lid.",
+        "Light the bin and look before reaching in.",
+        "Check the bin floor and walls by sight before handling anything."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Chevrolet Malibu Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16malibu2ndPrint.pdf",
+        "reference": "Center Console Storage, p. 101",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Chevrolet Malibu Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/chevrolet/malibu/25_CHEV_Malibu_OM_en_US_U_85650750A_2024MAY14.pdf",
+          "reference": "Center Console Storage, p. 74",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "id": "mal-trunk-spare-well",
+      "title": "Trunk under-floor spare tire well or sealant kit, with jack and tools",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the floor cover",
+        "Spare tire or sealant kit"
+      ],
+      "summary": "Under the trunk cover the manuals describe either a tire sealant and compressor kit in a bag held by a wing nut, or a spare tire held by a retainer nut under the spare tire cover, with the jack and tools stored below the spare in a container. With the kit, there may be no spare tire or tire changing equipment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk and lift the cover (spare tire cover).",
+        "Light the well and look before reaching in.",
+        "Check the kit bag on its wing nut, or the spare on its retainer nut with the tool container below it.",
+        "Replace the cover and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Kit bag on its wing nut, or spare on its retainer nut"
+      ],
+      "anomalyIndicators": [
+        "Tools missing with the space filled",
+        "Packages, tape or non-factory fasteners in the well"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Chevrolet Malibu Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16malibu2ndPrint.pdf",
+        "reference": "Tire Sealant and Compressor Kit, p. 341; Storing the kit and Removing the Spare Tire and Tools, pp. 347–348",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Chevrolet Malibu Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/chevrolet/malibu/25_CHEV_Malibu_OM_en_US_U_85650750A_2024MAY14.pdf",
+          "reference": "Tire Sealant and Compressor Kit, p. 275; Storing the kit and Removing the Spare Tire and Tools, pp. 280–281",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "id": "mal-hybrid-12v-battery-trunk",
+      "title": "Hybrid 12-volt battery in the trunk, driver side (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Trunk",
+        "Driver side",
+        "12-volt battery"
+      ],
+      "summary": "On the Malibu Hybrid the manuals put the 12-volt battery in the trunk on the driver side (non-hybrid models have it under the hood). Hybrid vehicles also have a high voltage battery.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Find the 12-volt battery area on the driver side of the trunk.",
+        "Look only with a light: do not remove trim, disconnect or probe anything.",
+        "Note any non-factory wiring, tape or devices near the battery."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring or devices at the battery",
+        "Tool marks or loose trim on the driver side of the trunk"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2016,
+          "end": 2020
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Chevrolet Malibu Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16malibu2ndPrint.pdf",
+        "reference": "Battery - North America (Hybrid Vehicle), p. 303",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Chevrolet Malibu Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Malibu_OM_en_US_U_84074155B_2018DEC18_2P.pdf",
+          "reference": "Battery - North America (Hybrid Vehicle), p. 257",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Chevrolet Malibu Hybrid 5 Door Sedan 2016 - 2020 First Responder Rescue Sheet",
+          "publisher": "General Motors (GM Service Technical College)",
+          "url": "https://www.gmstc.com/wp-content/uploads/2021/06/2016-2020_Chev_Malibu_HEV_RS_v03.pdf",
+          "reference": "RSN 1G1-201602 (V03): Malibu Hybrid model years 2016 - 2020",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "id": "mal-hybrid-hv-battery-air-intake",
+      "title": "Hybrid high voltage battery cold air intake under the rear seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Battery cold air intake underneath"
+      ],
+      "summary": "On the Malibu Hybrid the high voltage battery is cooled with air drawn from the vehicle interior; the manuals put its cold air intake under the rear seat and say not to block the area in front of it. They say high voltage components are identified by labels and not to remove, open, take apart or modify them.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say high voltage cable or wiring has orange covering or labels: do not probe, tamper with, cut or modify it, and do not open labeled high voltage components. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the rear seat of every Malibu Hybrid as high voltage.",
+        "Light the area in front of the cold air intake and look only: do not put a hand, tool or probe into the intake, and do not remove covers or lift the seat cushion.",
+        "Note anything blocking or packed against the intake, and any orange cable that is cut or taped.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Area in front of the intake clear"
+      ],
+      "anomalyIndicators": [
+        "Objects or material packed against or inside the intake",
+        "Trim around the intake loose or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2016,
+          "end": 2020
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Chevrolet Malibu Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16malibu2ndPrint.pdf",
+        "reference": "High Voltage Safety Information, p. 26; Battery - North America (Hybrid Vehicle), p. 303",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Chevrolet Malibu Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Malibu_OM_en_US_U_84074155B_2018DEC18_2P.pdf",
+          "reference": "High Voltage Safety Information, p. 24; Battery - North America (Hybrid Vehicle), p. 257",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Chevrolet Malibu Hybrid 5 Door Sedan 2016 - 2020 First Responder Rescue Sheet",
+          "publisher": "General Motors (GM Service Technical College)",
+          "url": "https://www.gmstc.com/wp-content/uploads/2021/06/2016-2020_Chev_Malibu_HEV_RS_v03.pdf",
+          "reference": "RSN 1G1-201602 (V03): Malibu Hybrid model years 2016 - 2020",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-11"
+    }
+  ],
+  "lastReviewed": "2026-12-11"
+}

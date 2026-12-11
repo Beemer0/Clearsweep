@@ -60,6 +60,7 @@ const F150_LIGHTNING_2022 = "vehicle:ford/f-150-lightning/2022-2026-bev";
 const BOLT_2017 = "vehicle:chevrolet/bolt/2017-2023-my2017";
 const EXPEDITION_2018 = "vehicle:ford/expedition/2018-2024-tb8";
 const TUNDRA_GEN3 = "vehicle:toyota/tundra/2022-present-gen3";
+const MALIBU_2016 = "vehicle:chevrolet/malibu/2016-2025-my2016";
 const LEXUS_RX_GEN5 = "vehicle:lexus/rx/2023-present-gen5";
 const LEXUS_NX_GEN2 = "vehicle:lexus/nx/2022-present-gen2";
 const LEXUS_GX_2024 = "vehicle:lexus/gx/2024-present-gx550";
@@ -176,7 +177,6 @@ describe("everyday queries", () => {
     ["nissan sentra", "model:nissan/sentra", "sedan"],
     // Discontinued models still common on the road.
     ["impala", "model:chevrolet/impala", "sedan"],
-    ["chevy malibu", "model:chevrolet/malibu", "sedan"],
     ["challenger", "model:dodge/challenger", "sedan"],
     ["journey", "model:dodge/journey", "suv"],
     ["crown vic", "model:ford/crown-victoria", "sedan"],
@@ -649,6 +649,15 @@ describe("vehicle profiles", () => {
     expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2010. Profiles cover 2011–2016.");
   });
 
+
+  it("resolves Malibu and Malibu Hybrid years to the 2016–2025 profile and notes earlier years", () => {
+    expect(topId("chevy malibu")).toBe(MALIBU_2016);
+    expect(topId("malibu hybrid")).toBe(MALIBU_2016);
+    expect(topId("2018 malibu hybrid")).toBe(MALIBU_2016);
+    const earlier = catalog.search("2015 malibu");
+    expect(earlier.hits[0]?.doc.id).toBe("model:chevrolet/malibu");
+    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2015. Profiles cover 2016–2025.");
+  });
 
   it("resolves Outback years to the sixth-generation profile and notes later years", () => {
     expect(topId("subaru outback")).toBe(OUTBACK_GEN6);

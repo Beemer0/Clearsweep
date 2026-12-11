@@ -54,6 +54,7 @@
     { "alias": "grand cherokee l", "make": "jeep", "model": "grand-cherokee" },
     { "alias": "bolt ev", "make": "chevrolet", "model": "bolt" },
     { "alias": "bolt euv", "make": "chevrolet", "model": "bolt" },
+    { "alias": "malibu hybrid", "make": "chevrolet", "model": "malibu" },
     { "alias": "f150 lightning", "make": "ford", "model": "f-150-lightning" },
     { "alias": "lightning", "make": "ford", "model": "f-150-lightning" },
     { "alias": "expy", "make": "ford", "model": "expedition" },
