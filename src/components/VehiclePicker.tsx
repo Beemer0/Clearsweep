@@ -9,7 +9,7 @@ import { EvHybridReminder } from "./EvHybridReminder";
 
 const CURRENT_YEAR = new Date().getFullYear();
 const SELECT_CLASS =
-  "min-h-12 w-full rounded-xl border-2 border-line bg-surface px-3 text-lg text-ink focus:border-accent disabled:opacity-60";
+  "min-h-12 w-full rounded-xl border-2 border-line glass-card px-3 text-lg text-ink focus:border-accent disabled:opacity-60";
 
 interface YearOption {
   readonly year: number;

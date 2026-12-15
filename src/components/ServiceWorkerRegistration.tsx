@@ -126,7 +126,7 @@ export function ServiceWorkerRegistration({ basePath }: Props) {
         {status}
       </p>
       {waiting !== null && (
-        <div className="fixed inset-x-0 bottom-0 z-50 border-t border-line bg-raised p-3">
+        <div className="fixed inset-x-0 bottom-0 z-50 border-t border-glass-line glass p-3">
           <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3">
             <p className="text-ink">Updated vehicle data is available.</p>
             <button

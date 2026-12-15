@@ -160,7 +160,9 @@ body::after {
 
 @utility glass-card {
   background-color: var(--cs-glass-strong);
-  box-shadow: inset 0 1px 0 var(--cs-glass-sheen);
+  box-shadow:
+    inset 0 1px 0 var(--cs-glass-sheen),
+    var(--cs-glass-shadow);
 }
 
 /*

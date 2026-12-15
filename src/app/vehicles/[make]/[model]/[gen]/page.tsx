@@ -58,7 +58,7 @@ export default async function VehiclePage({ params }: { params: Promise<Params> 
           <div><dt className="text-sm text-muted">Platform</dt><dd className="font-semibold">{entry.platformName ?? "None listed"}<PlatformSiblings siblings={entry.platformSiblings} /></dd></div>
           <div><dt className="text-sm text-muted">Last reviewed</dt><dd className="font-semibold">{profile.lastReviewed}</dd></div>
         </dl>
-        <details className="rounded-xl border border-line bg-surface p-3">
+        <details className="rounded-xl border border-glass-line glass p-3">
           <summary className="min-h-11 cursor-pointer content-center font-semibold text-ink">Identity sources (generation, years, powertrains)</summary>
           <ul className="mt-2 space-y-1">
             {profile.identitySources.map((source, index) => <SourceCitation key={`${index}-${source.title}`} source={source} />)}

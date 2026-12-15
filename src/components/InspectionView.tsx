@@ -34,7 +34,7 @@ const DIAGRAM_ID = "inspection-diagram";
  */
 function FilterDisclosure({ active, children }: { readonly active: number; readonly children: ReactNode }) {
   return (
-    <details className="filter-disclosure no-print group rounded-xl border-2 border-line bg-surface">
+    <details className="filter-disclosure no-print group rounded-xl border-2 border-line glass">
       <summary className="flex min-h-11 cursor-pointer list-none items-center justify-between gap-3 px-3 font-semibold text-ink [&::-webkit-details-marker]:hidden">
         <span className="flex flex-wrap items-center gap-2">
           <span>Filter inspection areas</span>{" "}
@@ -138,7 +138,7 @@ export function InspectionView({ bodyType, highVoltage, voids, zoneLabels, zoneO
           );
         })}
         {visibleCount === 0 && (
-          <div className="no-print rounded-xl border-2 border-line bg-surface p-4">
+          <div className="no-print rounded-xl border-2 border-line glass p-4">
             <p className="font-semibold text-ink">No inspection areas match these filters.</p>
             <button type="button" className="mt-2 min-h-11 rounded-lg bg-accent px-4 font-semibold text-accent-ink" onClick={resetFilters}>
               Reset filters

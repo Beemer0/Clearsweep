@@ -57,7 +57,7 @@ export default function HomePage() {
             <li key={baseline.id}>
               <Link
                 href={baselineHref(baseline.id)}
-                className="flex h-full min-h-11 flex-col rounded-xl border-2 border-line bg-surface p-4 hover:border-accent"
+                className="flex h-full min-h-11 flex-col rounded-xl border-2 border-line glass-card p-4 hover:border-accent"
               >
                 <BodySilhouette bodyType={baseline.silhouette} highVoltage={baseline.overlay !== undefined} className="mb-3 h-24 w-full" />
                 <span className="text-xl font-semibold text-ink">{BODY_TYPE_LABELS[baseline.id]}</span>

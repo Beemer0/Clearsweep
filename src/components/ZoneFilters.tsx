@@ -19,7 +19,7 @@ interface Props {
 
 function Toggle({ label, checked, onChange }: { label: string; checked: boolean; onChange: (checked: boolean) => void }) {
   return (
-    <label className="flex min-h-11 cursor-pointer items-center gap-3 rounded-lg border-2 border-line bg-surface px-3 font-semibold text-ink">
+    <label className="flex min-h-11 cursor-pointer items-center gap-3 rounded-lg border-2 border-line glass-card px-3 font-semibold text-ink">
       <input type="checkbox" checked={checked} onChange={(event) => onChange(event.target.checked)} className="h-5 w-5 accent-[var(--cs-accent)]" />
       {label}
     </label>
@@ -51,7 +51,7 @@ function FindOnPage({ value, onChange }: { readonly value: string; readonly onCh
           placeholder="e.g. battery, spare, jack, console"
           autoComplete="off"
           spellCheck={false}
-          className="min-h-11 min-w-0 flex-1 rounded-lg border-2 border-line bg-surface px-3 text-ink placeholder:text-muted focus:border-accent"
+          className="min-h-11 min-w-0 flex-1 rounded-lg border-2 border-line glass-card px-3 text-ink placeholder:text-muted focus:border-accent"
         />
         {value !== "" && (
           <button
@@ -125,7 +125,7 @@ export function ZoneFilters({ filters, onChange, onReset, counts, zoneLabels, sh
           <select
             value={filters.powertrain ?? ""}
             onChange={(event) => set({ powertrain: event.target.value === "" ? null : (event.target.value as Powertrain) })}
-            className="mt-2 min-h-11 w-full rounded-lg border-2 border-line bg-surface px-3 font-normal text-ink"
+            className="mt-2 min-h-11 w-full rounded-lg border-2 border-line glass-card px-3 font-normal text-ink"
           >
             <option value="">All powertrains</option>
             {powertrains.map((powertrain) => <option key={powertrain} value={powertrain}>{powertrain}</option>)}
