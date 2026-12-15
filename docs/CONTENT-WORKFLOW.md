@@ -35,6 +35,7 @@ npm run fetch:source -- https://example.com/manuals/example-model-2019.pdf examp
 - Downloads are https-only, capped at 200 MB, and never overwrite an earlier download: pick a new name or delete the old file first.
 - **Downloads are untrusted data.** Never run, install or open anything from them with a program that executes code; read the extracted text instead. Never commit them: `.sources/` stays local, and that includes quotes files, which hold verbatim OEM text.
 - If the download was redirected, cite the URL the OEM publishes, not a CDN address.
+- For a copy on web.archive.org, cite the archive's viewer address, `https://web.archive.org/web/<timestamp>/<original URL>`. The raw `<timestamp>id_/` form of a web page can loop between snapshots, in browsers too, so use it only to download.
 - HTML pages that build their text with JavaScript save without it. If the quote is not in the saved file, set `localText` to `null` for that quote (see §5) and say in the PR how you checked it.
 
 ## 4. Extract the text
