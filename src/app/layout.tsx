@@ -30,14 +30,16 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
         {/* Runs while the page is parsed, before first paint. Allowed by its hash in the CSP (src/lib/build/csp.ts). */}
         <script id="theme-init">{THEME_INIT_SCRIPT}</script>
       </head>
-      <body className="flex min-h-dvh flex-col bg-bg font-sans text-ink antialiased">
+      {/* The page background is on <html> (globals.css) so the blueprint backdrop on
+          body::before / ::after is not painted over. */}
+      <body className="flex min-h-dvh flex-col font-sans text-ink antialiased">
         <a
           href="#main"
           className="no-print sr-only rounded-lg bg-accent font-semibold text-accent-ink focus:not-sr-only focus:absolute focus:min-h-11 focus:px-4 focus:py-3 focus:left-3 focus:top-3 focus:z-50"
         >
           Skip to content
         </a>
-        <header className="no-print border-b border-line bg-surface">
+        <header className="no-print sticky top-0 z-40 border-b border-glass-line glass">
           <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2">
             <Link href="/" className="inline-flex min-h-11 items-center text-xl font-bold tracking-tight text-ink">
               ClearSweep
@@ -53,7 +55,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
         <div id="main" className="flex-1">
           {children}
         </div>
-        <footer className="border-t border-line bg-surface px-4 py-6 text-sm text-muted">
+        <footer className="border-t border-glass-line glass px-4 py-6 text-sm text-muted">
           <div className="mx-auto max-w-6xl space-y-2">
             <p>{DISCLAIMER}</p>
             <p>

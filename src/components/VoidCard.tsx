@@ -52,7 +52,7 @@ export function VoidCard({ entry, hidden }: { readonly entry: ResolvedVoid; read
     <article
       id={entry.id}
       aria-labelledby={headingId}
-      className={`print-avoid-break scroll-mt-4 overflow-hidden rounded-xl border-2 border-line bg-surface ${hidden ? "hidden print:block" : ""}`}
+      className={`print-avoid-break scroll-mt-4 overflow-hidden rounded-xl border-2 border-line glass-card ${hidden ? "hidden print:block" : ""}`}
     >
       <HazardBanner hazards={entry.safetyHazards} note={entry.safetyNote} />
       <div className="space-y-4 p-4">
