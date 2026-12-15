@@ -43,6 +43,20 @@
   --cs-warn-ink: #3f2900;
   --cs-zone: #dde4ee;
   --cs-zone-active: #0a58b8;
+
+  /* Blueprint backdrop and glass. Literal rgb(… / α), not color-mix(): color-mix
+     lands in Safari 16.2 and the support floor is 16.0 (docs/PRD.md §10).
+     Light glass sits higher in opacity than dark: the same alpha over a light
+     backdrop reads far heavier. */
+  --cs-wash-accent: rgb(10 88 184 / 0.08);
+  --cs-wash-warm: rgb(143 90 0 / 0.05);
+  --cs-grid-line: rgb(13 17 23 / 0.05);
+  --cs-glass: rgb(255 255 255 / 0.80);
+  --cs-glass-strong: rgb(255 255 255 / 0.92);
+  --cs-glass-line: rgb(13 17 23 / 0.12);
+  --cs-glass-sheen: rgb(255 255 255 / 0.65);
+  --cs-glass-blur: 10px;
+  --cs-glass-shadow: 0 10px 30px -14px rgb(13 17 23 / 0.25);
 }
 
 /* Dark palette (default): high contrast for night shifts. */
@@ -65,6 +79,55 @@
   --cs-warn-ink: #ffedc4;
   --cs-zone: #232b37;
   --cs-zone-active: #7cc0ff;
+
+  --cs-wash-accent: rgb(124 192 255 / 0.10);
+  --cs-wash-warm: rgb(255 191 60 / 0.06);
+  --cs-grid-line: rgb(124 192 255 / 0.055);
+  --cs-glass: rgb(18 22 29 / 0.72);
+  --cs-glass-strong: rgb(18 22 29 / 0.88);
+  --cs-glass-line: rgb(243 246 250 / 0.12);
+  --cs-glass-sheen: rgb(243 246 250 / 0.07);
+  --cs-glass-blur: 14px;
+  --cs-glass-shadow: 0 10px 30px -12px rgb(0 0 0 / 0.55);
+}
+
+/*
+ * Blueprint backdrop. Glass refracts what is behind it, and a flat --cs-bg gives it nothing
+ * to pick up, so the page carries a colour wash and a faint drafting grid.
+ *
+ * The background lives on <html>, not <body>: an opaque body background would paint over
+ * these z-index:-1 pseudo-elements. Both layers are decoration — no DOM node, nothing to
+ * announce, nothing to hit.
+ */
+html {
+  background-color: var(--cs-bg);
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Wash: two low-alpha pools, accent cool against a warm counter-tone. */
+body::before {
+  background-image:
+    radial-gradient(60rem 40rem at 12% -5%, var(--cs-wash-accent), transparent 60%),
+    radial-gradient(50rem 36rem at 92% 18%, var(--cs-wash-warm), transparent 60%),
+    radial-gradient(44rem 44rem at 50% 108%, var(--cs-wash-accent), transparent 62%);
+}
+
+/* Grid: 1 px drafting rule, faded off at the edges so it never fights dense card text. */
+body::after {
+  --cs-grid-pitch: 32px;
+  background-image:
+    repeating-linear-gradient(to right, var(--cs-grid-line) 0 1px, transparent 1px var(--cs-grid-pitch)),
+    repeating-linear-gradient(to bottom, var(--cs-grid-line) 0 1px, transparent 1px var(--cs-grid-pitch));
+  -webkit-mask-image: radial-gradient(ellipse 110% 80% at 50% 0%, #000 30%, transparent 100%);
+  mask-image: radial-gradient(ellipse 110% 80% at 50% 0%, #000 30%, transparent 100%);
 }
 
 :focus-visible {
@@ -140,6 +203,12 @@ html {
     --cs-warn-ink: #000000;
     --cs-zone: #eeeeee;
     --cs-zone-active: #9a9a9a;
+  }
+
+  /* No wash, no grid: the field sheet is black on white. */
+  body::before,
+  body::after {
+    display: none;
   }
 
   @page {

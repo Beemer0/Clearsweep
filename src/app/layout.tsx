@@ -30,7 +30,9 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
         {/* Runs while the page is parsed, before first paint. Allowed by its hash in the CSP (src/lib/build/csp.ts). */}
         <script id="theme-init">{THEME_INIT_SCRIPT}</script>
       </head>
-      <body className="flex min-h-dvh flex-col bg-bg font-sans text-ink antialiased">
+      {/* The page background is on <html> (globals.css) so the blueprint backdrop on
+          body::before / ::after is not painted over. */}
+      <body className="flex min-h-dvh flex-col font-sans text-ink antialiased">
         <a
           href="#main"
           className="no-print sr-only rounded-lg bg-accent font-semibold text-accent-ink focus:not-sr-only focus:absolute focus:min-h-11 focus:px-4 focus:py-3 focus:left-3 focus:top-3 focus:z-50"
