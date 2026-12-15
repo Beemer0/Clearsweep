@@ -39,7 +39,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
         >
           Skip to content
         </a>
-        <header className="no-print border-b border-line bg-surface">
+        <header className="no-print sticky top-0 z-40 border-b border-glass-line glass">
           <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2">
             <Link href="/" className="inline-flex min-h-11 items-center text-xl font-bold tracking-tight text-ink">
               ClearSweep
@@ -55,7 +55,7 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
         <div id="main" className="flex-1">
           {children}
         </div>
-        <footer className="border-t border-line bg-surface px-4 py-6 text-sm text-muted">
+        <footer className="border-t border-glass-line glass px-4 py-6 text-sm text-muted">
           <div className="mx-auto max-w-6xl space-y-2">
             <p>{DISCLAIMER}</p>
             <p>
