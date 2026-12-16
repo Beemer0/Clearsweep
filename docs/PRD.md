@@ -256,6 +256,6 @@ ClearSweep collects no usage data, so success is measured from the repository an
 
 ## 15. Open questions
 
-1. Hosting target (GitHub Pages, Cloudflare Pages, Netlify) and project domain.
+1. ~~Hosting target (GitHub Pages, Cloudflare Pages, Netlify) and project domain.~~ **Resolved:** GitHub Pages, at https://beemer0.github.io/Clearsweep/. `.github/workflows/pages.yml` builds and deploys it on every push to `main`. No custom domain is set up.
 2. Who reviews `community_verified` entries, and do hazard changes need a second reviewer?
 3. Which sources will back the six baselines (M2), and which models come first in M4? Both depend on the documents the maintainer can supply.
