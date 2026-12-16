@@ -1,5 +1,13 @@
 # Issue chooser. Blank issues stay open for anything the forms do not cover.
-# Before filing, see docs/PRD.md (product scope and the content review checklist, §11)
-# and docs/SCHEMA.md (data model, enums and validation rules) in this repository.
-# Add contact_links here once the repository has a public URL: GitHub needs absolute links.
+# The links point to the docs to read before filing. GitHub needs absolute URLs here.
 blank_issues_enabled: true
+contact_links:
+  - name: Product requirements & content review checklist
+    url: https://github.com/Beemer0/Clearsweep/blob/main/docs/PRD.md
+    about: Product scope, non-goals, and the content review checklist (§11).
+  - name: Content schema, enums & validation rules
+    url: https://github.com/Beemer0/Clearsweep/blob/main/docs/SCHEMA.md
+    about: The content data model, the exact enum values, and the rules the build checks.
+  - name: OEM source verification workflow
+    url: https://github.com/Beemer0/Clearsweep/blob/main/docs/CONTENT-WORKFLOW.md
+    about: How OEM documents are downloaded and every quote is checked against its page.
