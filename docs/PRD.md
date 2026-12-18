@@ -165,6 +165,8 @@ Each requirement lists its acceptance criteria (AC).
 ### FR-10 Theme
 - AC: Dark mode by default, regardless of OS preference. Light-mode toggle in the header. The choice is stored in `localStorage` only. No flash of the wrong theme on load.
 - AC: Body text contrast ≥ 7:1 in dark mode; ≥ 4.5:1 everywhere.
+- AC: Surfaces are glass over a blueprint backdrop (a colour wash and a faint drafting grid). Hazard, warn and danger surfaces stay fully opaque in both themes.
+- AC: Readers who set `prefers-reduced-transparency: reduce`, and engines without `backdrop-filter`, get opaque surfaces with no blur. Printing resets the glass tokens to flat white and drops the backdrop.
 
 ### FR-11 Print field sheet
 - AC: Printing a profile or guide page gives a clean, black-on-white sheet: header (vehicle, generation, powertrains), "Before you start" panel, grayscale schematic with zone labels, **all zones expanded**, every card with its hazards boxed at the top, source citations, disclaimer, and a footer with data version, print date and page URL ("Printed <YYYY-MM-DD> · <URL>", local date, filled in by the browser and refreshed just before printing).

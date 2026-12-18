@@ -110,7 +110,7 @@ function HitCard({ hit, navigation }: { readonly hit: SearchHit; readonly naviga
     </span>
   );
   return (
-    <li className={`rounded-xl border p-4 ${active ? "border-accent bg-raised ring-2 ring-accent" : "border-line bg-surface"}`}>
+    <li className={`rounded-xl border p-4 ${active ? "border-accent bg-raised ring-2 ring-accent" : "border-line glass-card"}`}>
       {doc.href === null ? (
         heading
       ) : (
@@ -163,7 +163,7 @@ function SearchField({ inputRef, query, onFocus, onChange, onKeyDown, onClear, c
           placeholder="e.g. 2016 grand caravan, chevy, f150, truck"
           autoComplete="off"
           spellCheck={false}
-          className="min-h-14 min-w-0 flex-1 rounded-xl border-2 border-line bg-surface px-4 text-lg text-ink placeholder:text-muted focus:border-accent"
+          className="min-h-14 min-w-0 flex-1 rounded-xl border-2 border-line glass-strong px-4 text-lg text-ink placeholder:text-muted focus:border-accent"
         />
         {query !== "" && (
           <button
@@ -214,7 +214,7 @@ function OmniboxResults({ response, hasQuery, engineFailed, navigable, activeInd
           )}
           {response.hits.some(isUnprofiledModel) && (
             // Once per result list, before the results: many unprofiled models can match one query.
-            <EvHybridReminder className="rounded-xl border border-line bg-surface p-4 text-ink" />
+            <EvHybridReminder className="rounded-xl border border-glass-line glass-card p-4 text-ink" />
           )}
           {response.hits.length > 0 && (
             <ul id={RESULTS_ID} className="space-y-3">

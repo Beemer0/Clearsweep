@@ -73,7 +73,7 @@ export function ProfileDirectory({ rows }: { readonly rows: readonly DirectoryRo
       <p role="status" className="text-sm text-muted">
         Showing {visible.length} of {rows.length} profiles.
       </p>
-      <ul aria-label="Verified vehicle profiles" className="divide-y divide-line rounded-xl border border-line bg-surface">
+      <ul aria-label="Verified vehicle profiles" className="divide-y divide-line rounded-xl border border-glass-line glass">
         {visible.map((row) => <ProfileRow key={row.id} row={row} />)}
       </ul>
     </div>

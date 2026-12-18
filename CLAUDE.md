@@ -120,6 +120,10 @@ docs/                            # PRD.md, SCHEMA.md, CONTENT-WORKFLOW.md, migra
 ## UI rules
 
 - Dark mode by default (high contrast, night-shift friendly), light toggle, no flash of the wrong theme.
+- Glass surfaces over a blueprint backdrop. The backdrop is decoration on `body::before` / `::after`; the page background lives on `<html>`. Use `glass` for containers, `glass-strong` for text-bearing surfaces, and `glass-card` (no `backdrop-filter`) for anything that repeats per card — a profile renders one card per inspection area, and a compositing layer each would cost the Lighthouse budget.
+- **Hazard surfaces are never translucent.** Hazard banners, warn and danger fills and the "Before you start" panel stay at alpha 1 in both themes (`tests/e2e/glass.spec.ts`).
+- Form controls keep `border-line`, not the fainter `border-glass-line`: WCAG 1.4.11 wants a visible boundary on an input, and the app is used with gloves.
+- Translucency has three ways out, all by making the tokens opaque: `@supports not (backdrop-filter…)`, `prefers-reduced-transparency`, and print.
 - Touch targets ≥ 44×44 px, including SVG zone regions, chips, and picker options. No hover-only interactions.
 - Split pane (schematic + zone list | cards) at `lg` (≥ 1024 px) for laptops; stacked on phones.
 - Void card order: hazard banner → title / zone / verification badge → location → access level → inspection steps → tamper indicators → source. Hazards never move down.

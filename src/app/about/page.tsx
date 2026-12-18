@@ -99,7 +99,7 @@ function Legend({ entries }: { readonly entries: ReadonlyArray<{ key: string; ba
   return (
     <dl className="space-y-3">
       {entries.map(({ key, badge, meaning }) => (
-        <div key={key} className="rounded-xl border border-line bg-surface p-4">
+        <div key={key} className="rounded-xl border border-glass-line glass p-4">
           <dt>{badge}</dt>
           <dd className="mt-2 text-ink">{meaning}</dd>
         </div>
@@ -173,7 +173,7 @@ function Fact({ term, children }: { readonly term: string; readonly children: Re
 function Coverage({ summary }: { readonly summary: CoverageSummary }) {
   return (
     <Section id="coverage-heading" title="Data version and coverage">
-      <dl className="grid gap-4 rounded-xl border border-line bg-surface p-4 sm:grid-cols-2">
+      <dl className="grid gap-4 rounded-xl border border-glass-line glass p-4 sm:grid-cols-2">
         <Fact term="Data version (build date + commit)">{DATA_VERSION}</Fact>
         <Fact term="Verified vehicle profiles">{summary.profiles}</Fact>
         <Fact term="Shared platforms">{summary.platforms}</Fact>
@@ -252,7 +252,7 @@ export default function AboutPage() {
         <BulletList items={PRIVACY_FACTS} />
       </Section>
       <Section id="disclaimer-heading" title="Disclaimer">
-        <p className="rounded-xl border-2 border-line bg-surface p-4 text-ink">{DISCLAIMER}</p>
+        <p className="rounded-xl border-2 border-line glass p-4 text-ink">{DISCLAIMER}</p>
       </Section>
       <LicensesAndContributing />
     </main>
