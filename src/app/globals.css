@@ -235,8 +235,18 @@ body::after {
   }
 }
 
+/*
+ * The site header is sticky, so whatever the page scrolls to stops below it: a card opens with its
+ * hazard banner, and the header must never cover that. The header is a 44 px row with 0.5rem above
+ * and below plus a 1 px rule; the laptop sidebar (InspectionView) sticks under it from the same
+ * value. tests/e2e/sticky-header.spec.ts fails if the header outgrows it.
+ */
+:root {
+  --cs-header-height: calc(3.75rem + 1px);
+}
+
 html {
-  scroll-padding-top: 1rem;
+  scroll-padding-top: calc(var(--cs-header-height) + 1rem);
 }
 
 /* Print field sheet: black on white, every card, no controls. */

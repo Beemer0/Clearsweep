@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useEffect, useLayoutEffect, useMemo, useState, type ReactNode } from "react";
 import { DEFAULT_FILTERS, activeFilterCount, countByZone, inspectionStatus, matchesFilters, topHazardByZone, type VoidFilters } from "@/lib/filters";
 import { orderVoids, type ResolvedVoid } from "@/lib/resolve";
 import { ZONE_IDS, hasHighVoltage, type BodyType, type Powertrain, type ZoneId } from "@/schemas/enums";
@@ -26,6 +26,11 @@ export interface InspectionViewProps {
 const ZONE_HASH = /^#zone-(.+)$/;
 /** The schematic's wrapper: target of the "Back to diagram" link at the end of the cards. */
 const DIAGRAM_ID = "inspection-diagram";
+
+/** The element a followed link points to. A new object each time, so the same link scrolls again. */
+interface LinkTarget {
+  readonly id: string;
+}
 
 /**
  * The filters, collapsed behind a summary on phones. From lg up the sidebar has room: globals.css
@@ -64,26 +69,29 @@ function filtersForHash(hash: string, voids: readonly ResolvedVoid[], current: V
 /** Sticky diagram and filters on the left (laptop and desktop), scrolling cards on the right; stacked on phones. */
 export function InspectionView({ bodyType, highVoltage, voids, zoneLabels, zoneOverviews, isVehiclePage, powertrains }: InspectionViewProps) {
   const [filters, setFilters] = useState<VoidFilters>(DEFAULT_FILTERS);
+  const [linked, setLinked] = useState<LinkTarget | null>(null);
   const counts = useMemo(() => countByZone(voids, filters), [voids, filters]);
   const topHazards = useMemo(() => topHazardByZone(voids, filters), [voids, filters]);
   const ordered = useMemo(() => orderVoids(voids), [voids]);
 
   useEffect(() => {
-    let frame = 0;
     function applyHash() {
       const hash = window.location.hash;
       if (hash === "") return;
       setFilters((current) => filtersForHash(hash, voids, current));
-      cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(() => document.getElementById(hash.slice(1))?.scrollIntoView());
+      setLinked({ id: hash.slice(1) });
     }
     applyHash();
     window.addEventListener("hashchange", applyHash);
-    return () => {
-      cancelAnimationFrame(frame);
-      window.removeEventListener("hashchange", applyHash);
-    };
+    return () => window.removeEventListener("hashchange", applyHash);
   }, [voids]);
+
+  // Scrolls with the render that applied the filters, before it paints: a zone link hides the zones
+  // above its target, so scrolling earlier (as a timer sometimes did in WebKit) lands past it.
+  useLayoutEffect(() => {
+    if (linked !== null) document.getElementById(linked.id)?.scrollIntoView();
+  }, [linked]);
+
   const resetFilters = () => setFilters((current) => ({ ...DEFAULT_FILTERS, showBaseline: current.showBaseline }));
 
   const visibleCount = ordered.filter((entry) => matchesFilters(entry, filters)).length;
@@ -93,8 +101,10 @@ export function InspectionView({ bodyType, highVoltage, voids, zoneLabels, zoneO
 
   return (
     <div className="lg:grid lg:grid-cols-[minmax(320px,440px)_1fr] lg:gap-8">
-      <aside className="mb-8 space-y-4 lg:sticky lg:top-4 lg:mb-0 lg:max-h-[calc(100dvh-2rem)] lg:self-start lg:overflow-y-auto lg:pb-4">
-        <div id={DIAGRAM_ID} className="scroll-mt-4">
+      <aside className="mb-8 space-y-4 lg:sticky lg:top-[calc(var(--cs-header-height)+1rem)] lg:mb-0 lg:max-h-[calc(100dvh-var(--cs-header-height)-2rem)] lg:self-start lg:overflow-y-auto lg:pb-4">
+        {/* From lg up this sits in the sidebar's own scroll area, where Firefox ignores the page's
+            scroll-padding, so the diagram carries the header's height itself. */}
+        <div id={DIAGRAM_ID} className="scroll-mt-4 lg:scroll-mt-[calc(var(--cs-header-height)+1rem)]">
           <VehicleDiagram
             bodyType={bodyType}
             highVoltage={effectiveHighVoltage}
