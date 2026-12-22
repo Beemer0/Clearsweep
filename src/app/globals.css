@@ -251,10 +251,21 @@ body::after {
  */
 :root {
   --cs-header-height: calc(3.75rem + 1px);
+  --cs-prompt-height: 0rem;
 }
 
 html {
   scroll-padding-top: calc(var(--cs-header-height) + 1rem);
+}
+
+/*
+ * The update prompt (ServiceWorkerRegistration) sticks to the bottom of the screen: 44 px or two
+ * lines of text, plus its padding. While it is there, a control that takes focus stops above it, and
+ * the guide pages' side panel (InspectionView), which scrolls on its own, ends above it.
+ */
+html:has(.update-prompt) {
+  --cs-prompt-height: 5rem;
+  scroll-padding-bottom: calc(var(--cs-prompt-height) + 1rem);
 }
 
 /* Print field sheet: black on white, every card, no controls. */

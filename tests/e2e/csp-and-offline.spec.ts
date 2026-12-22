@@ -1,5 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { startExportServer } from "../../scripts/export-server";
+import { SAVE_TIMEOUT_MS } from "./offline-copy";
 import { HOME_HEADING, PINNED_PROFILE_PATH, PROFILE_PATH } from "./paths";
 
 const PAGES = ["/", "/about/", "/baselines/sedan/", "/baselines/ev_hybrid/", PROFILE_PATH, "/no-such-page/"] as const;
@@ -51,7 +52,7 @@ test("works offline after one visit, including pages never opened", async ({ pag
     await page.goto(at("/"));
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
     const status = page.getByTestId("offline-status");
-    await expect(status).toHaveText("Available offline.");
+    await expect(status).toHaveText("Available offline.", { timeout: SAVE_TIMEOUT_MS });
 
     await server.close();
     await context.setOffline(true);
@@ -100,7 +101,7 @@ test("the footer says the offline copy is being saved on a first visit, then tha
 
   await page.goto("/");
 
-  await expect(page.getByTestId("offline-status")).toHaveText("Available offline.");
+  await expect(page.getByTestId("offline-status")).toHaveText("Available offline.", { timeout: SAVE_TIMEOUT_MS });
   expect(seen[0]).toBe("Saving offline copy…");
   expect(seen.at(-1)).toBe("Available offline.");
 });

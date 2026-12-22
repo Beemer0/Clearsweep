@@ -181,7 +181,8 @@ Each requirement lists its acceptance criteria (AC).
 ### FR-12 Offline (installable PWA)
 - AC: Web app manifest + hand-written service worker. After one online visit, every exported page, the search index, and static assets work offline.
 - AC: The worker saves the whole export when it installs and never caches a page because it was opened, so the offline copy is identical on every device and records nothing about which vehicles were viewed.
-- AC: The footer shows "Data as of <date> (UTC)" from the build (the build date is in UTC, so it can differ by a day from the local "Printed" date). When a newer build is available, a non-blocking "Update available — reload" prompt appears.
+- AC: The footer shows "Data as of <date> (UTC)" from the build (the build date is in UTC, so it can differ by a day from the local "Printed" date). When a newer build is available, a non-blocking "Updated vehicle data is available." prompt with a "Reload" button stays at the bottom of the screen, wherever the page is scrolled. It is never printed.
+- AC: After "Reload", no open page is left without its styles or scripts, or on the older data. A page caught halfway between the two builds is opened again.
 - AC: An understated footer line (screen only, worked out in the browser, nothing stored) reports offline readiness and updates live: "Saving offline copy…" while the first worker installs, "Available offline." once a worker is active or controls the page, and "Offline — using saved copy." (or "Offline." with no worker) when the connection drops.
 - AC: No background sync, push notifications, or other permissions.
 

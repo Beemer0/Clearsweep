@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { createPortal } from "react-dom";
 import { offlineStatus, type OfflineState } from "@/lib/footer-status";
 
 interface Props {
@@ -61,7 +62,7 @@ function useOnline(): boolean | null {
  * Registers sw.js in production builds and tracks it: whether a worker is installing, active or in
  * control (the offline line), and whether a newer build is waiting (the reload banner). Each build
  * changes sw.js itself (its precache manifest), which is how the browser finds updates. The first
- * install never reloads the page.
+ * install never reloads the page; an update reloads it, also when the page has been open since then.
  */
 function useServiceWorker(basePath: string): { readonly worker: WorkerState; readonly waiting: ServiceWorker | null } {
   const [worker, setWorker] = useState<WorkerState>(NO_WORKER);
@@ -70,7 +71,7 @@ function useServiceWorker(basePath: string): { readonly worker: WorkerState; rea
   useEffect(() => {
     if (process.env.NODE_ENV !== "production" || !("serviceWorker" in navigator)) return;
     const container = navigator.serviceWorker;
-    const hadController = container.controller !== null;
+    let hasController = container.controller !== null;
     let registration: ServiceWorkerRegistration | null = null;
     let reloading = false;
     let disposed = false;
@@ -82,7 +83,9 @@ function useServiceWorker(basePath: string): { readonly worker: WorkerState; rea
     });
     const onControllerChange = () => {
       refresh();
-      if (!hadController || reloading) return;
+      const firstInstall = !hasController;
+      hasController = true;
+      if (firstInstall || reloading) return;
       reloading = true;
       window.location.reload();
     };
@@ -91,7 +94,7 @@ function useServiceWorker(basePath: string): { readonly worker: WorkerState; rea
       .register(`${basePath}/sw.js`, { scope: `${basePath}/` })
       .then((result) => {
         registration = result;
-        if (result.waiting && hadController && !disposed) setWaiting(result.waiting);
+        if (result.waiting && hasController && !disposed) setWaiting(result.waiting);
         watch(result.installing);
         result.addEventListener("updatefound", () => {
           watch(result.installing);
@@ -112,33 +115,52 @@ function useServiceWorker(basePath: string): { readonly worker: WorkerState; rea
 }
 
 /**
- * The footer's offline line (screen only) and the bottom "updated data" banner. Both are worked out
- * in the browser after hydration from the live connection and service worker state; nothing is stored.
+ * "Updated vehicle data is available", with Reload. It goes at the end of <body>, not in the footer:
+ * the footer's backdrop-filter would position it against the footer, at the end of the page and out
+ * of sight. Sticky, so it stays at the bottom of the screen without covering the end of the page.
+ * The status region is there before the prompt is, or screen readers would not announce it.
  */
-export function ServiceWorkerRegistration({ basePath }: Props) {
-  const online = useOnline();
-  const { worker, waiting } = useServiceWorker(basePath);
-  const status = online === null ? null : offlineStatus({ online, ...worker });
-
-  return (
-    <div role="status" className="no-print">
-      <p data-testid="offline-status" className="text-muted">
-        {status}
-      </p>
+function UpdatePrompt({ waiting }: { readonly waiting: ServiceWorker | null }) {
+  return createPortal(
+    <div role="status" className="no-print sticky bottom-0 z-50">
       {waiting !== null && (
-        <div className="fixed inset-x-0 bottom-0 z-50 border-t border-glass-line glass p-3">
-          <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3">
+        <div data-testid="update-prompt" className="update-prompt border-t-2 border-accent glass-strong px-4 py-3">
+          <div className="mx-auto flex max-w-6xl items-center justify-between gap-3">
             <p className="text-ink">Updated vehicle data is available.</p>
             <button
               type="button"
               onClick={() => waiting.postMessage({ type: "SKIP_WAITING" })}
-              className="min-h-11 rounded-lg bg-accent px-4 font-semibold text-accent-ink"
+              className="min-h-11 shrink-0 rounded-lg bg-accent px-4 font-semibold text-accent-ink"
             >
               Reload
             </button>
           </div>
         </div>
       )}
-    </div>
+    </div>,
+    document.body,
+  );
+}
+
+/**
+ * The footer's offline line (screen only) and the update prompt. Both are worked out in the browser
+ * after hydration from the live connection and service worker state; nothing is stored.
+ */
+export function ServiceWorkerRegistration({ basePath }: Props) {
+  const online = useOnline();
+  const { worker, waiting } = useServiceWorker(basePath);
+  // Null until the browser has been asked, so the server render and hydration show neither.
+  const hydrated = online !== null;
+  const status = hydrated ? offlineStatus({ online, ...worker }) : null;
+
+  return (
+    <>
+      <div role="status" className="no-print">
+        <p data-testid="offline-status" className="text-muted">
+          {status}
+        </p>
+      </div>
+      {hydrated && <UpdatePrompt waiting={waiting} />}
+    </>
   );
 }

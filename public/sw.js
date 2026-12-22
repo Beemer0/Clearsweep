@@ -13,18 +13,29 @@
  *   installs the new worker in the background, and the page offers "Reload". The first install
  *   takes over at once. Old caches are deleted on activate, including those of earlier workers
  *   that cached pages as they were opened.
+ * - After "Reload", pages caught halfway between the two builds are opened again (takeOver).
  * No background sync, push or other permissions.
  */
 const PRECACHE = /* @precache-manifest */ null;
 const SCOPE = self.registration.scope;
 const CACHE_PREFIX = "clearsweep-";
 const CACHE = PRECACHE ? `${CACHE_PREFIX}${PRECACHE.revision}` : null;
-// A static host ignores query strings (such as Next's ?_rsc=), and the copy has one version per URL.
-const MATCH_OPTIONS = { ignoreSearch: true, ignoreVary: true };
+// The copy has one version per URL.
+const MATCH_OPTIONS = { ignoreVary: true };
 // Next.js link prefetching sends HEAD requests for page URLs; they are answered from the copy too.
 const ANSWERED_METHODS = ["GET", "HEAD"];
 // Downloads at a time during install: quick on a good link, gentle on a weak one.
 const PRECACHE_CONCURRENCY = 6;
+// How long open pages get to reload themselves after an update takes over.
+const SELF_RELOAD_MS = 2000;
+
+let markActivated;
+const activated = new Promise((resolve) => {
+  markActivated = resolve;
+});
+let takeOverStarted = false;
+// Ids of the pages answered while an update takes over. In memory only, never their addresses.
+const answeredPages = new Set();
 
 const OFFLINE_PAGE = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Not available offline · ClearSweep</title></head>
 <body><h1>This page is not available offline</h1>
@@ -78,20 +89,62 @@ self.addEventListener("activate", (event) => {
     caches
       .keys()
       .then((keys) => Promise.all(keys.filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE).map((key) => caches.delete(key))))
-      .then(() => self.clients.claim()),
+      .then(() => self.clients.claim())
+      .then(markActivated),
   );
 });
 
+/** Opens a page again from this build. Without its fragment, or the browser would only scroll. */
+async function reopen(page) {
+  const url = new URL(page.url);
+  url.hash = "";
+  try {
+    await page.navigate(url.href);
+  } catch {
+    // Closed meanwhile, or a browser without navigate(): the next page view is from this build.
+  }
+}
+
+/**
+ * Replaces the build in use because the reader pressed "Reload". Open pages reload themselves when
+ * that happens. A page that was still loading cannot: its scripts belong to the old build, whose files
+ * are gone here and on the host, so it would stay without styles, or whole but out of date. Those are
+ * the pages this worker never answered, and it opens them again.
+ */
+async function takeOver() {
+  if (takeOverStarted) return;
+  // Not waiting: a page still showing an old prompt asked a worker that took over long ago.
+  takeOverStarted = Boolean(self.registration.waiting);
+  await self.skipWaiting();
+  if (!takeOverStarted) return;
+  await activated;
+  await new Promise((resolve) => setTimeout(resolve, SELF_RELOAD_MS));
+  const pages = await self.clients.matchAll({ type: "window" });
+  await Promise.all(pages.filter((page) => !answeredPages.has(page.id)).map(reopen));
+}
+
 self.addEventListener("message", (event) => {
-  if (event.data && event.data.type === "SKIP_WAITING") self.skipWaiting();
+  if (event.data && event.data.type === "SKIP_WAITING") event.waitUntil(takeOver());
 });
 
 function headersOnly(response) {
   return new Response(null, { status: response.status, statusText: response.statusText, headers: response.headers });
 }
 
-async function fromCopy(url) {
-  return CACHE ? (await caches.open(CACHE)).match(url, MATCH_OPTIONS) : undefined;
+/**
+ * The address without its query string (such as Next's ?_rsc=), which a static host ignores. Looked up
+ * exactly: with the ignoreSearch option Chromium opens every saved file on a worker's first lookup,
+ * which held the first page after an update back for seconds.
+ */
+function savedAddress(href) {
+  const url = new URL(href);
+  url.search = "";
+  url.hash = "";
+  return url.href;
+}
+
+async function fromCopy(href) {
+  return CACHE ? (await caches.open(CACHE)).match(savedAddress(href), MATCH_OPTIONS) : undefined;
 }
 
 /** A page address typed without its trailing slash ("/about"): the copy holds "/about/". */
@@ -119,5 +172,6 @@ async function respond(request) {
 self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (!ANSWERED_METHODS.includes(request.method) || !request.url.startsWith(SCOPE)) return;
+  if (takeOverStarted && event.resultingClientId) answeredPages.add(event.resultingClientId);
   event.respondWith(respond(request));
 });

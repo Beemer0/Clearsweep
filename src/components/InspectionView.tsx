@@ -27,7 +27,7 @@ export function InspectionView({ bodyType, highVoltage, voids, zoneLabels, zoneO
 
   return (
     <div className="lg:grid lg:grid-cols-[minmax(320px,440px)_1fr] lg:gap-8">
-      <aside className="mb-8 space-y-4 lg:sticky lg:top-[calc(var(--cs-header-height)+1rem)] lg:mb-0 lg:max-h-[calc(100dvh-var(--cs-header-height)-2rem)] lg:self-start lg:overflow-y-auto lg:pb-4">
+      <aside className="mb-8 space-y-4 lg:sticky lg:top-[calc(var(--cs-header-height)+1rem)] lg:mb-0 lg:max-h-[calc(100dvh-var(--cs-header-height)-var(--cs-prompt-height)-2rem)] lg:self-start lg:overflow-y-auto lg:pb-4">
         {/* From lg up this sits in the sidebar's own scroll area, where Firefox ignores the page's
             scroll-padding, so the diagram carries the header's height itself. */}
         <div id={DIAGRAM_ID} className="scroll-mt-4 lg:scroll-mt-[calc(var(--cs-header-height)+1rem)]">

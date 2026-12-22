@@ -5,7 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
-import { describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { injectPrecacheManifest, type PrecacheManifest } from "@/lib/build/precache";
 
 const SOURCE = fs.readFileSync(path.join(process.cwd(), "public", "sw.js"), "utf8");
@@ -31,7 +31,10 @@ interface FakeRequest {
   readonly mode: string;
 }
 
-const withoutSearch = (url: string) => url.split("?")[0] ?? url;
+interface FakeRequestInit extends Partial<FakeRequest> {
+  readonly resultingClientId?: string;
+}
+
 const urlOf = (input: FetchInput) => (typeof input === "string" ? input : input.url);
 const networkBody = (url: string) => `network: ${url}`;
 const serveFromNetwork: FetchFn = async (input) => new Response(networkBody(urlOf(input)), { status: 200 });
@@ -39,14 +42,14 @@ const serveFromNetwork: FetchFn = async (input) => new Response(networkBody(urlO
 class FakeCache {
   readonly entries = new Map<string, Response>();
 
-  async match(url: string, options: { readonly ignoreSearch?: boolean } = {}): Promise<Response | undefined> {
-    const normalize = options.ignoreSearch === true ? withoutSearch : (value: string) => value;
-    const found = [...this.entries].find(([stored]) => normalize(stored) === normalize(url));
-    return found?.[1].clone();
+  /** Exact addresses only: with ignoreSearch, Chromium opens every saved file on the first lookup (seconds). */
+  async match(input: FetchInput, options: { readonly ignoreSearch?: boolean } = {}): Promise<Response | undefined> {
+    if (options.ignoreSearch === true) throw new Error("ignoreSearch makes Chromium scan the whole copy");
+    return this.entries.get(urlOf(input))?.clone();
   }
 
-  async put(url: string, response: Response): Promise<void> {
-    this.entries.set(url, response);
+  async put(input: FetchInput, response: Response): Promise<void> {
+    this.entries.set(urlOf(input), response);
   }
 }
 
@@ -68,19 +71,31 @@ class FakeCacheStorage {
   }
 }
 
-function loadWorker(options: { readonly manifest?: PrecacheManifest | null; readonly active?: boolean } = {}) {
+/** An open page, as the worker sees it. */
+const fakeClient = (id: string, url: string) => ({ id, url, navigate: vi.fn<(url: string) => Promise<null>>(async () => null) });
+type FakeClient = ReturnType<typeof fakeClient>;
+
+interface WorkerOptions {
+  readonly manifest?: PrecacheManifest | null;
+  readonly active?: boolean;
+  /** This worker is installed and waits for Reload. */
+  readonly waiting?: boolean;
+  readonly clients?: readonly FakeClient[];
+}
+
+function loadWorker(options: WorkerOptions = {}) {
   const handlers = new Map<string, Handler>();
   const storage = new FakeCacheStorage();
   const fetch = vi.fn<FetchFn>(serveFromNetwork);
   const self = {
-    registration: { scope: SCOPE, active: options.active === true ? {} : null },
+    registration: { scope: SCOPE, active: options.active === true ? {} : null, waiting: options.waiting === true ? {} : null },
     addEventListener: (type: string, handler: Handler) => handlers.set(type, handler),
     skipWaiting: vi.fn(async () => undefined),
-    clients: { claim: vi.fn(async () => undefined) },
+    clients: { claim: vi.fn(async () => undefined), matchAll: vi.fn(async () => options.clients ?? []) },
   };
   const manifest = options.manifest === undefined ? MANIFEST : options.manifest;
   const source = manifest === null ? SOURCE : injectPrecacheManifest(SOURCE, manifest);
-  vm.runInNewContext(source, { self, caches: storage, fetch, Response, URL });
+  vm.runInNewContext(source, { self, caches: storage, fetch, Response, URL, setTimeout });
 
   const dispatch = (type: string, event: unknown) => {
     const handler = handlers.get(type);
@@ -92,13 +107,21 @@ function loadWorker(options: { readonly manifest?: PrecacheManifest | null; read
     dispatch(type, { waitUntil: (promise: Promise<unknown>) => (pending = promise) });
     return pending;
   };
-  const request = (url: string, init: Partial<FakeRequest> = {}): Promise<Response> | undefined => {
+  const request = (url: string, init: FakeRequestInit = {}): Promise<Response> | undefined => {
     let responded: Promise<Response> | undefined;
     const fakeRequest: FakeRequest = { url, method: init.method ?? "GET", mode: init.mode ?? "cors" };
-    dispatch("fetch", { request: fakeRequest, respondWith: (response: Promise<Response>) => (responded = response) });
+    dispatch("fetch", {
+      request: fakeRequest,
+      resultingClientId: init.resultingClientId ?? "",
+      respondWith: (response: Promise<Response>) => (responded = response),
+    });
     return responded;
   };
-  const message = (data: unknown) => dispatch("message", { data });
+  const message = (data: unknown) => {
+    let pending: Promise<unknown> = Promise.resolve();
+    dispatch("message", { data, waitUntil: (promise: Promise<unknown>) => (pending = promise) });
+    return pending;
+  };
   return { self, fetch, storage, install: () => lifecycle("install"), activate: () => lifecycle("activate"), request, message };
 }
 
@@ -255,6 +278,111 @@ describe("service worker requests", () => {
     expect(worker.request(`${SCOPE}about/`, { method: "POST" })).toBeUndefined();
     expect(worker.request("https://example.com/other-app/")).toBeUndefined();
     expect(worker.request("https://example.org/clearsweep/")).toBeUndefined();
+  });
+});
+
+/** What an earlier build saved; the update is installed next to it and waits for Reload. */
+const OLD_COPY = "clearsweep-ffffffffffffffff";
+const OLD_STYLES = `${SCOPE}_next/static/chunks/old.css`;
+const PAGE = `${SCOPE}about/`;
+
+describe("service worker update", () => {
+  beforeEach(() => {
+    vi.useFakeTimers();
+  });
+  afterEach(() => {
+    vi.useRealTimers();
+  });
+
+  /** Reload was pressed and the update has taken over; `pages` are open in the browser. */
+  async function takenOver(pages: readonly FakeClient[]) {
+    const worker = loadWorker({ active: true, waiting: true, clients: pages });
+    await (await worker.storage.open(OLD_COPY)).put(OLD_STYLES, new Response("old styles"));
+    await worker.install();
+    const settled = worker.message({ type: "SKIP_WAITING" });
+    await worker.activate();
+    return { worker, settled };
+  }
+
+  it("reopens a page it did not answer itself: that page still shows the old build, or lost its files", async () => {
+    const leftBehind = fakeClient("left-behind", `${PAGE}?from=link#sources`);
+    const { settled } = await takenOver([leftBehind]);
+
+    await vi.runAllTimersAsync();
+    await settled;
+
+    // Without the fragment, or the browser would only scroll.
+    expect(leftBehind.navigate.mock.calls).toEqual([[`${PAGE}?from=link`]]);
+  });
+
+  it("leaves alone the pages it answered, such as the tab that was just reloaded", async () => {
+    const reloaded = fakeClient("reloaded", PAGE);
+    const { worker, settled } = await takenOver([reloaded]);
+    await worker.request(PAGE, { mode: "navigate", resultingClientId: "reloaded" });
+
+    await vi.runAllTimersAsync();
+    await settled;
+
+    expect(reloaded.navigate).not.toHaveBeenCalled();
+  });
+
+  it("gives open pages a moment to reload themselves first", async () => {
+    const page = fakeClient("open", PAGE);
+    await takenOver([page]);
+
+    await vi.advanceTimersByTimeAsync(1000);
+    expect(page.navigate).not.toHaveBeenCalled();
+
+    await vi.runAllTimersAsync();
+    expect(page.navigate).toHaveBeenCalledTimes(1);
+  });
+
+  it("does this once, however often Reload is pressed", async () => {
+    const leftBehind = fakeClient("left-behind", PAGE);
+    const { worker, settled } = await takenOver([leftBehind]);
+    const second = worker.message({ type: "SKIP_WAITING" });
+
+    await vi.runAllTimersAsync();
+    await Promise.all([settled, second]);
+    await Promise.all([worker.message({ type: "SKIP_WAITING" }), vi.runAllTimersAsync()]);
+
+    expect(leftBehind.navigate).toHaveBeenCalledTimes(1);
+  });
+
+  it("carries on when a page is closed meanwhile or the browser cannot reopen it", async () => {
+    const closed = fakeClient("closed", PAGE);
+    closed.navigate.mockRejectedValue(new TypeError("gone"));
+    const other = fakeClient("other", PAGE);
+    const { settled } = await takenOver([closed, other]);
+
+    await vi.runAllTimersAsync();
+
+    await expect(settled).resolves.toBeUndefined();
+    expect(other.navigate).toHaveBeenCalledTimes(1);
+  });
+
+  it("does nothing when an old prompt asks a worker that took over long ago", async () => {
+    const page = fakeClient("open", PAGE);
+    const worker = loadWorker({ active: true, clients: [page] });
+
+    const settled = vi.fn();
+    void worker.message({ type: "SKIP_WAITING" }).then(settled);
+    await vi.runAllTimersAsync();
+
+    // Or the browser would keep the worker alive, waiting for an activation that is long over.
+    expect(settled).toHaveBeenCalled();
+    expect(page.navigate).not.toHaveBeenCalled();
+  });
+
+  it("never reopens anything on a first install", async () => {
+    const page = fakeClient("first-visit", PAGE);
+    const worker = loadWorker({ clients: [page] });
+
+    await worker.install();
+    await worker.activate();
+    await vi.runAllTimersAsync();
+
+    expect(page.navigate).not.toHaveBeenCalled();
   });
 });
 

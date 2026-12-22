@@ -150,6 +150,85 @@ describe("ServiceWorkerRegistration offline status", () => {
   });
 });
 
+describe("ServiceWorkerRegistration update prompt", () => {
+  it("sits outside the footer, whose glass filter would pin it to the end of the page", async () => {
+    const active = new FakeWorker();
+    container.controller = active;
+    container.registration.active = active;
+    container.registration.waiting = new FakeWorker();
+    render(
+      <footer>
+        <ServiceWorkerRegistration basePath="" />
+      </footer>,
+    );
+    await act(async () => {});
+
+    const prompt = screen.getByTestId("update-prompt");
+    expect(prompt.closest("footer")).toBeNull();
+    expect(prompt.parentElement?.parentElement).toBe(document.body);
+    expect(status().closest("footer")).not.toBeNull();
+  });
+
+  it("is announced: its status region is on the page, empty, before an update arrives", async () => {
+    const active = new FakeWorker();
+    const next = new FakeWorker();
+    container.controller = active;
+    container.registration.active = active;
+    render(<ServiceWorkerRegistration basePath="" />);
+    await act(async () => {});
+    const region = document.body.querySelector(":scope > [role=status]");
+    expect(region).toBeEmptyDOMElement();
+    expect(region).toHaveClass("no-print");
+
+    act(() => {
+      container.registration.installing = next;
+      container.registration.dispatchEvent(new Event("updatefound"));
+      next.setState("installed");
+    });
+
+    expect(region).toContainElement(screen.getByRole("button", { name: "Reload" }));
+  });
+});
+
+describe("ServiceWorkerRegistration taking an update", () => {
+  const reload = vi.fn();
+  const takesControl = (worker: FakeWorker) =>
+    act(() => {
+      container.controller = worker;
+      container.dispatchEvent(new Event("controllerchange"));
+    });
+
+  beforeEach(() => {
+    reload.mockClear();
+    vi.stubGlobal("location", { reload });
+  });
+  afterEach(() => {
+    vi.unstubAllGlobals();
+  });
+
+  it("reloads the page once when the new worker takes control", async () => {
+    container.controller = new FakeWorker();
+    render(<ServiceWorkerRegistration basePath="" />);
+    await act(async () => {});
+
+    takesControl(new FakeWorker());
+    takesControl(new FakeWorker());
+
+    expect(reload).toHaveBeenCalledTimes(1);
+  });
+
+  it("does the same on a page left open since the first visit, whose first worker did not reload it", async () => {
+    render(<ServiceWorkerRegistration basePath="" />);
+    await act(async () => {});
+
+    takesControl(new FakeWorker());
+    expect(reload).not.toHaveBeenCalled();
+
+    takesControl(new FakeWorker());
+    expect(reload).toHaveBeenCalledTimes(1);
+  });
+});
+
 describe("ServiceWorkerRegistration without a service worker", () => {
   it("still reports going offline, without claiming a saved copy", async () => {
     Reflect.deleteProperty(navigator, "serviceWorker");

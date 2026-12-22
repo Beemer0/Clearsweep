@@ -140,7 +140,7 @@ docs/                            # PRD.md, SCHEMA.md, CONTENT-WORKFLOW.md, migra
 - The content validation suite (every rule in docs/SCHEMA.md §10) must pass before any merge.
 - Unit: schema refinements, resolver, search normalization and aliases, hazard ordering.
 - Component: hazard-first card order, schematic keyboard and selection, theme toggle, no-profile fallback.
-- E2E (Playwright on static `out/`): search → profile, picker cascade, no-profile → baseline, print field sheet, offline reload, and the accessibility audit (`tests/e2e/accessibility.spec.ts`: axe WCAG 2.2 A/AA in dark and light, landmarks, keyboard-only schematic, 44 px targets, reduced motion).
+- E2E (Playwright on static `out/`): search → profile, picker cascade, no-profile → baseline, print field sheet, offline reload, updating to a newer build (`tests/e2e/update.spec.ts`), and the accessibility audit (`tests/e2e/accessibility.spec.ts`: axe WCAG 2.2 A/AA in dark and light, landmarks, keyboard-only schematic, 44 px targets, reduced motion).
 
 ## Git
 
