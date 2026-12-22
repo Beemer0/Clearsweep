@@ -1,5 +1,5 @@
 import { expect, test, type Locator, type Page } from "@playwright/test";
-import { PROFILE_PATH } from "./paths";
+import { PINNED_PROFILE_PATH, PROFILE_PATH } from "./paths";
 
 /**
  * The site header is sticky, so anything the page scrolls to has to stop below it. A card opens with
@@ -11,6 +11,10 @@ const LG_MIN_PX = 1024;
 const REFLOW_WIDTH_PX = 320;
 /** A target that landed further below the header than this was not scrolled to at all. */
 const MAX_GAP_PX = 64;
+/** About as wide as system fonts get: Verdana on Windows and macOS, its near twin DejaVu Sans on Linux. */
+const WIDE_FONT = 'Verdana, "DejaVu Sans"';
+/** Touch-target minimum (CLAUDE.md UI rules). */
+const MIN_TARGET_PX = 44;
 
 const siteHeader = (page: Page) => page.getByRole("banner");
 
@@ -78,5 +82,20 @@ test("the space the page keeps clear is at least the header's height, down to 32
     const kept = await page.evaluate(() => Number.parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop));
     const header = await siteHeader(page).boundingBox();
     expect(kept, `at ${width} px wide`).toBeGreaterThanOrEqual(header?.height ?? Infinity);
+  }
+});
+
+test("the header fits a 320 px wide screen even when the system font is a wide one", async ({ page }) => {
+  await page.setViewportSize({ width: REFLOW_WIDTH_PX, height: 700 });
+  for (const path of ["/", PROFILE_PATH, PINNED_PROFILE_PATH]) {
+    await page.goto(path);
+    await page.evaluate((font) => document.body.style.setProperty("font-family", font), WIDE_FONT);
+
+    // Not window.innerWidth: on an emulated phone that grows with the overflow and hides it.
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), path).toBeLessThanOrEqual(REFLOW_WIDTH_PX);
+    for (const control of await siteHeader(page).locator("nav a, nav button").all()) {
+      const box = await control.boundingBox();
+      expect(Math.min(box?.width ?? 0, box?.height ?? 0), `${await control.textContent()} on ${path}`).toBeGreaterThanOrEqual(MIN_TARGET_PX);
+    }
   }
 });

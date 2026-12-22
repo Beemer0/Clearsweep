@@ -31,7 +31,7 @@ export function ThemeToggle() {
       type="button"
       onClick={toggle}
       aria-label={dark ? "Switch to light mode" : "Switch to dark mode"}
-      className="inline-flex min-h-11 min-w-11 items-center gap-2 rounded-lg border border-line glass-card px-3 text-sm font-semibold text-ink hover:border-accent"
+      className="inline-flex min-h-11 min-w-11 items-center gap-1 rounded-lg border border-line glass-card px-2 text-sm font-semibold text-ink hover:border-accent xs:gap-2 xs:px-3"
     >
       <span aria-hidden="true">{dark ? "☀" : "☾"}</span>
       {dark ? "Light mode" : "Dark mode"}

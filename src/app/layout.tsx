@@ -40,12 +40,12 @@ export default function RootLayout({ children }: Readonly<{ children: ReactNode 
           Skip to content
         </a>
         <header className="no-print sticky top-0 z-40 border-b border-glass-line glass">
-          <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-2">
+          <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 py-2 xs:gap-4">
             <Link href="/" className="inline-flex min-h-11 items-center text-xl font-bold tracking-tight text-ink">
               ClearSweep
             </Link>
-            <nav aria-label="Site" className="flex items-center gap-2">
-              <Link href={ABOUT_HREF} className="inline-flex min-h-11 items-center rounded-lg px-3 font-semibold text-accent underline">
+            <nav aria-label="Site" className="flex items-center gap-1 xs:gap-2">
+              <Link href={ABOUT_HREF} className="inline-flex min-h-11 items-center rounded-lg px-2 font-semibold text-accent underline xs:px-3">
                 About
               </Link>
               <ThemeToggle />

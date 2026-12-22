@@ -5,6 +5,8 @@
 
 @theme inline {
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* 360 px. Below it the site header closes up its gaps, so a wide system font still fits at 320 px. */
+  --breakpoint-xs: 22.5rem;
   --color-bg: var(--cs-bg);
   --color-surface: var(--cs-surface);
   --color-raised: var(--cs-raised);

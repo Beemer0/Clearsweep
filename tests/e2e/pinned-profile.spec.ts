@@ -140,7 +140,8 @@ test("pins stay 44 px targets clear of each other, with no sideways scrolling, d
       const covered = boxes.some((other, at) => at !== index && Math.abs(box.x - other.x) < box.w - 1 && Math.abs(box.y - other.y) < box.h - 1);
       expect(covered, `pin ${index + 1} overlaps another at ${width} px wide`).toBe(false);
     }
-    expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
+    // Not window.innerWidth: on an emulated phone that grows with the overflow and hides it.
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), `at ${width} px wide`).toBeLessThanOrEqual(width);
   }
 });
 
