@@ -8,6 +8,8 @@ import {
   BASELINE_IDS,
   BODY_TYPES,
   GENERIC_TOOLS,
+  PIN_AREAS,
+  PIN_SIDES,
   POWERTRAINS,
   SAFETY_HAZARDS,
   SOURCE_TYPES,
@@ -26,3 +28,5 @@ export const VoidCategorySchema = z.enum(VOID_CATEGORIES);
 export const AccessLevelSchema = z.enum(ACCESS_LEVELS);
 export const GenericToolSchema = z.enum(GENERIC_TOOLS);
 export const SourceTypeSchema = z.enum(SOURCE_TYPES);
+export const PinAreaSchema = z.enum(PIN_AREAS);
+export const PinSideSchema = z.enum(PIN_SIDES);

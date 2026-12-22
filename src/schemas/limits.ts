@@ -6,5 +6,7 @@ export const SCHEMA_VERSION = 1;
 export const MIN_MODEL_YEAR = 1980;
 export const MAX_MODEL_YEAR = 2100;
 export const SHORT_TEXT_MAX = 120;
+/** A pin's label: one line of the list on a phone. */
+export const PIN_LABEL_MAX = 28;
 export const BODY_TEXT_MAX = 600;
 export const URL_MAX = 2048;

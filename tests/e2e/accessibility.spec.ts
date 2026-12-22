@@ -1,5 +1,6 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
+import { PINNED_PROFILE_PATH } from "./paths";
 
 /**
  * WCAG 2.2 A/AA audit of the static export (CLAUDE.md UI rules): axe on representative pages in
@@ -11,12 +12,12 @@ import { expect, test, type Page } from "@playwright/test";
  */
 test.use({ serviceWorkers: "block" });
 
-const DUAL_POWERTRAIN_PROFILE = "/vehicles/ford/maverick/2022-present-my2022/";
 const PAGES = [
   { path: "/", name: "home page" },
   { path: "/about/", name: "about page" },
   { path: "/baselines/suv/", name: "SUV guide" },
-  { path: DUAL_POWERTRAIN_PROFILE, name: "Maverick profile (gas and hybrid)" },
+  { path: PINNED_PROFILE_PATH, name: "Maverick profile (numbered pins)" },
+  { path: PINNED_PROFILE_PATH, name: "Maverick profile with every part open", openAll: true },
   { path: "/vehicles/chevrolet/tahoe/2021-present-my2021/", name: "Tahoe profile (shared platform)" },
 ] as const;
 
@@ -75,6 +76,16 @@ async function smallTargets(page: Page): Promise<string[]> {
   }, MIN_TARGET_PX);
 }
 
+/** Opens a page, and with `openAll` every collapsed part: axe and the target check skip what is closed. */
+async function openPage(page: Page, { path, openAll = false }: { readonly path: string; readonly openAll?: boolean }): Promise<void> {
+  await page.goto(path);
+  if (!openAll) return;
+  await page.locator("details").evaluateAll((parts) => {
+    for (const part of parts) part.setAttribute("open", "");
+  });
+  await expect(page.locator("article").filter({ visible: true })).toHaveCount(await page.locator("article").count());
+}
+
 test("the audit is live: it reports a planted violation", async ({ page }) => {
   await page.goto("/");
   // Planted on <body>, which React 19 hydration skips over. WebKit can fire load before React
@@ -88,16 +99,17 @@ test("the audit is live: it reports a planted violation", async ({ page }) => {
   expect((await wcagViolations(page)).some((line) => line.startsWith("image-alt"))).toBe(true);
 });
 
-for (const { path, name } of PAGES) {
+for (const target of PAGES) {
+  const { name } = target;
   test(`${name} has no WCAG 2.2 A/AA violations in dark mode`, async ({ page }) => {
-    await page.goto(path);
+    await openPage(page, target);
     await expect(page.locator("html")).toHaveClass(/\bdark\b/);
 
     expect(await wcagViolations(page)).toEqual([]);
   });
 
   test(`${name} has no WCAG 2.2 A/AA violations in light mode`, async ({ page }) => {
-    await page.goto(path);
+    await openPage(page, target);
     await page.getByRole("button", { name: "Switch to light mode" }).click();
     await expect(page.locator("html")).not.toHaveClass(/\bdark\b/);
 
@@ -105,7 +117,7 @@ for (const { path, name } of PAGES) {
   });
 
   test(`${name} has one main landmark, a level-one heading and all content in landmarks`, async ({ page }) => {
-    await page.goto(path);
+    await openPage(page, target);
     const { violations } = await new AxeBuilder({ page }).withRules(LANDMARK_RULES).analyze();
 
     expect(violations.map((violation) => `${violation.id}: ${violation.nodes.map((node) => node.target.join(" ")).join(" | ")}`)).toEqual([]);
@@ -113,7 +125,7 @@ for (const { path, name } of PAGES) {
 
   test(`${name} has no animations or transitions when reduced motion is requested`, async ({ page }) => {
     await page.emulateMedia({ reducedMotion: "reduce" });
-    await page.goto(path);
+    await openPage(page, target);
 
     const moving = await page.evaluate(() =>
       [...document.querySelectorAll("*")].flatMap((element) => {
@@ -126,7 +138,7 @@ for (const { path, name } of PAGES) {
   });
 
   test(`${name} has no controls under ${MIN_TARGET_PX} × ${MIN_TARGET_PX} px`, async ({ page }) => {
-    await page.goto(path);
+    await openPage(page, target);
 
     expect(await smallTargets(page)).toEqual([]);
   });
@@ -140,7 +152,7 @@ test("the skip link is the first stop, at least 44 × 44 px once visible, and mo
   );
   // Anywhere else an unreachable link is a failure, not a skip.
   if (next === null) throw new Error(`no key moves focus to a link in ${browserName} on ${process.platform}`);
-  await page.goto(DUAL_POWERTRAIN_PROFILE);
+  await page.goto(PINNED_PROFILE_PATH);
   await page.keyboard.press(next);
   const skip = page.getByRole("link", { name: "Skip to content" });
   await expect(skip).toBeFocused();
@@ -160,7 +172,7 @@ test("the skip link is the first stop, at least 44 × 44 px once visible, and mo
 });
 
 test("the schematic works by keyboard alone: Tab to a zone, select it, then clear it", async ({ page }) => {
-  await page.goto(DUAL_POWERTRAIN_PROFILE);
+  await page.goto(PINNED_PROFILE_PATH);
   const status = page.getByRole("status").filter({ hasText: /^Showing \d+ of \d+ inspection areas/ });
   const total = Number((await status.textContent())?.match(/of (\d+)/)?.[1]);
   const allShown = new RegExp(`^Showing ${total} of ${total} inspection areas`);

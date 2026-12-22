@@ -4,6 +4,8 @@ export type HazardTone = "danger" | "warning" | "none";
 
 export interface HazardInfo {
   readonly label: string;
+  /** For one-line rows and pins, where the full label does not fit. */
+  readonly shortLabel: string;
   /** 1 = most severe (docs/SCHEMA.md §3.2). */
   readonly severity: 1 | 2 | 3 | 4 | 5 | 6 | 7;
   readonly tone: HazardTone;
@@ -14,6 +16,7 @@ export interface HazardInfo {
 export const HAZARDS: Readonly<Record<SafetyHazard, HazardInfo>> = {
   ev_high_voltage: {
     label: "High voltage",
+    shortLabel: "High voltage",
     severity: 1,
     tone: "danger",
     caution:
@@ -21,6 +24,7 @@ export const HAZARDS: Readonly<Record<SafetyHazard, HazardInfo>> = {
   },
   srs_airbag_wiring: {
     label: "Airbag / SRS",
+    shortLabel: "Airbag",
     severity: 2,
     tone: "danger",
     caution:
@@ -28,30 +32,35 @@ export const HAZARDS: Readonly<Record<SafetyHazard, HazardInfo>> = {
   },
   fuel_lines: {
     label: "Fuel lines / tank",
+    shortLabel: "Fuel",
     severity: 3,
     tone: "danger",
     caution: "Fuel lines or tank nearby. No cutting, prying or spark sources. Stop if you smell fuel or see a leak.",
   },
   hot_components: {
     label: "Hot components",
+    shortLabel: "Hot parts",
     severity: 4,
     tone: "warning",
     caution: "Exhaust, engine or electrical parts may be hot. Let them cool; wear gloves.",
   },
   blind_reach_sharps: {
     label: "Blind reach: possible sharps",
+    shortLabel: "Possible sharps",
     severity: 5,
     tone: "warning",
     caution: "Blind space. Look before you reach: light, mirror or borescope first. Hidden needles or blades may be present.",
   },
   sharp_sheet_metal: {
     label: "Sharp sheet metal",
+    shortLabel: "Sharp metal",
     severity: 6,
     tone: "warning",
     caution: "Unfinished sheet-metal edges. Wear cut-resistant gloves.",
   },
   none_noted: {
     label: "No hazard documented",
+    shortLabel: "No hazard documented",
     severity: 7,
     tone: "none",
     caution: "No specific hazard documented for this location. Use standard precautions.",

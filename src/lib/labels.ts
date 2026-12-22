@@ -2,6 +2,7 @@ import type {
   AccessLevel,
   BaselineId,
   GenericTool,
+  Powertrain,
   VerificationLevel,
   VoidCategory,
   ZoneId,
@@ -84,6 +85,9 @@ export const BODY_TYPE_LABELS: Readonly<Record<BaselineId, string>> = {
   cargo_van: "Cargo Van",
   ev_hybrid: "EV / Hybrid",
 };
+
+/** Plain words for the powertrain choice on pinned pages. */
+export const POWERTRAIN_LABELS: Readonly<Record<Powertrain, string>> = { ICE: "Engine only", Hybrid: "Hybrid", EV: "Electric" };
 
 /** "1 inspection area", "3 inspection areas" */
 export function countLabel(count: number, singular: string, plural = `${singular}s`): string {

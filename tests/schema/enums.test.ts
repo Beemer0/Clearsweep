@@ -7,6 +7,8 @@ import type {
   BaselineId,
   BodyType,
   GenericTool,
+  PinArea,
+  PinSide,
   Powertrain,
   SafetyHazard,
   SourceType,
@@ -33,6 +35,8 @@ describe("enum schemas", () => {
     ["AccessLevelSchema", enums.ACCESS_LEVELS],
     ["GenericToolSchema", enums.GENERIC_TOOLS],
     ["SourceTypeSchema", enums.SOURCE_TYPES],
+    ["PinAreaSchema", enums.PIN_AREAS],
+    ["PinSideSchema", enums.PIN_SIDES],
   ] as const)("%s accepts exactly its array's values", (name, values) => {
     expect(schemas[name].options).toEqual(values);
   });
@@ -48,6 +52,8 @@ describe("enum schemas", () => {
     expectTypeOf<z.infer<typeof schemas.AccessLevelSchema>>().toEqualTypeOf<AccessLevel>();
     expectTypeOf<z.infer<typeof schemas.GenericToolSchema>>().toEqualTypeOf<GenericTool>();
     expectTypeOf<z.infer<typeof schemas.SourceTypeSchema>>().toEqualTypeOf<SourceType>();
+    expectTypeOf<z.infer<typeof schemas.PinAreaSchema>>().toEqualTypeOf<PinArea>();
+    expectTypeOf<z.infer<typeof schemas.PinSideSchema>>().toEqualTypeOf<PinSide>();
   });
 });
 

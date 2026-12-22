@@ -73,13 +73,14 @@ src/
   app/                           # routes: /, /about/, /baselines/[bodyType]/, /vehicles/[make]/[model]/[gen]/ (docs/SCHEMA.md §9)
   app/globals.css                # theme tokens (dark default, light opt-in) + print field-sheet styles
   components/                    # Omnibox, VehiclePicker, ProfileDirectory, VehicleDiagram, VoidCard, ZoneFilters, InspectionView, VehicleInspectionView, …
+                                 # pinned vehicle pages: PinnedInspectionView, PinnedSchematic, AreaRow; shared with the classic page: SchematicLayers, CardParts, useInspection
   schemas/                       # Zod schemas, one module per entity; catalog.ts re-exports all. enums.ts and limits.ts hold no Zod (client-safe); enum-schemas.ts builds the Zod enums
   lib/content/                   # reading + validation (V/X rules); repository.ts is the server-only loader
   lib/catalog.ts                 # build-time catalog: merged voids per page + client search dataset (server-only)
   lib/resolve.ts                 # merge precedence vehicle → platform → baseline
-  lib/baseline-voids.ts          # the 6 baselines bundled once for the client; only VehicleInspectionView imports it, so guide pages skip it
+  lib/baseline-voids.ts          # the 6 baselines bundled once for the client; only VehicleInspectionView and PinnedInspectionView import it, so guide pages skip it
   lib/search.ts, search-dataset.ts, normalize.ts   # client search (MiniSearch), dataset builder, compact()
-  lib/filters.ts, diagram.ts     # card filters; schematic geometry
+  lib/filters.ts, diagram.ts, pins.ts   # card filters; schematic geometry; numbered pins
   lib/hazards.ts, labels.ts      # hazard severity/tone/caution copy; user-facing labels
   lib/coverage.ts                # About page counts: profiles, voids by level, due for re-review
   lib/build/                     # postbuild steps: flatten-segments, csp, precache
@@ -127,6 +128,7 @@ docs/                            # PRD.md, SCHEMA.md, CONTENT-WORKFLOW.md, migra
 - Touch targets ≥ 44×44 px, including SVG zone regions, chips, and picker options. No hover-only interactions.
 - Split pane (schematic + zone list | cards) at `lg` (≥ 1024 px) for laptops; stacked on phones.
 - Void card order: hazard banner → title / zone / verification badge → location → access level → inspection steps → tamper indicators → source. Hazards never move down.
+- Pinned vehicle pages (every model-specific void has a `pin`): one closed row per void that names all its hazards; opening it shows the hazard banner first. A pin's side comes only from the cited source, else `not_stated` (dashed). Whatever is closed on screen prints open (`print-open`).
 - Never convey meaning by color alone: hazards and badges use icon + text + color.
 - WCAG 2.2 AA minimum. Schematic regions are keyboard operable (`role="button"`, `tabIndex={0}`, `aria-pressed`, Enter/Space).
 - Any new card field is also added to the print field-sheet stylesheet.

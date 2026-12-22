@@ -198,6 +198,12 @@ body::after {
   stroke-width: 12;
 }
 
+.pin-link:focus-visible circle {
+  stroke: var(--cs-focus);
+  stroke-width: 16;
+  stroke-dasharray: none;
+}
+
 /*
  * Filter panel (InspectionView): a closed, bordered <details> on phones. From lg (64rem) the sidebar
  * has room, so the card, the summary and the padding go and the content shows. Browsers without
@@ -298,6 +304,28 @@ html {
 
   .print-avoid-break {
     break-inside: avoid;
+  }
+
+  /* Pinned vehicle pages: every collapsed part prints open, without its on-screen control line.
+     Browsers without ::details-content open them from useOpenForPrint instead; a part still closed
+     there keeps its line, so paper never loses a row's number, name and hazards. */
+  .print-open[open] > summary {
+    display: none;
+  }
+
+  @supports selector(::details-content) {
+    .print-open > summary {
+      display: none;
+    }
+
+    .print-open::details-content {
+      display: block;
+      content-visibility: visible;
+    }
+  }
+
+  a.pin-link {
+    text-decoration: none;
   }
 
   .print-diagram svg {

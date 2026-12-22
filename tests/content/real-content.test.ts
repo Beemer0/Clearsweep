@@ -12,4 +12,20 @@ describe("committed content", () => {
 
     expect(result.errors).toEqual([]);
   });
+
+  it("only pins a side that the entry's own location, summary or citations state", () => {
+    const { files, errors, warnings } = readContentFiles(path.join(process.cwd(), "content"));
+    const { content } = validateContent(files, errors, warnings);
+    const STATED = { driver: /driver/i, passenger: /passenger/i, center: /between the front seats|center of/i } as const;
+    const sided = [...(content?.vehicles ?? []), ...(content?.platforms ?? [])].flatMap((file) =>
+      file.data.voids.flatMap((entry) => (entry.pin === undefined || entry.pin.side === "not_stated" ? [] : [{ entry, side: entry.pin.side }])),
+    );
+    expect(sided.length).toBeGreaterThan(0);
+
+    const unsupported = sided.filter(({ entry, side }) => {
+      const citations = [entry.source, ...(entry.additionalSources ?? [])].map((source) => source.reference ?? "");
+      return !STATED[side].test([...entry.locationPath, entry.summary, ...citations].join("\n"));
+    });
+    expect(unsupported.map(({ entry }) => entry.id)).toEqual([]);
+  });
 });

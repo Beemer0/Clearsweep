@@ -1,5 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-import { PROFILE_PATH } from "./paths";
+import { PINNED_PROFILE_PATH, PROFILE_PATH } from "./paths";
 
 /**
  * Guards for the glass surfaces (src/app/globals.css).
@@ -35,15 +35,17 @@ async function backgroundAlphas(page: Page, selector: string): Promise<number[]>
 }
 
 for (const theme of ["dark", "light"] as const) {
-  test(`every hazard surface stays fully opaque in ${theme} mode`, async ({ page }) => {
-    await page.goto(PROFILE_PATH);
-    if (theme === "light") await page.getByRole("button", { name: "Switch to light mode" }).click();
-    await expect(page.locator("html")).toHaveClass(theme === "dark" ? /\bdark\b/ : /^(?!.*\bdark\b).*$/);
+  for (const path of [PROFILE_PATH, PINNED_PROFILE_PATH] as const) {
+    test(`every hazard surface stays fully opaque in ${theme} mode on ${path}`, async ({ page }) => {
+      await page.goto(path);
+      if (theme === "light") await page.getByRole("button", { name: "Switch to light mode" }).click();
+      await expect(page.locator("html")).toHaveClass(theme === "dark" ? /\bdark\b/ : /^(?!.*\bdark\b).*$/);
 
-    const alphas = await backgroundAlphas(page, HAZARD_SURFACES);
-    expect(alphas.length).toBeGreaterThan(0);
-    expect(alphas.filter((alpha) => alpha !== OPAQUE)).toEqual([]);
-  });
+      const alphas = await backgroundAlphas(page, HAZARD_SURFACES);
+      expect(alphas.length).toBeGreaterThan(0);
+      expect(alphas.filter((alpha) => alpha !== OPAQUE)).toEqual([]);
+    });
+  }
 }
 
 test("the printed field sheet carries no glass: no backdrop-filter and no backdrop layers", async ({ page }) => {

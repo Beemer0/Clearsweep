@@ -50,6 +50,33 @@ describe("VoidSchema", () => {
     });
   });
 
+  describe("pin (V13)", () => {
+    const pin = { area: "cargo_area", side: "not_stated", label: "Floor bin" } as const;
+
+    it("accepts a pin in the void's own zone, and no pin at all", () => {
+      expect(VoidSchema.safeParse(makeVoid({ pin })).success).toBe(true);
+      expect(VoidSchema.safeParse(makeVoid()).success).toBe(true);
+    });
+
+    it("rejects a pin area that belongs to another zone", () => {
+      expect(rulesOf(VoidSchema.safeParse(makeVoid({ pin: { ...pin, area: "rear_seat" } })))).toEqual(["V13"]);
+    });
+
+    it("rejects a pin on general anatomy, which describes no particular vehicle", () => {
+      const entry = makeVoid({ verificationLevel: "general_anatomy", source: generalSource(), pin });
+      expect(rulesOf(VoidSchema.safeParse(entry))).toEqual(["V13"]);
+    });
+
+    it("needs the side spelled out, even when the source does not state it", () => {
+      expect(VoidSchema.safeParse({ ...makeVoid(), pin: { area: "cargo_area", label: "Floor bin" } }).success).toBe(false);
+    });
+
+    it("keeps the label short enough for one line of the list", () => {
+      expect(VoidSchema.safeParse(makeVoid({ pin: { ...pin, label: "x".repeat(29) } })).success).toBe(false);
+      expect(VoidSchema.safeParse(makeVoid({ pin: { ...pin, label: " " } })).success).toBe(false);
+    });
+  });
+
   it("rejects fastener notes unless oem_documented (V6)", () => {
     const entry = makeVoid({
       verificationLevel: "community_verified",
@@ -69,6 +96,22 @@ describe("VoidSchema", () => {
       ["an id that looks like a card heading", makeVoid({ id: "glovebox-title" })],
     ])("rejects %s", (_label, entry) => {
       expect(rulesOf(VoidSchema.safeParse(entry))).toContain("V7");
+    });
+  });
+
+  describe("number of additional sources", () => {
+    const sources = (count: number) =>
+      Array.from({ length: count }, (_, index) => oemSource({ url: `https://example.com/specs/${index}.pdf` }));
+
+    it("accepts seven, enough for one spec sheet per model year next to the guides and manuals", () => {
+      expect(VoidSchema.safeParse(makeVoid({ additionalSources: sources(7) })).success).toBe(true);
+    });
+
+    it("rejects eight", () => {
+      const result = VoidSchema.safeParse(makeVoid({ additionalSources: sources(8) }));
+
+      expect(result.success).toBe(false);
+      expect(result.error?.issues[0]?.path).toEqual(["additionalSources"]);
     });
   });
 

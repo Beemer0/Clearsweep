@@ -1,7 +1,8 @@
 import { expect, test, type Page } from "@playwright/test";
+import { dropDetailsContentRules } from "./older-engine";
+import { PINNED_PROFILE_PATH, PROFILE_PATH } from "./paths";
 
 /** Home directory chips, the phone filter disclosure, the live breakdown and the back link. */
-const VEHICLE_PAGE = "/vehicles/ford/maverick/2022-present-my2022/";
 const LG_MIN_PX = 1024;
 /**
  * Clipboard permissions as each engine names them. Writing on a click needs no grant in Firefox or
@@ -43,7 +44,7 @@ test("the static home page HTML already holds every profile link", async ({ requ
 });
 
 test("filters sit open in the sidebar on laptops and behind a summary on phones", async ({ page }) => {
-  await page.goto(VEHICLE_PAGE);
+  await page.goto(PROFILE_PATH);
   const summary = page.locator("summary", { hasText: "Filter inspection areas" });
   const reset = page.getByRole("button", { name: "Reset filters" });
 
@@ -64,21 +65,8 @@ test("filters sit open in the sidebar on laptops and behind a summary on phones"
 });
 
 test("without ::details-content (Safari before 18.4), the filters stay behind a bordered summary at every width", async ({ page }) => {
-  await page.goto(VEHICLE_PAGE);
-  // Every engine Playwright ships supports ::details-content, so play an older one: drop the
-  // globals.css @supports block that opens the panel on laptops.
-  const removed = await page.evaluate(() => {
-    const strip = (owner: CSSStyleSheet | CSSGroupingRule): number =>
-      [...owner.cssRules].reduceRight((count, rule, index) => {
-        if (rule instanceof CSSSupportsRule && rule.conditionText.includes("::details-content")) {
-          owner.deleteRule(index);
-          return count + 1;
-        }
-        return rule instanceof CSSGroupingRule ? count + strip(rule) : count;
-      }, 0);
-    return [...document.styleSheets].reduce((count, sheet) => count + strip(sheet), 0);
-  });
-  expect(removed).toBe(1);
+  await page.goto(PROFILE_PATH);
+  await dropDetailsContentRules(page);
   const disclosure = page.locator(".filter-disclosure");
   const summary = disclosure.locator("summary", { hasText: "Filter inspection areas" });
   const reset = page.getByRole("button", { name: "Reset filters" });
@@ -93,7 +81,7 @@ test("without ::details-content (Safari before 18.4), the filters stay behind a 
 });
 
 test("the live count splits model-specific from baseline areas and follows the diagram", async ({ page }) => {
-  await page.goto(VEHICLE_PAGE);
+  await page.goto(PROFILE_PATH);
   const status = page.getByRole("status").filter({ hasText: /inspection areas/ });
   await expect(status).toHaveText(/^Showing (\d+) of \1 inspection areas \(\d+ model-specific · \d+ baseline\)\.$/);
   const before = await status.textContent();
@@ -105,7 +93,7 @@ test("the live count splits model-specific from baseline areas and follows the d
 });
 
 test("Back to diagram returns from the last card to the schematic, and stays off paper", async ({ page }) => {
-  await page.goto(VEHICLE_PAGE);
+  await page.goto(PROFILE_PATH);
   const back = page.getByRole("link", { name: "Back to diagram" });
   await back.scrollIntoViewIfNeeded();
   expect((await back.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
@@ -119,7 +107,7 @@ test("Back to diagram returns from the last card to the schematic, and stays off
 });
 
 test("a vehicle page's static HTML already holds its guide cards, scoped to its powertrains", async ({ request }) => {
-  const html = await (await request.get(VEHICLE_PAGE)).text();
+  const html = await (await request.get(PINNED_PROFILE_PATH)).text();
 
   expect(html).toContain('id="pickup-exhaust-system"');
   expect(html).toContain('id="hv-battery-center-console"');
@@ -152,7 +140,7 @@ test("search: arrow keys pick a result, Enter opens it, and Clear empties the bo
 });
 
 test("Find on this page narrows the cards and the count, and Clear brings them back", async ({ page }) => {
-  await page.goto(VEHICLE_PAGE);
+  await page.goto(PROFILE_PATH);
   const summary = page.locator("summary", { hasText: "Filter inspection areas" });
   if (await summary.isVisible()) await summary.click();
   const status = page.getByRole("status").filter({ hasText: /inspection areas/ });
@@ -175,7 +163,7 @@ test("Find on this page narrows the cards and the count, and Clear brings them b
 test("Copy link on a card copies its full URL and moves the address to the card", async ({ page, context, browserName }) => {
   const permissions = CLIPBOARD_PERMISSIONS[browserName] ?? [];
   if (permissions.length > 0) await context.grantPermissions([...permissions]);
-  await page.goto(VEHICLE_PAGE);
+  await page.goto(PROFILE_PATH);
   const card = page.locator("article").first();
   const id = await card.getAttribute("id");
   const copy = card.getByRole("link", { name: /^Copy link to / });
@@ -186,7 +174,7 @@ test("Copy link on a card copies its full URL and moves the address to the card"
   await expect(page).toHaveURL(new RegExp(`#${id}$`));
   await expect(card.getByRole("link", { name: /^Copied link to / })).toHaveText("Copied");
   const copied = await page.evaluate(() => navigator.clipboard.readText());
-  expect(copied).toBe(`${new URL(page.url()).origin}${VEHICLE_PAGE}#${id}`);
+  expect(copied).toBe(`${new URL(page.url()).origin}${PROFILE_PATH}#${id}`);
   await expect(card.getByRole("link", { name: /^Copy link to / })).toHaveText("Copy link", { timeout: 4000 });
 });
 

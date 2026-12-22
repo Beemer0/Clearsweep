@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
+import { renderToStaticMarkup } from "react-dom/server";
 import { beforeEach, describe, expect, it } from "vitest";
 import { SafetyBriefing } from "@/components/SafetyBriefing";
 import "../support/dom";
@@ -52,6 +53,36 @@ describe("SafetyBriefing", () => {
     expect(toggleButton()).toHaveAttribute("aria-expanded", "false");
     expect(localStorage).toHaveLength(0);
     expect(sessionStorage).toHaveLength(0);
+  });
+
+  it("starts closed in its compact form, with the short advice in place of the checklist", async () => {
+    render(<SafetyBriefing highVoltage compact />);
+    const short = screen.getByText(/^Gloves on\. Look before you reach\./);
+
+    expect(toggleButton()).toHaveAttribute("aria-expanded", "false");
+    expect(short).toHaveClass("no-print");
+    expect(short).toHaveTextContent("Treat airbags and high voltage as live.");
+    expect(screen.getByText(/a silent vehicle may still be on/)).toBeInTheDocument();
+    expect(controlledList()).toHaveClass("hidden", "print:block");
+
+    await userEvent.setup().click(toggleButton());
+
+    expect(controlledList()).not.toHaveClass("hidden");
+    expect(screen.queryByText(/^Gloves on\./)).toBeNull();
+  });
+
+  it("spells the compact checklist out for a reader without JavaScript, who cannot open it", () => {
+    const html = (compact: boolean) => renderToStaticMarkup(<SafetyBriefing highVoltage compact={compact} />);
+
+    expect(html(true).match(/<noscript>.*<\/noscript>/)?.[0]).toMatch(/Identify the powertrain.*unless the OEM emergency response guide says otherwise/);
+    expect(html(false)).not.toContain("<noscript>");
+  });
+
+  it("does not carry the compact form's closed start over to other pages", () => {
+    render(<SafetyBriefing highVoltage compact />).unmount();
+    render(<SafetyBriefing highVoltage />);
+
+    expect(toggleButton()).toHaveAttribute("aria-expanded", "true");
   });
 
   it("keeps the high-voltage warning outside what the toggle hides", async () => {

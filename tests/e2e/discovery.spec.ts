@@ -1,7 +1,7 @@
 import { expect, test } from "@playwright/test";
+import { PINNED_PROFILE_PATH } from "./paths";
 
 /** Install icons, crawler files and share metadata in the built export (static files only). */
-const VEHICLE_PAGE = "/vehicles/ford/maverick/2022-present-my2022/";
 const PNG_ICONS = [
   { url: "/icon-192.png", size: 192 },
   { url: "/icon-512.png", size: 512 },
@@ -33,7 +33,7 @@ test("robots.txt allows crawling and sitemap.xml is a valid sitemap document", a
 });
 
 test("a vehicle page describes itself factually for search results and link previews", async ({ page }) => {
-  await page.goto(VEHICLE_PAGE);
+  await page.goto(PINNED_PROFILE_PATH);
   const description = await page.locator('meta[name="description"]').getAttribute("content");
 
   expect(description).toMatch(/^Ford Maverick 2022–present: Pickup Truck, ICE \/ Hybrid\. \d+ verified model-specific inspection areas? with cited sources/);

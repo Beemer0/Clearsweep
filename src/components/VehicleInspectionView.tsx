@@ -12,8 +12,9 @@ interface Props extends Omit<InspectionViewProps, "voids" | "isVehiclePage"> {
 
 /**
  * A vehicle profile's inspection view: its model-specific cards, then the guide cards it inherits,
- * taken from the six baselines bundled once into the client (src/lib/baseline-voids.ts). Only this
- * component imports that bundle, so guide pages, which serialize their own cards, do not load it.
+ * taken from the six baselines bundled once into the client (src/lib/baseline-voids.ts). Only the
+ * vehicle views (this and PinnedInspectionView) import that bundle, so guide pages, which serialize
+ * their own cards, do not load it.
  */
 export function VehicleInspectionView({ modelVoids, bodyType, powertrains, ...rest }: Props) {
   const voids = useMemo(() => [...modelVoids, ...baselineVoidsFor(bodyType, powertrains)], [modelVoids, bodyType, powertrains]);

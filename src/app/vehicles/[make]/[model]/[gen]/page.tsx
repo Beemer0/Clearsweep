@@ -2,12 +2,14 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { VehicleInspectionView } from "@/components/VehicleInspectionView";
 import { PageHeader } from "@/components/PageHeader";
-import { PlatformSiblings } from "@/components/PlatformSiblings";
+import { Chevron } from "@/components/Chevron";
+import { PinnedInspectionView } from "@/components/PinnedInspectionView";
+import { ProfileFacts } from "@/components/ProfileFacts";
 import { SafetyBriefing } from "@/components/SafetyBriefing";
-import { SourceCitation } from "@/components/SourceCitation";
 import { findBaselineEntry, findProfile, getCatalog } from "@/lib/catalog";
 import { BODY_TYPE_LABELS, ZONE_LABELS, formatYears } from "@/lib/labels";
 import { pageMetadata, vehicleDescription } from "@/lib/page-metadata";
+import { hasPins } from "@/lib/pins";
 import { ZONE_IDS, hasHighVoltage, type ZoneId } from "@/schemas/enums";
 
 interface Params {
@@ -45,35 +47,47 @@ export default async function VehiclePage({ params }: { params: Promise<Params> 
   const zoneText = (pick: (zone: ZoneId) => string) =>
     Object.fromEntries(ZONE_IDS.map((zone) => [zone, pick(zone)])) as Record<ZoneId, string>;
   const highVoltage = hasHighVoltage(profile.powertrains);
+  // Profiles move to the pinned page as their pins are added; X11 keeps a profile from being half done.
+  const pinned = hasPins(entry.modelVoids);
+  const inspection = {
+    bodyType: profile.bodyType,
+    highVoltage,
+    modelVoids: entry.modelVoids,
+    zoneLabels: zoneText((zone) => baseline?.zones[zone].label ?? ZONE_LABELS[zone]),
+    zoneOverviews: zoneText((zone) => baseline?.zones[zone].overview ?? ""),
+    powertrains: profile.powertrains,
+  };
 
   return (
-    <main className="mx-auto max-w-6xl space-y-8 px-4 py-6">
+    <main className={`mx-auto max-w-6xl px-4 py-6 ${pinned ? "space-y-4" : "space-y-8"}`}>
       <PageHeader
+        compact={pinned}
         eyebrow={`Vehicle profile · ${BODY_TYPE_LABELS[profile.bodyType]}`}
         title={`${entry.makeName} ${entry.modelName} ${formatYears(profile.generation.yearStart, profile.generation.yearEnd)}`}
       >
-        <dl className="grid gap-x-6 gap-y-2 text-ink sm:grid-cols-2 lg:grid-cols-4">
-          <div><dt className="text-sm text-muted">Generation</dt><dd className="font-semibold">{profile.generation.label}</dd></div>
-          <div><dt className="text-sm text-muted">Powertrains</dt><dd className="font-semibold">{profile.powertrains.join(", ")}</dd></div>
-          <div><dt className="text-sm text-muted">Platform</dt><dd className="font-semibold">{entry.platformName ?? "None listed"}<PlatformSiblings siblings={entry.platformSiblings} /></dd></div>
-          <div><dt className="text-sm text-muted">Last reviewed</dt><dd className="font-semibold">{profile.lastReviewed}</dd></div>
-        </dl>
-        <details className="rounded-xl border border-glass-line glass p-3">
-          <summary className="min-h-11 cursor-pointer content-center font-semibold text-ink">Identity sources (generation, years, powertrains)</summary>
-          <ul className="mt-2 space-y-1">
-            {profile.identitySources.map((source, index) => <SourceCitation key={`${index}-${source.title}`} source={source} />)}
-          </ul>
-        </details>
+        {pinned ? (
+          <p className="text-sm text-muted">
+            {BODY_TYPE_LABELS[profile.bodyType]}
+            <span className="hidden print:inline"> · {profile.powertrains.join(" / ")}</span> · Last reviewed {profile.lastReviewed}
+          </p>
+        ) : (
+          <ProfileFacts entry={entry} />
+        )}
       </PageHeader>
-      <SafetyBriefing highVoltage={highVoltage} />
-      <VehicleInspectionView
-        bodyType={profile.bodyType}
-        highVoltage={highVoltage}
-        modelVoids={entry.modelVoids}
-        zoneLabels={zoneText((zone) => baseline?.zones[zone].label ?? ZONE_LABELS[zone])}
-        zoneOverviews={zoneText((zone) => baseline?.zones[zone].overview ?? "")}
-        powertrains={profile.powertrains}
-      />
+      <SafetyBriefing highVoltage={highVoltage} compact={pinned} />
+      {pinned ? <PinnedInspectionView {...inspection} /> : <VehicleInspectionView {...inspection} />}
+      {pinned && (
+        <details className="print-open group/about rounded-xl border-2 border-line glass">
+          <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 px-4 font-bold text-ink [&::-webkit-details-marker]:hidden">
+            <h2>About this profile</h2>
+            <Chevron className="group-open/about:rotate-180" />
+          </summary>
+          <div className="space-y-3 p-4 pt-1">
+            <p className="hidden text-2xl font-bold text-ink print:block">About this profile</p>
+            <ProfileFacts entry={entry} listSources />
+          </div>
+        </details>
+      )}
     </main>
   );
 }

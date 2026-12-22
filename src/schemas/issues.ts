@@ -7,8 +7,8 @@ import type { z } from "zod";
  * - `layout`: the file is somewhere the content layout does not allow
  */
 export const RULE_CODES = [
-  "V1", "V2", "V3", "V4", "V5", "V6", "V7", "V8", "V9", "V10", "V11", "V12",
-  "X1", "X2", "X3", "X4", "X5", "X6", "X7", "X8", "X9", "X10",
+  "V1", "V2", "V3", "V4", "V5", "V6", "V7", "V8", "V9", "V10", "V11", "V12", "V13",
+  "X1", "X2", "X3", "X4", "X5", "X6", "X7", "X8", "X9", "X10", "X11",
   "schema", "json", "layout",
 ] as const;
 export type RuleCode = (typeof RULE_CODES)[number];

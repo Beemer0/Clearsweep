@@ -81,6 +81,23 @@ export const OEM_SOURCE_TYPES = [
 export const SOURCE_TYPES = [...OEM_SOURCE_TYPES, "general_reference", "field_note"] as const;
 export type SourceType = (typeof SOURCE_TYPES)[number];
 
+/** Where a pin points along the vehicle. Each area belongs to one zone. */
+export const PIN_AREAS = ["instrument_panel", "front_console", "rear_seat", "cargo_area", "under_cabin", "under_rear"] as const;
+export type PinArea = (typeof PIN_AREAS)[number];
+
+export const PIN_AREA_ZONES: Readonly<Record<PinArea, ZoneId>> = {
+  instrument_panel: "dash_console",
+  front_console: "dash_console",
+  rear_seat: "cabin_seats_floor",
+  cargo_area: "cargo_trunk_quarters",
+  under_cabin: "undercarriage_bumpers",
+  under_rear: "undercarriage_bumpers",
+};
+
+/** Which side a pin points to. `not_stated` when the cited sources do not say: never guess one. */
+export const PIN_SIDES = ["driver", "center", "passenger", "not_stated"] as const;
+export type PinSide = (typeof PIN_SIDES)[number];
+
 const OEM_SOURCE_TYPE_SET: ReadonlySet<SourceType> = new Set(OEM_SOURCE_TYPES);
 
 export function isOemSourceType(type: SourceType): boolean {

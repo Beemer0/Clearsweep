@@ -87,6 +87,10 @@ export const SourceType = z.enum([
   "oem_owners_manual", "oem_service_manual", "oem_body_repair_manual",
   "oem_emergency_response_guide", "oem_press_material", "general_reference", "field_note",
 ]);
+export const PinArea = z.enum([
+  "instrument_panel", "front_console", "rear_seat", "cargo_area", "under_cabin", "under_rear",
+]);
+export const PinSide = z.enum(["driver", "center", "passenger", "not_stated"]);
 ```
 
 ### 3.1 `ZoneId`: six zones, 1:1 with SVG regions
@@ -155,6 +159,21 @@ Generic tools only, never sizes. Sizes belong in `fastenerNotes`, which only `oe
 | `general_reference` | Published general reference on vehicle construction or safety | `general_anatomy` |
 | `field_note` | Maintainer's scrubbed field note | `community_verified` |
 
+### 3.10 `PinArea` and `PinSide`
+
+Where a numbered pin points on the schematic (§6). Each area belongs to one zone, and a void's pin must use an area of its own zone (V13).
+
+| `PinArea` | Zone |
+|---|---|
+| `instrument_panel` | `dash_console` |
+| `front_console` | `dash_console` |
+| `rear_seat` | `cabin_seats_floor` |
+| `cargo_area` | `cargo_trunk_quarters` |
+| `under_cabin` | `undercarriage_bumpers` |
+| `under_rear` | `undercarriage_bumpers` |
+
+`PinSide` is `driver`, `center`, `passenger` or `not_stated`. Use a side only when the void's cited sources state it; otherwise `not_stated`, which the page shows as a dashed pin. Never infer one from what is usual, or from a drawing nobody checked.
+
 ## 4. Entities
 
 ### 4.1 Primitives
@@ -197,6 +216,11 @@ export const Void = z.object({
   zone: ZoneId,
   category: VoidCategory,                             // oem_storage | oem_cavity | common_inspection_area
   locationPath: z.array(ShortText).min(1).max(5),     // ["Cargo area", "Floor", "Storage bin"]
+  pin: z.object({                                     // platforms and vehicles only; all or none (X11)
+    area: PinArea,
+    side: PinSide,                                    // "not_stated" unless the cited sources say
+    label: z.string().min(1).max(28),                 // short name for its row; `title` says it in full
+  }).strict().optional(),
   summary: BodyText,                                  // where it is, in plain words
   safetyHazards: z.array(SafetyHazard),               // ≥ 1, checked by V3
   safetyNote: BodyText.optional(),                    // void-specific caution, covered by a cited source
@@ -213,12 +237,12 @@ export const Void = z.object({
   }).strict().optional(),                             // omitted = whole generation, all powertrains
   verificationLevel: VerificationLevel,
   source: Source,                                     // primary citation
-  additionalSources: z.array(Source).max(4).optional(), // e.g. for a hazard the primary does not cover
+  additionalSources: z.array(Source).max(7).optional(), // e.g. for a hazard the primary does not cover
   lastVerified: IsoDate,
 }).strict();
 ```
 
-Card display order is fixed (PRD FR-6): hazard banner (with `safetyNote`) → title, `locationPath`, origin / category / verification badges → `summary` → access, tools, applies-to → `inspectionSteps` → normal vs anomaly indicators → sources. Every statement on a card must be supported by `source` or one of `additionalSources`.
+Card display order is fixed (PRD FR-6): hazard banner (with `safetyNote`) → title, `locationPath`, origin / category / verification badges → `summary` → access, tools, applies-to → `inspectionSteps` → normal vs anomaly indicators → sources. On a pinned page the title and hazards are also in the row that opens the card, and the indicators and sources fold away; print keeps the full order. Every statement on a card must be supported by `source` or one of `additionalSources`.
 
 ### 4.4 `ZoneInfo`
 
@@ -350,6 +374,7 @@ resolve(profile):
 - Filters (`src/lib/filters.ts`): zone, category, "No tools only" (`visual_only`/`no_tools`), "Safety alerts only" (any hazard other than `none_noted`), the baseline toggle, and a powertrain filter on profiles with more than one powertrain. Filters only hide cards on screen: print always includes every card.
 - Each zone's diagram badge counts its cards under every filter except the zone filter.
 - Every card is linkable as `#<void-id>` (unique per page, X5); `#zone-<zoneId>` selects a zone.
+- When every vehicle and platform void on the page has a `pin`, the profile uses the pinned page (PRD FR-4): those voids are numbered front to rear (`placePins` in `src/lib/pins.ts`), and the baseline voids follow in one closed section.
 
 ## 6. Hazard and zone metadata (code contract)
 
@@ -357,6 +382,7 @@ resolve(profile):
 // src/lib/hazards.ts
 export const HAZARDS: Readonly<Record<SafetyHazard, {
   label: string;
+  shortLabel: string;                    // for the pinned pages' rows and pins, e.g. "Possible sharps"
   severity: 1 | 2 | 3 | 4 | 5 | 6 | 7;  // §3.2
   tone: "danger" | "warning" | "none";   // banner colour: red for severity 1–3, amber for 4–6
   caution: string;                       // standard copy, shown on every card with this hazard
@@ -378,6 +404,8 @@ Caution copy (needs maintainer review):
 Zone, category, access, tool, verification, origin and body-type labels live in `src/lib/labels.ts`.
 
 **Schematic contract** (`src/lib/diagram.ts`, `src/components/VehicleDiagram.tsx`): a top-down, not-to-scale layout per body type with the front at left. Each zone is one keyboard-operable group (`role="button"`, `aria-pressed`) of one or more shapes, with a badge showing its card count. A decorative top layer draws a one-word label per zone (`ZONE_DIAGRAM_LABELS`; placed by `diagramLayout().labels`: below the badge, above the body for doors, below the rear for the underbody) and, beside the badge, a marker for the zone's most severe hazard among the cards shown (`topHazardByZone`): a solid triangle for danger hazards, an outline triangle for cautions, none for `none_noted`. The marker is a shape, so it survives grayscale print. The zone's accessible name carries the same facts, for example "Dash & console: 1 inspection area. Most severe hazard: Airbag / SRS". `ev_hybrid` uses the sedan layout (or the vehicle's own body type) plus a decorative hatched high-voltage band labeled "HV". Paint order is zone shapes, the band, count badges, then labels and markers, so the band never covers a badge; each zone keeps an invisible hit area under its badge, and no zone drawn later covers any part of another zone's badge (the center console ends short of the cabin badge), so a click anywhere on a badge selects its zone. Tests check both on every body type, and that the "HV" label stays inside the band and clear of every badge, label and marker. Tests assert that every body type has all six zones inside the view box, with large main regions. On phones the zone chips beside the diagram are the 44 px touch targets.
+
+**Pinned schematic contract** (`src/lib/pins.ts`, `src/components/PinnedSchematic.tsx`): the same layout and six zone buttons, in a taller view box with a row of pins above the vehicle (passenger side) and one below. Each pin is an `<a href="#<void-id>">` with a 154-unit square target (44 px at the 288 px a 320 px screen leaves), a number, a hazard marker and a line to its spot. Pins with a side go to that side's row; the rest go to the emptier row. Targets never overlap. `not_stated` draws the pin dashed and its spot hollow, on the center line. Tests check spacing, order and bounds for every body type.
 
 ## 7. Build outputs and data version
 
@@ -455,13 +483,13 @@ The home page search and picker cover what per-make and per-model pages would sh
 
 Deep links: `#<void-id>` for a card and `#zone-<zoneId>` for a zone, on guide and profile pages; `#inspection-diagram` returns to the schematic.
 
-Profile pages serialize only their model-specific (vehicle and platform) cards. The six baselines are bundled once into the client JavaScript (`src/lib/baseline-voids.ts`), and the page's `VehicleInspectionView` adds the inherited guide cards with `resolveGuideVoids` from `src/lib/resolve.ts`, the same function the build uses, so the static HTML still holds every card. Only `VehicleInspectionView` imports that bundle: guide pages serialize their own cards and do not load it. Every dynamic route uses `generateStaticParams` with `dynamicParams = false`.
+Profile pages serialize only their model-specific (vehicle and platform) cards. The six baselines are bundled once into the client JavaScript (`src/lib/baseline-voids.ts`), and the page's view (`VehicleInspectionView` or `PinnedInspectionView`) adds the inherited guide cards with `resolveGuideVoids` from `src/lib/resolve.ts`, the same function the build uses, so the static HTML still holds every card. Only those two views import that bundle: guide pages serialize their own cards and do not load it. Every dynamic route uses `generateStaticParams` with `dynamicParams = false`.
 
 ## 10. Validation
 
 Per-file rules run as Zod `superRefine`s (`src/schemas/`). Cross-file rules run in `src/lib/content/checks/`, through `validate:content`, `build` and `tests/content/`. Each rule has a failing-fixture test.
 
-Order: every file is read and parsed against the schema for its location, and X9 scans the raw JSON (or the raw text, when the JSON is invalid). Cross-file rules run only once every file passes on its own, so one broken file does not cascade into misleading cross-file errors. Within one object, refinements (V3–V12) run only when its fields have the right basic types, though an unknown key (V1) does not stop them.
+Order: every file is read and parsed against the schema for its location, and X9 scans the raw JSON (or the raw text, when the JSON is invalid). Cross-file rules run only once every file passes on its own, so one broken file does not cascade into misleading cross-file errors. Within one object, refinements (V3–V13) run only when its fields have the right basic types, though an unknown key (V1) does not stop them.
 
 Besides the rule codes below, reports use:
 - `schema`: a basic type, length or enum failure. A missing zone key in a baseline is reported here, at `zones.<zoneId>`.
@@ -484,6 +512,7 @@ Besides the rule codes below, reports use:
 | V10 | Vehicles: `powertrains` unique; `yearEnd` is `null` or ≥ `yearStart`; `identitySources` are all `oem_*`; `appliesTo.powertrains` ⊆ `powertrains`; `appliesTo.years` inside the generation range; `excludedPlatformVoids` only with `platformId` |
 | V11 | Aliases: each entry targets exactly one of a make, a make + model, or a baseline |
 | V12 | One citation per document: within one void, no two of `source` and `additionalSources` share a URL. URLs are compared after parsing, ignoring the `#fragment` and the case of the host. Merge a repeat into one citation whose `reference` lists every section and page (for example `"Storage, p. 12; Airbags, p. 64"`, within the 120-character limit). The error names the void id and the repeated URL |
+| V13 | `pin.area` belongs to the void's `zone` (§3.10); no `pin` on a `general_anatomy` void |
 
 ### 10.2 Cross-file
 
@@ -499,6 +528,7 @@ Besides the rule codes below, reports use:
 | X8 | Registry: unique make ids; model ids and `compact()`ed model names unique within a make. Names (makes, models, baselines) must keep at least one letter or digit after `compact()`, and two makes, or two baselines, may not share a compacted name. The same model name under two different makes is allowed. `aliases.json`: every alias points to an existing make, model or baseline; after `compact()` it is not empty, not shared with another alias, and not equal to a different make's, model's or baseline's name; and it is not identical (ignoring case) to its own target's name |
 | X9 | PII guard on the raw JSON of every file, including files that fail their schema, and on the raw text of invalid JSON. String values, numbers and object keys must not contain a VIN-like token (17 of `[A-HJ-NPR-Z0-9]`, case-insensitive, with at least one digit, not inside a longer alphanumeric run), an email address, or a North American phone number (separated, `(555) 123-4567`, or 10 bare digits). Reports name the kind and location of a match, never the matched text; PII-like keys show as `<redacted key>`. There is no allowlist: if a legitimate OEM part or document number trips X9, raise it in review |
 | X10 | Warning (not error): a platform that no profile references |
+| X11 | Of the voids a profile shows from itself and its platform (minus `excludedPlatformVoids`), all have a `pin` or none does, and at most 12 do: the pins fit six above and six below the schematic |
 
 ## 11. Examples (illustrative only, not content)
 

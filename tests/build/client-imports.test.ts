@@ -29,13 +29,15 @@ describe("client import graph", () => {
     expect(chainTo("server-only")).toBeUndefined();
   });
 
-  it("keeps the bundled baselines out of guide pages: only the vehicle view imports them", () => {
+  it("keeps the bundled baselines out of guide pages: only the vehicle views import them", () => {
     const isBaselineFile = (file: string) => file.split(path.sep).join("/").includes("/content/baselines/");
     const guide = walkClientGraph([path.join(process.cwd(), "src/components/InspectionView.tsx")]);
-    const vehicle = walkClientGraph([path.join(process.cwd(), "src/components/VehicleInspectionView.tsx")]);
 
     expect([...guide.files.keys()].filter(isBaselineFile)).toEqual([]);
-    expect([...vehicle.files.keys()].filter(isBaselineFile)).toHaveLength(6);
+    for (const view of ["VehicleInspectionView", "PinnedInspectionView"]) {
+      const vehicle = walkClientGraph([path.join(process.cwd(), `src/components/${view}.tsx`)]);
+      expect([...vehicle.files.keys()].filter(isBaselineFile), view).toHaveLength(6);
+    }
   });
 });
 

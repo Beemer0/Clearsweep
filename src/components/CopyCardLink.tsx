@@ -1,12 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState, type MouseEvent } from "react";
+import { isPlainClick } from "./plain-click";
 
 /** How long the control reads "Copied" after a copy. */
 const COPIED_MS = 2000;
-
-/** A plain primary click: modified clicks (new tab, new window, download) are left to the browser. */
-const isPlainClick = (event: MouseEvent) => event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
 
 /**
  * The card's link control: a real `#<id>` anchor, so right-click "copy link", no-JS reading and the

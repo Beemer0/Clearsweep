@@ -66,6 +66,11 @@
         "Rear seat",
         "Under the seat cushion"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat"
+      },
       "summary": "If equipped, under-seat storage is reached by lifting the front of the rear seat cushion; Ford's model page lists rear under-seat storage bins. The 2027 manual keeps the tire inflator kit under the rear seat and, on hybrid models, says the 12-volt battery is under the rear seat.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -121,6 +126,11 @@
         "Side wall",
         "Bed storage"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Bed storage"
+      },
       "summary": "If equipped, the pickup bed storage opens by turning its latch; where it sits in the bed is shown only in the manuals' drawing.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -172,6 +182,11 @@
         "Rear passenger side, behind the seat",
         "Jack and tool bag"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "passenger",
+        "label": "Jack and tool bag"
+      },
       "summary": "The vehicle jack and tool bag are on the rear passenger side, behind the passenger seat; the fuel filler funnel and (2022) the emergency opening tool are kept with them.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -223,6 +238,11 @@
         "Just forward of the rear bumper",
         "Spare tire"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The spare tire is located under the vehicle, just forward of the rear bumper.",
       "safetyHazards": [
         "none_noted"
@@ -275,7 +295,12 @@
         "Under the cabin",
         "High-voltage battery and cabling"
       ],
-      "summary": "On the Maverick Hybrid, Ford's specifications place the high-voltage battery under the cabin, and its emergency response guides say high-voltage cabling (all orange) runs underneath the vehicle from the battery to the underhood compartments. The manuals say the orange wiring must not be touched.",
+      "pin": {
+        "area": "under_cabin",
+        "side": "passenger",
+        "label": "High-voltage battery"
+      },
+      "summary": "On the Maverick Hybrid, Ford's specifications place the high-voltage battery under the cabin on the passenger side (2022, 2023, 2025 and 2026; the drawings in its emergency response guides show the same side for 2024 and 2027). Its emergency response guides say high-voltage cabling (all orange) runs underneath the vehicle from the battery to the underhood compartments. The 2022-2025 guide mentions the left-hand side, so treat the whole underbody as live. The manuals say the orange wiring must not be touched.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
@@ -305,8 +330,8 @@
         "title": "Ford Maverick Hybrid 2022-2025 Emergency Response Guide",
         "publisher": "Ford Motor Company",
         "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Maverick-2022-2025-v2.pdf",
-        "reference": "pp. 11, 17: orange high-voltage cabling under the vehicle; assume powered up",
-        "accessedDate": "2026-12-09"
+        "reference": "p. 3: battery drawing; pp. 11, 17: orange cabling under the vehicle, assume powered up; p. 17: \"left hand side\"",
+        "accessedDate": "2026-12-22"
       },
       "additionalSources": [
         {
@@ -314,8 +339,24 @@
           "title": "Ford Maverick Hybrid 2026- Emergency Response Guide",
           "publisher": "Ford Motor Company",
           "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Maverick-2026-2027.pdf",
-          "reference": "pp. 16, 31: cabling under the vehicle; do not touch HV components or orange cabling",
-          "accessedDate": "2026-12-09"
+          "reference": "p. 3: battery drawing; pp. 16, 31: cabling under the vehicle; do not touch HV components or orange cabling",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Ford Maverick Technical Specifications",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2022/specs/2022-Ford-Maverick-Technical-Specifications.pdf",
+          "reference": "Battery location: passenger side under cabin",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Ford Maverick Technical Specifications (autoevolution copy)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.autoevolution.com/pdf/news_attachements/2023-ford-maverick-configurator-goes-live-pricing-starts-at-22195-for-the-base-spec-200380.pdf",
+          "reference": "Battery location: passenger side under cabin",
+          "accessedDate": "2026-12-22"
         },
         {
           "type": "oem_press_material",
@@ -323,7 +364,15 @@
           "publisher": "Ford Motor Company",
           "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2025/specs/2025-Ford-Maverick-and-Lobo-Technical-Specs.pdf",
           "reference": "Battery location: passenger side under cabin",
-          "accessedDate": "2026-12-09"
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Ford Maverick Technical Specifications",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/specs/2026_Ford_Maverick_Specs.pdf",
+          "reference": "Battery location: passenger side under cabin",
+          "accessedDate": "2026-12-22"
         },
         {
           "type": "oem_owners_manual",
@@ -343,7 +392,7 @@
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "mav-center-console",
@@ -355,6 +404,11 @@
         "Between the front seats",
         "Center console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "Push the latch to open the center console (2027 manual).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -392,6 +446,11 @@
         "Instrument panel",
         "Glove compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove compartment"
+      },
       "summary": "Pull the latch to the left to open the glove compartment (2027 manual); the cabin air filter is behind it. No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",

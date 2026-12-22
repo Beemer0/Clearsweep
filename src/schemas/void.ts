@@ -2,14 +2,17 @@ import { z } from "zod";
 import {
   AccessLevelSchema,
   GenericToolSchema,
+  PinAreaSchema,
+  PinSideSchema,
   PowertrainSchema,
   SafetyHazardSchema,
   VerificationLevelSchema,
   VoidCategorySchema,
   ZoneIdSchema,
 } from "./enum-schemas";
-import { ALLOWED_SOURCE_TYPES, type VerificationLevel } from "./enums";
+import { ALLOWED_SOURCE_TYPES, PIN_AREA_ZONES, type VerificationLevel } from "./enums";
 import { addRuleIssue, findDuplicates, type RefineCtx, type RuleCode } from "./issues";
+import { PIN_LABEL_MAX } from "./limits";
 import { BodyTextSchema, IsoDateSchema, ModelYearSchema, ShortTextSchema, SlugSchema } from "./primitives";
 import { SourceSchema, citedDocumentKey } from "./source";
 
@@ -17,12 +20,19 @@ export const MAX_INSPECTION_STEPS = 8;
 export const MAX_INDICATORS = 8;
 export const MAX_TOOLS = 6;
 export const MAX_LOCATION_SEGMENTS = 5;
-export const MAX_ADDITIONAL_SOURCES = 4;
+export const MAX_ADDITIONAL_SOURCES = 7;
 
 const AppliesToSchema = z.strictObject({
   powertrains: z.array(PowertrainSchema).min(1).optional(),
   years: z.strictObject({ start: ModelYearSchema, end: ModelYearSchema }).optional(),
   trimNote: ShortTextSchema.optional(), // e.g. "If equipped" or the trims the source names
+});
+
+/** Where the schematic's pin points, as far as the cited sources state it, and its short name. */
+const PinSchema = z.strictObject({
+  area: PinAreaSchema,
+  side: PinSideSchema,
+  label: z.string().trim().min(1).max(PIN_LABEL_MAX), // "Under the rear seat"; the title says it in full
 });
 
 const VoidObject = z.strictObject({
@@ -31,6 +41,7 @@ const VoidObject = z.strictObject({
   zone: ZoneIdSchema,
   category: VoidCategorySchema,
   locationPath: z.array(ShortTextSchema).min(1).max(MAX_LOCATION_SEGMENTS), // "Cargo area" › "Floor" › …
+  pin: PinSchema.optional(),
   summary: BodyTextSchema,
   safetyHazards: z.array(SafetyHazardSchema),
   safetyNote: BodyTextSchema.optional(),
@@ -146,12 +157,24 @@ function checkInternalConsistency(entry: VoidFields, ctx: RefineCtx): void {
   }
 }
 
+/** V13: a pin points into the void's own zone, and only on a particular vehicle's void. */
+function checkPin(entry: VoidFields, ctx: RefineCtx): void {
+  if (entry.pin === undefined) return;
+  if (entry.verificationLevel === "general_anatomy") {
+    addRuleIssue(ctx, "V13", "general_anatomy voids describe no particular vehicle, so they have no pin", ["pin"]);
+  }
+  if (PIN_AREA_ZONES[entry.pin.area] !== entry.zone) {
+    addRuleIssue(ctx, "V13", `pin area "${entry.pin.area}" is in ${PIN_AREA_ZONES[entry.pin.area]}, not ${entry.zone}`, ["pin", "area"]);
+  }
+}
+
 export const VoidSchema = VoidObject.superRefine((entry, ctx) => {
   checkHazards(entry, ctx);
   checkSourceMatchesLevel(entry, ctx);
   checkRepeatedUrls(entry, ctx);
   checkFastenerNotes(entry, ctx);
   checkInternalConsistency(entry, ctx);
+  checkPin(entry, ctx);
 });
 export type Void = z.infer<typeof VoidSchema>;
 

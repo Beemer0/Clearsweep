@@ -206,6 +206,37 @@ describe("X4–X6 platform references", () => {
   });
 });
 
+describe("X11 pins", () => {
+  const pin = { area: "cargo_area", side: "not_stated", label: "Floor bin" } as const;
+  const own = (count: number) => Array.from({ length: count }, (_, index) => makeVoid({ id: `bin-${index}`, pin }));
+  const alone = (voids: ReturnType<typeof makeVoid>[]) => omit(makeVehicle({ voids }), "platformId");
+  /** The platform then has no profile, which is a warning (X10), not an error. */
+  const errorsFor = (profile: unknown) => errorRules(validWith(VEHICLE_PATH, profile));
+
+  it("accepts a profile with a pin on every void, or on none", () => {
+    expect(errorsFor(alone(own(2)))).toEqual([]);
+    expect(errorsFor(alone([makeVoid()]))).toEqual([]);
+  });
+
+  it("rejects a profile with a pin on only some voids, naming those without", () => {
+    const result = validWith(VEHICLE_PATH, alone([...own(1), makeVoid({ id: "left-out" })]));
+
+    expect(errorRules(result)).toEqual(["X11"]);
+    expect(result.errors[0]?.message).toContain("left-out");
+  });
+
+  it("counts the shared platform's voids too, but not excluded ones", () => {
+    const profile = makeVehicle({ voids: own(1) });
+    expect(errorsFor(profile)).toEqual(["X11"]);
+    expect(errorsFor({ ...profile, excludedPlatformVoids: ["platform-rocker-cavity"] })).toEqual([]);
+  });
+
+  it("rejects more pins than the schematic has room for", () => {
+    expect(errorsFor(alone(own(12)))).toEqual([]);
+    expect(errorsFor(alone(own(13)))).toEqual(["X11"]);
+  });
+});
+
 describe("X7 generation overlap", () => {
   it("accepts consecutive generations", () => {
     const tree = [...makeValidTree(), { relPath: SECOND_GEN_PATH, data: secondGen() }];
