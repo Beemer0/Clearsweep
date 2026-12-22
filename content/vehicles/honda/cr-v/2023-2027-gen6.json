@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "honda/cr-v/2023-2027-gen6",
   "make": "honda",
   "model": "cr-v",
@@ -82,6 +82,11 @@
         "Front passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
       "summary": "Glove box on the front passenger side of the dashboard. It opens with its handle and can be locked with the built-in key. The front passenger airbag is in the dashboard, and the passenger knee airbag is stored under the glove box.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -152,6 +157,11 @@
         "Between the front seats",
         "Console compartment"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "Console compartment between the front seats, opened with its handle. Some models have a removable tray that can be stored on the underside of the armrest.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -213,6 +223,12 @@
         "Front and rear doors",
         "Door side pockets"
       ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Door pockets"
+      },
       "summary": "Side pockets with beverage holders on the front and rear doors. Each front door also contains a pressure sensor that controls side airbag deployment.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -270,6 +286,11 @@
         "Under the cargo floor lid",
         "Spare tire well"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire, cargo floor"
+      },
       "summary": "On gas models the cargo floor lid lifts by its strap and can also be set in a lower position for tall items. Beneath it is the spare tire well with the compact spare, held by a wing bolt and spacer cone. The jack sits in its holder in the spare tire area, and the tool bag is kept in the cargo area.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -358,6 +379,11 @@
         "Left side trim",
         "Tire repair kit compartment"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Tire repair kit"
+      },
       "summary": "On the CR-V Hybrid the tire repair kit, held by a strap, sits behind a removable cover on the left side of the cargo area. The hybrid manual describes no spare tire. Honda's ERG places the high-voltage battery behind the rear seats in the rear cargo compartment.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -441,6 +467,11 @@
         "Under the cargo floor lid",
         "High-voltage battery"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
       "summary": "On the CR-V Hybrid the high-voltage battery sits behind the rear seats in the rear cargo compartment. Honda's ERG reaches it by removing the cargo area floor lid, which it says is screwed down at the front cargo hooks. The hybrid owner's manual lists no storage under the cargo floor.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -507,6 +538,11 @@
         "Passenger side",
         "Under the seat cushion"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "passenger",
+        "label": "HV battery air inlet"
+      },
       "summary": "On the CR-V Hybrid, Honda's emergency response guide places the high-voltage battery cooling air inlet underneath the passenger-side rear seat, reached from the passenger rear door. It is part of the high-voltage battery system, not storage.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -561,6 +597,11 @@
         "Under the hood",
         "Engine compartment"
       ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
       "summary": "On the CR-V Hybrid, Honda's emergency response guide says orange high-voltage cables run throughout the engine compartment. The owner's manual has the power system turned off before the hood is opened.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -623,6 +664,11 @@
         "Inner panel",
         "Access cover"
       ],
+      "pin": {
+        "area": "tailgate",
+        "side": "not_stated",
+        "label": "Tailgate access cover"
+      },
       "summary": "A small cover on the inner side of the tailgate gives access to the tailgate release lever. The manual removes it with a cloth-wrapped flat-tip screwdriver when the tailgate cannot be opened.",
       "safetyHazards": [
         "blind_reach_sharps"

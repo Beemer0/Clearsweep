@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "kia/sportage/2023-present-gen5",
   "make": "kia",
   "model": "sportage",
@@ -58,6 +58,11 @@
         "Under the luggage board",
         "Storage box and side tray"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "Under the luggage board, vehicles with a tire mobility kit have a box for a first aid kit and tools; the cargo security screen stows under the luggage board and side tray cover. With a spare, the jack, jack handle and wheel lug nut wrench are stored in the luggage compartment under the luggage box cover. Kia Media lists a dual-level cargo floor on gas and hybrid (not plug-in hybrid) models; plug-in hybrids keep the charging cable in the storage box.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -125,11 +130,17 @@
         "Under the 2nd-row seats (Hybrid) or 1st-row seats (Plug-in Hybrid)",
         "High-voltage battery"
       ],
-      "summary": "Kia's hybrid manual places the high-voltage battery under the 2nd-row seats on the Hybrid, with its cooling duct under the rear seats, and under the 1st-row seats on the Plug-in Hybrid. The 12-volt auxiliary battery on the Hybrid is integrated within the high-voltage battery.",
+      "pin": {
+        "area": "rear_seat",
+        "otherArea": "front_seats",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "summary": "Kia's 2023 through 2027 manuals place the Hybrid's high-voltage battery under the 2nd-row seats, with its cooling duct under the rear seats and the 12-volt auxiliary battery integrated within it. Only the 2023 and 2024 manuals state where the Plug-in Hybrid's battery is: under the 1st-row seats. Kia's 2025 through 2027 manuals give no location for it in their text. The 2027 manual also mentions sounds from the battery behind the rear seat.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "The manual says never to touch orange or high-voltage-labeled components, wires, cables or connectors, and after an accident not to touch high-voltage cables, connectors and package modules. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "The manuals say never to touch orange or high-voltage-labeled components, wires, cables or connectors, and after an accident not to touch high-voltage cables, connectors and package modules. Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Treat the area under the front and rear seats of a Sportage Hybrid or Plug-in Hybrid as high voltage.",
@@ -180,10 +191,42 @@
           "url": "https://static.nhtsa.gov/erg/KIA-CORPORATION/EmergencyResponseGuide-Kia-NQ5_SPORTAGE_Hybrid-2023.pdf",
           "reference": "pp. 4, 18: orange cables under the floor; never touch",
           "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2024/en_US/topics/chapter1_6_1.html",
+          "reference": "Plug-in hybrid vehicle components (web topic)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2024/en_US/topics/chapter9_14_2.html",
+          "reference": "Battery: Hybrid vehicle (web topic)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2026/en_US/topics/chapter9_14_2.html",
+          "reference": "Battery: Hybrid vehicle (web topic; the 2025 edition reads the same)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/NQ5KH/2027/en_US",
+          "reference": "Battery sounds, p. 276; Hybrid battery cooling duct, pp. 296–297; Battery: Hybrid vehicle, p. 681",
+          "accessedDate": "2026-12-22"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "spo-center-console",
@@ -195,6 +238,11 @@
         "Between the front seats",
         "Center console storage"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "To open the center console storage, pull up the lever.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -243,6 +291,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
       "summary": "The glove box opens automatically when its lever is pushed (hybrid manual: pulled). No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",

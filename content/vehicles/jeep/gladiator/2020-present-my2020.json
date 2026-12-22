@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "jeep/gladiator/2020-present-my2020",
   "make": "jeep",
   "model": "gladiator",
@@ -65,6 +65,11 @@
         "Rear seat",
         "Under the seat bottom"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat"
+      },
       "summary": "Lifting the rear seat bottom into the Stadium Position gives access to the under-seat storage. If equipped, it is either a Non-Locking Storage Wall, with items placed behind the wall, or a Locking Storage Bin below the rear seats with two keyed locks (the same key as the glove compartment and center console) and three removable dividers. The jack and tools are stored under the right rear seat, and the 2020 manual describes a Fastener Bin there for door, windshield and hard top fasteners.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -130,6 +135,11 @@
         "Behind the right rear seat",
         "Rear wall storage bin"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "passenger",
+        "label": "Rear wall bin"
+      },
       "summary": "If equipped, a rear wall storage bin is behind the right rear seat; the rear seatback can be locked with the vehicle key to secure it. Rear wall netting is reached the same way. If equipped, the Jeep wireless speaker is also behind the right rear passenger seat and lifts out of its mount by a strap.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -184,6 +194,11 @@
         "Between the front seats",
         "Center console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "The center console has an upper and a lower storage compartment, each opened by its own latch. The manuals keep the provided tool kit in the center console, and say the under-seat locking bin uses the same key as the center console.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -236,6 +251,11 @@
         "Passenger side",
         "Glove compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
       "summary": "The glove compartment is on the passenger side of the instrument panel and opens with its release handle. The manuals say the mechanical flip key can lock and unlock it; the 2027 manual describes a lock cylinder worked with the emergency key in the key fob.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -289,6 +309,11 @@
         "Rear",
         "Spare tire winch"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The spare tire is secured under the rear of the vehicle with a winch and cable mechanism. The winch is reached through an access hole between the lower tailgate and the top of the bumper (2020 manual).",
       "safetyHazards": [
         "none_noted"

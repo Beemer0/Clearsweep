@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "chevrolet/equinox/2018-2024-my2018",
   "make": "chevrolet",
   "model": "equinox",
@@ -65,6 +65,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "The glove box opens by lifting up on the lever. The front outboard passenger frontal airbag is in the passenger side instrument panel. The passenger compartment air filter is reached behind it (see the air filter card).",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -118,6 +123,11 @@
         "Glove box bin lowered",
         "Air filter service door"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Air filter, glove box"
+      },
       "summary": "The manuals reach the passenger compartment air filter by opening the glove box, disconnecting the door damper, and squeezing both sides of the glove box bin inward to lower it beyond the stops. The filter is behind a service door released by latches on either side. The 2024 manual adds removing two screws that secure the door.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -175,6 +185,11 @@
         "Between the front seats",
         "Center console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "There is storage in the center console, opened by lifting the lever on the front. The 2018 manual lists two USB ports for data and charging inside, if equipped.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -224,6 +239,11 @@
         "Under the load floor",
         "Storage area"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "There may be a storage area under the load floor, reached by lifting the load floor and folding it forward. The 2018 manual stores the cargo cover under the load floor and, on vehicles with a tire sealant and compressor kit, keeps the kit in a bag in the rear compartment storage area held by a retainer nut.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -276,6 +296,11 @@
         "Under the load floor and spare tire cover",
         "Spare tire, jack and tools"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire and jack"
+      },
       "summary": "The manuals reach the spare tire by folding the rear part of the load floor forward, pulling it rearward off its clips and lifting it out, then pulling the spare tire cover forward and up. A retainer nut holds the spare, and the jack and tools are stored below the spare tire in a container.",
       "safetyHazards": [
         "blind_reach_sharps"

@@ -3,38 +3,27 @@
 import { useMemo } from "react";
 import { activeFilterCount, inspectionStatus, matchesFilters } from "@/lib/filters";
 import { orderVoids, type ResolvedVoid } from "@/lib/resolve";
-import { ZONE_IDS, type BodyType, type Powertrain, type ZoneId } from "@/schemas/enums";
+import { ZONE_IDS } from "@/schemas/enums";
 import { FilterDisclosure } from "./FilterDisclosure";
 import { VehicleDiagram } from "./VehicleDiagram";
 import { VoidCard } from "./VoidCard";
 import { ZoneFilters } from "./ZoneFilters";
-import { useInspection } from "./useInspection";
+import { DIAGRAM_ID, useInspection, type InspectionViewProps } from "./useInspection";
 
-export interface InspectionViewProps {
-  readonly bodyType: BodyType;
-  readonly highVoltage: boolean;
-  /**
-   * Every card on the page: a guide's own cards, or a vehicle's model-specific cards followed by the
-   * guide cards it inherits (VehicleInspectionView adds those from the bundled baselines).
-   */
+interface Props extends InspectionViewProps {
   readonly voids: readonly ResolvedVoid[];
-  readonly zoneLabels: Readonly<Record<ZoneId, string>>;
-  readonly zoneOverviews: Readonly<Record<ZoneId, string>>;
-  /** Vehicle pages show the baseline toggle and, with several powertrains, a powertrain filter. */
-  readonly isVehiclePage: boolean;
-  readonly powertrains: readonly Powertrain[];
 }
 
-/** The schematic's wrapper: target of the "Back to diagram" link at the end of the cards. */
-export const DIAGRAM_ID = "inspection-diagram";
-
-/** Sticky diagram and filters on the left (laptop and desktop), scrolling cards on the right; stacked on phones. */
-export function InspectionView({ bodyType, highVoltage, voids, zoneLabels, zoneOverviews, isVehiclePage, powertrains }: InspectionViewProps) {
+/**
+ * A body-type guide: sticky diagram and filters on the left (laptop and desktop), scrolling cards on
+ * the right; stacked on phones.
+ */
+export function InspectionView({ bodyType, highVoltage, voids, zoneLabels, zoneOverviews }: Props) {
   const { filters, setFilters, resetFilters, selectZone, counts, topHazards, showHighVoltage } = useInspection(voids, highVoltage);
   const ordered = useMemo(() => orderVoids(voids), [voids]);
 
   const visibleCount = ordered.filter((entry) => matchesFilters(entry, filters)).length;
-  const status = inspectionStatus(voids, filters, isVehiclePage);
+  const status = inspectionStatus(voids, filters, false);
 
   return (
     <div className="lg:grid lg:grid-cols-[minmax(320px,440px)_1fr] lg:gap-8">
@@ -59,8 +48,6 @@ export function InspectionView({ bodyType, highVoltage, voids, zoneLabels, zoneO
             onReset={resetFilters}
             counts={counts}
             zoneLabels={zoneLabels}
-            showBaselineToggle={isVehiclePage}
-            powertrains={powertrains}
           />
         </FilterDisclosure>
       </aside>

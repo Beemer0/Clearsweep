@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "lexus/nx/2022-present-gen2",
   "make": "lexus",
   "model": "nx",
@@ -42,6 +42,11 @@
         "Rear seat",
         "Underneath and behind, hybrid battery and air intake vents"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
       "summary": "The NX 350h and NX 450h+ manuals place the hybrid battery behind the rear seats, the service plug access hole underneath the rear seats, and air intake vents under the rear seats (NX 350h: a battery vent under the right side of the rear seat). On the NX 450h+ the onboard charger and a DC/DC converter air intake vent are also under the rear seat. They say not to block the vents.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -128,6 +133,11 @@
         "Left side",
         "Under the deck board, 12-volt battery cover"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "12V battery, cargo area"
+      },
       "summary": "The NX 350h and NX 450h+ manuals state that the 12-volt battery is located on the left side of the luggage compartment. In their battery check they open the deck board and then remove a 12-volt battery cover.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -193,6 +203,11 @@
         "Floor",
         "Deck board"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the deck board"
+      },
       "summary": "Under the deck board is a deck under tray with a place for a warning reflector (not supplied). Equipment varies: with run-flat tires (Lexus says these remove the need for a spare) the jack and tools are not included; vehicles with the emergency tire puncture repair kit have no spare and take the kit out from under the deck board; the NX 250/350 manual also covers vehicles with a spare held by a center fastener, with the jack under the deck board.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -276,6 +291,11 @@
         "Between the front seats",
         "Console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
       "summary": "To open the console box, lift the lid while pushing the button; the manuals say it can be opened from either side.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -349,6 +369,11 @@
         "Instrument panel",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "To open the glove box, pull the lever; it can be locked and unlocked with the mechanical key. The manuals list a front passenger airbag, knee airbags for the driver and front passenger, and a front passenger seat cushion airbag.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -423,6 +448,12 @@
         "Doors and pillars",
         "Front and rear pillars, roof side rails"
       ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Side airbags, doors, pillars"
+      },
       "summary": "The manuals list SRS side airbags and curtain shield airbags. They say not to attach anything to the doors, windshield, side windows, front or rear pillars, roof side rails or assist grips, and not to strike or apply significant force to SRS components, the front doors or their surrounding area.",
       "safetyHazards": [
         "srs_airbag_wiring"

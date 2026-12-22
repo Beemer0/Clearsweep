@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "nissan/rogue/2021-present-gen3",
   "make": "nissan",
   "model": "rogue",
@@ -73,6 +73,11 @@
         "Floor",
         "Adjustable luggage boards"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Adjustable cargo floor"
+      },
       "summary": "If equipped, the adjustable luggage floor uses luggage boards that can be set in different positions (two-stage and vertical modes); pulling off the rear board opens the luggage under space. The manuals limit the load floor in its upper position to 165 lbs (75 kg). Nissan's press material calls it the Divide-N-Hide cargo system.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -143,6 +148,11 @@
         "Under the luggage board",
         "Spare tire and storage"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire and jack"
+      },
       "summary": "The manuals say the jack, jacking tools and spare tire are stored in the storage in the luggage area, under the luggage board(s); a storage door comes off by pressing its two release tabs. The 2021 quick reference guide places the jack in the storage compartment to the left inside the storage area. The 2027 manual says vehicles with the emergency tire puncture repair kit have no spare tire.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -204,6 +214,11 @@
         "Between the front seats",
         "Console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
       "summary": "To open the console box lids, push the knob rearward; to close, push each lid down until the lock latches. Nissan's press material describes it as a butterfly-opening console.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -266,6 +281,11 @@
         "Under the center console",
         "Lower console tray"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Lower console tray"
+      },
       "summary": "A lower console tray sits under the center console; the manuals say not to place objects in it that could be thrown about during sudden braking or a collision. Nissan's press material describes extra storage space under the floating center console.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -314,6 +334,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
       "summary": "To open the glove box, pull the handle; to close, push the lid in until the lock latches. No key lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",

@@ -127,35 +127,27 @@ Each requirement lists its acceptance criteria (AC).
 - AC: Each guide page has the zone schematic, zone overviews, and baseline void cards for all six zones.
 
 ### FR-4 Vehicle profile page
-- AC: A profile whose own and platform voids all have a pin (SCHEMA §4.3) uses the **pinned page** below. So far that is the Ford Maverick, on trial; every other profile uses the page described here.
-- AC: Header shows make, model, generation label, model-year range, body type, powertrains, platform (if any), `lastReviewed` date, and the profile's identity sources. A profile on a shared platform links to the other profiles on it ("Also on this platform", 44 px links).
-- AC: The "Before you start" panel (FR-7) sits above the schematic.
-- AC: A powertrain toggle appears when a profile has more than one powertrain; voids that do not apply to the selected powertrain are hidden.
-- AC: Interactive zone schematic + zone chips. Selecting a zone shows its cards. Zones deep-link with `#zone-<zoneId>` and cards with `#<void-id>`.
-- AC: Filters: a "Find on this page" keyword box (every whitespace-separated term must appear, ignoring case, in a card's title, summary, location, inspection steps, normal or anomaly indicators, or safety note; Clear button; counted as an active filter; emptied by Reset filters), zone, category (OEM Storage, OEM Cavity, Common Inspection Area), No tools only, Safety alerts only. Below `lg` they sit in a collapsed "Filter inspection areas" disclosure (at least 44 px tall) that counts active filters; the schematic stays visible above it. From `lg` up they are always shown.
-- AC: A live count reads "Showing N of M inspection areas (X model-specific · Y baseline)." A "Back to diagram" link (44 px, not printed) follows the last zone.
-- AC: Inherited body-type baseline cards follow the model-specific and platform cards, tagged "Body-Type Baseline"; a toggle shows or hides them.
-- AC: When `Hybrid` or `EV` is selected, the `ev_hybrid` overlay cards appear in their zones and a high-voltage alert strip tops each affected zone. When `ICE` is selected, every overlay card and the schematic's high-voltage band are hidden. The front trunk card applies to `EV` only.
-
-**Pinned page.** The same facts, warnings and sources, with the detail one press away.
-- AC: On screen, from the top: title, body type and `lastReviewed`; the "Before you start" panel in its compact form (FR-7); a powertrain choice (All, Engine only, Hybrid, Electric) when there is more than one; the schematic with numbered pins (FR-5); "On this model", one closed row per model-specific or platform void, numbered like its pin.
+- AC: Every fact, warning and source of the profile is on the page, with the detail one press away. On screen, from the top: title, body type and `lastReviewed`; the "Before you start" panel in its compact form (FR-7); a powertrain choice (All, Engine only, Hybrid, Electric) when there is more than one; the schematic with numbered pins (FR-5); "On this model", one closed row per model-specific or platform void, numbered like its pin.
 - AC: A closed row shows the pin's short name and every hazard of that void (short labels, icon + text, most severe first). Opening it shows the card (FR-6).
-- AC: Below the rows, each closed until pressed: the filters; "General guidance", with the inherited body-type and overlay cards by zone; "About this profile", with the generation, powertrains, platform and identity sources.
+- AC: Below the rows, each closed until pressed: the filters; "General guidance", with the inherited body-type and overlay cards by zone; "About this profile", with the generation label, model-year range, powertrains, platform (if any) and identity sources. A profile on a shared platform links there to the other profiles on it ("Also on this platform", 44 px links).
 - AC: Rows and sections are native `<details>`: they open without JavaScript, and the browser's own page search finds text in them.
-- AC: Following `#<void-id>`, or pressing a pin, opens every closed part around the card and stops with the whole row below the header. `#zone-<zoneId>` narrows the page to that zone. A search or a zone opens the general guidance, so a match is never hidden in a closed section.
-- AC: The live count shows only while a filter is active (screen readers always have it), next to a "Show all" button.
+- AC: Voids that do not apply to the chosen powertrain are hidden. When `ICE` is chosen, every overlay card and the schematic's high-voltage band are hidden; with `Hybrid` or `EV` the `ev_hybrid` overlay cards appear in their zones and a high-voltage alert strip tops each affected zone. The front trunk card applies to `EV` only.
+- AC: Selecting a zone on the schematic or in the filters narrows the page to it. Following `#<void-id>`, or pressing a pin, opens every closed part around the card and stops with the whole row below the header; `#zone-<zoneId>` selects that zone. A search or a zone opens the general guidance, so a match is never hidden in a closed section.
+- AC: Filters: a "Find on this page" keyword box (every whitespace-separated term must appear, ignoring case, in a card's title, summary, location, inspection steps, normal or anomaly indicators, or safety note; Clear button; counted as an active filter; emptied by Reset filters), zone, category (OEM Storage, OEM Cavity, Common Inspection Area), No tools only, Safety alerts only. They sit in a collapsed "Filter inspection areas" disclosure (at least 44 px tall) that counts active filters; the schematic stays visible above it. Guide pages have the same filters, always shown from `lg` up.
+- AC: A live count reads "Showing N of M inspection areas (X model-specific · Y baseline)." It shows only while a filter is active (screen readers always have it), next to a "Show all" button. A "Back to diagram" link (44 px, not printed) ends the list.
+- AC: Inherited body-type baseline cards follow the model-specific and platform cards, tagged "Body-Type Baseline"; a toggle shows or hides them.
 
 ### FR-5 Interactive SVG zone schematic
 - AC: One reusable top-down schematic per body type (sedan, SUV, pickup, minivan, cargo van). `ev_hybrid` uses the vehicle's body schematic plus a high-voltage overlay band.
 - AC: Exactly six regions, one per zone. Each is focusable, has an accessible name, toggles with Enter/Space, and shows its selected state with outline + fill + text, not color alone.
 - AC: Hit areas are ≥ 44 px at every supported width. The schematic is labeled "Schematic — not to scale".
-- AC: Each zone shows a card count, a one-word label, and a marker for its most severe hazard: a solid triangle for a danger hazard (high voltage, airbag/SRS, fuel), an outline triangle for a caution. The zone's accessible name names the hazard and contains the visible label.
-- AC: On a pinned page the schematic shows a numbered pin per model-specific void instead of zone counts and markers; the six zones stay buttons. Pins are numbered front to rear, sit above (passenger side) and below the vehicle, and point to their spot with a line. Each is a `#<void-id>` link, at least 44 px at 320 px wide, clear of the others, with a hazard marker; its accessible name gives its number, name and hazards.
-- AC: A pin's side comes only from the cited sources. When they do not state one, the pin is dashed, and its caption, accessible name and card say so. Seat outlines are decoration, and a rear seat is drawn only when a void is pinned to it.
+- AC: On guide pages each zone shows a card count, a one-word label, and a marker for its most severe hazard: a solid triangle for a danger hazard (high voltage, airbag/SRS, fuel), an outline triangle for a caution. The zone's accessible name names the hazard and contains the visible label.
+- AC: On profile pages the schematic shows a numbered pin per model-specific void instead of zone counts and markers; the six zones stay buttons. Pins are numbered front to rear, sit above (passenger side) and below the vehicle, and point to their spot with a line. Each is a `#<void-id>` link, at least 44 px at 320 px wide, clear of the others, with a hazard marker; its accessible name gives its number, name and hazards.
+- AC: A pin's side comes only from the cited sources. When they do not state one, or it differs by year or version, the pin is dashed, and its caption, accessible name and card say so. Seat outlines are decoration, and a rear seat is drawn only when a void is pinned to it.
 
 ### FR-6 Void cards and hazard display
 - AC: Card order: **hazard banner** → title, zone, verification badge → location summary → access level → inspection steps → tamper indicators → source citation.
-- AC: On a pinned page the card opens under its row, which already carries the title. It starts with the same hazard banner, then location, summary, access and inspection steps. "Normal look and signs of tampering" and "Sources" (with the verification level in its title, and the origin, category and zone badges inside) are one press further. Print has them in the order above, all open.
+- AC: On profile pages the card opens under its row, which already carries the title. It starts with the same hazard banner, then location, summary, access and inspection steps. "Normal look and signs of tampering" and "Sources" (with the verification level in its title, and the origin, category and zone badges inside) are one press further. Print has them in the order above, all open.
 - AC: The hazard banner lists every hazard by severity, each with icon + label + standard caution text. `none_noted` reads "No specific hazard documented. Use standard precautions." It never says "safe".
 - AC: The verification badge distinguishes `oem_documented`, `community_verified` and `general_anatomy` with text, not only color.
 - AC: An origin tag tells the reader where the card comes from: Vehicle, Platform, Universal (body type), or EV/Hybrid overlay.
@@ -166,7 +158,7 @@ Each requirement lists its acceptance criteria (AC).
 ### FR-7 "Before you start" safety panel
 - AC: Shown on every profile and guide page, and on print. Content: identify the powertrain (orange high-voltage cabling means EV or hybrid); treat SRS and high-voltage systems as live unless the OEM emergency response guide says otherwise; wear cut-resistant gloves; look before you reach.
 - AC: Collapsible on screen after first view in a session (in-memory only, nothing persisted). Always expanded in print.
-- AC: On a pinned page it starts closed, with one line in place of the list ("Gloves on. Look before you reach. Treat airbags and high voltage as live."). The high-voltage warning always shows. Opening or closing it there does not change how it starts on other pages. Without JavaScript the full list shows.
+- AC: On profile pages it starts closed, with one line in place of the list ("Gloves on. Look before you reach. Treat airbags and high voltage as live."). The high-voltage warning always shows. Opening or closing it there does not change how it starts on other pages. It is a native `<details>`, so it opens without JavaScript.
 
 ### FR-8 No-profile honesty
 - AC: Implements the "What the reader sees" table in §8 exactly. Never shows another generation's or another model's voids as if they applied.
@@ -183,7 +175,7 @@ Each requirement lists its acceptance criteria (AC).
 
 ### FR-11 Print field sheet
 - AC: Printing a profile or guide page gives a clean, black-on-white sheet: header (vehicle, generation, powertrains), "Before you start" panel, grayscale schematic with zone labels, **all zones expanded**, every card with its hazards boxed at the top, source citations, disclaimer, and a footer with data version, print date and page URL ("Printed <YYYY-MM-DD> · <URL>", local date, filled in by the browser and refreshed just before printing).
-- AC: Everything a pinned page keeps closed prints open: every card, its tampering signs and sources, the general guidance and the profile's facts, whatever is open or filtered on screen, and the schematic prints every pin and the high-voltage band.
+- AC: Everything a profile page keeps closed prints open: every card, its tampering signs and sources, the general guidance and the profile's facts, whatever is open or filtered on screen, and the schematic prints every pin and the high-voltage band.
 - AC: No navigation, search, toggles or buttons in print. Zones avoid splitting across pages where possible.
 
 ### FR-12 Offline (installable PWA)
@@ -203,7 +195,7 @@ Each requirement lists its acceptance criteria (AC).
 |---|---|
 | Architecture | Next.js App Router static export (`output: "export"`, `images: { unoptimized: true }`, `trailingSlash: true`). Deployable to any static host; `basePath` configurable by env |
 | Stack | TypeScript `strict: true`, Tailwind CSS, Zod, MiniSearch, Vitest; Playwright dev-only |
-| Performance | Lighthouse mobile ≥ 95 for Performance, Accessibility and Best Practices. First-load JS ≤ ~150 KB gzipped per route, except vehicle profile pages at ≤ ~160 KB: they carry the six bundled baselines (about 12 KB gzipped) instead of a copy in every page's HTML. While the classic and pinned vehicle pages exist side by side, each vehicle page loads both and measures about 166 KB; dropping one design brings that back under the limit. The Next.js and React runtime alone is about 138 KB. First-load JS is the gzipped size of the scripts a page loads, without the `noModule` polyfill that modern browsers skip. Search data embedded in the home page; the search engine loads on first use |
+| Performance | Lighthouse mobile ≥ 95 for Performance, Accessibility and Best Practices. First-load JS ≤ ~150 KB gzipped per route, except vehicle profile pages at ≤ ~160 KB (measured: 158 to 159 KB): they load one more script, about 6.5 KB, with their body type's guide and the EV/Hybrid overlay, instead of a copy in every page's HTML. The Next.js and React runtime alone is about 138 KB. First-load JS is the gzipped size of the scripts a page loads, without the `noModule` polyfill that modern browsers skip. Search data embedded in the home page; the search engine loads on first use |
 | Accessibility | WCAG 2.2 AA minimum; AAA contrast for body text in dark mode |
 | Privacy | Zero third-party requests, cookies, analytics or fingerprinting. Only the theme is stored, in `localStorage` |
 | Security | CSP via `<meta>`, written into every exported page after the build: `default-src 'self'`, inline scripts allowed only by per-page SHA-256 hash, `object-src 'none'`, `frame-src 'none'`, `base-uri 'self'`, `form-action 'none'`. Hosts that can send headers should add `frame-ancestors 'none'`. No `dangerouslySetInnerHTML`; all content renders as text |

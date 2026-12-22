@@ -1,33 +1,36 @@
 import { describe, expect, it } from "vitest";
-import { BUNDLED_BASELINES, baselineVoidsFor } from "@/lib/baseline-voids";
+import { guideVoidsFrom, loadGuideFiles, type GuideFiles } from "@/lib/baseline-voids";
 import { getCatalog } from "@/lib/catalog";
 import { getContent } from "@/lib/content/repository";
 import { resolveProfileVoids } from "@/lib/resolve";
 import { BaselineSchema } from "@/schemas/baseline";
-import { BASELINE_IDS } from "@/schemas/enums";
+import { BODY_TYPES, type BodyType } from "@/schemas/enums";
 
 /**
  * Vehicle pages serialize only their model-specific cards; the browser adds the shared guide cards
- * from the bundled baselines. These tests hold that merge to the build-time resolver, card for card.
+ * from the baselines its script loads. These tests hold that merge to the build-time resolver, card
+ * for card.
  */
+const loaded = Object.fromEntries(await Promise.all(BODY_TYPES.map(async (bodyType) => [bodyType, await loadGuideFiles(bodyType)] as const))) as Record<BodyType, GuideFiles>;
 const catalog = getCatalog();
 const content = getContent();
 const ids = (voids: ReadonlyArray<{ readonly id: string }>) => voids.map((entry) => entry.id);
 const clientMerged = (entry: (typeof catalog.profiles)[number]) => [
   ...entry.modelVoids,
-  ...baselineVoidsFor(entry.profile.bodyType, entry.profile.powertrains),
+  ...guideVoidsFrom(loaded[entry.profile.bodyType], entry.profile.powertrains),
 ];
 
-describe("bundled baselines", () => {
-  it("are the six validated baseline files, unchanged", () => {
-    const fromRepository = Object.fromEntries(content.baselines.map((file) => [file.data.id, file.data]));
+describe("loadGuideFiles", () => {
+  const validated = (id: string) => content.baselines.find((file) => file.data.id === id)?.data;
 
-    expect(Object.keys(BUNDLED_BASELINES).sort()).toEqual([...BASELINE_IDS].sort());
-    expect(BUNDLED_BASELINES).toEqual(fromRepository);
+  it.each(BODY_TYPES)("gives the validated %s guide and the overlay, unchanged", (bodyType) => {
+    expect(loaded[bodyType].guide).toEqual(validated(bodyType));
+    expect(loaded[bodyType].overlay).toEqual(validated("ev_hybrid"));
+    for (const baseline of Object.values(loaded[bodyType])) expect(BaselineSchema.safeParse(baseline).success, baseline.id).toBe(true);
   });
 
-  it("each pass the baseline schema, so the typed bundle never holds an invalid file", () => {
-    for (const baseline of Object.values(BUNDLED_BASELINES)) expect(BaselineSchema.safeParse(baseline).success, baseline.id).toBe(true);
+  it("gives the same promise for the same body type, as React's use() needs", () => {
+    expect(loadGuideFiles("suv")).toBe(loadGuideFiles("suv"));
   });
 });
 

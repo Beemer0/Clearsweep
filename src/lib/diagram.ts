@@ -78,12 +78,16 @@ const CONSOLE_SHARE = 0.45;
  */
 const CONSOLE_BADGE_GAP = 6;
 
+/**
+ * Every zone stays 154 units or wider, 44 px on a 320 px phone (PIN_TARGET in pins.ts): hood and
+ * cargo shares of 0.1925 or more, and an instrument panel that reaches it together with its console.
+ */
 const SPECS: Readonly<Record<BodyType, BodySpec>> = {
   sedan: { hood: 0.26, dash: 0.08, cabin: 0.38, gap: 0, cargo: 0.28, width: 300 },
   suv: { hood: 0.22, dash: 0.08, cabin: 0.44, gap: 0, cargo: 0.26, width: 330 },
-  pickup: { hood: 0.22, dash: 0.07, cabin: 0.27, gap: 0.03, cargo: 0.41, width: 330 },
-  minivan: { hood: 0.15, dash: 0.09, cabin: 0.54, gap: 0, cargo: 0.22, width: 340 },
-  cargo_van: { hood: 0.12, dash: 0.09, cabin: 0.17, gap: 0, cargo: 0.62, width: 350 },
+  pickup: { hood: 0.22, dash: 0.09, cabin: 0.3, gap: 0.03, cargo: 0.36, width: 330 },
+  minivan: { hood: 0.195, dash: 0.09, cabin: 0.505, gap: 0, cargo: 0.21, width: 340 },
+  cargo_van: { hood: 0.195, dash: 0.11, cabin: 0.26, gap: 0, cargo: 0.435, width: 350 },
 };
 
 const center = (rect: Rect): Point => ({ x: rect.x + rect.w / 2, y: rect.y + rect.h / 2 });

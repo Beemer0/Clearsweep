@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "ford/f-150/2021-present-2021-platform",
   "make": "ford",
   "model": "f-150",
@@ -73,6 +73,11 @@
         "Instrument panel",
         "Upper and lower glove compartments"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove compartments"
+      },
       "summary": "Glove compartments on the instrument panel. The standard upper one opens with a push button on the instrument panel; some trucks instead have an upper glove compartment (if equipped) that the manual places only on the instrument panel. The lower one opens by pulling its latch to the left and locks with the key.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -136,6 +141,11 @@
         "Front bench, center seat",
         "Under the seat cushion"
       ],
+      "pin": {
+        "area": "front_seats",
+        "side": "center",
+        "label": "Under the front center seat"
+      },
       "summary": "Locking storage under the center (20%) seat of a 40/20/40 front bench, on trucks that have it. The 2021 manual unlocks it with the key in the remote control, then a latch releases the cushion and it lifts for access; the 2026 manual does not describe it.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -201,6 +211,11 @@
         "Rear seat",
         "Under the seat cushion"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat"
+      },
       "summary": "A storage bin under the rear seat, reached by lifting the seat. Its front and side panels expand and lock open, and fold back down to stow. The 2021 and 2026 manuals note a cushion lock that uses the key in the remote control.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -284,6 +299,11 @@
         "Rear passenger side",
         "Behind the passenger seat"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "passenger",
+        "label": "Jack and tool bag"
+      },
       "summary": "The jack and tool bag sit on the rear passenger side, behind the passenger seat, on a jack bracket held by a wing bolt. The tools are in a strapped bag that slides through the jack's load rest.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -340,6 +360,11 @@
         "Just forward of the rear bumper",
         "Spare tire carrier"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The spare tire is stowed under the truck just forward of the rear bumper, on a cable carrier. It is lowered by passing the assembled jack handle through the access hole in the rear bumper into the guide tube and turning it counterclockwise.",
       "safetyHazards": [
         "none_noted"
@@ -396,10 +421,14 @@
       "category": "common_inspection_area",
       "locationPath": [
         "Underbody",
-        "Left-hand side",
         "High-voltage battery behind an air shield"
       ],
-      "summary": "On PowerBoost hybrids, Ford's emergency response guide places the high-voltage battery under the left-hand side of the truck, behind an underbody air shield. Orange high-voltage cables run underneath from the battery to the under-hood area.",
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "summary": "On PowerBoost hybrids, Ford's emergency response guide places the high-voltage battery behind an underbody air shield under the vehicle. The vehicle drawings in its guides for 2021–2024, 2025 and 2026 on show it lying crosswise under the truck, not on one side. Orange high-voltage cables run underneath from the battery to the under-hood area. The 2027 manual still lists the Full Hybrid's high-voltage battery.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
@@ -428,7 +457,7 @@
         ],
         "years": {
           "start": 2021,
-          "end": 2025
+          "end": 2027
         }
       },
       "verificationLevel": "oem_documented",
@@ -437,7 +466,7 @@
         "title": "F-150 Hybrid Emergency Response Guide (2021 ->, dated 11/2024)",
         "publisher": "Ford Motor Company",
         "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/service_tip_files/20212025F150HybridEmergencyResponseGuide112624MCS7275.pdf",
-        "reference": "Sec. 2 Stabilization/lifting, p. 5; Sec. 3 warnings, p. 7; Sec. 4 Access to the occupants, p. 16",
+        "reference": "Drawing, p. 1; Sec. 2 Stabilization/lifting, p. 5; Sec. 3 warnings, p. 7; Sec. 4 Access to the occupants, p. 16",
         "accessedDate": "2026-12-08"
       },
       "additionalSources": [
@@ -448,9 +477,41 @@
           "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?variantid=10802&languageCode=en&countryCode=USA&userMarket=usa&div=f&vFilteringEnabled=False&buildtype=web",
           "reference": "Online, no page numbers: High Voltage Battery Vehicle Precautions - Full Hybrid Electric Vehicle (FHEV)",
           "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford F-150 Hybrid 2021-2024 Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-F-150-2021-2024.pdf",
+          "reference": "Drawing, p. 3: battery crosswise under the truck; assume powered up, p. 19",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford F-150 Hybrid 2025 Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-F-150-2025.pdf",
+          "reference": "Drawing, p. 3: battery crosswise under the truck; assume powered up, p. 17",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford F-150 Hybrid (2026 -) Emergency Response Guide, 10/2026",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-F-150-Hybrid-2026-2027.pdf",
+          "reference": "Drawing, p. 3: battery crosswise under the truck; assume powered up, p. 17",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 F-150 Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_F-150_OM_enUSA_V1.pdf",
+          "reference": "High Voltage Battery - Full Hybrid Electric Vehicle (FHEV); precautions (orange wiring), p. 256",
+          "accessedDate": "2026-12-22"
         }
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-22"
     }
   ],
   "lastReviewed": "2026-12-08"

@@ -1,5 +1,6 @@
 import path from "node:path";
 import { describe, expect, it } from "vitest";
+import { BODY_TYPES } from "@/schemas/enums";
 import { clientEntries, readImports, walkClientGraph } from "../support/client-graph";
 
 /**
@@ -29,15 +30,13 @@ describe("client import graph", () => {
     expect(chainTo("server-only")).toBeUndefined();
   });
 
-  it("keeps the bundled baselines out of guide pages: only the vehicle views import them", () => {
-    const isBaselineFile = (file: string) => file.split(path.sep).join("/").includes("/content/baselines/");
-    const guide = walkClientGraph([path.join(process.cwd(), "src/components/InspectionView.tsx")]);
+  it("keeps the guides out of what every page loads: a vehicle page fetches one body type's file with the overlay", () => {
+    const baselines = (file: string) =>
+      [...walkClientGraph([path.join(process.cwd(), "src", file)]).files.keys()].flatMap((found) => /content[\\/]baselines[\\/](\w+)\.json$/.exec(found)?.[1] ?? []).sort();
 
-    expect([...guide.files.keys()].filter(isBaselineFile)).toEqual([]);
-    for (const view of ["VehicleInspectionView", "PinnedInspectionView"]) {
-      const vehicle = walkClientGraph([path.join(process.cwd(), `src/components/${view}.tsx`)]);
-      expect([...vehicle.files.keys()].filter(isBaselineFile), view).toHaveLength(6);
-    }
+    expect(baselines("components/InspectionView.tsx")).toEqual([]);
+    expect(baselines("components/VehicleInspection.tsx")).toEqual([]);
+    for (const bodyType of BODY_TYPES) expect(baselines(`lib/guides/${bodyType}.ts`)).toEqual([bodyType, "ev_hybrid"].sort());
   });
 });
 

@@ -3,9 +3,10 @@ import type { ReactNode } from "react";
 import { PrintButton } from "./PrintButton";
 
 interface Props {
-  readonly eyebrow: string;
+  /** The small line above a guide's title. */
+  readonly eyebrow?: string;
   readonly title: string;
-  /** Pinned pages: one line for the breadcrumb and print button, a smaller title and no eyebrow. */
+  /** Vehicle pages: one line for the breadcrumb and print button, a smaller title and no eyebrow. */
   readonly compact?: boolean;
   readonly children?: ReactNode;
 }

@@ -308,6 +308,11 @@ html {
     break-inside: avoid;
   }
 
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
   /* Pinned vehicle pages: every collapsed part prints open, without its on-screen control line.
      Browsers without ::details-content open them from useOpenForPrint instead; a part still closed
      there keeps its line, so paper never loses a row's number, name and hazards. */

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "minivan",
   "name": "Minivan",
   "description": "General anatomy for minivans: sliding rear side doors, up to three seating rows, and a rear cargo area. Many have seats that fold into the floor.",

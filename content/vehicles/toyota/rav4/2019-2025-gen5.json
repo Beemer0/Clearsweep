@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "toyota/rav4/2019-2025-gen5",
   "make": "toyota",
   "model": "rav4",
@@ -74,6 +74,11 @@
         "Front passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "Glove box on the front passenger side (location shown in the manual's storage diagram). It opens by pulling up its lever. The 2025 RAV4 manual shows a lock worked with the mechanical key.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -151,6 +156,11 @@
         "Between the front seats",
         "Console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Console box"
+      },
       "summary": "Lidded console box. Press the button and lift the lid. Some models have a removable tray that can be stowed in the bottom of the box.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -219,6 +229,12 @@
         "Driver side, passenger side, front of console",
         "Open trays"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "otherArea": "front_console",
+        "side": "not_stated",
+        "label": "Open trays"
+      },
       "summary": "Open trays on the driver's side, on the front passenger's side and at the front of the console, where equipped vehicles have the wireless charger. Toyota's launch release calls the first two in-dash trays for the driver and passenger.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -285,6 +301,11 @@
         "Headliner, front",
         "Overhead console box"
       ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console box"
+      },
       "summary": "Toyota's launch release describes an overhead console for small objects such as sunglasses. The manuals list a small auxiliary box with a push-to-open lid and a load limit of 0.4 lb (0.2 kg); their figures show it in the overhead console.",
       "safetyHazards": [
         "none_noted"
@@ -352,6 +373,11 @@
         "Under the deck board",
         "Spare tire, jack and tool bag"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the deck board"
+      },
       "summary": "Reversible deck board over the cargo floor that can be set at an upper or lower height, removed, or propped upright. Beneath it the 2019 manuals list the spare tire, held by a center fastener, the jack and its holder, and a tool bag (positions shown in the manual's figure). The 2025 manual also lists a deck under tray (if equipped) for tools or other items. With the deck board open, side deck covers come off to stow the luggage cover (if equipped).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -441,6 +467,11 @@
         "Side walls",
         "Side auxiliary boxes"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Cargo side boxes"
+      },
       "summary": "Toyota's launch release describes side pockets behind the wheel wells in the cargo area, with a removable partition on the LE grade and nets on higher grades. The manuals show two types of side auxiliary box (A and B); the partition plate comes out by disengaging its claws.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -526,6 +557,11 @@
         "Under the deck board",
         "Deck under tray and spare tire"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Deck tray (Plug-in Hybrid)"
+      },
       "summary": "On the RAV4 Prime / Plug-in Hybrid the deck board opens by its tab onto a deck under tray that holds the AC charging cable and the jack, secured by a strap. Taking out the tray exposes the spare tire, held by a center fastener.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -609,6 +645,11 @@
         "Right-hand side",
         "Behind the luggage side cover"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "12V battery, cargo area"
+      },
       "summary": "On Hybrid and Plug-in Hybrid models the 12-volt battery is in the right-hand side of the luggage compartment. With the deck board open, the side cover comes off by disengaging its claws (12 on the Hybrid, 13 on the 2021 Prime) and pulling it away.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -687,6 +728,11 @@
         "Rear seat",
         "Underneath: high-voltage components"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage parts"
+      },
       "summary": "No OEM storage here. On the RAV4 Hybrid the manual places a service plug access hole underneath the rear seats and the battery cooling air intake vent under the right side of the rear seat. On the Plug-in Hybrid the traction battery is in the under-floor area and a DC/DC converter air intake vent is under the rear seat; its service plug access hole is in the luggage compartment.",
       "safetyHazards": [
         "ev_high_voltage"

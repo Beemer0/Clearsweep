@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "mercedes-benz/sprinter/2019-2025-gen3",
   "make": "mercedes-benz",
   "model": "sprinter",
@@ -74,6 +74,11 @@
         "Front stowage compartments",
         "Windshield, center console and front-passenger compartments"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Dash storage"
+      },
       "summary": "Front stowage compartments: windshield stowage compartments with cup holders and an ashtray space, compartments with covers depending on specification, a center console stowage compartment with USB, charging interface and 12-V socket, and a front-passenger stowage compartment with a maximum load of 11 lb (5 kg).",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -135,6 +140,11 @@
         "Above the windshield",
         "Overhead stowage compartments"
       ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Above the windshield"
+      },
       "summary": "Two compartments above the windshield: a lockable compartment and a stowage compartment with a maximum load of 5 lb (2.5 kg); the 2020 manual gives the lockable compartment a 4 lb (2 kg) limit. Vehicles with overhead control panel version 1 also have a glasses compartment in that panel.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -205,6 +215,12 @@
         "Front doors and rear doors",
         "Door stowage compartments"
       ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Door storage"
+      },
       "summary": "Stowage compartments in the doors, with bottle holders in the front doors. The manual places the safety vest in the driver's door and the first-aid kit and warning lamp in the front-passenger door; safety vests can also be kept in the rear-door compartments.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -264,6 +280,11 @@
         "Door step",
         "Side compartment with jack holder"
       ],
+      "pin": {
+        "area": "front_doors",
+        "side": "passenger",
+        "label": "Jack, co-driver step"
+      },
       "summary": "On rear-wheel-drive vehicles the hydraulic jack and the tire-change tool kit are stowed in a side compartment above the co-driver door step, in a pull-out holder behind a cover that clips into the door sill. The manual does not give a storage place for the all-wheel-drive vans' spindle jack.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -326,6 +347,11 @@
         "Front-passenger footwell",
         "Stowage compartment under the rubber mat"
       ],
+      "pin": {
+        "area": "front_footwell",
+        "side": "passenger",
+        "label": "Tool kit, footwell"
+      },
       "summary": "A stowage compartment in the front-passenger footwell holds the vehicle tool kit: a towing eye and a screwdriver with Torx, Phillips and slotted bits, and possibly an open-end wrench and a wheel wrench. Its cover sits under the rubber mat and locks with a quick-release fastener. The front-passenger fuse box is reached by lifting out the tool kit insert.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -386,6 +412,11 @@
         "Driver's (left) footwell",
         "Battery case under the floor covering"
       ],
+      "pin": {
+        "area": "front_footwell",
+        "side": "driver",
+        "label": "Starter battery, footwell"
+      },
       "summary": "The starter battery sits in a battery case in the left footwell, under the floor covering and a battery cover. The manual's floor covering procedure is for rear-wheel-drive vehicles.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -445,6 +476,11 @@
         "Front seat bases",
         "Driver's fuse box; co-driver's auxiliary battery"
       ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Front seat bases"
+      },
       "summary": "The driver's seat base holds a fuse box behind a clip-in cover. The manual places an auxiliary battery, if equipped, in the engine compartment or in the base of the co-driver's seat.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -506,6 +542,11 @@
         "Rear, below the rear-end doors",
         "Spare wheel carrier"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare wheel, underneath"
+      },
       "summary": "On rear-wheel-drive Cargo and Passenger Vans the spare wheel rides in a carrier that the manual lowers to the ground, working from the open rear-end doors: covers are pried off to reach the bolts of the carrier's left-hand and right-hand safety hooks. The manual gives separate procedures for lowered-chassis and chassis versions.",
       "safetyHazards": [
         "none_noted"

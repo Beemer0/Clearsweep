@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "subaru/crosstrek/2024-present-gen3",
   "make": "subaru",
   "model": "crosstrek",
@@ -82,6 +82,11 @@
         "Under the floor",
         "Under-floor storage compartment"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "On gasoline models, an under-floor storage compartment under the cargo area floor opens by pulling the strap up on its lid. The maintenance tools are stored under it, and the spare tire comes out after the compartment is taken out and the attaching bolt is turned. The 2027 manual's drawing labels an under-floor storage and a subfloor storage.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -139,6 +144,11 @@
         "Both sides",
         "Apron trim side pockets"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "both",
+        "label": "Cargo side pockets"
+      },
       "summary": "The gasoline-model manuals list apron trim side pockets on both sides of the cargo area. They do not describe how the pockets open, and the 2026 hybrid manual does not list them.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -192,6 +202,11 @@
         "Between the front seats",
         "Center console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
       "summary": "The center console box has a storage compartment; its lid opens with the lock release lever. A center console tray is on the front side of the console.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -250,6 +265,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "The glove box opens with its handle. An airbag tag is attached to the glove box lid.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -311,6 +331,11 @@
         "Driver's side",
         "Under the steering column"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver knee airbag"
+      },
       "summary": "The driver's SRS knee airbag is under the steering column. The manuals say not to put any objects under the driver's side of the instrument panel.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -369,6 +394,11 @@
         "Front passenger seat",
         "Seat cushion"
       ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Passenger seat airbag"
+      },
       "summary": "An SRS seat cushion airbag is in the front passenger's seat cushion, and an SRS side airbag is in the door side of each front seatback. The manuals say not to kick the front passenger seat or subject it to severe impact.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -418,20 +448,25 @@
     },
     {
       "id": "ct3-hybrid-hv-battery",
-      "title": "High-voltage battery at the rear of the cargo area (Hybrid)",
+      "title": "High-voltage battery in the cargo area (Hybrid)",
       "zone": "cargo_trunk_quarters",
       "category": "common_inspection_area",
       "locationPath": [
         "Cargo area",
-        "Rear of the vehicle",
+        "At the rear of the vehicle",
         "High-voltage battery"
       ],
-      "summary": "On the Crosstrek Hybrid, the manual's component drawing places the high-voltage battery, its cooling fan and the service plug at the rear of the vehicle, and the manual says relay sounds come from the high-voltage battery in the cargo area. An orange high-voltage cable runs from the front to the rear. The hybrid has no spare tire: the flat tire repair kit is kept in the cargo area, and the screwdriver and towing hook are stored under the rear floor.",
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "summary": "On the Crosstrek Hybrid, the 2026 and 2027 manuals' component drawings place the high-voltage battery, its cooling fan and the service plug at the rear of the vehicle, and the manuals say sounds come from the high-voltage battery in the cargo area. An orange high-voltage cable runs from the front to the rear. The 2026 hybrid has no spare tire; the 2027 manual gives only a flat tire repair kit for a flat. In both, the kit is kept in the cargo area, and the screwdriver and towing hook are stored under the rear floor.",
       "safetyHazards": [
         "ev_high_voltage",
         "hot_components"
       ],
-      "safetyNote": "The manual gives up to about 650 volts, says never to touch, disassemble or remove high-voltage parts, cables or connectors, and says the hybrid system becomes hot after starting. Follow the OEM emergency response guide; if unknown, treat the system as live.",
+      "safetyNote": "The manuals give up to about 650 volts, say never to touch, disassemble or remove high-voltage parts, cables or connectors, and say the hybrid system becomes hot after starting. Follow the OEM emergency response guide; if unknown, treat the system as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Look over the cargo area with a light; do not lift, open or remove any cover, trim or component over the high-voltage battery.",
@@ -440,7 +475,7 @@
       ],
       "normalIndicators": [
         "Flat tire repair kit secured in the cargo area",
-        "No spare tire (factory)"
+        "No spare tire (2026 manual)"
       ],
       "anomalyIndicators": [
         "Orange cables or connectors disturbed, taped or cut",
@@ -455,7 +490,7 @@
         ],
         "years": {
           "start": 2026,
-          "end": 2026
+          "end": 2027
         }
       },
       "verificationLevel": "oem_documented",
@@ -475,9 +510,17 @@
           "url": "https://media.subaru.com/pressrelease/2335/1/subaru-announces-pricing-2026-crosstrek-including-new-2026",
           "reference": "July 16, 2025: Crosstrek Hybrid pairs a 2.5-liter BOXER with electric motors and a lithium-ion battery",
           "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Crosstrek Hybrid Owner's Manual (MSA5M2708A)",
+          "publisher": "Subaru of America, Inc.",
+          "url": "https://techinfo.subaru.com/stis/doc/ownerManual/MSA5M2708A_STIS-opt.pdf",
+          "reference": "Hybrid System, pp. 30, 37–39; Maintenance Tools, p. 415; Flat Tires, pp. 416, 418",
+          "accessedDate": "2026-12-22"
         }
       ],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "ct3-hybrid-hv-air-intake",
@@ -489,11 +532,16 @@
         "Left rear seat",
         "High-voltage battery air intake"
       ],
-      "summary": "On the Crosstrek Hybrid, an air intake that cools the high-voltage battery is on the left side of the vehicle next to the rear seat. The manual says not to cover it or let water or foreign substances into it.",
+      "pin": {
+        "area": "rear_seat",
+        "side": "driver",
+        "label": "HV battery air intake"
+      },
+      "summary": "On the Crosstrek Hybrid, an air intake that cools the high-voltage battery is on the left side of the vehicle next to the rear seat. The 2026 and 2027 manuals say not to cover it or let water or foreign substances into it.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "Do not insert anything into the intake or remove its cover: the manual warns that foreign substances may cause a short circuit. Follow the OEM emergency response guide; if unknown, treat the system as live.",
+      "safetyNote": "Do not insert anything into the intake or remove its cover: the manuals warn that foreign substances may cause a short circuit. Follow the OEM emergency response guide; if unknown, treat the system as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Light the air intake beside the left rear seat and look at it without touching.",
@@ -515,7 +563,7 @@
         ],
         "years": {
           "start": 2026,
-          "end": 2026
+          "end": 2027
         }
       },
       "verificationLevel": "oem_documented",
@@ -527,7 +575,17 @@
         "reference": "Hybrid System Precautions, p. 37; High Voltage Battery and High Voltage Battery Air Intake, p. 39",
         "accessedDate": "2026-12-10"
       },
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-22",
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Crosstrek Hybrid Owner's Manual (MSA5M2708A)",
+          "publisher": "Subaru of America, Inc.",
+          "url": "https://techinfo.subaru.com/stis/doc/ownerManual/MSA5M2708A_STIS-opt.pdf",
+          "reference": "High Voltage Battery Air Intake, p. 41; Important Precautions about the Hybrid System, p. 53",
+          "accessedDate": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "ct3-hybrid-tool-box-under-seat",
@@ -539,7 +597,12 @@
         "Left front seat",
         "Maintenance tool box"
       ],
-      "summary": "On the Crosstrek Hybrid, a maintenance tool box under the left side front seat holds the jack handle and wheel nut wrench, and the jack if one was bought from a dealer; its cover is removed to reach them. The manual also says not to put objects under the front seats.",
+      "pin": {
+        "area": "front_seats",
+        "side": "driver",
+        "label": "Tool box, under front seat"
+      },
+      "summary": "On the Crosstrek Hybrid, a maintenance tool box under the left side front seat holds the jack handle and wheel nut wrench, and the jack if one was bought from a dealer; its cover is removed to reach them. The 2026 manual also says not to put objects under the front seats.",
       "safetyHazards": [
         "blind_reach_sharps"
       ],
@@ -565,7 +628,7 @@
         ],
         "years": {
           "start": 2026,
-          "end": 2026
+          "end": 2027
         }
       },
       "verificationLevel": "oem_documented",
@@ -577,7 +640,17 @@
         "reference": "Maintenance Tools, pp. 420–421; Front Seats, p. 44",
         "accessedDate": "2026-12-10"
       },
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-22",
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Crosstrek Hybrid Owner's Manual (MSA5M2708A)",
+          "publisher": "Subaru of America, Inc.",
+          "url": "https://techinfo.subaru.com/stis/doc/ownerManual/MSA5M2708A_STIS-opt.pdf",
+          "reference": "Maintenance Tools: Under the Left Side Front Seat, p. 415",
+          "accessedDate": "2026-12-22"
+        }
+      ]
     }
   ],
   "lastReviewed": "2026-12-10"

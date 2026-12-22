@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "ford/bronco-sport/2021-present-my2021",
   "make": "ford",
   "model": "bronco-sport",
@@ -73,6 +73,11 @@
         "Rear seat",
         "Under the seat cushion"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat"
+      },
       "summary": "A storage compartment under the rear seat cushion, if equipped: push the latch and lift the seat cushion to reach it. It has a rubber bin that the manual says to keep in place when the vehicle is moving.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -132,6 +137,11 @@
         "Under the carpeted load floor",
         "Spare tire compartment"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire, cargo floor"
+      },
       "summary": "The cargo load floor can be set in a higher position for a flat load area. Lifting and removing the carpeted cargo floor reaches the spare tire compartment, where the spare is held by a wing nut and the jack and wrench sit with it. The 2021 manual puts the fuel filler funnel under the luggage compartment floor covering.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -188,6 +198,11 @@
         "Center console and lower instrument panel",
         "Console bin and media bin"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console, media bin"
+      },
       "summary": "The 2021 manual puts a power outlet inside the main center console bin and another inside the media bin below the instrument panel; the wireless charging area is on the center console or in the media bin.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -231,6 +246,11 @@
         "Passenger side",
         "Glove compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove compartment"
+      },
       "summary": "Pull the latch to the left to open the glove compartment (2027 manual). The cabin air filter is behind the glove box; the 2027 manual says to have a dealer or qualified technician replace it, as incorrect handling may damage interior parts.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -280,6 +300,11 @@
         "Driver side",
         "Under the instrument panel"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver knee airbag"
+      },
       "summary": "The manuals place the driver knee airbag under the instrument panel. Treat the lower driver-side dash as an airbag area.",
       "safetyHazards": [
         "srs_airbag_wiring"

@@ -3,25 +3,27 @@ import { fireEvent, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { PinnedInspectionView } from "@/components/PinnedInspectionView";
+import type { GuideFiles } from "@/lib/baseline-voids";
 import { ZONE_LABELS } from "@/lib/labels";
 import type { ResolvedVoid } from "@/lib/resolve";
 import type { Baseline } from "@/schemas/baseline";
-import type { BaselineId, Powertrain } from "@/schemas/enums";
-import { makeVoid, oemSource } from "../support/factories";
+import { makeBaseline, makeBaselineVoid, makeVoid, oemSource } from "../support/factories";
 import "../support/dom";
 
-/** Placeholder guide cards in place of the bundled baselines, scoped by the production rule. */
-vi.mock("@/lib/baseline-voids", async () => {
-  const { resolveGuideVoids } = await vi.importActual<typeof import("@/lib/resolve")>("@/lib/resolve");
-  const { makeBaseline, makeBaselineVoid } = await import("../support/factories");
-  const guide = makeBaseline("ev_hybrid", {
+/** Placeholder guide cards, scoped by the production rule. */
+const GUIDE_FILES: GuideFiles = {
+  guide: makeBaseline("pickup", {
     name: "Example guide",
-    voids: [makeBaselineVoid("cabin_seats_floor", { id: "guide-battery", title: "General battery area" }), makeBaselineVoid("doors_pillars_rockers", { id: "guide-doors", title: "General door cavity" })],
-  }) as Baseline;
-  return {
-    baselineVoidsFor: (bodyType: BaselineId, powertrains: readonly Powertrain[]) => resolveGuideVoids((id) => (id === "ev_hybrid" ? guide : undefined), bodyType, powertrains),
-  };
-});
+    voids: [
+      makeBaselineVoid("cabin_seats_floor", { id: "guide-battery", title: "General battery area" }),
+      makeBaselineVoid("doors_pillars_rockers", { id: "guide-doors", title: "General door cavity" }),
+    ],
+  }) as Baseline,
+  overlay: makeBaseline("ev_hybrid", {
+    name: "Example overlay",
+    voids: [makeBaselineVoid("engine_bay_firewall", { id: "guide-front-storage", title: "General front storage", appliesTo: { powertrains: ["EV"] } })],
+  }) as Baseline,
+};
 
 const model = (overrides: Parameters<typeof makeVoid>[0]): ResolvedVoid => ({ ...makeVoid(overrides), origin: "vehicle", originName: "Example Make Example Model" }) as ResolvedVoid;
 
@@ -40,7 +42,7 @@ const VOIDS: readonly ResolvedVoid[] = [
 ];
 
 const renderView = () =>
-  render(<PinnedInspectionView bodyType="pickup" highVoltage modelVoids={VOIDS} zoneLabels={ZONE_LABELS} zoneOverviews={ZONE_LABELS} powertrains={["ICE", "Hybrid"]} />);
+  render(<PinnedInspectionView guideFiles={GUIDE_FILES} bodyType="pickup" highVoltage modelVoids={VOIDS} zoneLabels={ZONE_LABELS} zoneOverviews={ZONE_LABELS} powertrains={["ICE", "Hybrid"]} />);
 
 const card = (id: string) => document.getElementById(id) as HTMLElement;
 const row = (id: string) => card(id).closest("details") as HTMLDetailsElement;
@@ -56,6 +58,13 @@ afterEach(() => {
 });
 
 describe("PinnedInspectionView at first sight", () => {
+  it("says so when a profile has no area of its own, and does not blame a filter", () => {
+    render(<PinnedInspectionView guideFiles={GUIDE_FILES} bodyType="pickup" highVoltage modelVoids={[]} zoneLabels={ZONE_LABELS} zoneOverviews={ZONE_LABELS} powertrains={["ICE", "Hybrid"]} />);
+
+    expect(screen.getByText("No area specific to this model is recorded yet. See the general guidance below.")).toBeInTheDocument();
+    expect(screen.queryByText(/match/)).toBeNull();
+  });
+
   it("lists the model's areas as closed rows, numbered front to rear to match the pins", () => {
     renderView();
     const list = screen.getByRole("region", { name: "On this model" });
@@ -107,7 +116,7 @@ describe("PinnedInspectionView at first sight", () => {
     unmount();
 
     const bench = model({ id: "bench", zone: "cabin_seats_floor", pin: { area: "rear_seat", side: "center", label: "Rear seat" } });
-    const withRear = render(<PinnedInspectionView bodyType="pickup" highVoltage={false} modelVoids={[bench]} zoneLabels={ZONE_LABELS} zoneOverviews={ZONE_LABELS} powertrains={["ICE"]} />);
+    const withRear = render(<PinnedInspectionView guideFiles={GUIDE_FILES} bodyType="pickup" highVoltage={false} modelVoids={[bench]} zoneLabels={ZONE_LABELS} zoneOverviews={ZONE_LABELS} powertrains={["ICE"]} />);
     expect(withRear.container.querySelector("[data-seat='rear']")).not.toBeNull();
   });
 
@@ -265,8 +274,21 @@ describe("PinnedInspectionView filters", () => {
     expect(general().open).toBe(false);
   });
 
+  it("never adds an EV-only guide card to an ICE and Hybrid vehicle, and keeps it and the band for an EV choice", async () => {
+    const user = userEvent.setup();
+    const { unmount } = renderView();
+    expect(document.getElementById("guide-front-storage")).toBeNull();
+    unmount();
+
+    const { container } = render(<PinnedInspectionView guideFiles={GUIDE_FILES} bodyType="pickup" highVoltage modelVoids={VOIDS.slice(0, 2)} zoneLabels={ZONE_LABELS} zoneOverviews={ZONE_LABELS} powertrains={["ICE", "EV"]} />);
+    await user.click(screen.getByRole("button", { name: "Electric" }));
+
+    expect(container.querySelector("[data-layer='high-voltage']")?.parentElement).not.toHaveClass("hidden");
+    expect(row("guide-front-storage")).not.toHaveClass("hidden");
+  });
+
   it("offers no powertrain choice when there is only one", () => {
-    render(<PinnedInspectionView bodyType="pickup" highVoltage={false} modelVoids={VOIDS} zoneLabels={ZONE_LABELS} zoneOverviews={ZONE_LABELS} powertrains={["ICE"]} />);
+    render(<PinnedInspectionView guideFiles={GUIDE_FILES} bodyType="pickup" highVoltage={false} modelVoids={VOIDS} zoneLabels={ZONE_LABELS} zoneOverviews={ZONE_LABELS} powertrains={["ICE"]} />);
 
     expect(screen.queryByRole("group", { name: "Powertrain" })).toBeNull();
   });

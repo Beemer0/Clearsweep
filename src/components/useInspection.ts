@@ -1,7 +1,18 @@
 import { useEffect, useLayoutEffect, useMemo, useState } from "react";
 import { DEFAULT_FILTERS, countByZone, matchesFilters, topHazardByZone, type VoidFilters } from "@/lib/filters";
 import type { ResolvedVoid } from "@/lib/resolve";
-import { ZONE_IDS, hasHighVoltage, type ZoneId } from "@/schemas/enums";
+import { ZONE_IDS, hasHighVoltage, type BodyType, type ZoneId } from "@/schemas/enums";
+
+/** What guide pages (InspectionView) and vehicle pages (PinnedInspectionView) both hand their view. */
+export interface InspectionViewProps {
+  readonly bodyType: BodyType;
+  readonly highVoltage: boolean;
+  readonly zoneLabels: Readonly<Record<ZoneId, string>>;
+  readonly zoneOverviews: Readonly<Record<ZoneId, string>>;
+}
+
+/** The schematic's wrapper: target of the "Back to diagram" link at the end of both views. */
+export const DIAGRAM_ID = "inspection-diagram";
 
 const ZONE_HASH = /^#zone-(.+)$/;
 

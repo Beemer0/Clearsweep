@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "toyota/tacoma/2016-2023-gen3",
   "make": "toyota",
   "model": "tacoma",
@@ -65,6 +65,11 @@
         "Rear seat",
         "Under the bottom cushion"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat"
+      },
       "summary": "Lidded storage boxes sit under the rear seats. Access Cab with rear seats: pull up the lever and raise the bottom cushion. Double Cab: swing the cushion up with the lock release strap (2016) or lift it (2023). Then turn the knob counterclockwise and open the lid. Access Cab trucks without rear seats have a rear storage box opened the same way. The manuals take the jack and tool bag out of this under-seat storage in both cab styles, and say to keep the storage boxes closed and locked.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -129,6 +134,11 @@
         "Behind the rear seatback",
         "Storage boxes"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Behind the rear seat"
+      },
       "summary": "Double Cab models have grocery bag hooks and storage boxes behind the rear seat; the manuals say the storage box is designed for things like bottles. Their drawings show left and right boxes (right side on vehicles without a subwoofer).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -180,6 +190,11 @@
         "Side wall",
         "Auxiliary box"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Bed side boxes"
+      },
       "summary": "The bed (deck) has auxiliary boxes opened by turning the knob and opening the lid; the manuals say to keep them closed and locked. The 2016 drawings show a box on each side and the 2023 drawings on the right side only. Toyota's Trail Edition releases describe lockable bed storage whose driver's side box is insulated and can double as a cooler.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -236,6 +251,11 @@
         "Between the front seats",
         "Front console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Console box"
+      },
       "summary": "The front console box opens by lifting the lid while pulling up the knob to release the lock.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -286,6 +306,11 @@
         "Instrument panel",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "The glove box opens by pulling its lever up and has a lock (Lock and Unlock positions in the manuals' drawing). The manuals say to lock it as circumstances demand when leaving the key with a parking attendant.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -339,6 +364,11 @@
         "Rear",
         "Spare tire carrier"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The truck carries a spare tire under the vehicle: the manuals lower it completely to the ground before removing it from under the vehicle, then remove the holding bracket. Their drawing shows it under the rear.",
       "safetyHazards": [
         "none_noted"

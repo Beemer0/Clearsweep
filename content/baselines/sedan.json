@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "sedan",
   "name": "Sedan",
   "description": "General anatomy for sedans, coupes and hatchbacks: an engine compartment in front, a passenger cabin, and a trunk or hatch area at the rear.",

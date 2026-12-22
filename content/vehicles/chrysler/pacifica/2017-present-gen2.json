@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "chrysler/pacifica/2017-present-gen2",
   "make": "chrysler",
   "model": "pacifica",
@@ -65,7 +65,12 @@
         "Engine compartment",
         "Hybrid models"
       ],
-      "summary": "On Hybrid models the engine compartment also holds high-voltage parts. The emergency response guide's diagrams show the power electronics (PIM) and the high-voltage A/C compressor at the front of the vehicle, fed by high-voltage cables from the battery under the cabin floor. The 2025 handbook places the 12V remote jump-start posts on the driver's side of the compartment.",
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "summary": "On Hybrid models the engine compartment also holds high-voltage parts. The emergency response guide's diagrams show the power electronics (PIM) and the high-voltage A/C compressor at the front of the vehicle, fed by high-voltage cables from the battery under the cabin floor. The 2024 and 2026 manuals place the Hybrid's 12-volt battery on the driver's side of the engine compartment, and the 2025 handbook places the 12V remote jump-start posts there. The 2019 emergency response guide instead places the 12V battery at the driver's-side rear.",
       "safetyHazards": [
         "ev_high_voltage",
         "hot_components"
@@ -85,7 +90,11 @@
       "appliesTo": {
         "powertrains": [
           "Hybrid"
-        ]
+        ],
+        "years": {
+          "start": 2017,
+          "end": 2026
+        }
       },
       "verificationLevel": "oem_documented",
       "source": {
@@ -102,7 +111,7 @@
           "title": "Emergency Response Guide: 2019 Chrysler Pacifica Hybrid",
           "publisher": "FCA US LLC",
           "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2019/Pacifica_Hybrid/9789.pdf",
-          "reference": "High Voltage Devices, p. 7; Fire Fighting Considerations, p. 17; Electrical Considerations, p. 20",
+          "reference": "High Voltage Devices, p. 7; 12V battery location, p. 14; Fire Fighting, p. 17; Electrical Considerations, p. 20",
           "accessedDate": "2026-12-08"
         },
         {
@@ -112,9 +121,17 @@
           "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2025/Pacifica_Hybrid/101095_25_RUP_OH_EN_USC_DIGITAL_E1.pdf",
           "reference": "Preparations For Jump Start -- Hybrid Models, p. 60",
           "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chrysler Pacifica Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Chrysler/Pacifica/103420_26_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+          "reference": "Preparations For Jump Start (Hybrid Models), p. 246",
+          "accessedDate": "2026-12-22"
         }
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "pac-glove-compartment",
@@ -126,6 +143,11 @@
         "Passenger side",
         "Glove compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
       "summary": "Glove compartment on the passenger side of the instrument panel, opened with its release handle and lockable with the emergency key from the key fob. The cabin air filter sits in the fresh-air inlet behind it; the manual's filter procedure lowers the door past its travel stops to reach that space.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -182,6 +204,12 @@
         "Lower center or center console",
         "Storage drawer"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "otherArea": "front_console",
+        "side": "center",
+        "label": "Storage drawer"
+      },
       "summary": "A storage drawer in the lower center of the instrument panel, or built into the center console on some models. Pushing the access button above it releases the drawer, which is actuator-assisted; it then pulls out to its fully open position.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -235,6 +263,11 @@
         "Integrated center console",
         "Ultra Console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Ultra Console"
+      },
       "summary": "On Pinnacle models the Ultra Console blends into the instrument panel and offers storage on two levels, with a large pass-through underneath. Pinnacle models use removable 2nd-row seats instead of 2nd-row Stow 'n Go to make room for it.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -276,6 +309,11 @@
         "Front of the overhead console",
         "Sunglass compartment"
       ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead sunglass storage"
+      },
       "summary": "A compartment at the front of the overhead console, sized for one pair of sunglasses. Pushing the indentation releases the door, which rotates slowly to fully open.",
       "safetyHazards": [
         "none_noted"
@@ -309,6 +347,11 @@
         "Front passenger seat",
         "Underneath the seat"
       ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Under the passenger seat"
+      },
       "summary": "The Occupant Classification Module, part of the passenger air bag system, is underneath the front passenger seat, and its sensor is beneath the seat cushion foam. Both front seats have side air bags in their outboard sides that deploy through the seatback seam.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -356,6 +399,11 @@
         "Floor in front of the 2nd-row seats",
         "Stow 'n Go storage bins"
       ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "not_stated",
+        "label": "2nd-row floor bins"
+      },
       "summary": "Storage bins below the load floor in front of the 2nd-row seats; some have removable plastic storage bins. The 2nd-row Stow 'n Go seats fold into these spaces; with the seats upright they are open storage. Each cover opens with a floor latch near the 2nd-row seat once the lock rod lets the load floor fold.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -441,6 +489,11 @@
         "Between the 1st and 2nd rows (Hybrid)",
         "Service disconnect access panel"
       ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "not_stated",
+        "label": "High-voltage floor panel"
+      },
       "summary": "On Hybrid models the lithium-ion high-voltage battery is under the middle of the vehicle, below and in front of the 2nd-row seats, and the 2nd-row seats do not fold into the floor. The battery's service disconnect is under a carpeted access panel in the floor between the 1st and 2nd rows, in front of the 2nd-row passenger seating.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -458,7 +511,11 @@
       "appliesTo": {
         "powertrains": [
           "Hybrid"
-        ]
+        ],
+        "years": {
+          "start": 2017,
+          "end": 2026
+        }
       },
       "verificationLevel": "oem_documented",
       "source": {
@@ -501,9 +558,17 @@
           "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26829&mid=1",
           "reference": "2026 Pacifica Select: second- and third-row Stow 'n Go on gas models",
           "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chrysler Pacifica Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Chrysler/Pacifica/103420_26_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+          "reference": "High Voltage Battery, p. 176",
+          "accessedDate": "2026-12-22"
         }
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "pac-umbrella-holder",
@@ -515,6 +580,11 @@
         "Entry scuff molding",
         "Umbrella holder"
       ],
+      "pin": {
+        "area": "front_doors",
+        "side": "not_stated",
+        "label": "Umbrella holder, door sill"
+      },
       "summary": "The 2017 owner's manual describes an umbrella holder molded into the front door entry scuff moldings.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -558,6 +628,11 @@
         "Behind the 3rd row",
         "Stow 'n Go storage well"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "3rd-row seat well"
+      },
       "summary": "A storage well in the rear cargo floor behind the 3rd row. The 3rd-row Stow 'n Go seats tumble rearward into it, by pull straps or, on some models, by a power switch bank in the rear trim; with the seats up it is open storage. Hybrid models keep 3rd-row Stow 'n Go.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -631,6 +706,11 @@
         "Left side",
         "Behind the access panel"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Jack and spare, side panel"
+      },
       "summary": "The jack, an inflatable spare tire and either a portable air compressor or a Tire Service Kit are stowed behind an access panel on the left side, in the cargo area's side compartment. The spare is held by a wing nut, the wrench and fuel funnel sit in a foam tray and the jack is stowed behind the tire. Equipment varies by trim: the 2024 manual straps the Tire Service Kit under the 2nd-row load floor on some trims, and the 2017 manual keeps it in the storage bin behind the rear cargo trim panel.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -707,16 +787,21 @@
         "Driver's side",
         "Storage bin behind the rear cargo trim panel"
       ],
-      "summary": "On Hybrid models the cargo-area storage bin on the driver's side holds the portable charging cord set (EVSE) in its bag. The manuals also describe a storage bin behind the rear cargo trim panel, holding the Tire Service Kit (if equipped) and the emergency fuel-door release, whose green handle sits behind an access cover in the bin's upper right corner; they do not say whether it is the same bin. The 2019 guide keeps a fuel funnel in the left rear quarter-trim bin.",
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Cargo side bin (Hybrid)"
+      },
+      "summary": "On Hybrid models the cargo-area storage bin on the driver's side holds the portable charging cord set (EVSE) in its bag. The manuals also describe a storage bin behind the rear cargo trim panel with the emergency fuel-door release, whose green handle sits behind an access cover in the bin's upper right corner; they do not say whether it is the same bin. The 2019 guide keeps the Tire Service Kit (if equipped) there and a fuel funnel in the left rear quarter-trim bin; later manuals say the kit's place varies by trim.",
       "safetyHazards": [
         "blind_reach_sharps"
       ],
-      "safetyNote": "The 2019 Hybrid emergency response guide places the 12V battery behind this driver's-side rear trim, reached through a battery terminal access door; the 2024 owner's manual instead places the Hybrid battery on the driver's side of the engine compartment. Leave any battery access door closed. The handbook warns that pulling the fuel-door release too hard may break its cable tether.",
+      "safetyNote": "The 2019 Hybrid emergency response guide places the 12V battery behind this driver's-side rear trim, reached through a battery terminal access door; the 2024 and 2026 owner's manuals instead place the Hybrid battery on the driver's side of the engine compartment. Leave any battery access door closed. The handbook warns that pulling the fuel-door release too hard may break its cable tether.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "Open the door of the cargo-area storage bin on the driver's side.",
         "Light the bin and look before reaching in.",
-        "Expect the charging cord set in its storage bag and, if equipped, the Tire Service Kit.",
+        "Expect the charging cord set in its storage bag; the Tire Service Kit's place varies by trim.",
         "Do not open the battery terminal access door or pull the green fuel-door release handle."
       ],
       "normalIndicators": [
@@ -731,7 +816,11 @@
       "appliesTo": {
         "powertrains": [
           "Hybrid"
-        ]
+        ],
+        "years": {
+          "start": 2017,
+          "end": 2026
+        }
       },
       "verificationLevel": "oem_documented",
       "source": {
@@ -739,7 +828,7 @@
         "title": "2025 Pacifica Owner Handbook",
         "publisher": "FCA US LLC",
         "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2025/Pacifica_Hybrid/101095_25_RUP_OH_EN_USC_DIGITAL_E1.pdf",
-        "reference": "High Voltage Charging: AC Level 1 Charging, p. 44; Emergency Fuel Door Release, pp. 40–41",
+        "reference": "AC Level 1 Charging, p. 44; Emergency Fuel Door Release, pp. 40–41; Tire Service Kit Storage, p. 57",
         "accessedDate": "2026-12-08"
       },
       "additionalSources": [
@@ -758,9 +847,25 @@
           "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2019/Pacifica_Hybrid/9789.pdf",
           "reference": "p. 14 (12V battery location); Electrical Considerations, p. 20",
           "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chrysler Pacifica Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Chrysler/Pacifica/103420_26_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+          "reference": "Preparations For Jump Start (Hybrid Models), p. 246; Tire Service Kit Storage, p. 239",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Chrysler Pacifica Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2024/Pacifica/5538911_24_RUP_OM_EN_USC_DIGITAL_E1.pdf",
+          "reference": "Jump Starting -- Hybrid Models, pp. 256–257",
+          "accessedDate": "2026-12-22"
         }
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "pac-stow-n-vac",
@@ -772,6 +877,11 @@
         "Driver's side",
         "Vacuum compartments and debris bin"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Built-in vacuum"
+      },
       "summary": "If equipped, the integrated vacuum is in the rear trim panel behind the driver's-side sliding door, with the nozzle storage location and a front attachment compartment there. In the 2024 manual its debris bin and hose access port are behind an access panel behind the 3rd-row seat on the driver's side, and the hose extension hangs in a bag on a grocery hook behind that seat; the 2017 manual describes upper and lower access panels, with the debris bin behind the lower one and the hose extension in the upper one.",
       "safetyHazards": [
         "blind_reach_sharps"

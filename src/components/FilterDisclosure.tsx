@@ -2,9 +2,9 @@ import type { ReactNode } from "react";
 import { Chevron } from "./Chevron";
 
 /**
- * The filters, collapsed behind a summary. With `sidebar`, that is for phones: from lg up there is room: globals.css
- * drops the card, hides the summary and shows the content, where the browser supports
- * ::details-content. Elsewhere the phone panel stays at every width.
+ * The filters, collapsed behind a summary. With `sidebar` (guide pages), only on phones: from lg up
+ * globals.css drops the card, hides the summary and shows the content, where the browser supports
+ * ::details-content. Elsewhere the panel stays collapsed at every width.
  */
 export function FilterDisclosure({ active, sidebar = false, children }: { readonly active: number; readonly sidebar?: boolean; readonly children: ReactNode }) {
   return (

@@ -62,6 +62,29 @@ describe("VoidSchema", () => {
       expect(rulesOf(VoidSchema.safeParse(makeVoid({ pin: { ...pin, area: "rear_seat" } })))).toEqual(["V13"]);
     });
 
+    it("accepts a second area of the same zone, for a card that covers two places", () => {
+      expect(VoidSchema.safeParse(makeVoid({ pin: { ...pin, otherArea: "tailgate" } })).success).toBe(true);
+    });
+
+    it("rejects a second area that repeats the first or belongs to another zone", () => {
+      expect(rulesOf(VoidSchema.safeParse(makeVoid({ pin: { ...pin, otherArea: "cargo_area" } })))).toEqual(["V13"]);
+      expect(rulesOf(VoidSchema.safeParse(makeVoid({ pin: { ...pin, otherArea: "under_rear" } })))).toEqual(["V13"]);
+    });
+
+    it("rejects a door in the center of the vehicle", () => {
+      const door = { ...pin, area: "front_doors" } as const;
+
+      expect(rulesOf(VoidSchema.safeParse(makeVoid({ zone: "doors_pillars_rockers", pin: { ...door, side: "center" } })))).toEqual(["V13"]);
+      expect(VoidSchema.safeParse(makeVoid({ zone: "doors_pillars_rockers", pin: { ...door, side: "both" } })).success).toBe(true);
+    });
+
+    it("rejects a front console on one side of the vehicle", () => {
+      const console = { ...pin, area: "front_console" } as const;
+
+      expect(rulesOf(VoidSchema.safeParse(makeVoid({ zone: "dash_console", pin: { ...console, side: "driver" } })))).toEqual(["V13"]);
+      expect(VoidSchema.safeParse(makeVoid({ zone: "dash_console", pin: { ...console, side: "center" } })).success).toBe(true);
+    });
+
     it("rejects a pin on general anatomy, which describes no particular vehicle", () => {
       const entry = makeVoid({ verificationLevel: "general_anatomy", source: generalSource(), pin });
       expect(rulesOf(VoidSchema.safeParse(entry))).toEqual(["V13"]);

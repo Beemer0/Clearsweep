@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "ford/super-duty/2023-present-my2023",
   "make": "ford",
   "model": "super-duty",
@@ -65,6 +65,11 @@
         "Rear seat",
         "Under the seat cushion"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat"
+      },
       "summary": "If equipped, the rear seat has storage space under the seat cushion: lift the lever and flip up the cushion to reach the storage space and a power point. The bin expands by lifting its front panel and locking the front and side panels open, and collapses again; it has a removable divider and locks with the vehicle key (the cushion lock key is in the remote control). With Pro Power Onboard, the inverter's inlet and exhaust are near this compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -121,6 +126,11 @@
         "Front, between the outer seats",
         "Console or center-seat storage"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console or seat"
+      },
       "summary": "With a center console, push the button and lift to open (2027: a media bin behind a sliding door). With a front bench, a storage compartment is under the center seat cushion: unlock it with the key in the remote control, press the latch (2027: button) and lift the cushion.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -173,6 +183,11 @@
         "Passenger side",
         "Upper and lower glove compartments"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove compartments"
+      },
       "summary": "If equipped, the upper glove compartment opens with a button on the instrument panel; the lower one opens by pulling its latch or handle to the left and locks with the key. The passenger airbag on/off switch is in the glovebox.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -227,6 +242,11 @@
         "Behind the rearmost seat / under the rear seat",
         "Jack and tools"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "both",
+        "label": "Jack and tools"
+      },
       "summary": "The jack is fastened to the floor pan behind the rearmost seat on the passenger side. The jack handle and lug wrench are fastened to the floor behind the driver seat on Regular Cab, or under the rear seat on the driver's side on SuperCab and Crew Cab.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -281,6 +301,11 @@
         "Just forward of the rear bumper",
         "Spare tire carrier"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "On pickups the spare tire is under the vehicle, just forward of the rear bumper, on a winch carrier; a lock for it is at the rear bumper. The manuals say not to use impact tools or power tools over 200 RPM on the carrier winch.",
       "safetyHazards": [
         "none_noted"
@@ -335,6 +360,11 @@
         "Engine compartment",
         "Batteries"
       ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Batteries, under hood"
+      },
       "summary": "The manuals' under-hood overviews label two batteries on the 6.7L diesel and one on each gas engine, and warn that the vehicle may have more than one battery. Ford's 2026 specifications list dual AGM batteries as standard with the diesel engine.",
       "safetyHazards": [
         "hot_components"

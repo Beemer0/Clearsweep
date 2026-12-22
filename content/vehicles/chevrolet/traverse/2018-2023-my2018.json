@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "chevrolet/traverse/2018-2023-my2018",
   "make": "chevrolet",
   "model": "traverse",
@@ -65,6 +65,11 @@
         "Behind the radio display",
         "Storage compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Behind the radio display"
+      },
       "summary": "If equipped, a storage compartment sits behind the radio display. Pressing and holding the storage button opens it, and pressing and holding again closes it. A charging-only USB port is inside. The manuals say not to force the display to move by hand and to keep the storage closed when not in use.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -121,6 +126,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "The glove box in the passenger side of the instrument panel opens by lifting up on its lever. The front outboard passenger frontal airbag is in the passenger side instrument panel.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -174,6 +184,11 @@
         "Between the front seats",
         "Center console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "The center console has storage under the armrest (pull up the latch and lift) with a removable organizer on top of the storage bin, plus a forward bin and an open storage bin on the back of the console. The 2023 manual adds available wireless charging in the front storage bin.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -229,6 +244,11 @@
         "Under the load floor",
         "Cargo management system"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "Lifting the load floor gives access to the cargo management system, a storage bin used to organize the cargo area, with two convenience hooks. The bin is held by four wing nuts and lifts out by handles on both sides; the spare tire is beneath it.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -281,6 +301,11 @@
         "Under the cargo management bin",
         "Spare tire and tools"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire and tools"
+      },
       "summary": "The spare tire and tools are stored under the cargo management system, which must be removed to reach them (four wing nuts, then lift by the handles on both sides). A wing nut holds the jack and wheel wrench; the spare tire then lifts out.",
       "safetyHazards": [
         "blind_reach_sharps"

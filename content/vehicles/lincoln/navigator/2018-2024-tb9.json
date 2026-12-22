@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "lincoln/navigator/2018-2024-tb9",
   "make": "lincoln",
   "model": "navigator",
@@ -66,6 +66,11 @@
         "Floor behind the third-row seat",
         "Under-floor storage and jack compartment"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "A storage area sits in the floor of the rear cargo area (2018 manual). The short-wheelbase system opens with a lift-up cover; the long-wheelbase system has two compartments under a bifolding cover, and the advanced long-wheelbase system adds a cover with an extra compartment. The jack and tool kit bag are under an access panel in the floor compartment behind the third-row seat, held on a bracket by a wing nut. The fuel filler funnel is in the spare wheel storage tray (2018) or under the luggage compartment floor covering (2022).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -125,6 +130,11 @@
         "Just forward of the rear bumper",
         "Spare tire carrier"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The spare tire is stowed under the vehicle just forward of the rear bumper on a cable winch. The winch is reached from inside: the swivel wrench goes through an access hole in the floor, under the winch access plug at the bottom of the jack and tools compartment.",
       "safetyHazards": [
         "none_noted"
@@ -180,6 +190,11 @@
         "Between the front seats",
         "Center console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "The center console has a front storage compartment, cup holders with an auxiliary storage bin, and a storage compartment (2018 manual drawing). Grab the handle and lift to open the console storage compartment (2022 manual).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -228,6 +243,11 @@
         "Passenger side",
         "Glove compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove compartment"
+      },
       "summary": "Pull the latch to the left to open the glove compartment. The cabin air filter is behind it; the manual's filter procedure lowers the glove compartment by pressing the tab on each side.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -279,6 +299,11 @@
         "Headliner",
         "Overhead console"
       ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console"
+      },
       "summary": "A storage compartment in the overhead console opens by pressing near the rear edge of its door.",
       "safetyHazards": [
         "blind_reach_sharps"

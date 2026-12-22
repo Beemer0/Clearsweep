@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "toyota/highlander/2020-2026-gen4",
   "make": "toyota",
   "model": "highlander",
@@ -66,6 +66,11 @@
         "Second-row seats",
         "Underneath, hybrid battery and air intake vents"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
       "summary": "On the Highlander Hybrid the manuals place the hybrid battery (traction battery) under the rear (2026: second-row) seats, with air intake vents under each side of the rear seatback (2026: second seat) that cool it. They say not to block the vents and never to try to open the service plug access hole under the rear (second) seat.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -140,6 +145,11 @@
         "Right-hand side",
         "Under the side deck board"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "12V battery, cargo area"
+      },
       "summary": "On the Highlander Hybrid the manuals state that the 12-volt battery is located in the right-hand side of the luggage compartment, under the side deck board.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -193,6 +203,11 @@
         "Floor",
         "Center deck board"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "center",
+        "label": "Center deck board"
+      },
       "summary": "Pull the strap upwards to open the center deck board over the center deck under tray. The manuals take the jack out from under the center deck board and stow the luggage cover unit there, and warn to keep the deck board closed while driving.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -261,6 +276,11 @@
         "Side",
         "Side deck board"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Deck side box"
+      },
       "summary": "If equipped, a deck side box opens by pulling the strap upwards on the side deck board. On the Highlander Hybrid the 12-volt battery is under the right-hand side deck board.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -327,6 +347,11 @@
         "Instrument panel",
         "Open trays and auxiliary box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Dash trays and box"
+      },
       "summary": "The manuals list open trays on the instrument panel (with a cable pass-through hole), at the front of the console and at the rear of the console box (if equipped), plus a driver's side instrument panel auxiliary box opened by pulling the tab. They say to keep the auxiliary box closed while driving.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -391,6 +416,11 @@
         "Between the front seats",
         "Console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Console box"
+      },
       "summary": "Push the tab and slide the console box lid to open it. The tray inside can be slid forward or backward; in 2020 models with wireless charging, the charger lifts up.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -458,6 +488,11 @@
         "Instrument panel",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "The glove box opens by pulling its lever and locks and unlocks with the mechanical key (drawing labels in the manuals). Its light turns on when the tail lights are on.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -527,6 +562,11 @@
         "Rear",
         "Spare tire"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The spare tire hangs on a wire cable that lowers it completely to the ground; the manuals warn that an improperly stored spare can damage the wire cable that holds it. Their drawing shows where it is carried.",
       "safetyHazards": [
         "none_noted"

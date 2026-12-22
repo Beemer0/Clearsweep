@@ -51,8 +51,6 @@ export default async function BaselinePage({ params }: { params: Promise<Params>
         voids={entry.voids}
         zoneLabels={zoneText((zone) => baseline.zones[zone].label)}
         zoneOverviews={zoneText((zone) => baseline.zones[zone].overview)}
-        isVehiclePage={false}
-        powertrains={[]}
       />
     </main>
   );

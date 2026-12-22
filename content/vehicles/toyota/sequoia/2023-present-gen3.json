@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "toyota/sequoia/2023-present-gen3",
   "make": "toyota",
   "model": "sequoia",
@@ -65,6 +65,11 @@
         "Rear seats",
         "Hybrid battery and air intake vents"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
       "summary": "The manuals place the hybrid battery (traction battery) under the rear seats, with the service plug access hole under the right side of the rear seat. Its cooling air intake vents are on both sides behind the second seat (2026 manual: on each side of the rear seatback). They say not to block the vents with anything such as a seat cover, plastic cover or luggage, and not to get water or foreign materials in them.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -135,6 +140,11 @@
         "Side trim covers",
         "Behind the left and right covers"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "both",
+        "label": "12V battery, jack, tools"
+      },
       "summary": "The 12-volt battery is in the left-hand side of the luggage compartment, reached by sliding the third seats fully forward and removing the left-hand luggage trim cover. The manuals take out the jack (held by a belt) from behind the left side trim cover and the tool bag (held by a belt) from behind the right side trim cover.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -188,6 +198,11 @@
         "Floor",
         "Adjustable deck board"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Adjustable deck board"
+      },
       "summary": "The deck board lifts out by pulling up its strap, and its position can be changed: the manuals' drawings show low, middle and high positions and a stowing position, with support parts installed on the deck. Toyota's 2027 release calls it the adjustable cargo shelf system.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -244,6 +259,11 @@
         "Between the front seats",
         "Console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Console box"
+      },
       "summary": "Press either button to open the console box. When the auxiliary box is slid, the console box can be accessed, and its partition can be removed. The manuals say to keep the console box closed while driving.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -295,6 +315,11 @@
         "Instrument panel",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "Pull up the lever to open the glove box; it locks and unlocks with the mechanical key (drawing labels). The tray inside lifts and slides out. The manuals store the wheel lock key (if equipped) in the glove box.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -347,6 +372,11 @@
         "Underbody",
         "Spare tire"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The Sequoia carries its spare tire under the vehicle. The manuals remove a cover, lower the tire with the jack handle extension in the lowering screw, completely to the ground before removing it from under the vehicle, then remove the holding bracket.",
       "safetyHazards": [
         "none_noted"

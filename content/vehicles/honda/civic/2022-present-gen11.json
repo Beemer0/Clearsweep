@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "honda/civic/2022-present-gen11",
   "make": "honda",
   "model": "civic",
@@ -74,6 +74,11 @@
         "Front passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
       "summary": "Glove box, opened by pulling its handle. The manuals store the front passenger's knee airbag under the glove box and the passenger front airbag in the dashboard.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -152,6 +157,11 @@
         "Between the front seats",
         "Console compartment"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "Storage compartment in the console between the front seats; its lid opens with a handle and can be used as the front armrest. The 2022–2026 gas Sedan and 2026 Hatchback manuals label the removable tray for continuously variable transmission (CVT) models.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -232,6 +242,12 @@
         "Inner door trim",
         "Door side pockets"
       ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Door pockets"
+      },
       "summary": "Side pockets in the front and rear doors, each with a beverage holder.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -294,6 +310,11 @@
         "Under the floor lid",
         "Spare tire well or floor box"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Trunk floor (Sedan)"
+      },
       "summary": "Under the trunk floor lid, which lifts by a strap. Compact-spare models keep the spare in the spare tire well, held by a wing bolt and spacer cone; the tool case is stored in the trunk. Tire-repair-kit models keep the kit in a case under the same lid, with a floor box (Luggage Floor Box in the 2022 manual, Cargo Floor Box in the 2024 manual). The 2025 Sedan Hybrid manual describes only the repair kit; the 2027 gas Sedan manual only the compact spare.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -375,6 +396,11 @@
         "Under the floor lid",
         "Spare tire well or kit case"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Cargo floor (Hatchback)"
+      },
       "summary": "Under the Hatchback cargo floor lid, which lifts by a strap. Compact-spare models keep the spare in the compact spare tire well, held by a wing bolt and spacer cone; the tool case is stored in the cargo area. Models with a temporary tire repair kit keep the kit in a case there instead; Hatchback Hybrid manuals list only the repair kit.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -452,6 +478,11 @@
         "Rear seat",
         "Fold-down seat-backs and trunk opening"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Rear seat-backs (Sedan)"
+      },
       "summary": "The rear seat-back folds down to open the trunk into the cabin. It unlocks with a release lever in the trunk. The rear side airbags are stored next to the outer rear seating positions.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -532,6 +563,11 @@
         "Rear seat",
         "Fold-down seat-backs and cargo opening"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Rear seat-backs (Hatchback)"
+      },
       "summary": "The rear seats fold down separately to open the cargo area into the cabin. Each folds with its release lever after the armrest, if equipped, is put back into the seat-back. The Hatchback manuals store the rear side airbags in the outer edges of the seat-backs (Airbag System Components) and next to the outer rear seating positions (Side Airbags).",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -609,6 +645,11 @@
         "Rear seat",
         "Under the seat cushion"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
       "summary": "On Civic Hybrid models (4-door and 5-door) the emergency response guide places the lithium-ion high-voltage battery under the rear seats, with a battery vent under the rear seat cushion. High-voltage cables are orange. Rear side airbags: the Sedan manuals say next to the outer rear seating positions; the Hatchback manuals also say in the outer edges of the seat-backs.",
       "safetyHazards": [
         "ev_high_voltage",

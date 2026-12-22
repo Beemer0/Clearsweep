@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "hyundai/elantra/2021-2026-gen7",
   "make": "hyundai",
   "model": "elantra",
@@ -58,6 +58,11 @@
         "Under the luggage box cover",
         "Spare tire compartment"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
       "summary": "The 2023 gas and Hybrid manuals store the jack, jack handle and wheel lug nut wrench in the luggage compartment under the luggage box cover, with the spare tire held in the same compartment by a winged hold-down bolt. The 2026 Hybrid manual covers a tire mobility kit (if equipped) instead.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -118,6 +123,11 @@
         "Under the rear seats",
         "High-voltage battery and cooling duct"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
       "summary": "Hyundai's Elantra Hybrid manuals place the high-voltage battery under the rear seats, with its cooling duct on the middle side of the rear seats; the 12-volt battery is integrated into the high-voltage battery. The 2023 manual's duct warning calls it the battery located in the luggage compartment and warns against piling items behind it.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -180,6 +190,11 @@
         "Between the front seats",
         "Center console storage"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "To open the center console storage, grab and hold the latch on the armrest, then lift the lid.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -228,6 +243,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
       "summary": "To open the glove box, pull the lever. No lock is described. The passenger's front air bag is in the front panel pad above the glove box.",
       "safetyHazards": [
         "srs_airbag_wiring",

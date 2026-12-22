@@ -56,15 +56,27 @@ function SeatOutlines({ seats }: Pick<Props, "seats">) {
   );
 }
 
-/** The lines from the pins to their spots: a filled spot where the side is known, a hollow one where not. */
+const points = (line: PlacedPin["line"]) => line.map(({ x, y }) => `${x},${y}`).join(" ");
+
+/**
+ * The lines from the pins to their spots: a filled spot where the side is known, a hollow one where
+ * not. Filled spots are drawn last, so they win where two pins share a spot.
+ */
 function PinLines({ pins, isShown }: Pick<Props, "pins" | "isShown">) {
+  const shownClass = (pin: PlacedPin) => (isShown(pin) ? undefined : PRINT_ONLY);
   return (
     <g data-layer="pin-lines" aria-hidden="true" pointerEvents="none">
       {pins.map((pin) => (
-        <g key={pin.number} className={isShown(pin) ? undefined : PRINT_ONLY}>
-          <line x1={pin.at.x} y1={pin.at.y} x2={pin.spot.x} y2={pin.spot.y} className="stroke-bg" strokeWidth={14} />
-          <line x1={pin.at.x} y1={pin.at.y} x2={pin.spot.x} y2={pin.spot.y} className="stroke-ink" strokeWidth={5} />
-          <circle cx={pin.spot.x} cy={pin.spot.y} r={SPOT_RADIUS} className={`stroke-ink ${sideStated(pin) ? "fill-ink" : "fill-bg"}`} strokeWidth={5} />
+        <g key={pin.number} className={shownClass(pin)} fill="none" strokeLinejoin="round">
+          <polyline points={points(pin.line)} className="stroke-bg" strokeWidth={14} />
+          <polyline points={points(pin.line)} className="stroke-ink" strokeWidth={5} />
+        </g>
+      ))}
+      {[...pins].sort((a, b) => Number(sideStated(a)) - Number(sideStated(b))).map((pin) => (
+        <g key={pin.number} className={shownClass(pin)}>
+          {pin.spots.map(({ x, y }) => (
+            <circle key={`${x},${y}`} cx={x} cy={y} r={SPOT_RADIUS} className={`stroke-ink ${sideStated(pin) ? "fill-ink" : "fill-bg"}`} strokeWidth={5} />
+          ))}
         </g>
       ))}
     </g>
@@ -97,7 +109,7 @@ function Pin({ pin, shown, onFollow }: { readonly pin: PlacedPin; readonly shown
  */
 export function PinnedSchematic({ bodyType, highVoltage, showHighVoltage, pins, isShown, seats, onSelectZone, onFollow, ...zones }: Props) {
   const layout = diagramLayout(bodyType, highVoltage);
-  const view = pinnedViewBox(bodyType);
+  const view = pinnedViewBox(bodyType, pins);
   const someUnstated = pins.some((pin) => !sideStated(pin));
   return (
     <figure className="print-diagram">

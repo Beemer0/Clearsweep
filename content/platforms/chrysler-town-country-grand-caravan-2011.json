@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "chrysler-town-country-grand-caravan-2011",
   "name": "Chrysler Town & Country and Dodge Grand Caravan (2011 on)",
   "description": "Voids documented with the same wording in the Dodge Grand Caravan (2011–2020) and Chrysler Town & Country (2011–2016) owner's manuals. Each void cites both models' manuals. No OEM document names a shared platform for these minivans; this file only groups the identically documented voids.",
@@ -17,6 +17,11 @@
         "Between the front seats",
         "Super Console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Super Console"
+      },
       "summary": "Optional front console with a front lower pass-through, top forward and rearward bins behind sliding tambour doors, and a rear pull-out drawer.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -89,6 +94,11 @@
         "Left side",
         "Behind the rear left side trim panel"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Jack, cargo side panel"
+      },
       "summary": "The jack and its tools are stowed behind the rear left side trim panel in the rear cargo area. The cover releases by turning its two latches.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -160,6 +170,11 @@
         "Center, between the front doors",
         "Spare tire winch carrier"
       ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "center",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The spare tire is stowed under the center of the vehicle, between the front doors, on a cable winch. The winch drive nut is on the floor under a plastic cap at the front of the floor console (under the front bin liner on Super Console models).",
       "safetyHazards": [
         "sharp_sheet_metal"

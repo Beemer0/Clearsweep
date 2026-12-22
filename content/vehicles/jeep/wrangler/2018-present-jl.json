@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "jeep/wrangler/2018-present-jl",
   "make": "jeep",
   "model": "wrangler",
@@ -99,6 +99,11 @@
         "Passenger side",
         "Glove compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
       "summary": "Glove compartment on the passenger side of the instrument panel. It opens with its release handle, and the vehicle's mechanical key locks and unlocks it.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -161,6 +166,11 @@
         "Between the front seats",
         "Center console upper and lower compartments"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "Center console between the front seats with an upper and a lower storage compartment, each opened by its own latch. If equipped, the console storage has a lock, and the vehicle's mechanical key locks and unlocks it. The provided tool kit (a ratchet with Torx head drivers and a socket) is kept in the center console.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -246,7 +256,12 @@
         "Rear seat",
         "Under the flip-up seat cushion (4xe)"
       ],
-      "summary": "On the Wrangler 4xe the high-voltage lithium-ion battery is mounted under the rear seat, and the rear seat cushion flips forward for access (Jeep press material, 2020). The 2024 owner's manual says nothing should be stored on top of the battery and places the battery's service disconnect under an access panel beneath the left side of the rear seat.",
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "summary": "On the Wrangler 4xe the high-voltage lithium-ion battery is mounted under the rear seat, and the rear seat cushion flips forward for access (Jeep press material, 2020). The 2021 supplement and the 2024 and 2026 manuals also say under the rear seat. The 2024 manual says nothing should be stored on top of the battery and places the battery's service disconnect under an access panel beneath the left side of the rear seat.",
       "safetyHazards": [
         "ev_high_voltage",
         "hot_components"
@@ -254,7 +269,7 @@
       "safetyNote": "High voltage. The manual says only a qualified technician may access the service disconnect and warns never to open, penetrate or tamper with the battery, its case, cables or connectors; the system can be hot during and after starting, after shut-off and while charging. OEM emergency documents mark the high-voltage cables orange. Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
-        "Lift the rear seat cushion by its outer edges and flip it up and forward, the way the owner's manual describes for 4xe models.",
+        "Lift the rear seat cushion the way the owner's manual describes (2021: by the strap at its rear center; 2024 and 2026: by its outer edges), then flip it up and forward.",
         "Light the area and look only. Nothing should be resting on top of the battery.",
         "Do not open the access panel under the left side of the rear seat, and do not touch, pry or cut the battery case, orange cables or connectors.",
         "Lower the cushion fully when finished; the manual warns that an obstructed cushion may not lock."
@@ -275,6 +290,10 @@
         "powertrains": [
           "Hybrid"
         ],
+        "years": {
+          "start": 2021,
+          "end": 2026
+        },
         "trimNote": "Wrangler 4xe plug-in hybrid only"
       },
       "verificationLevel": "oem_documented",
@@ -310,9 +329,25 @@
           "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=22016",
           "reference": "Battery pack under the second-row seat; cushion flips forward for access",
           "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Jeep Wrangler 4xe Hybrid Supplement",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2021/Wrangler_4xe/P137430_21_JL_H_SU_EN_USC_DIGITAL.pdf",
+          "reference": "High Voltage Battery, p. 6; folding the rear seat (cushion strap), p. 26",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Jeep/Wrangler/102316_26_JL_OM_EN_USC_DIGITAL_E1.pdf",
+          "reference": "High Voltage Battery, p. 193; service disconnect, p. 194; folding the rear seat, p. 43",
+          "accessedDate": "2026-12-22"
         }
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "jl-cargo-underfloor-storage",
@@ -324,6 +359,11 @@
         "Under the load floor",
         "Storage compartment and jack bin"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "Storage compartment under the rear cargo load floor, which lifts at the rear of the cargo area (a strap or handle in the 2024 manual, a cover cutout in the 2018 manual) and can be pulled straight out rearward. The jack sits in a storage bin under a hardware storage cover that releases with a latch on its left side; the lug wrench and tool kit are also kept in the rear cargo area. The manual says door hinge pin screws and nuts can be kept in this rear cargo tray, and on the 4xe the portable charging cordset is stored here in its bag.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -409,6 +449,11 @@
         "Left rear inside corner",
         "Compartment below the trim cover"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Hard top wiring cover"
+      },
       "summary": "On hard top models, the hard top's wire harness and washer hose connect at the left rear inside corner of the vehicle. When the hard top is off, the manual has the owner store them in a compartment below the trim there, opened by lifting the trim cover.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -468,6 +513,11 @@
         "Swing gate",
         "Spare tire carrier"
       ],
+      "pin": {
+        "area": "tailgate",
+        "side": "not_stated",
+        "label": "Spare tire, swing gate"
+      },
       "summary": "The spare tire is mounted on a carrier on the outside of the rear swing gate, under a tire cover if equipped. The rear camera sits at the center of the spare behind a camera cover held by a lock bolt. The manual's removal steps use the supplied tool kit and lug wrench; a wheel lock key, if equipped, is kept in the glove box.",
       "safetyHazards": [
         "none_noted"

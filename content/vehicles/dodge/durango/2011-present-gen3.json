@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "dodge/durango/2011-present-gen3",
   "make": "dodge",
   "model": "durango",
@@ -73,6 +73,11 @@
         "Front passenger seat",
         "Underneath the seat"
       ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "12V battery, under seat"
+      },
       "summary": "The manuals state that the battery is located under the front passenger seat, with remote jump-start terminals under the hood. The 2027 manual also places the airbag system's Occupant Classification Module underneath the front passenger seat. The manuals do not describe an access cover.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -140,6 +145,11 @@
         "Left side",
         "Removable storage bin"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Removable side bin"
+      },
       "summary": "A removable storage bin on the left side of the rear cargo area. The 2011 manuals say the emergency fuel filler door release cable is in the opening behind it, reached by removing the bin.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -199,6 +209,11 @@
         "Floor",
         "Under the load floor"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "Storage in the load floor, opened by lifting the handle and raising the storage lid. The scissor-type jack and tire changing tools are below the load floor (2027: if equipped), and the 2027 manual keeps the fuel funnel with them.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -268,6 +283,11 @@
         "Rear",
         "Spare tire winch"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The spare tire is stowed under the rear of the vehicle by a cable winch mechanism (2027: if equipped). The 2027 manual says SRT models have run-flat tires.",
       "safetyHazards": [
         "none_noted"
@@ -331,6 +351,11 @@
         "Between the front seats",
         "Center console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "The front center console has an upper and a lower storage area. The 2011 manual says the small latch on the lid opens the upper compartment and the larger latch opens the lower one.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -383,6 +408,11 @@
         "Second row",
         "Rear center console"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "center",
+        "label": "Rear center console"
+      },
       "summary": "The 2027 manual lists a rear full center console (if equipped) with upper and lower storage and open areas or cubby bins with removable liners, and a rear mini center console (if equipped) with an open area or cubby bin with a removable liner.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -426,6 +456,11 @@
         "Passenger side",
         "Glove compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
       "summary": "The glove compartment is on the passenger (right) side of the instrument panel. 2011: pull the latch and lower the door, and the emergency key also locks it. 2027: pull the release handle; no lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",

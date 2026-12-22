@@ -9,8 +9,8 @@ describe("BaselineSchema", () => {
     expect(BaselineSchema.safeParse(makeBaseline(id)).success).toBe(true);
   });
 
-  it("rejects a schemaVersion other than 1 (V2)", () => {
-    expect(rulesOf(BaselineSchema.safeParse({ ...makeBaseline(), schemaVersion: 2 }))).toContain("V2");
+  it("rejects an older schemaVersion (V2)", () => {
+    expect(rulesOf(BaselineSchema.safeParse({ ...makeBaseline(), schemaVersion: 1 }))).toContain("V2");
   });
 
   it("rejects duplicate void ids (V7)", () => {

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "ford/bronco/2021-present-gen6",
   "make": "ford",
   "model": "bronco",
@@ -65,6 +65,11 @@
         "Floor",
         "Under-floor storage"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "Lift the strap to open the under-floor storage in the luggage compartment. The manuals keep the fuel filler funnel in the rear floor compartment with the jack and tools.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -117,6 +122,11 @@
         "Between the front seats",
         "Center console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "Push the latch to open the center console; it can be locked with the key. The 2027 manual's door-removal steps keep the tool kit in the center console.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -168,6 +178,11 @@
         "Instrument panel",
         "Glove compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove compartment"
+      },
       "summary": "Pull the latch to the left to open the glove compartment; the lower glove compartment can be locked with the key. The 2027 manual keeps soft-top straps in the glove compartment.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -221,6 +236,11 @@
         "Tailgate / swing gate",
         "Spare tire carrier"
       ],
+      "pin": {
+        "area": "tailgate",
+        "side": "not_stated",
+        "label": "Spare tire, on the back"
+      },
       "summary": "The manuals remove and stow the spare tire on the rear of the vehicle; the rear view camera is in the spare tire carrier. The 2027 manual describes a Raptor spare tire carrier reinforcement on the rear swing gate.",
       "safetyHazards": [
         "none_noted"

@@ -2,7 +2,7 @@
  * Content limits, with no Zod so client code can use them (search parses model years in the
  * browser). ./primitives builds the Zod schemas from these and re-exports them.
  */
-export const SCHEMA_VERSION = 1;
+export const SCHEMA_VERSION = 2;
 export const MIN_MODEL_YEAR = 1980;
 export const MAX_MODEL_YEAR = 2100;
 export const SHORT_TEXT_MAX = 120;

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "kia/sorento/2021-present-gen4",
   "make": "kia",
   "model": "sorento",
@@ -50,6 +50,11 @@
         "Under the luggage box cover",
         "Luggage box"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "The jack, jack handle and wheel lug nut wrench are stored in the luggage compartment: pull up the luggage box cover to reach them. The gas and Hybrid / Plug-in Hybrid manuals say the same.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -101,6 +106,11 @@
         "Below the cargo area",
         "Spare tire"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "On vehicles with a spare tire (if equipped), it is stored underneath the vehicle, directly below the cargo area, in both the gas and the Hybrid / Plug-in Hybrid manuals. The 2021 gas manual also covers a tire mobility kit (if equipped).",
       "safetyHazards": [
         "none_noted"
@@ -153,14 +163,19 @@
       "category": "common_inspection_area",
       "locationPath": [
         "Cabin",
-        "Under the passenger-side seat floor (Hybrid) or 1st-row seats (Plug-in Hybrid)",
+        "Under the front seats",
         "High-voltage battery"
       ],
-      "summary": "Kia's 2022 Sorento Hybrid / Plug-in Hybrid manual places the high-voltage battery system under the passenger side seat floor on the Hybrid, with its cooling duct below the right side of the front seats, and under the 1st-row seats on the Plug-in Hybrid.",
+      "pin": {
+        "area": "front_seats",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "summary": "Kia's 2022, 2023 and 2024 manuals place the high-voltage battery system under the passenger side seat floor on the Hybrid and under the 1st-row seats on the Plug-in Hybrid. Later manuals still name the passenger side seat floor but give no location for the Plug-in Hybrid. The hybrid cooling duct is below the right side of the front seats, though the 2027 warning names an air intake behind the rear seats. A drawing in Kia Canada's 2022 Hybrid emergency response guide instead shows the battery on the driver's side.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "The manual says never to touch orange or high-voltage-labeled components, wires, cables or connections, to take care with flammable liquids on the passenger side seat floor, and not to let water into the air intake. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "The manuals say never to touch orange or high-voltage-labeled components, wires, cables or connections, to take care with flammable liquids on the passenger side seat floor, and not to let water into the air intake. Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Treat the floor under the front seats of a Sorento Hybrid or Plug-in Hybrid as high voltage.",
@@ -195,10 +210,58 @@
           "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2022/en_US/topics/chapter1_5_1.html",
           "reference": "Plug-in hybrid vehicle components (web topic)",
           "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sorento Hybrid / Plug-in Hybrid Owner's Manual (web edition, MQ4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2023/en_US/topics/chapter1_5_2.html",
+          "reference": "Hybrid vehicle components; Hybrid battery cooling duct (web topic)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sorento Hybrid / Plug-in Hybrid Owner's Manual (web edition, MQ4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2023/en_US/topics/chapter1_5_1.html",
+          "reference": "Plug-in hybrid vehicle components (web topic)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia Sorento Hybrid / Plug-in Hybrid Owner's Manual (web edition, MQ4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2024/en_US/topics/chapter1_5_2.html",
+          "reference": "Hybrid vehicle components; Hybrid battery cooling duct (web topic)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia Sorento Hybrid / Plug-in Hybrid Owner's Manual (web edition, MQ4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/MQ4KH/2024/en_US/topics/chapter1_5_1.html",
+          "reference": "Plug-in hybrid vehicle components (web topic)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia Sorento Hybrid / Plug-in Hybrid Owner's Manual (MQ4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/MQ4KH/2027/en_US",
+          "reference": "Special features, p. 286; Hybrid battery cooling duct, pp. 306–307 (2025 and 2026 editions read the same)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide: 2022 Sorento HEV",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/first-responder-guide/ERG%20-%202022%20Sorento%20HEV.pdf",
+          "reference": "4.5 Occupants Rescue Guide, drawing, p. 15: battery on the driver's side",
+          "accessedDate": "2026-12-22"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "sor-center-console",
@@ -210,6 +273,11 @@
         "Between the front seats",
         "Center console storage"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "To open the center console storage, pull up the lever.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -258,6 +326,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
       "summary": "The glove box locks and unlocks with the mechanical key; pull the handle and it opens automatically. The front passenger air bag is in the front passenger's panel above the glove box.",
       "safetyHazards": [
         "srs_airbag_wiring",

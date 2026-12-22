@@ -4,7 +4,7 @@
  * Placeholders only: no real vehicle facts.
  */
 import type { z } from "zod";
-import { ZONE_IDS, type BaselineId, type ZoneId } from "@/schemas/enums";
+import { PIN_AREAS, PIN_AREA_ZONES, ZONE_IDS, type BaselineId, type ZoneId } from "@/schemas/enums";
 import type { AliasTableSchema } from "@/schemas/aliases";
 import type { BaselineSchema } from "@/schemas/baseline";
 import type { PlatformSchema } from "@/schemas/platform";
@@ -55,11 +55,21 @@ export function fieldNoteSource(overrides: Partial<SourceInput> = {}): SourceInp
   };
 }
 
+/** Where a void of this zone may point, with no side stated. */
+export function makePin(zone: ZoneId): NonNullable<VoidInput["pin"]> {
+  const area = PIN_AREAS.find((candidate) => PIN_AREA_ZONES[candidate] === zone);
+  if (area === undefined) throw new Error(`no pin area in ${zone}`);
+  return { area, side: "not_stated", label: "Example area" };
+}
+
 export function makeVoid(overrides: Partial<VoidInput> = {}): VoidInput {
+  const zone = overrides.zone ?? "cargo_trunk_quarters";
   return {
     id: "rear-underfloor-bin",
     title: "Rear cargo underfloor bin",
-    zone: "cargo_trunk_quarters",
+    zone,
+    // General anatomy describes no particular vehicle, so it has no pin (V13).
+    ...(overrides.verificationLevel === "general_anatomy" ? {} : { pin: makePin(zone) }),
     category: "oem_storage",
     locationPath: ["Cargo area", "Floor", "Underfloor bin"],
     summary: "OEM storage bin under the rear cargo floor panel.",
@@ -98,7 +108,7 @@ function makeZones(): BaselineInput["zones"] {
 export function makeBaseline(id: BaselineId = "sedan", overrides: Partial<BaselineInput> = {}): BaselineInput {
   const isOverlay = id === "ev_hybrid";
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     id,
     name: `Baseline ${id}`,
     description: "General anatomy for this body type.",
@@ -113,7 +123,7 @@ export function makeBaseline(id: BaselineId = "sedan", overrides: Partial<Baseli
 
 export function makePlatform(overrides: Partial<PlatformInput> = {}): PlatformInput {
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     id: "example-platform",
     name: "Example Platform",
     description: "Shared platform used by placeholder crossovers.",
@@ -129,7 +139,7 @@ export const VEHICLE_PATH = `vehicles/${VEHICLE_ID}.json`;
 
 export function makeVehicle(overrides: Partial<VehicleInput> = {}): VehicleInput {
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     id: VEHICLE_ID,
     make: "example-make",
     model: "example-model",
@@ -146,7 +156,7 @@ export function makeVehicle(overrides: Partial<VehicleInput> = {}): VehicleInput
 
 export function makeRegistry(overrides: Partial<RegistryInput> = {}): RegistryInput {
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     makes: [
       {
         id: "example-make",
@@ -162,7 +172,7 @@ export const ALIASES_PATH = "aliases.json";
 
 export function makeAliases(overrides: Partial<AliasTableInput> = {}): AliasTableInput {
   return {
-    schemaVersion: 1,
+    schemaVersion: 2,
     aliases: [
       { alias: "exmake", make: "example-make" },
       { alias: "exmod", make: "example-make", model: "example-model" },

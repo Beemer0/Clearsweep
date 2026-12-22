@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "ford/ranger/2024-present-my2024",
   "make": "ford",
   "model": "ranger",
@@ -73,6 +73,11 @@
         "Passenger side",
         "Glove compartments"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartments"
+      },
       "summary": "Pull the latch to open the glove compartment; it locks with the key. Ford's launch release lists an available second, upper glovebox. The cabin air filter is behind the glove compartment; the manual's filter procedure lowers the lower glove compartment by pressing the tab on each side. The manuals place the passenger knee airbag within or under the glove box door and the driver knee airbag under or within the instrument panel.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -138,6 +143,11 @@
         "Between the front seats",
         "Center console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "Pull the latch to open the center console, which Ford's launch release describes as a large storage bin.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -194,6 +204,11 @@
         "Rear seat",
         "Under the seat cushion"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat"
+      },
       "summary": "Storage under the rear seat: lift the seat to reach it, using one of the straps to fold the seat cushion up. Ford's launch release describes under-seat rear cargo bins.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -256,6 +271,11 @@
         "Rear seat",
         "Behind the seatback"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Jack and tool bag"
+      },
       "summary": "The jack, wheel brace and jack handle are in the cab. The 2026 manual puts the fuel filler funnel behind the right-hand rear seat with the jack. The manual's Double Cab steps reach the jack by lowering the rear seat back with its release strap, or by lifting the seat bottom and holding it with the tether strap; the jack sits on a foam block held by a bolt, and the tool bag has securing straps. Ford's launch release says there is room behind the fold-flat rear seatbacks for tools.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -321,6 +341,11 @@
         "Rear of the vehicle",
         "Spare wheel winch"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The spare wheel is located underneath the rear of the vehicle on a cable winch. It is lowered by inserting the assembled jack handle into the guide hole and turning it counterclockwise.",
       "safetyHazards": [
         "none_noted"

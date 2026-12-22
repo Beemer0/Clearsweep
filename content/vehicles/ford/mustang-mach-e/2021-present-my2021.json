@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "ford/mustang-mach-e/2021-present-my2021",
   "make": "ford",
   "model": "mustang-mach-e",
@@ -65,6 +65,11 @@
         "Under the front lid",
         "Front luggage compartment (frunk)"
       ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Front trunk (frunk)"
+      },
       "summary": "The front luggage compartment (2027 manual: frunk, if equipped) opens with a release lever reached from the left front door. Inside, an interior release button, ringed with glow-in-the-dark material, lets a person trapped inside open it. Covers inside the compartment hide the 12-volt booster connection points. Ford lists the frunk as drainable; from 2026 it is optional, and the 2027 manual says vehicles without it have a technical compartment that is not for storage.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -138,6 +143,11 @@
         "Below the headlight",
         "Terminal cover"
       ],
+      "pin": {
+        "area": "under_front",
+        "side": "not_stated",
+        "label": "12V terminals, front cover"
+      },
       "summary": "The manuals' no-power frunk-opening procedure removes a cover at the front of the vehicle below the headlight to reach two terminals for an external 12-volt supply that releases the front lid.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -186,6 +196,11 @@
         "Load floor",
         "Storage underneath"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "The rear load floor has low and high positions, with storage integrated underneath. The manuals keep the tire inflator kit and the mobile charging cord under the load floor; Ford's What's New 2025 adds the front recovery hook there.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -245,6 +260,11 @@
         "Between the front seats",
         "Floor console storage"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "The floor console storage compartment opens under the armrest (2027: lift the armrest and slide the compartment back). The 2021 manual lists USB ports inside the main center console bin and in the media bin below the instrument panel.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -292,6 +312,11 @@
         "Instrument panel",
         "Glove compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove compartment"
+      },
       "summary": "Pull the latch to the left to open the glove compartment; the cabin air filter is behind it. No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -350,7 +375,12 @@
         "Behind the air shield",
         "High-voltage battery"
       ],
-      "summary": "Ford's emergency response guides say the high-voltage battery is located behind an underbody air shield under the vehicle, and that high-voltage cabling, all orange, runs underneath from the battery to the underhood compartments. The manuals say not to come in contact with the orange high-voltage wiring.",
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "summary": "Ford's emergency response guides for 2021 through 2027 say the high-voltage battery is located behind an underbody air shield under the vehicle, and that high-voltage cabling, all orange, runs underneath from the battery to the underhood compartments. The manuals say not to come in contact with the orange high-voltage wiring.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
@@ -375,7 +405,7 @@
         "title": "Ford Mustang Mach-E 2021-2024 Emergency Response Guide",
         "publisher": "Ford Motor Company",
         "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Mach-E-2021-2024.pdf",
-        "reference": "pp. 10–11, 19: battery behind the underbody air shield; orange cabling; assume powered up",
+        "reference": "pp. 10–11, 19, 35: battery behind the air shield; orange cabling; assume powered up; do not load HV parts",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -384,7 +414,7 @@
           "title": "Ford Mustang Mach-E 2026 Emergency Response Guide",
           "publisher": "Ford Motor Company",
           "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Mach-E-2026.pdf",
-          "reference": "pp. 9–10, 18: same statements for 2026",
+          "reference": "pp. 9–10, 18, 34: same statements for 2026",
           "accessedDate": "2026-12-09"
         },
         {
@@ -402,10 +432,26 @@
           "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_CX727_Mach-E_OM_EN-US_v1.pdf",
           "reference": "High voltage (orange wiring), p. 147",
           "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford Mustang Mach-E 2025 Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Mach-E-2025.pdf",
+          "reference": "pp. 9–10, 18, 34: same statements for 2025",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Ford Mustang Mach-E (2026 -) Emergency Response Guide, 12/2026",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/EmergencyResponseGuide-Ford-Mach-E-2027_12-02-26v3.pdf",
+          "reference": "pp. 9–10, 18, 34: same statements for 2026 on",
+          "accessedDate": "2026-12-22"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-22"
     }
   ],
   "lastReviewed": "2026-12-09"

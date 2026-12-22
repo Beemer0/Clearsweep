@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "tesla/model-3/2017-2023-gen1",
   "make": "tesla",
   "model": "model-3",
@@ -73,6 +73,11 @@
         "Under the hood",
         "Front trunk"
       ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Front trunk (frunk)"
+      },
       "summary": "Storage space under the hood, where an engine would normally sit; Tesla calls it the front trunk. It opens from the touchscreen, the key fob or the mobile app, and locks when the car is locked or Valet mode is on. An illuminated release button inside lets a person shut in it get out.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -128,6 +133,11 @@
         "Next to the windshield",
         "Access (maintenance) panel"
       ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12V battery, under hood"
+      },
       "summary": "Under the hood, next to the windshield, the ERG shows a plastic access panel. The owner's manual reaches the 12V battery by pulling the maintenance panel upward to release its trim clips (lead-acid cars also need a cabin intake trim panel removed). Tesla: lead-acid if built before about December 2021 (Fremont) or October 2021 (Shanghai), lithium-ion after; Controls > Software > Additional Vehicle Information shows which.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -182,6 +192,11 @@
         "Passenger side",
         "Glovebox"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glovebox"
+      },
       "summary": "Glovebox on the passenger side of the instrument panel (shown in the manual's interior illustration). It opens from the touchscreen (Controls > Glovebox) and its light turns on. The owner can set a 4-digit Glovebox PIN. It locks when closed if the car was locked with the app or key card, when the owner walks away carrying a phone key with Walk-Away Door Lock on, or in Valet mode; it does not lock when the car is locked from the touchscreen.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -244,6 +259,11 @@
         "Center console",
         "Front and main storage compartments"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "The center console has cup holders, a wireless phone charger and two storage compartments: a front compartment with a sliding cover and a main compartment with a lift-up cover. It also houses the RFID transmitter that reads key fobs and key cards.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -298,6 +318,11 @@
         "2nd-row seat back, center",
         "Rear console"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "center",
+        "label": "Rear fold-down console"
+      },
       "summary": "A rear console built into the center of the second-row seat back. Pull it down to reach the rear cup holders or to use it as an armrest.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -339,6 +364,11 @@
         "Rear trunk",
         "Upper cargo area"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Rear trunk"
+      },
       "summary": "Rear trunk opened from the touchscreen, a double-click of the key fob's rear trunk button, the mobile app, or the switch under the exterior trunk handle (car unlocked or key detected). Some cars have a powered trunk. An illuminated mechanical release inside lets a person shut in the trunk open it from inside, including when there is no electrical power.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -393,6 +423,11 @@
         "Under the cargo cover",
         "Lower compartment"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
       "summary": "A lower compartment in the rear trunk, below the upper cargo area; the manual's load-limit caution refers to its cover. The manual says to pull up the cargo cover to reach the cargo area, then fold it forward or remove it, and to carry heavy cargo in the lower compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -436,6 +471,11 @@
         "Floor",
         "Floor pan over the high-voltage battery"
       ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "not_stated",
+        "label": "Floor above the battery"
+      },
       "summary": "The high-voltage battery is directly below the cabin floor pan. Tesla's ERG warns never to push on the floor pan from inside the car, because that can breach the battery or damage high-voltage cables.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -473,6 +513,12 @@
         "Roof rails and pillars",
         "Right rear trim by the rear fixed glass"
       ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Roof rail airbags"
+      },
       "summary": "Curtain airbags run in the roof rail on each side, with stored gas inflators along the roof rail between the B and C pillars. Seat belt pre-tensioners are at the bottom of the B-pillars. On the right side, the ERG places a secondary first responder loop, a low-voltage circuit that feeds the airbag circuit and the high-voltage contactors, under the rear trim panel next to the rear fixed glass.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -525,6 +571,11 @@
         "Below the floor pan",
         "High-voltage battery pack"
       ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
       "summary": "A floor-mounted high-voltage battery fills a large section of the undercarriage. High-voltage cables run along the bottom of the pack through an extrusion that protects them; the manual says high-voltage cables are typically colored orange. The rear drive unit is between the rear wheels; Dual Motor cars also have a front drive unit between the front wheels.",
       "safetyHazards": [
         "ev_high_voltage"

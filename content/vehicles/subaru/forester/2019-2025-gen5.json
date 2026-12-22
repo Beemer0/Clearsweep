@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "subaru/forester/2019-2025-gen5",
   "make": "subaru",
   "model": "forester",
@@ -81,6 +81,11 @@
         "Under the floor",
         "Under-floor storage compartment"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "A storage compartment under the cargo area floor (2019: if equipped) opens by pulling the strap on the center part of the cargo floor lid and lifting the lid out. The jack, jack handle, maintenance tools, tool bucket and spare tire are stored under the cargo floor; the spare comes out after the tool bucket is taken out and its attaching bolt is turned.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -134,6 +139,11 @@
         "Between the front seats",
         "Center console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
       "summary": "The center console box between the front seats provides a storage space, and its top serves as an armrest. The 2019 manual's drawing labels a coin tray and an accessory tray.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -183,6 +193,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "The glove box opens with its handle and locks with the key; on models with keyless access with push-button start, the emergency key locks and unlocks it. An airbag tag is attached to the glove box lid.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -236,6 +251,11 @@
         "Driver's side",
         "Under the steering column"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver knee airbag"
+      },
       "summary": "The driver's SRS knee airbag is under the steering column. The manuals say not to put any objects under the driver's side of the instrument panel, where they could interfere with the knee airbag.",
       "safetyHazards": [
         "srs_airbag_wiring"

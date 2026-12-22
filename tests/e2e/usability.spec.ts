@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { dropDetailsContentRules } from "./older-engine";
-import { PINNED_PROFILE_PATH, PROFILE_PATH } from "./paths";
+import { GUIDE_PATH, PINNED_PROFILE_PATH, PROFILE_PATH } from "./paths";
 
 /** Home directory chips, the phone filter disclosure, the live breakdown and the back link. */
 const LG_MIN_PX = 1024;
@@ -43,8 +43,8 @@ test("the static home page HTML already holds every profile link", async ({ requ
   expect(html.match(/href="\/vehicles\/[^"]+\/"/g)?.length ?? 0).toBeGreaterThanOrEqual(total);
 });
 
-test("filters sit open in the sidebar on laptops and behind a summary on phones", async ({ page }) => {
-  await page.goto(PROFILE_PATH);
+test("a guide's filters sit open in the sidebar on laptops and behind a summary on phones", async ({ page }) => {
+  await page.goto(GUIDE_PATH);
   const summary = page.locator("summary", { hasText: "Filter inspection areas" });
   const reset = page.getByRole("button", { name: "Reset filters" });
 
@@ -64,8 +64,8 @@ test("filters sit open in the sidebar on laptops and behind a summary on phones"
   await expect(summary).toContainText("1 active");
 });
 
-test("without ::details-content (Safari before 18.4), the filters stay behind a bordered summary at every width", async ({ page }) => {
-  await page.goto(PROFILE_PATH);
+test("without ::details-content (Safari before 18.4), a guide's filters stay behind a bordered summary at every width", async ({ page }) => {
+  await page.goto(GUIDE_PATH);
   await dropDetailsContentRules(page);
   const disclosure = page.locator(".filter-disclosure");
   const summary = disclosure.locator("summary", { hasText: "Filter inspection areas" });
@@ -140,7 +140,7 @@ test("search: arrow keys pick a result, Enter opens it, and Clear empties the bo
 });
 
 test("Find on this page narrows the cards and the count, and Clear brings them back", async ({ page }) => {
-  await page.goto(PROFILE_PATH);
+  await page.goto(GUIDE_PATH);
   const summary = page.locator("summary", { hasText: "Filter inspection areas" });
   if (await summary.isVisible()) await summary.click();
   const status = page.getByRole("status").filter({ hasText: /inspection areas/ });
@@ -164,8 +164,11 @@ test("Copy link on a card copies its full URL and moves the address to the card"
   const permissions = CLIPBOARD_PERMISSIONS[browserName] ?? [];
   if (permissions.length > 0) await context.grantPermissions([...permissions]);
   await page.goto(PROFILE_PATH);
-  const card = page.locator("article").first();
+  const row = page.locator("details[data-area-row]").first();
+  await row.locator("summary").first().click();
+  const card = row.locator("article");
   const id = await card.getAttribute("id");
+  await card.locator("summary", { hasText: /^Sources/ }).click();
   const copy = card.getByRole("link", { name: /^Copy link to / });
   expect((await copy.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
 
@@ -180,6 +183,8 @@ test("Copy link on a card copies its full URL and moves the address to the card"
 
 test("a profile on a shared platform links to the other profile on it", async ({ page }) => {
   await page.goto("/vehicles/chevrolet/tahoe/2021-present-my2021/");
+  const about = page.locator("summary", { hasText: "About this profile" });
+  await about.click();
   const sibling = page.getByRole("link", { name: "Chevrolet Suburban 2021–present" });
   await expect(page.getByText(/^Also on this platform:/)).toBeVisible();
   expect((await sibling.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(44);
@@ -187,5 +192,6 @@ test("a profile on a shared platform links to the other profile on it", async ({
   await sibling.click();
 
   await expect(page).toHaveURL(/\/vehicles\/chevrolet\/suburban\/2021-present-my2021\/$/);
+  await about.click();
   await expect(page.getByRole("link", { name: "Chevrolet Tahoe 2021–present" })).toBeVisible();
 });

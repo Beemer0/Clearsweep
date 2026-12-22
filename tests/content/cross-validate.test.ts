@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { RawContentFile, ValidationResult } from "@/lib/content/types";
 import { validateContent } from "@/lib/content/validate";
+import { MAX_PINS } from "@/lib/pins";
 import type { RuleCode } from "@/schemas/issues";
 import {
   ALIASES_PATH,
@@ -207,33 +208,37 @@ describe("X4–X6 platform references", () => {
 });
 
 describe("X11 pins", () => {
-  const pin = { area: "cargo_area", side: "not_stated", label: "Floor bin" } as const;
-  const own = (count: number) => Array.from({ length: count }, (_, index) => makeVoid({ id: `bin-${index}`, pin }));
+  const own = (count: number) => Array.from({ length: count }, (_, index) => makeVoid({ id: `bin-${index}` }));
+  const unpinned = (id: string) => omit(makeVoid({ id }), "pin");
   const alone = (voids: ReturnType<typeof makeVoid>[]) => omit(makeVehicle({ voids }), "platformId");
   /** The platform then has no profile, which is a warning (X10), not an error. */
   const errorsFor = (profile: unknown) => errorRules(validWith(VEHICLE_PATH, profile));
 
-  it("accepts a profile with a pin on every void, or on none", () => {
+  it("accepts a profile with a pin on every void", () => {
     expect(errorsFor(alone(own(2)))).toEqual([]);
-    expect(errorsFor(alone([makeVoid()]))).toEqual([]);
   });
 
-  it("rejects a profile with a pin on only some voids, naming those without", () => {
-    const result = validWith(VEHICLE_PATH, alone([...own(1), makeVoid({ id: "left-out" })]));
+  it("rejects a profile's void without a pin, and names it", () => {
+    const result = validWith(VEHICLE_PATH, alone([...own(1), unpinned("left-out")]));
 
     expect(errorRules(result)).toEqual(["X11"]);
     expect(result.errors[0]?.message).toContain("left-out");
   });
 
-  it("counts the shared platform's voids too, but not excluded ones", () => {
-    const profile = makeVehicle({ voids: own(1) });
-    expect(errorsFor(profile)).toEqual(["X11"]);
-    expect(errorsFor({ ...profile, excludedPlatformVoids: ["platform-rocker-cavity"] })).toEqual([]);
+  it("rejects a platform's void without a pin, once, in the platform's own file", () => {
+    const path = "platforms/example-platform.json";
+    const result = validWith(path, makePlatform({ voids: [unpinned("left-out")] }));
+
+    expect(result.errors.map(({ rule, file }) => [rule, file])).toEqual([["X11", path]]);
   });
 
-  it("rejects more pins than the schematic has room for", () => {
-    expect(errorsFor(alone(own(12)))).toEqual([]);
-    expect(errorsFor(alone(own(13)))).toEqual(["X11"]);
+  it("rejects more pins than the schematic has room for, counting the platform's but not excluded ones", () => {
+    const excludedPlatformVoids = ["platform-rocker-cavity"];
+
+    expect(errorsFor(alone(own(MAX_PINS)))).toEqual([]);
+    expect(errorsFor(alone(own(MAX_PINS + 1)))).toEqual(["X11"]);
+    expect(errorsFor(makeVehicle({ voids: own(MAX_PINS) }))).toEqual(["X11"]);
+    expect(errorsFor(makeVehicle({ voids: own(MAX_PINS), excludedPlatformVoids }))).toEqual([]);
   });
 });
 

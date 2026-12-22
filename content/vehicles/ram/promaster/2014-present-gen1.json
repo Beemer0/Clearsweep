@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "ram/promaster/2014-present-gen1",
   "make": "ram",
   "model": "promaster",
@@ -90,6 +90,11 @@
         "Passenger side",
         "Upper and lower glove compartments"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartments"
+      },
       "summary": "Two glove compartments, an upper and a lower, on the passenger (right) side of the instrument panel.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -156,6 +161,11 @@
         "Right side",
         "Dash storage"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Dash storage"
+      },
       "summary": "A dash storage area on the right side of the instrument panel.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -221,6 +231,11 @@
         "Top of the dashboard",
         "Clipboard and storage bins"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Top of the dash"
+      },
       "summary": "A clipboard on top of the dashboard, with storage bins on each side of it.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -279,6 +294,11 @@
         "Door trim panels",
         "Storage areas and bottle holders"
       ],
+      "pin": {
+        "area": "front_doors",
+        "side": "both",
+        "label": "Front door storage"
+      },
       "summary": "Storage areas and bottle holders in both front door trim panels.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -336,6 +356,11 @@
         "Driver's seat",
         "Underseat storage tray"
       ],
+      "pin": {
+        "area": "front_seats",
+        "side": "driver",
+        "label": "Under the driver's seat"
+      },
       "summary": "A removable storage tray under the driver's seat. It lifts off hooks on its support base and slides out from under the seat.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -405,6 +430,11 @@
         "Front passenger seat",
         "Jack kit container underneath"
       ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Jack, under passenger seat"
+      },
       "summary": "The jack and tools are kept in a kit container under the front passenger seat. A lock knob holds the kit in place, and the container separates into a top and bottom at its release.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -475,6 +505,11 @@
         "Behind the driver seat",
         "Strapped tool bag"
       ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "driver",
+        "label": "Tool bag, behind driver seat"
+      },
       "summary": "On some trims the jack and tools are carried in a tool bag strapped behind the driver seat instead of the box under the passenger seat.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -535,6 +570,11 @@
         "Driver's side floor",
         "Battery access panel"
       ],
+      "pin": {
+        "area": "front_footwell",
+        "side": "driver",
+        "label": "12V battery, driver's floor"
+      },
       "summary": "The 12-volt battery sits under an access panel in the driver's side floor. The manual names the two remote jump-start posts under the hood as the recommended jump-start points.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -597,6 +637,11 @@
         "Rear of the vehicle",
         "Spare tire winch carrier"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The spare tire is stowed under the vehicle on a cable winch. The winch mechanism is under the rear of the vehicle, between the right rear tire and the spare. It is lowered with the winch extension, lug bolt adapter and wrench handle from the jack kit.",
       "safetyHazards": [
         "sharp_sheet_metal"
@@ -666,6 +711,11 @@
         "Middle section, ahead of the second-row area",
         "High-voltage battery"
       ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
       "summary": "On the ProMaster EV the lithium-ion high-voltage battery sits under the middle section of the vehicle, below and in front of the second-row seating. Look at this area only; never touch it.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -742,6 +792,11 @@
         "Under the front passenger seat",
         "High-voltage access panel"
       ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "High-voltage access panel"
+      },
       "summary": "On the ProMaster EV an access panel under the front passenger seat covers a high-voltage battery component. The handbook says only a qualified service technician should access it. Look at the panel only; never open it.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -818,6 +873,11 @@
         "Driver's side",
         "Cordset storage bin"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Charge cord bin, side"
+      },
       "summary": "On the 2024 and 2025 ProMaster EV, if equipped, the portable charging cordset is kept in its storage bag in a cargo-area storage bin on the driver's side, opened by its door.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -877,6 +937,11 @@
         "Below the load floor",
         "Cordset storage bin"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Charge cord bin, floor"
+      },
       "summary": "On the 2026 ProMaster EV the portable charging cordset is stored in a bin below the rear cargo load floor. Lift the load floor cover by its cargo strap to reach it.",
       "safetyHazards": [
         "blind_reach_sharps"

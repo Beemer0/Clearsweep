@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "dodge/charger/2011-2023-gen7",
   "make": "dodge",
   "model": "charger",
@@ -81,6 +81,11 @@
         "Passenger side",
         "Glove compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
       "summary": "Glove compartment on the passenger side of the instrument panel. It opens with its release handle. The 2011 and 2014 documents say the key fob's emergency key is used to lock it, and the 2014 manual says it also unlocks it.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -143,6 +148,11 @@
         "Between the front seats",
         "Center console armrest"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console armrest"
+      },
       "summary": "Two storage compartments under the center console armrest: a removable upper tray that slides forward and rearward on rails, and a larger lower compartment that also holds a 12V power outlet and USB and AUX ports. The 2014 manual also lists an open cubby bin forward of the shift lever.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -206,6 +216,11 @@
         "Next to the gear selector",
         "Storage bin and cover below"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Bin by the shifter"
+      },
       "summary": "A removable storage bin in the center console. On 8-speed models a plastic cover under the bin covers the Manual Park Release lever, which sits next to the gear selector. On 5-speed models the shift lever override access port beside the shifter is reached by removing the bin liner.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -276,6 +291,11 @@
         "Inner door panels",
         "Storage areas"
       ],
+      "pin": {
+        "area": "front_doors",
+        "side": "not_stated",
+        "label": "Door storage"
+      },
       "summary": "Storage areas built into the inner door panels.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -323,6 +343,11 @@
         "60/40 split seatbacks",
         "Opening to the trunk"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Fold-down rear seatback"
+      },
       "summary": "The 60/40 split rear seatbacks fold forward to extend the trunk load floor into the cabin. Each side releases with a pull loop on the upper seatback (nylon tabs in the 2014 manual).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -388,6 +413,11 @@
         "Under the load floor",
         "Spare tire area"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
       "summary": "Under the trunk load floor, lifted with a pull strap. On vehicles with a spare it holds the spare tire, with the jack, wheel chocks and lug wrench beneath it. Vehicles equipped with a Tire Service Kit carry it in the trunk. The emergency refueling funnel and the rear power distribution center (fuses and relays) are also in the spare tire area.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -452,6 +482,11 @@
         "Access cover",
         "12V battery"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "12V battery, trunk"
+      },
       "summary": "The 12V battery is stored under an access cover in the trunk. The remote posts used for jump starting are in the engine compartment instead.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -509,6 +544,11 @@
         "Left side inner trim panel",
         "Access cover"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Fuel door release cover"
+      },
       "summary": "An access cover on the left side inner trim panel of the trunk hides the fuel filler door emergency release cable.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -582,6 +622,11 @@
         "Console (overhead in the 2014 and 2016 manuals)",
         "Sunglasses bin"
       ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Sunglasses bin"
+      },
       "summary": "A sunglasses compartment at the front of the console with a push/push door: push the chrome pad to open it and again to close it. The 2014 and 2016 manuals describe it under Overhead Console; the 2019 and 2023 manuals print the same description without saying which console.",
       "safetyHazards": [
         "none_noted"

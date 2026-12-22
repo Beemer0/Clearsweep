@@ -1,6 +1,6 @@
 import { expect, test, type Locator, type Page } from "@playwright/test";
 import { dropDetailsContentRules } from "./older-engine";
-import { PINNED_PROFILE_PATH } from "./paths";
+import { FULLEST_PROFILE_PATHS, PINNED_PROFILE_PATH } from "./paths";
 
 /** The short vehicle page: a schematic with numbered pins, one-line rows, and everything else one press away. */
 
@@ -124,25 +124,67 @@ test("Find on this page opens the general guidance when the match is there", asy
   await expect(modelRows(page).filter({ visible: true })).toHaveCount(await pins(page).count());
 });
 
-test("pins stay 44 px targets clear of each other, with no sideways scrolling, down to 320 px wide", async ({ page }) => {
-  for (const width of [REFLOW_WIDTH_PX, page.viewportSize()?.width ?? REFLOW_WIDTH_PX]) {
-    await page.setViewportSize({ width, height: 700 });
-    await page.goto(PINNED_PROFILE_PATH);
-    const boxes = await pins(page).evaluateAll((links) =>
-      links.map((link) => {
-        const { x, y, width: w, height: h } = (link.querySelector("rect") ?? link).getBoundingClientRect();
-        return { x, y, w, h };
-      }),
-    );
+for (const path of [PINNED_PROFILE_PATH, ...FULLEST_PROFILE_PATHS]) {
+  test(`pins stay 44 px targets clear of each other, with no sideways scrolling, down to 320 px wide on ${path}`, async ({ page }) => {
+    for (const width of [REFLOW_WIDTH_PX, page.viewportSize()?.width ?? REFLOW_WIDTH_PX]) {
+      await page.setViewportSize({ width, height: 700 });
+      await page.goto(path);
+      const boxes = await pins(page).evaluateAll((links) =>
+        links.map((link) => {
+          const { x, y, width: w, height: h } = (link.querySelector("rect") ?? link).getBoundingClientRect();
+          return { x, y, w, h };
+        }),
+      );
 
-    for (const [index, box] of boxes.entries()) {
-      expect(Math.min(box.w, box.h), `pin ${index + 1} at ${width} px wide`).toBeGreaterThanOrEqual(MIN_TARGET_PX);
-      const covered = boxes.some((other, at) => at !== index && Math.abs(box.x - other.x) < box.w - 1 && Math.abs(box.y - other.y) < box.h - 1);
-      expect(covered, `pin ${index + 1} overlaps another at ${width} px wide`).toBe(false);
+      expect(boxes.length).toBeGreaterThan(0);
+      for (const [index, box] of boxes.entries()) {
+        expect(Math.min(box.w, box.h), `pin ${index + 1} at ${width} px wide`).toBeGreaterThanOrEqual(MIN_TARGET_PX);
+        const covered = boxes.some((other, at) => at !== index && Math.abs(box.x - other.x) < box.w - 1 && Math.abs(box.y - other.y) < box.h - 1);
+        expect(covered, `pin ${index + 1} overlaps another at ${width} px wide`).toBe(false);
+      }
+      const zones = await page.locator('svg [role="button"]').evaluateAll((all) =>
+        all.map((zone) => {
+          const { width: w, height: h } = zone.getBoundingClientRect();
+          return { name: zone.getAttribute("aria-label"), size: Math.min(w, h) };
+        }),
+      );
+      expect(zones.filter((zone) => zone.size < MIN_TARGET_PX), `zones at ${width} px wide`).toEqual([]);
+      // Not window.innerWidth: on an emulated phone that grows with the overflow and hides it.
+      expect(await page.evaluate(() => document.documentElement.scrollWidth), `at ${width} px wide`).toBeLessThanOrEqual(width);
     }
-    // Not window.innerWidth: on an emulated phone that grows with the overflow and hides it.
-    expect(await page.evaluate(() => document.documentElement.scrollWidth), `at ${width} px wide`).toBeLessThanOrEqual(width);
-  }
+  });
+}
+
+test.describe("when the guide's script does not load", () => {
+  test.use({ serviceWorkers: "block" });
+
+  test("the page stays readable, and becomes interactive once the script arrives", async ({ page }) => {
+    let blocked = true;
+    let refused = 0;
+    await page.route("**/_next/static/chunks/*.js", async (route) => {
+      const response = await route.fetch();
+      if (blocked && (await response.text()).includes("pickup-exhaust-system")) {
+        refused += 1;
+        await route.abort("failed");
+        return;
+      }
+      await route.fulfill({ response });
+    });
+    await page.goto(PINNED_PROFILE_PATH);
+    await expect.poll(() => refused).toBeGreaterThan(0);
+
+    const row = modelRows(page).first();
+    await row.locator("summary").first().click();
+    await expect(row.locator("article > *").first()).toHaveText(HAZARD_HEADING);
+    await expect(page.locator("article[id=pickup-exhaust-system]")).toHaveCount(1);
+
+    blocked = false;
+    const status = page.getByRole("status").filter({ hasText: /inspection areas/ });
+    await expect(async () => {
+      await page.getByRole("group", { name: "Powertrain" }).getByRole("button", { name: "Engine only" }).click();
+      await expect(status).toHaveText(/^Showing (?!(\d+) of \1 )/, { timeout: 500 });
+    }).toPass({ timeout: 15_000 });
+  });
 });
 
 test("paper shows everything the screen keeps closed, each card with its warning first", async ({ page }) => {
@@ -169,7 +211,12 @@ test("paper shows everything the screen keeps closed, each card with its warning
   await expect(page.getByText("Pickup Truck · ICE / Hybrid")).toBeVisible();
   await expect(page.locator("dt", { hasText: "Generation" })).toBeVisible();
   await expect(page.getByRole("heading", { name: /^Identity sources/ })).toBeVisible();
-  await expect(page.locator("summary").filter({ visible: true })).toHaveCount(0);
+  // Only the safety panel keeps its line, as its heading: no arrow, no short advice.
+  const controlLines = page.locator("summary").filter({ visible: true });
+  await expect(controlLines).toHaveCount(1);
+  await expect(controlLines.getByRole("heading", { name: "Before you start" })).toBeVisible();
+  await expect(controlLines.locator("svg")).toBeHidden();
+  await expect(page.getByText(/^Gloves on\./)).toBeHidden();
   await expect(page.getByRole("group", { name: "Powertrain" })).toBeHidden();
 });
 
@@ -188,11 +235,16 @@ test("printing from an older browser never leaves a row blank", async ({ page })
   await expect(row.locator("article > *").first()).toBeVisible();
 });
 
-test("without JavaScript the full safety checklist is on the page", async ({ browser, baseURL }) => {
+test("the safety checklist opens without JavaScript", async ({ browser, baseURL }) => {
   const context = await browser.newContext({ javaScriptEnabled: false, ...(baseURL === undefined ? {} : { baseURL }) });
   const page = await context.newPage();
   await page.goto(PINNED_PROFILE_PATH);
 
-  await expect(page.locator("noscript li", { hasText: "Identify the powertrain" })).toBeVisible();
+  const step = page.getByText(/Identify the powertrain/);
+  await expect(step).toBeHidden();
+  await expect(page.getByText(/^Gloves on\./)).toBeVisible();
+  await page.getByRole("heading", { name: "Before you start" }).click();
+  await expect(step).toBeVisible();
+  await expect(page.getByText(/^Gloves on\./)).toBeHidden();
   await context.close();
 });

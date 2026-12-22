@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "toyota/corolla/2020-present-gen12",
   "make": "toyota",
   "model": "corolla",
@@ -58,6 +58,11 @@
         "Under the deck mat",
         "Spare tire or repair kit"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
       "summary": "Under the trunk deck mat the manuals describe either a spare tire with a tool tray (jack, jack handle and wheel nut wrench) held by a center fastener, or, on vehicles without a spare, an emergency tire puncture repair kit (2027 Hybrid: in the tool tray under the deck mat). The 2020 manuals also list auxiliary boxes under the trunk deck mat. The manuals do not tie spare or kit to gas or Hybrid, except that the 2027 gas manual covers the spare only.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -127,7 +132,12 @@
         "Rear seat",
         "Underneath, hybrid battery and air intake vent"
       ],
-      "summary": "On the Corolla Hybrid the manuals place the hybrid battery (traction battery) under the rear seats, cooled through an air intake vent under the right side (2020) or left side (2027) of the rear seat. They say not to block the vent, and never to try to open the service plug access hole under the right side of the rear seat.",
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "summary": "On the Corolla Hybrid the manuals place the hybrid battery (traction battery) under the rear seats, cooled through an air intake vent under the right side (2020–2022) or left side (from 2023) of the rear seat. They say not to block the vent, and never to try to open the service plug access hole under the right side of the rear seat.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
@@ -135,7 +145,7 @@
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Treat the area under the rear seat of every Corolla Hybrid as high voltage.",
-        "Light the air intake vent (right side in 2020, left side in 2027) and look only: do not put a hand, tool or probe into it.",
+        "Light the air intake vent (right side 2020–2022, left side from 2023) and look only: do not put a hand, tool or probe into it.",
         "Note anything blocking or packed against the vent.",
         "Follow the OEM emergency response guide; if unknown, treat as live."
       ],
@@ -186,10 +196,34 @@
           "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-080-D/pdf/T-ERG-080-D.pdf?sisuffix=ff&locale=en",
           "reference": "2022 - 2024; never breach or remove the battery assembly cover",
           "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2022 Corolla HV Owner's Manual (OM12R27U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12R27U/pdf/OM12R27U.pdf",
+          "reference": "Hybrid system: features, p. 82; precautions, p. 84; air intake vent (right side), p. 86",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Corolla HV Owner's Manual (OM12M41U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12M41U/pdf/OM12M41U.pdf",
+          "reference": "Hybrid system: features, p. 79; precautions, p. 83; air intake vent (left side), p. 85",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla HV Owner's Manual (OM12S84U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12S84U/pdf/OM12S84U.pdf",
+          "reference": "Hybrid system: features, p. 67; precautions, p. 71; air intake vent (left side), p. 73",
+          "accessedDate": "2026-12-22"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "cor-console-box",
@@ -201,6 +235,11 @@
         "Between the front seats",
         "Console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Console box"
+      },
       "summary": "Lift the console box lid while pulling up the knob. Where fitted, the lid slides forward or backward; slide it to its rearmost position before opening.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -267,6 +306,11 @@
         "Instrument panel",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "Pull up the lever to open the glove box; the manuals say to keep it closed. No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",

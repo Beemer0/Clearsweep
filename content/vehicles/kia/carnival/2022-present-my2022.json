@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "kia/carnival/2022-present-my2022",
   "make": "kia",
   "model": "carnival",
@@ -50,6 +50,11 @@
         "Behind the 3rd row",
         "Seat stowing area and luggage box"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "3rd-row well, luggage box"
+      },
       "summary": "The 3rd-row seat folds and stows in the luggage compartment. In the gas manuals, the jack and wheel lug nut wrench are stored in the luggage compartment: pull up the luggage box cover to reach them.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -118,6 +123,11 @@
         "Below the 2nd-row seat area",
         "Spare tire"
       ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The gas manuals store the spare tire underneath the vehicle, directly below the 2nd-row seat area; its fixing bolt cover is reached through the right side sliding door. The Hybrid manual covers a tire mobility kit (if equipped) instead.",
       "safetyHazards": [
         "none_noted"
@@ -180,14 +190,19 @@
       "category": "common_inspection_area",
       "locationPath": [
         "Cabin",
-        "Under the console floor, between the front seats",
+        "Under the console floor",
         "High-voltage battery and cooling ports"
       ],
-      "summary": "Kia's 2025 Carnival Hybrid manual places the high-voltage battery under the console floor, with the 12-volt auxiliary battery integrated within it. The battery's air intake port is on the bottom of the front passenger seat and its exhaust port on the bottom of the driver's seat. Its duct warning refers to the battery as in the luggage compartment.",
+      "pin": {
+        "area": "front_seats",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "summary": "Kia's 2025, 2026 and 2027 Carnival Hybrid manuals place the high-voltage battery under the console floor, with the 12-volt auxiliary battery integrated within it. The battery's air intake port is on the bottom of the front passenger seat and its exhaust port on the bottom of the driver's seat. The duct warning, in contrast, refers to the battery as in the luggage compartment.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "The manual says never to touch orange or high-voltage-labeled components, wires, cables or connections, not to cover the cooling duct, and never to place liquids on or near it. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "The manuals say never to touch orange or high-voltage-labeled components, wires, cables or connections, not to cover the cooling duct, and never to place liquids on or near it. Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Treat the floor under the center console and both front seats of a Carnival Hybrid as high voltage.",
@@ -234,10 +249,34 @@
           "url": "https://www.kiamedia.com/us/en/models/carnival/2025",
           "reference": "Sept. 30, 2024: refreshed 2025 Carnival Hybrid",
           "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Kia Carnival Hybrid Owner's Manual (web edition, KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4KH/2026/en_US/topics/chapter9_14_1.html",
+          "reference": "Battery: Hybrid vehicle (web topic, no printed page)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Kia Carnival Hybrid Owner's Manual (web edition, KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4KH/2026/en_US/topics/chapter1_3_1.html",
+          "reference": "Hybrid vehicle components; Hybrid battery cooling duct (web topic)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia Carnival Hybrid Owner's Manual (KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/KA4KH/2027/en_US",
+          "reference": "Orange parts warning, p. 292; Hybrid battery cooling duct, p. 294; Battery: Hybrid vehicle, p. 658",
+          "accessedDate": "2026-12-22"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "car-center-console",
@@ -249,6 +288,11 @@
         "Between the front seats",
         "Center console storage"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "To open the center console storage, pull up the lever.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -297,6 +341,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
       "summary": "Pull the handle and the glove box opens automatically. No lock is described. The front passenger air bag is in the front passenger's panel above the glove box.",
       "safetyHazards": [
         "srs_airbag_wiring",

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "hyundai/palisade/2020-2025-my2020",
   "make": "hyundai",
   "model": "palisade",
@@ -49,6 +49,11 @@
         "Under the floor cover",
         "Cargo tray"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "The cargo tray (2021: luggage tray, if equipped) holds items such as a first aid kit, a reflector triangle (front tray) and tools; grasp the handle on top of the cover and lift it. The cargo security screen stows in the tray, and the jack, jack handle, wheel lug nut wrench and socket are stored in the luggage compartment under the luggage box cover.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -106,6 +111,11 @@
         "Below the cargo area",
         "Spare tire"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The spare tire is stored underneath the vehicle, directly below the cargo area.",
       "safetyHazards": [
         "none_noted"
@@ -164,6 +174,11 @@
         "Between the front seats",
         "Center console storage"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "The center console storage opens by holding the latch on the armrest and lifting the lid (2021) or pressing the button (2025). Hyundai's launch release says the bridge-type console frees up storage space underneath the console control area, reachable from both front seats.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -226,6 +241,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
       "summary": "To open the glove box, pull the lever. No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "gm-tahoe-suburban-2021",
   "name": "Chevrolet Tahoe and Suburban (2021–present)",
   "description": "Voids common to the Chevrolet Tahoe and Suburban from the 2021 model year. GM publishes one combined Tahoe/Suburban owner's manual per model year; each void is documented in the manuals for the years it applies to.",
@@ -16,6 +16,11 @@
         "Instrument panel",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "Lockable glove box in the instrument panel. It opens by lifting its handle and locks with the mechanical key from the remote key.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -69,6 +74,11 @@
         "Instrument panel",
         "Storage compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Dash storage (2021–2024)"
+      },
       "summary": "A storage space on the instrument panel. Where it has a cover, pressing the button lets the cover slide open until it locks; pressing the button again lets the door close on its own.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -128,6 +138,11 @@
         "Between the front bucket seats",
         "Center console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "Center console between the front bucket seats. The lid opens with a latch; inside there may be a removable storage tray, an auxiliary jack and USB ports. With the power-sliding console, a control on the overhead console moves it forward and rearward; fully rearward, a storage bin under the armrest opens with a handle.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -189,6 +204,11 @@
         "Front bench seat, center position",
         "Armrest and floor console storage"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Front center seat storage"
+      },
       "summary": "With a front bench seat, the front center seat armrest folds down to reveal a storage area with cupholders; its lid opens with a button and may hold a removable divider. The manuals also describe front center seat (floor console) storage that opens with a latch and can be locked with the mechanical key.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -245,6 +265,11 @@
         "Glove box bin removed",
         "Passenger compartment air filter door"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Air filter, glove box"
+      },
       "summary": "The passenger compartment air filter sits behind a filter door that is reached by lowering and removing the glove box bin by hand.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -302,6 +327,11 @@
         "Floor",
         "Under the load floor"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "Storage in the rear cargo floor, under a load floor that lifts by its handle. The manuals also keep the jacking tools (jack handle, extensions and wheel wrench) under the load floor in a tool bag held by hook-and-loop straps.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -355,6 +385,11 @@
         "Driver side, over the wheelhouse",
         "Trim panel door"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Jack, cargo side panel"
+      },
       "summary": "The jack, and the wheel blocks if equipped, sit in a bracket behind a door in the driver-side trim panel over the wheelhouse, clamped by the jack knob. The third-row driver-side seat may need folding to reach the door.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -408,6 +443,11 @@
         "Rear",
         "Spare tire hoist"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The spare tire is carried under the rear of the vehicle on a cable hoist, valve stem up. It is lowered with the vehicle's jack-handle extensions and wheel wrench through the hoist shaft access hole in the rear bumper, behind a cover, after the spare tire lock is removed with the mechanical key.",
       "safetyHazards": [
         "blind_reach_sharps"

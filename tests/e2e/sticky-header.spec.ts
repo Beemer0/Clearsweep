@@ -1,5 +1,5 @@
 import { expect, test, type Locator, type Page } from "@playwright/test";
-import { PINNED_PROFILE_PATH, PROFILE_PATH } from "./paths";
+import { GUIDE_PATH, PINNED_PROFILE_PATH, PROFILE_PATH } from "./paths";
 
 /**
  * The site header is sticky, so anything the page scrolls to has to stop below it. A card opens with
@@ -33,19 +33,19 @@ async function expectJustBelowHeader(page: Page, target: Locator) {
 }
 
 test("a link to a card shows its whole hazard banner below the header", async ({ page }) => {
-  await page.goto(PROFILE_PATH);
+  await page.goto(GUIDE_PATH);
   const id = await page.locator("article").filter({ visible: true }).nth(3).getAttribute("id");
   if (id === null) throw new Error("the card has no id to link to");
 
   // A fresh load, as when the link is opened from a message.
   await page.goto("about:blank");
-  await page.goto(`${PROFILE_PATH}#${id}`);
+  await page.goto(`${GUIDE_PATH}#${id}`);
 
   await expectJustBelowHeader(page, page.locator(`[id="${id}"]`));
 });
 
 test("a link to a zone, and Back to diagram, stop below the header", async ({ page }) => {
-  await page.goto(`${PROFILE_PATH}#zone-cargo_trunk_quarters`);
+  await page.goto(`${GUIDE_PATH}#zone-cargo_trunk_quarters`);
   await expectJustBelowHeader(page, page.locator("#zone-cargo_trunk_quarters"));
 
   await page.getByRole("link", { name: "Back to diagram" }).click();
@@ -54,7 +54,7 @@ test("a link to a zone, and Back to diagram, stop below the header", async ({ pa
 });
 
 test("a control hidden behind the header comes out from under it when it takes focus", async ({ page }) => {
-  await page.goto(PROFILE_PATH);
+  await page.goto(GUIDE_PATH);
   const control = page.locator("article").filter({ visible: true }).nth(2).getByRole("link").first();
   await control.evaluate((element) => window.scrollBy(0, element.getBoundingClientRect().top));
   expect(await gapBelowHeader(page, control)).toBeLessThan(0);
@@ -64,9 +64,9 @@ test("a control hidden behind the header comes out from under it when it takes f
   await expect.poll(() => gapBelowHeader(page, control)).toBeGreaterThanOrEqual(0);
 });
 
-test("the laptop sidebar sticks below the header, and fits the window under it", async ({ page }) => {
+test("a guide's laptop sidebar sticks below the header, and fits the window under it", async ({ page }) => {
   test.skip((page.viewportSize()?.width ?? 0) < LG_MIN_PX, "the sidebar is only sticky from lg up");
-  await page.goto(PROFILE_PATH);
+  await page.goto(GUIDE_PATH);
   await page.locator("article").filter({ visible: true }).nth(5).scrollIntoViewIfNeeded();
   const sidebar = page.getByRole("complementary");
 

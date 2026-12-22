@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "lexus/rx/2023-present-gen5",
   "make": "lexus",
   "model": "rx",
@@ -50,6 +50,11 @@
         "Rear seat",
         "Underneath, hybrid battery and air intake vents"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
       "summary": "On the RX 350h and RX 500h the manual places the hybrid battery's air intake vents and the service plug access hole under the rear seat, and Lexus says the RX 350h battery is below the rear seat. The 2024 RX 450h+ quick guide also places an air intake vent under the rear seat. The manual says not to block the vents with anything, such as seat covers or luggage.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -132,7 +137,12 @@
         "Right-hand side",
         "12-volt battery"
       ],
-      "summary": "The RX 350h and RX 500h manual states that the 12-volt battery is located in the right-hand side of the luggage compartment.",
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "12V battery, cargo area"
+      },
+      "summary": "The 2023 through 2027 RX 350h and RX 500h manuals state that the 12-volt battery is located in the right-hand side of the luggage compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
       ],
@@ -153,7 +163,7 @@
         "powertrains": [
           "Hybrid"
         ],
-        "trimNote": "RX 350h and RX 500h (stated in the 2023 manual)"
+        "trimNote": "RX 350h and RX 500h"
       },
       "verificationLevel": "oem_documented",
       "source": {
@@ -164,7 +174,41 @@
         "reference": "12-volt battery: Location, p. 481",
         "accessedDate": "2026-12-10"
       },
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-22",
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2024 RX350h, RX500h Owner's Manual (OM0E218U)",
+          "publisher": "Lexus",
+          "url": "https://www.lexus.ca/content/dam/lexus/documents/manuals/en/OM0E218U/OM0E218U.pdf",
+          "reference": "12-volt battery: Location, p. 475",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2025 RX350h, RX500h Owner's Manual (OM0E252U)",
+          "publisher": "Lexus",
+          "url": "https://www.lexus.ca/content/dam/lexus/documents/manuals/en/OM0E252U/OM0E252U.pdf",
+          "reference": "12-volt battery: Location, p. 477",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2026 RX350h, RX500h Owner's Manual (OM0E288U)",
+          "publisher": "Lexus",
+          "url": "https://www.lexus.ca/content/dam/lexus/documents/manuals/en/om0e288u/OM0E288U.pdf",
+          "reference": "12-volt battery: Location, p. 481",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2027 RX350h, RX500h Owner's Manual (OM0E374U)",
+          "publisher": "Lexus",
+          "url": "https://www.lexus.ca/content/dam/lexus/documents/manuals/en/OM0E374U/OM0E374U.pdf",
+          "reference": "12-volt battery: Location, p. 481",
+          "accessedDate": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "rx5-deck-board-spare-tire",
@@ -176,6 +220,11 @@
         "Floor",
         "Deck board"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the deck board"
+      },
       "summary": "Pull the lever up and fold the flap of the deck board, then lift the board and hook it to the back door opening. The manuals show a deck under tray beneath it and warn that the board and stored items can strike occupants if left open. The 2023 and 2025 manuals say the vehicle has a spare tire: with the deck board hooked up, loosen the center fastener that secures it. The jack is taken out the same way (location shown in their drawing).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -237,6 +286,11 @@
         "Between the front seats",
         "Console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
       "summary": "Console box between the front seats. On the version the manuals call Type B, press the button and lift the lid; the box can be opened from either side.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -296,6 +350,11 @@
         "Instrument panel",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "The glove box opens by pulling its lever and locks and unlocks with the mechanical key (drawing labels in the manuals). The manuals list a front passenger airbag and front passenger seat cushion airbag.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -356,6 +415,12 @@
         "Doors and pillars",
         "Front and rear pillars, roof side rails"
       ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Side airbags, doors, pillars"
+      },
       "summary": "The manuals list SRS side airbags and curtain shield airbags. They say not to attach anything to the doors, windshield, side windows, front or rear pillars, roof side rails or assist grips, and not to strike or apply significant force to SRS components, the front doors or their surrounding area.",
       "safetyHazards": [
         "srs_airbag_wiring"

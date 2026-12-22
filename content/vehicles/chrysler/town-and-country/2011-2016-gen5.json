@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "chrysler/town-and-country/2011-2016-gen5",
   "make": "chrysler",
   "model": "town-and-country",
@@ -66,6 +66,11 @@
         "Passenger side",
         "Upper and lower glove compartments"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartments"
+      },
       "summary": "Upper and lower glove compartments are on the passenger side of the instrument panel. The upper door opens with the button on its left side; the lower opens by pulling out the release handle. No lock is described in the Town & Country manuals.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -117,6 +122,11 @@
         "Floor in front of the second-row seats",
         "Storage bins"
       ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "not_stated",
+        "label": "2nd-row floor bins"
+      },
       "summary": "The area below the floor covers in front of the second-row seats is available for storage; slide the lock to the unlocked position to open a cover. Stow 'n Go seating is if equipped.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -172,6 +182,11 @@
         "Behind the third row",
         "Storage bin"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Behind the third row"
+      },
       "summary": "When folded manually, the third-row seats tumble rearward into a storage bin in the rear cargo floor.",
       "safetyHazards": [
         "blind_reach_sharps"

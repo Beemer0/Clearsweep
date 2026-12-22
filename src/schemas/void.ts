@@ -10,7 +10,7 @@ import {
   VoidCategorySchema,
   ZoneIdSchema,
 } from "./enum-schemas";
-import { ALLOWED_SOURCE_TYPES, PIN_AREA_ZONES, type VerificationLevel } from "./enums";
+import { ALLOWED_SOURCE_TYPES, PIN_AREA_ZONES, hasPinSide, type VerificationLevel } from "./enums";
 import { addRuleIssue, findDuplicates, type RefineCtx, type RuleCode } from "./issues";
 import { PIN_LABEL_MAX } from "./limits";
 import { BodyTextSchema, IsoDateSchema, ModelYearSchema, ShortTextSchema, SlugSchema } from "./primitives";
@@ -31,6 +31,7 @@ const AppliesToSchema = z.strictObject({
 /** Where the schematic's pin points, as far as the cited sources state it, and its short name. */
 const PinSchema = z.strictObject({
   area: PinAreaSchema,
+  otherArea: PinAreaSchema.optional(), // a second place the card covers: another version, or both rows of doors
   side: PinSideSchema,
   label: z.string().trim().min(1).max(PIN_LABEL_MAX), // "Under the rear seat"; the title says it in full
 });
@@ -163,9 +164,17 @@ function checkPin(entry: VoidFields, ctx: RefineCtx): void {
   if (entry.verificationLevel === "general_anatomy") {
     addRuleIssue(ctx, "V13", "general_anatomy voids describe no particular vehicle, so they have no pin", ["pin"]);
   }
-  if (PIN_AREA_ZONES[entry.pin.area] !== entry.zone) {
-    addRuleIssue(ctx, "V13", `pin area "${entry.pin.area}" is in ${PIN_AREA_ZONES[entry.pin.area]}, not ${entry.zone}`, ["pin", "area"]);
+  const { area, otherArea, side } = entry.pin;
+  for (const [key, value] of [["area", area], ["otherArea", otherArea]] as const) {
+    if (value === undefined) continue;
+    if (PIN_AREA_ZONES[value] !== entry.zone) {
+      addRuleIssue(ctx, "V13", `pin ${key} "${value}" is in ${PIN_AREA_ZONES[value]}, not ${entry.zone}`, ["pin", key]);
+    }
+    if (!hasPinSide(value, side)) {
+      addRuleIssue(ctx, "V13", `pin ${key} "${value}" has no "${side}" side`, ["pin", "side"]);
+    }
   }
+  if (area === otherArea) addRuleIssue(ctx, "V13", "pin.otherArea must differ from pin.area", ["pin", "otherArea"]);
 }
 
 export const VoidSchema = VoidObject.superRefine((entry, ctx) => {

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "ford/explorer/2020-present-my2020",
   "make": "ford",
   "model": "explorer",
@@ -66,6 +66,11 @@
         "Floor",
         "Under-floor storage and spare tire compartment"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "If equipped, storage sits in the floor of the cargo area; removing an additional cover reaches the spare tire, fuel filler funnel and tow hook (2020). The 2027 manual puts a removable storage bin and the temporary mobility kit under the cargo floor, opened by lifting the handle; the bin can be replaced with the spare, wheel and jack. The jack is kept with the spare in its storage compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -127,10 +132,15 @@
       "category": "common_inspection_area",
       "locationPath": [
         "Underbody",
-        "High-voltage battery pack",
-        "Orange cabling"
+        "Right-hand side, forward of the rear wheel",
+        "High-voltage battery pack and orange cabling"
       ],
-      "summary": "On the Explorer Hybrid the manuals say the high-voltage battery pack is located underneath the vehicle; high-voltage power flows through wiring labeled as such or covered with solid orange convolute or orange striped tape. Ford's 2020 emergency response guide says the pack is under the vehicle and that the high-voltage wiring runs underneath from the battery to the engine compartment.",
+      "pin": {
+        "area": "under_cabin",
+        "side": "passenger",
+        "label": "High-voltage battery"
+      },
+      "summary": "Ford's 2020 and 2021–2024 emergency response guides place the Explorer Hybrid's high-voltage battery under the vehicle, on the right-hand side, forward of the rear wheel; high-voltage wiring runs underneath from it to the engine compartment. The manuals also say the pack is underneath the vehicle, and that high-voltage power flows through wiring labeled as such or covered with solid orange convolute or orange striped tape.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
@@ -181,12 +191,20 @@
           "title": "2020 Explorer / Aviator Hybrid and Plug-in Hybrid Emergency Response Guide",
           "publisher": "Ford Motor Company",
           "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/2020-EXPLORER-AVIATOR-ERG-09-23-2019.pdf",
-          "reference": "pp. 1-2, 1-3, 1-5, 5-3: battery pack under the vehicle; orange wiring; treat as powered up",
+          "reference": "p. 1-5: battery on the right-hand side, forward of the rear wheel; pp. 1-2, 1-3, 5-3: wiring; treat as powered up",
           "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2021-2024 Explorer / Aviator Hybrid and Plug-in Hybrid Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/2021-2024-EXPLORER-AVIATOR-ERG_5_.pdf",
+          "reference": "Component table, p. 1-5: battery under the vehicle, right-hand side, forward of the rear wheel",
+          "accessedDate": "2026-12-22"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "expl-hybrid-secondary-battery",
@@ -198,7 +216,12 @@
         "Trim panel",
         "Secondary battery"
       ],
-      "summary": "On the Hybrid the 2024 and 2027 manuals say the primary battery is in the engine compartment and the secondary battery is located behind the trim panel in the luggage compartment.",
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Second 12V battery"
+      },
+      "summary": "On the Hybrid the 2023, 2024 and 2027 manuals say the primary battery is in the engine compartment and the secondary battery is located behind the trim panel in the luggage compartment. Ford's 2020 and 2021–2024 emergency response guides also place the auxiliary 12-volt battery in the loadspace compartment. None of them states a side. The 2020, 2021 and 2022 manuals mention only a battery in the engine compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
       ],
@@ -240,10 +263,58 @@
           "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Explorer-OM-enUSA-V1.pdf",
           "reference": "Battery (HEV): primary and secondary battery, p. 372",
           "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Explorer Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2023_Ford_Explorer_Owners_Manual_version_1_om_EN-US.pdf",
+          "reference": "Battery (HEV): primary and secondary battery, p. 332",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2020 Explorer / Aviator Hybrid and Plug-in Hybrid Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/2020-EXPLORER-AVIATOR-ERG-09-23-2019.pdf",
+          "reference": "p. 2-4: auxiliary 12V battery in the loadspace compartment",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2021-2024 Explorer / Aviator Hybrid and Plug-in Hybrid Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.ford.com/acslibs/content/dam/na/ford/en_us/images/campaigns/brand/firstresponder/documents/2021-2024-EXPLORER-AVIATOR-ERG_5_.pdf",
+          "reference": "p. 2-4: auxiliary 12V battery in the loadspace compartment",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Explorer Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Explorer-Gas-Hev-Owners-Manual-version-3_om_EN-US_03_2020.pdf",
+          "reference": "Changing the 12V Battery: engine compartment, p. 338",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Explorer-Gas-HEV-Owners-Manual-version-2_om_EN-US_01_2021.pdf",
+          "reference": "Changing the 12V Battery: engine compartment, p. 337",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Explorer Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Explorer-Owners-Manual-version-1_om_EN-US_09_2021.pdf",
+          "reference": "Changing the 12V Battery: engine compartment, p. 333",
+          "accessedDate": "2026-12-22"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "expl-center-console",
@@ -255,6 +326,11 @@
         "Between the front seats",
         "Center console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "Pull the latch to open the center console (2024 and 2027 manuals); power points are inside it (2020 manual).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -310,6 +386,11 @@
         "Instrument panel",
         "Glove compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove compartment"
+      },
       "summary": "Pull the latch toward the driver side to open the glove compartment; it can be locked with the key (2027 manual). The cabin air filter is behind it.",
       "safetyHazards": [
         "srs_airbag_wiring",

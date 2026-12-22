@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "pickup",
   "name": "Pickup Truck",
   "description": "General anatomy for pickups: an enclosed cab and an open cargo bed with a hinged tailgate, usually on a separate ladder frame.",

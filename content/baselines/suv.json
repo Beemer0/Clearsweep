@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "suv",
   "name": "SUV / Crossover",
   "description": "General anatomy for SUVs, crossovers and wagons: an engine compartment, then a combined passenger and cargo area opened by a rear liftgate. Most are unibody.",

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "honda/accord/2018-2022-gen10",
   "make": "honda",
   "model": "accord",
@@ -58,6 +58,11 @@
         "Under the trunk floor lid",
         "Spare tire well"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
       "summary": "Under the trunk floor lid, gas models carry a compact spare tire held by a wing bolt with the jack and tools in the trunk; Hybrid models carry a tire repair kit instead (press kit: gas trims have a temporary spare under the carpeted cargo floor, Hybrid models a Tire Repair Kit).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -136,6 +141,11 @@
         "Rear seat",
         "Underneath, high-voltage battery and air intake"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
       "summary": "Honda's emergency response guide states that the high-voltage battery is located under the rear seats, and the press kit places its cooling vents beneath the rear seat bottom. The owner's manuals show the air intake and say not to cover it: if it is obstructed, the high-voltage battery can become too hot.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -210,6 +220,11 @@
         "Between the front seats",
         "Console compartment"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "Pull the handle to open the console compartment; the tray inside it is detachable. The center pocket opens by pushing its cover. The press kit says a 12-volt power outlet is inside the central storage compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -279,6 +294,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
       "summary": "The glove box locks with the built-in key (gas manuals: models with the trunk main switch). The trunk main switch is inside the glove box.",
       "safetyHazards": [
         "srs_airbag_wiring",

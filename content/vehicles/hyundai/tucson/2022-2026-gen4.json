@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "hyundai/tucson/2022-2026-gen4",
   "make": "hyundai",
   "model": "tucson",
@@ -58,6 +58,11 @@
         "Under the floor",
         "Luggage tray"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
       "summary": "The luggage tray (hybrid manual: if equipped) holds items such as a first aid kit, a reflector triangle (front tray) and tools; the cargo security screen stows in it. The gas manual covers only a spare tire: the jack and wheel lug wrench are under the luggage box cover and the spare is stored in the same compartment. The hybrid/plug-in hybrid manual covers only a tire mobility kit.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -106,10 +111,17 @@
       "category": "common_inspection_area",
       "locationPath": [
         "Cabin",
-        "Under the rear seat (Hybrid) or front seat (Plug-in Hybrid)",
+        "Under the rear seat (all Hybrids; Plug-in Hybrid 2025–2026)",
+        "Under the front seat (Plug-in Hybrid 2022–2024)",
         "High-voltage battery"
       ],
-      "summary": "The 2022 hybrid manual's high-voltage figure notes place the battery under the rear seat on the Hybrid and under the front seat on the Plug-in Hybrid; it describes a hybrid battery cooling duct and warns about liquid spills. Hyundai's 2025 Tucson Hybrid guide says the battery is located under the rear seat; the 2022 guides say under the chassis, with orange cables under the floor.",
+      "pin": {
+        "area": "rear_seat",
+        "otherArea": "front_seats",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "summary": "Hyundai's 2022–2026 hybrid manuals place the Hybrid's high-voltage battery under the rear seat. They place the Plug-in Hybrid's under the front seat in 2022, 2023 and 2024, and under the rear seats in 2025 and 2026. They describe a hybrid battery cooling duct; the 2022 manual warns about liquid spills. Hyundai's 2025 Tucson Hybrid guide also says under the rear seat; the 2022 guides say under the chassis, with orange cables under the floor.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
@@ -164,10 +176,42 @@
           "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/erg/2022/tucson-phev/Tucson-phev-erg.pdf",
           "reference": "5.1–5.2, pp. 15–16: under the chassis; never touch",
           "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Tucson Hybrid / Plug-in Hybrid Owner's Manual (NX4PHEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NX4PHEV/2023/en_US",
+          "reference": "Hybrid Vehicle Components (figure notes), p. 1-69",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Tucson Hybrid / Plug-in Hybrid Owner's Manual (NX4PHEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2024/tucson-phev/2024%20Tucson%20PHEV%20OM.pdf",
+          "reference": "Hybrid Vehicle Components (figure notes), p. 1-69",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai Tucson Hybrid / Plug-in Hybrid Owner's Manual (NX4PHEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NX4PHEV/2025/en_US",
+          "reference": "Hybrid Vehicle Components, p. 1-52: both under the rear seats; cooling duct, p. 1-56",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Tucson Hybrid / Plug-in Hybrid Owner's Manual (NX4PHEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NX4PHEV/2026/en_US",
+          "reference": "Hybrid Vehicle Components, p. 1-53: both under the rear seats; cooling duct, p. 1-57",
+          "accessedDate": "2026-12-22"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "tuc-center-console",
@@ -179,6 +223,11 @@
         "Between the front seats",
         "Center console storage"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
       "summary": "To open the center console storage, press the button.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -227,6 +276,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
       "summary": "To open the glove box, pull the lever. No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",

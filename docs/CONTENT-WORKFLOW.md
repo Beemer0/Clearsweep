@@ -114,6 +114,7 @@ The command exits with 1 when any quote is `MISS` or `ERROR`. Fix the page or th
 - **One citation per document (V12).** Within one void, a URL appears once across `source` and `additionalSources`; list every page it supports in that one `reference`. `validate:content` fails on a repeat and names the void and the URL.
 - `verificationLevel` is `oem_documented`, with `accessedDate` from the sidecar and `lastVerified` set to the day you checked.
 - Profile identity (generation, model years, powertrains, platform) comes from `identitySources`, which must be OEM documents.
+- Every platform and vehicle void has a `pin` (docs/SCHEMA.md §3.10). Take its side only from the cited sources; when they do not state one, or it differs by year or version, use `not_stated`.
 - Hazards first: declare every hazard the documents support (docs/SCHEMA.md §3.2). Enclosed reach-in spaces get `blind_reach_sharps`.
 - Run `npm run validate:content`, then the checks in [CLAUDE.md](../CLAUDE.md#definition-of-done).
 

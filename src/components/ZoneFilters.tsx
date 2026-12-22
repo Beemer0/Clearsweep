@@ -3,7 +3,7 @@
 import { useId, useRef } from "react";
 import type { VoidFilters } from "@/lib/filters";
 import { CATEGORY_LABELS, ZONE_SHORT_LABELS } from "@/lib/labels";
-import { VOID_CATEGORIES, ZONE_IDS, type Powertrain, type ZoneId } from "@/schemas/enums";
+import { VOID_CATEGORIES, ZONE_IDS, type ZoneId } from "@/schemas/enums";
 import { CHIP_CLASS, chipClass } from "./chip";
 
 interface Props {
@@ -13,8 +13,7 @@ interface Props {
   readonly counts: Readonly<Record<ZoneId, number>>;
   readonly zoneLabels: Readonly<Record<ZoneId, string>>;
   /** Vehicle pages only. */
-  readonly showBaselineToggle: boolean;
-  readonly powertrains: readonly Powertrain[];
+  readonly showBaselineToggle?: boolean;
 }
 
 function Toggle({ label, checked, onChange }: { label: string; checked: boolean; onChange: (checked: boolean) => void }) {
@@ -72,7 +71,7 @@ function FindOnPage({ value, onChange }: { readonly value: string; readonly onCh
 }
 
 /** Keyword, zone, category and quick filters. Every control is at least 44 px tall. */
-export function ZoneFilters({ filters, onChange, onReset, counts, zoneLabels, showBaselineToggle, powertrains }: Props) {
+export function ZoneFilters({ filters, onChange, onReset, counts, zoneLabels, showBaselineToggle = false }: Props) {
   const total = ZONE_IDS.reduce((sum, zone) => sum + counts[zone], 0);
   const set = (patch: Partial<VoidFilters>) => onChange({ ...filters, ...patch });
 
@@ -119,19 +118,6 @@ export function ZoneFilters({ filters, onChange, onReset, counts, zoneLabels, sh
           <Toggle label="Show body-type baseline areas" checked={filters.showBaseline} onChange={(showBaseline) => set({ showBaseline })} />
         )}
       </div>
-      {powertrains.length > 1 && (
-        <label className="block font-bold text-ink">
-          Powertrain
-          <select
-            value={filters.powertrain ?? ""}
-            onChange={(event) => set({ powertrain: event.target.value === "" ? null : (event.target.value as Powertrain) })}
-            className="mt-2 min-h-11 w-full rounded-lg border-2 border-line glass-card px-3 font-normal text-ink"
-          >
-            <option value="">All powertrains</option>
-            {powertrains.map((powertrain) => <option key={powertrain} value={powertrain}>{powertrain}</option>)}
-          </select>
-        </label>
-      )}
       <button type="button" className={`${CHIP_CLASS} border-line bg-raised text-ink`} onClick={onReset}>
         Reset filters
       </button>

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "toyota/grand-highlander/2024-present-gen1",
   "make": "toyota",
   "model": "grand-highlander",
@@ -50,11 +50,16 @@
         "Second-row seats",
         "Underneath, hybrid battery and air intake vents"
       ],
-      "summary": "On hybrid models the manual places the hybrid battery (traction battery) under the second seats, with the air intake vents that cool it and the service plug access hole also under the second seats. It says not to block the vents with anything such as a seat cover, plastic cover or luggage, and not to get water or foreign materials in them.",
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "summary": "On hybrid models the 2024 through 2027 manuals place the hybrid battery (traction battery) under the second seats, with the air intake vents that cool it and the service plug access hole also under the second seats. Their page on hybrid sounds also says behind the second seats. They say not to block the vents with anything such as a seat cover, plastic cover or luggage, and not to get water or foreign materials in them.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "The manual says never to touch, disassemble, remove or replace high-voltage parts, cables or connectors, and never to try to open the service plug access hole. Toyota's rescue sheets say never to breach or remove the battery assembly cover, and that a silent vehicle may still be on. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "The manuals say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors, and never to try to open the service plug access hole. Toyota's rescue sheets say never to breach or remove the battery assembly cover, and that a silent vehicle may still be on. Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Treat the area under the second seats of every Grand Highlander hybrid as high voltage.",
@@ -102,10 +107,34 @@
           "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-GrandHighlanderHV-2026.pdf",
           "reference": "p. 4: never breach or remove the battery assembly cover",
           "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Grand Highlander HV Owner's Manual (OM0E112U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E112U/pdf/OM0E112U.pdf",
+          "reference": "Hybrid system: sounds, p. 75; high voltage precautions, p. 80; air intake vents, pp. 81–82",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Grand Highlander HV Owner's Manual (OM0E284U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E284U/pdf/OM0E284U.pdf",
+          "reference": "Hybrid system: sounds, p. 75; high voltage precautions, p. 80; air intake vents, pp. 81–82",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Grand Highlander HV Owner's Manual (OM0E345U)",
+          "publisher": "Toyota",
+          "url": "https://www.toyota.ca/content/dam/toyota/documents/manuals/en/OM0E345U/OM0E345U.pdf",
+          "reference": "Hybrid system: sounds, p. 78; high voltage precautions, p. 83; air intake vents, pp. 84–85",
+          "accessedDate": "2026-12-22"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-22"
     },
     {
       "id": "gh-hybrid-12v-battery-luggage",
@@ -117,7 +146,12 @@
         "Right-hand side",
         "Under the side deck board"
       ],
-      "summary": "On hybrid models the manual states that the 12-volt battery is located in the right-hand side of the luggage compartment. It reaches the battery by opening the deck board, then removing the side deck board (7 claws) and a cover (4 claws).",
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "12V battery, cargo area"
+      },
+      "summary": "On hybrid models the 2024 through 2027 manuals state that the 12-volt battery is located in the right-hand side of the luggage compartment. They reach the battery by opening the deck board, then removing the side deck board (7 claws) and a cover (4 claws).",
       "safetyHazards": [
         "blind_reach_sharps"
       ],
@@ -148,7 +182,33 @@
         "accessedDate": "2026-12-10"
       },
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-22",
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Grand Highlander HV Owner's Manual (OM0E112U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E112U/pdf/OM0E112U.pdf",
+          "reference": "12-volt battery: Location, p. 479; removing the 12-volt battery cover, p. 481",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Grand Highlander HV Owner's Manual (OM0E284U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E284U/pdf/OM0E284U.pdf",
+          "reference": "12-volt battery: Location, p. 479; removing the 12-volt battery cover, p. 481",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Grand Highlander HV Owner's Manual (OM0E345U)",
+          "publisher": "Toyota",
+          "url": "https://www.toyota.ca/content/dam/toyota/documents/manuals/en/OM0E345U/OM0E345U.pdf",
+          "reference": "12-volt battery: Location, p. 481; removing the 12-volt battery cover, p. 483",
+          "accessedDate": "2026-12-22"
+        }
+      ]
     },
     {
       "id": "gh-center-deck-under-tray",
@@ -160,6 +220,11 @@
         "Floor",
         "Center deck board"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "center",
+        "label": "Center deck board"
+      },
       "summary": "Pull the strap upwards to open the center deck board over the deck under tray. The manuals take the jack out from under the center deck board (held by a tightening strap), stow the luggage cover unit there, and warn to keep the deck board closed while driving. The wheel lock key (if equipped) is stored in the tray inside the luggage compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -212,6 +277,11 @@
         "Under the deck under tray",
         "Compact spare tire"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Compact spare tire"
+      },
       "summary": "The manuals reach the compact spare tire by removing the center deck board, the side deck board (7 claws), a cover (5 claws) and the center deck under tray, then loosening the center fastener that secures the tire. They warn not to catch fingers between the spare tire and the body when storing it.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -266,6 +336,11 @@
         "Between the front seats",
         "Console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
       "summary": "Push the tab and slide the console box lid to open it. The tray inside slides forward or backward and can be stowed inside the console box when not in use; Toyota's launch release says the console fits a tablet with the internal tray removed.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -325,6 +400,11 @@
         "Instrument panel",
         "Open trays and auxiliary box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Dash trays and box"
+      },
       "summary": "The manuals list open trays on the instrument panel and at the front of the console, plus a driver's side instrument panel auxiliary box opened by pushing the tab, which they say to keep closed while driving.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -372,6 +452,11 @@
         "Instrument panel",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "The glove box opens by pulling its lever and locks and unlocks with the mechanical key (drawing labels in the manuals). Its light turns on when the tail lights are on.",
       "safetyHazards": [
         "srs_airbag_wiring",

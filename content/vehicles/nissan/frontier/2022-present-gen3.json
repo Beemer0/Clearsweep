@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "nissan/frontier/2022-present-gen3",
   "make": "nissan",
   "model": "frontier",
@@ -73,6 +73,11 @@
         "Rear seat",
         "Under-seat storage bins"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat"
+      },
       "summary": "Storage bins under the rear seat. On King Cab models, lift up the jump seat; on Crew Cab models, lift up the rear bench seat. To remove the bins, turn their knobs to UNLOCK; on King Cab, the tray (if equipped) lifts out of the bin. They are refitted with their holes lined up with the holes in the floorboard and the knobs turned to LOCK. The 2027 manual lists the bins as if so equipped.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -131,6 +136,11 @@
         "Rear seat area",
         "Jack and tool storage"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Jack and tools"
+      },
       "summary": "On King Cab models, the tool storage compartment is between the two rear jump seats: turn its knob from lock to unlock and lift off the lid; the tool bag is held by a strap and the jack is collapsed to remove it. On Crew Cab models, the tools and tool bag are behind the rear bench seat, reached by removing the head restraints and folding the seat down.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -186,6 +196,11 @@
         "Rear",
         "Spare tire winch"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The spare tire is carried under the rear of the vehicle on a winch. The T-shaped end of the jacking rod seats in the T-shaped opening of the spare tire winch to lower it; the retainer chain is then removed and the tire slid out from under the rear. When stowed, the wheel is raised fully against the underside of the vehicle.",
       "safetyHazards": [
         "none_noted"
@@ -238,6 +253,11 @@
         "Top center",
         "Storage tray"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "center",
+        "label": "Top center tray"
+      },
       "summary": "Nissan's 2022 press kit says storage is provided at the top of the instrument panel for the first time; the manuals' storage-tray drawings label a top center tray (if so equipped). The manuals say not to place sharp objects in the trays.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -297,6 +317,11 @@
         "Center console",
         "Console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
       "summary": "Pull up on the lever to open the console box lid. Nissan's 2022 press kit gives 4.0 liters of center console storage. The manuals' storage-tray drawings also show a tray in the center console (2027: if so equipped).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -355,6 +380,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
       "summary": "Open the glove box by pulling the handle; on models with a mechanical key, it locks and unlocks with that key. The manuals say to keep the lid closed while driving.",
       "safetyHazards": [
         "srs_airbag_wiring",

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "hyundai/ioniq-5/2022-present-my2022",
   "make": "hyundai",
   "model": "ioniq-5",
@@ -57,6 +57,11 @@
         "Center",
         "Front trunk"
       ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "center",
+        "label": "Front trunk"
+      },
       "summary": "With the hood open, the front trunk cover lifts while its lever is held down. The manuals say the front trunk is at the center of the motor compartment, never to attempt to get inside it, and give a smaller load limit for AWD than 2WD models. The 12-volt battery's cover is inside the front trunk, and the 2026 manual places the high-voltage cut-off switch inside the motor compartment.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -107,6 +112,11 @@
         "Between the front seats",
         "Center console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
       "summary": "The console box opens by holding the latch on the armrest and lifting the lid. If equipped, the sliding console moves forward or backward when its handle is pressed. Hyundai's press material calls it the Universal Island, sliding back and forth 5.5 inches.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -164,6 +174,11 @@
         "Passenger side",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
       "summary": "To open the glove box, pull the lever. No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -214,6 +229,11 @@
         "Under the floor",
         "High-voltage battery"
       ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
       "summary": "Hyundai's emergency response guides say the high-voltage battery is located under the IONIQ 5 chassis, with orange cables running under the floor of the vehicle to the motor compartment. The 2026 manual refers to the lower part of the vehicle where the high-voltage battery is located.",
       "safetyHazards": [
         "ev_high_voltage"

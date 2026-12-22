@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useRef, type RefObject } from "react";
-import { baselineVoidsFor } from "@/lib/baseline-voids";
+import { guideVoidsFrom, type GuideFiles } from "@/lib/baseline-voids";
 import { DEFAULT_FILTERS, activeFilterCount, inspectionStatus, matchesFilters, type VoidFilters } from "@/lib/filters";
 import { BODY_TYPE_LABELS, POWERTRAIN_LABELS, countLabel } from "@/lib/labels";
 import { cabinSeats, placePins, type PlacedPin } from "@/lib/pins";
@@ -10,16 +10,22 @@ import { ZONE_IDS, type BodyType, type Powertrain } from "@/schemas/enums";
 import { AreaRow } from "./AreaRow";
 import { Chevron } from "./Chevron";
 import { FilterDisclosure } from "./FilterDisclosure";
-import { DIAGRAM_ID, type InspectionViewProps } from "./InspectionView";
 import { PinnedSchematic } from "./PinnedSchematic";
 import { ZoneFilters } from "./ZoneFilters";
 import { chipClass } from "./chip";
-import { useInspection } from "./useInspection";
+import { DIAGRAM_ID, useInspection, type InspectionViewProps } from "./useInspection";
 import { useOpenForPrint } from "./useOpenForPrint";
 
-interface Props extends Omit<InspectionViewProps, "voids" | "isVehiclePage"> {
-  /** The vehicle's own and its platform's areas, every one with a pin (hasPins in lib/pins.ts). */
+/** What a vehicle page serializes for its view. */
+export interface VehicleViewProps extends InspectionViewProps {
+  /** The vehicle's own and its platform's areas, every one with a pin (rule X11). */
   readonly modelVoids: readonly ResolvedVoid[];
+  readonly powertrains: readonly Powertrain[];
+}
+
+interface Props extends VehicleViewProps {
+  /** The body-type guide and overlay (VehicleInspection loads them). */
+  readonly guideFiles: GuideFiles;
 }
 
 /** The list of the model's areas: where #zone-<zoneId> links go, narrowed to that zone. */
@@ -35,7 +41,8 @@ function ModelAreas({ pins, filters, noneAtAll, zoneLabels }: ModelAreasProps) {
   const anyShown = pins.some(({ entry }) => matchesFilters(entry, filters));
   return (
     <>
-      {!anyShown && (
+      {pins.length === 0 && <p className="rounded-xl border-2 border-line p-4 font-semibold text-ink">No area specific to this model is recorded yet. See the general guidance below.</p>}
+      {pins.length > 0 && !anyShown && (
         <p className="no-print rounded-xl border-2 border-line p-4 font-semibold text-ink">
           {noneAtAll ? "No inspection areas match these filters." : "Nothing on this model matches. See the general guidance below."}
         </p>
@@ -116,8 +123,8 @@ function GeneralGuidance({ partRef, bodyType, voids, filters, zoneLabels, zoneOv
  * same areas as one-line rows. Everything else is one press away: a row opens its full card, and the
  * filters and the body-type guidance sit closed below. Paper shows all of it.
  */
-export function PinnedInspectionView({ modelVoids, bodyType, highVoltage, powertrains, zoneLabels, zoneOverviews }: Props) {
-  const guideVoids = useMemo(() => orderVoids(baselineVoidsFor(bodyType, powertrains)), [bodyType, powertrains]);
+export function PinnedInspectionView({ guideFiles, modelVoids, bodyType, highVoltage, powertrains, zoneLabels, zoneOverviews }: Props) {
+  const guideVoids = useMemo(() => orderVoids(guideVoidsFrom(guideFiles, powertrains)), [guideFiles, powertrains]);
   const voids = useMemo(() => [...modelVoids, ...guideVoids], [modelVoids, guideVoids]);
   const pins = useMemo(() => placePins(modelVoids, bodyType), [modelVoids, bodyType]);
   const seats = useMemo(() => cabinSeats(bodyType, modelVoids), [modelVoids, bodyType]);
@@ -175,7 +182,6 @@ export function PinnedInspectionView({ modelVoids, bodyType, highVoltage, powert
             counts={counts}
             zoneLabels={zoneLabels}
             showBaselineToggle
-            powertrains={[]}
           />
         </FilterDisclosure>
         <GeneralGuidance partRef={guidance} bodyType={bodyType} voids={guideVoids} filters={filters} zoneLabels={zoneLabels} zoneOverviews={zoneOverviews} />

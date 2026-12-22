@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { startExportServer } from "../../scripts/export-server";
-import { HOME_HEADING, PROFILE_PATH } from "./paths";
+import { HOME_HEADING, PINNED_PROFILE_PATH, PROFILE_PATH } from "./paths";
 
 const PAGES = ["/", "/about/", "/baselines/sedan/", "/baselines/ev_hybrid/", PROFILE_PATH, "/no-such-page/"] as const;
 
@@ -66,8 +66,12 @@ test("works offline after one visit, including pages never opened", async ({ pag
     await page.getByRole("link", { name: "About", exact: true }).click();
     await expect(heading).toHaveText("How ClearSweep works and where its data comes from");
 
-    await page.goto(at(PROFILE_PATH));
+    await page.goto(at(PINNED_PROFILE_PATH));
+    await page.getByRole("link", { name: /^Pin 1:/ }).click();
     await expect(page.locator("article").first()).toBeVisible();
+    // Works only with the guide's own script, so that is saved too.
+    await page.getByRole("button", { name: "Engine only" }).click();
+    await expect(page.getByRole("link", { name: /^Pin \d+: High-voltage/ })).toHaveCount(0);
 
     await page.goto(at("/about"));
     await expect(page).toHaveURL(at("/about/"));

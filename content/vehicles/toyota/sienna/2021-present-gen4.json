@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "toyota/sienna/2021-present-gen4",
   "make": "toyota",
   "model": "sienna",
@@ -65,6 +65,11 @@
         "Front seats",
         "Underneath, hybrid battery and air intake vents"
       ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "High-voltage battery"
+      },
       "summary": "The 2021 and 2026 manuals place the hybrid battery (traction battery) under the front seats, with air intake vents under the front seats that cool it. They say not to block the vents with anything, such as a seat cover, plastic cover or luggage, and not to get water or foreign materials in them.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -132,6 +137,11 @@
         "Between the front seats",
         "Under the console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Under the console"
+      },
       "summary": "Toyota's launch release describes the Bridge Console with a large open area beneath it for items such as a purse or bag; the manuals list an open tray position under the console box. The 2021 and 2026 manuals say never to try to open the service plug access hole located underneath the console box.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -191,6 +201,11 @@
         "Between the front seats",
         "Console box"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Console box"
+      },
       "summary": "Press the button to open the console box.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -242,6 +257,11 @@
         "Front center console",
         "Refrigerator and vacuum"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Refrigerator and vacuum"
+      },
       "summary": "The manuals describe a refrigerator and a vacuum cleaner (if equipped); where they sit is shown only in drawings. Toyota's 2025 and 2026 releases say the vacuum and FridgeBox are integrated into the front center console, standard on Platinum and available on Limited.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -300,6 +320,11 @@
         "Instrument panel",
         "Glove box"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
       "summary": "The glove box opens by pulling up its lever and locks and unlocks with the mechanical key (drawing labels in the manuals).",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -353,7 +378,12 @@
         "Right-hand side",
         "12-volt battery"
       ],
-      "summary": "The manuals state that the 12-volt battery is located in the right-hand side of the luggage compartment.",
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "12V battery, cargo area"
+      },
+      "summary": "The 2021 and 2026 manuals state that the 12-volt battery is located in the right-hand side of the luggage compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
       ],
@@ -389,7 +419,13 @@
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-22",
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2026
+        }
+      }
     },
     {
       "id": "sienna-luggage-side-boxes",
@@ -401,6 +437,11 @@
         "Side trim",
         "Side auxiliary box"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Cargo side boxes"
+      },
       "summary": "The manuals list side auxiliary boxes in the luggage compartment: Type A and Type B (vehicles without a spare tire only), whose cover is held by a latch buckle.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -452,6 +493,11 @@
         "Side panels",
         "Tools and spare tire"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Tools and spare tire"
+      },
       "summary": "The wheel lock key is stored with the tools on the right-hand side of the luggage compartment. The manual's drawing shows the spare tire, jack and tools in the luggage compartment (drawing only). Vehicles without a spare tire have no jack or tools and store the emergency tire puncture repair kit in the luggage compartment.",
       "safetyHazards": [
         "blind_reach_sharps"

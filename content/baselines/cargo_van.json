@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "cargo_van",
   "name": "Cargo Van",
   "description": "General anatomy for cargo vans: a cab with front seats and an open cargo area behind them, often separated by a cargo barrier.",

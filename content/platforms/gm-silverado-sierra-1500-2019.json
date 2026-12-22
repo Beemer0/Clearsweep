@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "gm-silverado-sierra-1500-2019",
   "name": "Chevrolet Silverado 1500 and GMC Sierra 1500 (2019–2026)",
   "description": "Voids documented with the same wording in the Chevrolet Silverado 1500 and GMC Sierra 1500 owner manuals for the generation introduced for 2019, through 2026. Each void cites both brands' manuals. The 2019 Silverado LD 1500 and Sierra Limited 1500 have their own manuals and are not covered.",
@@ -17,6 +17,11 @@
         "Rear seat",
         "Storage door"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Rear seat storage door"
+      },
       "summary": "There may be storage in the rear seat, opened by pulling a tab; the manuals say to push the storage door closed before installing child restraints.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -84,6 +89,11 @@
         "Rear seat",
         "Under the seat bench"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat"
+      },
       "summary": "There may be storage under the rear passenger seat: lift up on the seat bench to reach it and push the bench down to close.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -151,6 +161,11 @@
         "Passenger side",
         "Upper and lower glove boxes"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove boxes"
+      },
       "summary": "2019: pull up the handle to open the upper glove box; unlock the lower glove box with the key and pull down its handle. 2026: push the button left of the upper glove box; pull the lower glove box handle to the left; the vehicle key locks and unlocks.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -217,6 +232,11 @@
         "Between the front seats",
         "Console or center seat storage"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console or seat"
+      },
       "summary": "With bucket seats, press the latch and lift to open the center console. With a bench, pull the strap on the center seatback to reach its storage area and cupholders; front center seat (floor console) storage, if equipped, unlocks with the ignition key (2026: the mechanical key) and opens with its latch.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -282,6 +302,11 @@
         "Under the second-row seats",
         "Jack and tools"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Jack and tools"
+      },
       "summary": "The jack and tire-changing equipment are under the second-row seats if equipped, or behind the front-row seats on regular cab models.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -352,6 +377,11 @@
         "Rear",
         "Spare tire carrier"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
       "summary": "The spare tire is underbody-mounted in the spare tire carrier under the rear of the truck; it is lowered with the jack handle extensions and wheel wrench.",
       "safetyHazards": [
         "none_noted"

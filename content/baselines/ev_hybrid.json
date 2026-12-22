@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "id": "ev_hybrid",
   "name": "EV / Hybrid",
   "description": "High-voltage overlay for hybrid, plug-in hybrid and electric vehicles. Use it together with the body-type baseline: it adds where high-voltage parts typically sit.",
