@@ -12,6 +12,17 @@ test("search leads to a verified profile", async ({ page }) => {
   await expect(page.getByRole("heading", { level: 1 })).toHaveText(PROFILE_HEADING);
 });
 
+test("text typed while the page is still loading is kept and searched", async ({ page }) => {
+  // Types as soon as the HTML is in, before the page script hydrates the box (WebKit often
+  // fires load first). The text must survive hydration and bring up results.
+  await page.goto("/", { waitUntil: "commit" });
+  const box = page.getByRole("searchbox");
+  await box.fill("2016 grand caravan");
+
+  await expect(page.getByRole("link", { name: /Dodge Grand Caravan/ }).first()).toBeVisible();
+  await expect(box).toHaveValue("2016 grand caravan");
+});
+
 test("the make, model and year picker leads to the same profile", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("combobox", { name: "Make" }).selectOption("dodge");

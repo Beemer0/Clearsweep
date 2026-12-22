@@ -274,6 +274,19 @@ function useSlashToFocus(inputRef: RefObject<HTMLInputElement | null>) {
   }, [inputRef]);
 }
 
+/**
+ * Text typed before the page script hydrated the box: React keeps it in the box but not in state,
+ * and the next render would write the empty state over it. WebKit often fires load before
+ * hydrating, so a reader who starts typing at once hits this. Adopted once, on mount.
+ */
+function useTextTypedBeforeHydration(inputRef: RefObject<HTMLInputElement | null>, adopt: (text: string) => void) {
+  const adoptOnMount = useRef(adopt);
+  useEffect(() => {
+    const typed = inputRef.current?.value ?? "";
+    if (typed !== "") adoptOnMount.current(typed);
+  }, [inputRef]);
+}
+
 /** Instant search over the static catalog. Press "/" anywhere to focus it. */
 export function Omnibox({ dataset }: { readonly dataset: SearchDataset }) {
   const { engine, load } = useSearchEngine(dataset);
@@ -290,8 +303,13 @@ export function Omnibox({ dataset }: { readonly dataset: SearchDataset }) {
     setQuery(next);
     keys.reset();
   };
+  const typeIn = (next: string) => {
+    load();
+    change(next);
+  };
 
   useSlashToFocus(inputRef);
+  useTextTypedBeforeHydration(inputRef, typeIn);
 
   return (
     <div>
@@ -299,10 +317,7 @@ export function Omnibox({ dataset }: { readonly dataset: SearchDataset }) {
         inputRef={inputRef}
         query={query}
         onFocus={load}
-        onChange={(next) => {
-          load();
-          change(next);
-        }}
+        onChange={typeIn}
         onKeyDown={(event) => (event.key === "Escape" ? change("") : keys.onKeyDown(event))}
         onClear={() => {
           change("");

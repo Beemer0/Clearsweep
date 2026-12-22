@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 import { fireEvent, render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
+import { renderToString } from "react-dom/server";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { NO_PROFILE_MESSAGE, Omnibox, SEARCH_LOAD_ERROR } from "@/components/Omnibox";
 import { validateContent } from "@/lib/content/validate";
@@ -124,6 +125,35 @@ describe("Omnibox", () => {
     expect(screen.getAllByRole("listitem").length).toBeGreaterThan(0);
     expect(screen.queryByText(/If you see orange high-voltage cables/)).not.toBeInTheDocument();
     expect(screen.queryByRole("link", { name: "Open the EV / Hybrid guide" })).not.toBeInTheDocument();
+  });
+});
+
+describe("Omnibox before the page script loads", () => {
+  it("keeps text typed before hydration and searches it", async () => {
+    const data = dataset();
+    const container = document.body.appendChild(document.createElement("div"));
+    container.innerHTML = renderToString(<Omnibox dataset={data} />);
+    // The reader types while the page is still loading: the box holds text that React never saw.
+    const typedEarly = container.querySelector("input");
+    if (typedEarly === null) throw new Error("no search box in the server HTML");
+    typedEarly.value = "other model";
+
+    render(<Omnibox dataset={data} />, { container, hydrate: true });
+
+    expect(await screen.findByText("Example Make Other Model")).toBeInTheDocument();
+    expect(screen.getByRole("searchbox")).toHaveValue("other model");
+    expect(screen.getByRole("button", { name: "Clear search" })).toBeInTheDocument();
+  });
+
+  it("starts empty, with the engine not loaded, when nothing was typed", () => {
+    const data = dataset();
+    const container = document.body.appendChild(document.createElement("div"));
+    container.innerHTML = renderToString(<Omnibox dataset={data} />);
+
+    render(<Omnibox dataset={data} />, { container, hydrate: true });
+
+    expect(screen.getByRole("searchbox")).toHaveValue("");
+    expect(createCatalogSearch).not.toHaveBeenCalled();
   });
 });
 
