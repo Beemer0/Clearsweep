@@ -133,8 +133,8 @@ function headersOnly(response) {
 
 /**
  * The address without its query string (such as Next's ?_rsc=), which a static host ignores. Looked up
- * exactly: with the ignoreSearch option Chromium opens every saved file on a worker's first lookup,
- * which held the first page after an update back for seconds.
+ * exactly: with the ignoreSearch option Chromium opens every saved file on a worker's first lookup.
+ * That is about 0.1 s in Chrome, but seconds where opening a file is slow (a virus scanner checking each).
  */
 function savedAddress(href) {
   const url = new URL(href);

@@ -42,7 +42,7 @@ const serveFromNetwork: FetchFn = async (input) => new Response(networkBody(urlO
 class FakeCache {
   readonly entries = new Map<string, Response>();
 
-  /** Exact addresses only: with ignoreSearch, Chromium opens every saved file on the first lookup (seconds). */
+  /** Exact addresses only: with ignoreSearch, Chromium opens every saved file on the first lookup. */
   async match(input: FetchInput, options: { readonly ignoreSearch?: boolean } = {}): Promise<Response | undefined> {
     if (options.ignoreSearch === true) throw new Error("ignoreSearch makes Chromium scan the whole copy");
     return this.entries.get(urlOf(input))?.clone();
