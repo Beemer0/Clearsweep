@@ -655,7 +655,7 @@
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "The manuals say never to try to remove the service disconnect and never to touch high-voltage wiring and connectors; the 2026 manual says high-voltage wires are orange. Jeep's guide says to treat high-voltage components as energized at all times. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "Fire risk (recall 25V-741, certain 2022-2026): in rare cases battery damage may lead to a fire. Until repaired, the maker says not to charge it, and to park away from structures and other vehicles. The manuals say never to try to remove the service disconnect and never to touch high-voltage wiring and connectors; the 2026 manual says high-voltage wires are orange. Jeep's guide says to treat high-voltage components as energized at all times. Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Treat the underbody and the front left of the cargo floor of every 4xe as high voltage.",
@@ -704,10 +704,18 @@
           "url": "https://www.mopar.com/content/dam/mopar/images/first-responders/pdf/2025-Jeep-Grand-Cherokee-4Xe-Hybrid-Emergency-Response-Guide.pdf",
           "reference": "pp. 11–12, 15: treat high voltage components as energized; do not cut HV cables",
           "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 25V741",
+          "publisher": "FCA US LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V741-8789.pdf",
+          "reference": "Dec 18, 2025: 2022-2026 Jeep Grand Cherokee plug-in hybrids; fire risk and owner advice, pp. 1–2",
+          "accessedDate": "2026-12-23"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-23"
     }
   ],
   "lastReviewed": "2026-12-09"

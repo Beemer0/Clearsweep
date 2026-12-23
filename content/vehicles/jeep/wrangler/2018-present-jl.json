@@ -266,7 +266,7 @@
         "ev_high_voltage",
         "hot_components"
       ],
-      "safetyNote": "High voltage. The manual says only a qualified technician may access the service disconnect and warns never to open, penetrate or tamper with the battery, its case, cables or connectors; the system can be hot during and after starting, after shut-off and while charging. OEM emergency documents mark the high-voltage cables orange. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "Fire risk (recall 25V-741, certain 2020-2025): in rare cases battery damage may lead to a fire. Until repaired, the maker says not to charge it, and to park away from structures and other vehicles. High voltage. The manual says only a qualified technician may access the service disconnect and warns never to open, penetrate or tamper with the battery, its case, cables or connectors; the system can be hot during and after starting, after shut-off and while charging. OEM emergency documents mark the high-voltage cables orange. Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "Lift the rear seat cushion the way the owner's manual describes (2021: by the strap at its rear center; 2024 and 2026: by its outer edges), then flip it up and forward.",
@@ -351,7 +351,7 @@
           "title": "Part 573 Safety Recall Report 25V741",
           "publisher": "FCA US LLC",
           "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V741-8789.pdf",
-          "reference": "Dec 18, 2025: Vehicle Information, Vehicle 2 (2020-2025 Jeep Wrangler plug-in hybrid), pp. 1–2",
+          "reference": "Dec 18, 2025: 2020-2025 Jeep Wrangler plug-in hybrids; fire risk and owner advice, pp. 1–2",
           "accessedDate": "2026-12-23"
         }
       ],
