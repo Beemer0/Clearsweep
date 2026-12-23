@@ -261,7 +261,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
-      "summary": "On the Wrangler 4xe the high-voltage lithium-ion battery is mounted under the rear seat, and the rear seat cushion flips forward for access (Jeep press material, 2020). The 2021 supplement and the 2024 and 2026 manuals also say under the rear seat. The 2024 manual says nothing should be stored on top of the battery and places the battery's service disconnect under an access panel beneath the left side of the rear seat.",
+      "summary": "On the Wrangler 4xe the high-voltage lithium-ion battery is mounted under the rear seat, and the rear seat cushion flips forward for access (Jeep press material, 2020). The 2021 supplement and the 2024 and 2026 manuals also say under the rear seat. The 2024 manual says nothing should be stored on top of the battery and places the battery's service disconnect under an access panel beneath the left side of the rear seat. A December 2025 recall report lists the 4xe only up to 2025, though the 2026 manual and a responder guide also name 2026.",
       "safetyHazards": [
         "ev_high_voltage",
         "hot_components"
@@ -292,7 +292,7 @@
         ],
         "years": {
           "start": 2021,
-          "end": 2026
+          "end": 2025
         },
         "trimNote": "Wrangler 4xe plug-in hybrid only"
       },
@@ -345,9 +345,17 @@
           "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Jeep/Wrangler/102316_26_JL_OM_EN_USC_DIGITAL_E1.pdf",
           "reference": "High Voltage Battery, p. 193; service disconnect, p. 194; folding the rear seat, p. 43",
           "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 25V741",
+          "publisher": "FCA US LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V741-8789.pdf",
+          "reference": "Dec 18, 2025: Vehicle Information, Vehicle 2 (2020-2025 Jeep Wrangler plug-in hybrid), pp. 1–2",
+          "accessedDate": "2026-12-23"
         }
       ],
-      "lastVerified": "2026-12-22"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "jl-cargo-underfloor-storage",

@@ -71,7 +71,7 @@
         "side": "driver",
         "label": "12V battery, driver's seat"
       },
-      "summary": "The 2021 Grand Cherokee L and 2022 Grand Cherokee manuals state that the battery is located under the driver's front seat, with remote jump-start terminals under the hood. On the 4xe the 12-volt battery is elsewhere: the 2022 hybrid supplement and a 2026 manual put it in the rear, underneath the spare tire.",
+      "summary": "The 2021 Grand Cherokee L and 2022 Grand Cherokee manuals state that the battery is located under the driver's front seat, with remote jump-start terminals under the hood. A June 2022 Mopar dealer newsletter puts the main battery there for 2021 to 2023. A 2022 recall guide for the 2021-2022 L says vehicles with stop-start may have one battery under each front seat. On the 4xe the 12-volt battery is elsewhere: the 2022 hybrid supplement and a 2026 manual put it in the rear, underneath the spare tire.",
       "safetyHazards": [
         "blind_reach_sharps"
       ],
@@ -95,7 +95,7 @@
         ],
         "years": {
           "start": 2021,
-          "end": 2022
+          "end": 2023
         }
       },
       "source": {
@@ -130,10 +130,26 @@
           "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Jeep/Grand_Cherokee_and_4xe/102427_26_WL_OM_EN_USC_DIGITAL_E1.pdf",
           "reference": "Vehicle storage: 12 Volt battery location (4xe), p. 383",
           "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Mopar Warranty Operations Newsletter, Volume 8, Issue 6",
+          "publisher": "Mopar (FCA US LLC)",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10221459-9999.pdf",
+          "reference": "June 29, 2022: MY 2021, 2022, 2023 (WL) – Dual Battery Disconnect Procedure, pp. 6–7",
+          "accessedDate": "2026-12-23"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Dealer Service Instructions for Safety Recall Z24 / NHTSA 22V-180, 2021-2022 Jeep Grand Cherokee L",
+          "publisher": "FCA US LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2022/RCRIT-22V180-8685.pdf",
+          "reference": "Service Procedure, note on vehicles with the stop-start system, p. 12",
+          "accessedDate": "2026-12-23"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-22"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "gch-passenger-seat-underside",
@@ -150,7 +166,7 @@
         "side": "passenger",
         "label": "Under the passenger seat"
       },
-      "summary": "The manuals place the airbag system's Occupant Classification Module underneath the front passenger seat, and the rear power distribution center (fuse box) underneath the passenger seat. The 2022 hybrid supplement puts the 4xe's rear power distribution center under the left rear quarter trim panel instead.",
+      "summary": "The manuals place the airbag system's Occupant Classification Module underneath the front passenger seat, and the rear power distribution center (fuse box) underneath the passenger seat. The 2022 hybrid supplement puts the 4xe's rear power distribution center under the left rear quarter trim panel instead. On 2021-2022 L models with stop-start, a recall guide says there may be a 12-volt battery under each front seat.",
       "safetyHazards": [
         "srs_airbag_wiring",
         "blind_reach_sharps"
@@ -202,10 +218,18 @@
           "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2027/Jeep/Grand_Cherokee/106183_27_WL_OM_EN_USC_DIGITAL_E2.pdf",
           "reference": "Occupant Classification System, p. 56; Rear Power Distribution Center, p. 295",
           "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Dealer Service Instructions for Safety Recall Z24 / NHTSA 22V-180, 2021-2022 Jeep Grand Cherokee L",
+          "publisher": "FCA US LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2022/RCRIT-22V180-8685.pdf",
+          "reference": "Service Procedure, note on vehicles with the stop-start system, p. 12",
+          "accessedDate": "2026-12-23"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-23"
     },
     {
       "id": "gch-cargo-storage",
