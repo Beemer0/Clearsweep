@@ -21,6 +21,15 @@ function readWorkerState(container: ServiceWorkerContainer, registration: Servic
 }
 
 /**
+ * Whether an installed worker is an update: only when a different one controls the page. On a first
+ * visit a busy page can hear of the "installed" state late, when that same worker is already in control
+ * (seen in WebKit). Offered as an update, its Reload would do nothing.
+ */
+function isUpdate(container: ServiceWorkerContainer, installed: ServiceWorker): boolean {
+  return container.controller !== null && container.controller !== installed;
+}
+
+/**
  * Listens to each worker once: every state change refreshes the status, and a worker that finishes
  * installing while another controls the page is an update waiting to take over.
  */
@@ -35,7 +44,7 @@ function workerWatcher(
     watched.add(candidate);
     candidate.addEventListener("statechange", () => {
       refresh();
-      if (candidate.state === "installed" && container.controller !== null) onWaiting(candidate);
+      if (candidate.state === "installed" && isUpdate(container, candidate)) onWaiting(candidate);
     });
   };
 }
@@ -94,7 +103,7 @@ function useServiceWorker(basePath: string): { readonly worker: WorkerState; rea
       .register(`${basePath}/sw.js`, { scope: `${basePath}/` })
       .then((result) => {
         registration = result;
-        if (result.waiting && hasController && !disposed) setWaiting(result.waiting);
+        if (result.waiting && isUpdate(container, result.waiting) && !disposed) setWaiting(result.waiting);
         watch(result.installing);
         result.addEventListener("updatefound", () => {
           watch(result.installing);

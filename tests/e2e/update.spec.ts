@@ -34,6 +34,8 @@ async function deployCurrentExport() {
 async function saveOlderExport(page: Page) {
   await page.goto(at("/"));
   await expect(page.getByTestId("offline-status")).toHaveText("Available offline.", { timeout: SAVE_TIMEOUT_MS });
+  // Nothing to update to yet. WebKit used to offer the first install itself when the page was busy.
+  await expect(reloadButton(page)).toHaveCount(0);
 }
 
 /** Saves the older build, deploys the current one and comes back: the update is waiting. */

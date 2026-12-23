@@ -188,6 +188,77 @@ describe("ServiceWorkerRegistration update prompt", () => {
 
     expect(region).toContainElement(screen.getByRole("button", { name: "Reload" }));
   });
+
+  it("offers nothing when the first install finishes, before any worker controls the page", async () => {
+    const first = new FakeWorker();
+    container.registration.installing = first;
+    render(<ServiceWorkerRegistration basePath="" />);
+    await act(async () => {});
+
+    act(() => {
+      container.registration.installing = null;
+      container.registration.waiting = first;
+      first.setState("installed");
+    });
+
+    expect(screen.queryByTestId("update-prompt")).not.toBeInTheDocument();
+  });
+
+  /**
+   * What a busy page hears from WebKit on a first visit: by the time the "installed" event arrives,
+   * that same worker already controls the page.
+   */
+  async function firstVisitWithLateEvents() {
+    const first = new FakeWorker();
+    container.registration.installing = first;
+    render(<ServiceWorkerRegistration basePath="" />);
+    await act(async () => {});
+    act(() => {
+      container.registration.installing = null;
+      container.registration.waiting = first;
+      container.controller = first;
+      first.setState("installed");
+    });
+    act(() => {
+      container.registration.waiting = null;
+      container.registration.active = first;
+      container.dispatchEvent(new Event("controllerchange"));
+      first.setState("activated");
+    });
+  }
+
+  it("does not take the first install for an update, even when its events arrive late", async () => {
+    await firstVisitWithLateEvents();
+
+    expect(screen.queryByTestId("update-prompt")).not.toBeInTheDocument();
+    expect(status()).toHaveTextContent("Available offline.");
+  });
+
+  it("still offers the next build after such a first visit, and Reload asks that build", async () => {
+    const user = userEvent.setup();
+    const next = new FakeWorker();
+    await firstVisitWithLateEvents();
+
+    act(() => {
+      container.registration.installing = next;
+      container.registration.dispatchEvent(new Event("updatefound"));
+      next.setState("installed");
+    });
+    await user.click(screen.getByRole("button", { name: "Reload" }));
+
+    expect(next.postMessage).toHaveBeenCalledWith({ type: "SKIP_WAITING" });
+  });
+
+  it("does not offer a waiting worker that already controls the page", async () => {
+    const first = new FakeWorker();
+    first.state = "installed";
+    container.controller = first;
+    container.registration.waiting = first;
+    render(<ServiceWorkerRegistration basePath="" />);
+    await act(async () => {});
+
+    expect(screen.queryByTestId("update-prompt")).not.toBeInTheDocument();
+  });
 });
 
 describe("ServiceWorkerRegistration taking an update", () => {
