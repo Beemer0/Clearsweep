@@ -1,6 +1,7 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { EXPORT_ROOT, startExportServer, type ExportServer } from "../../scripts/export-server";
+import { HOLD_LIMIT_MS } from "../../src/lib/take-update";
 import { dataVersionOf, makeOlderExport, type OlderExport } from "../support/older-export";
 import { SAVE_TIMEOUT_MS } from "./offline-copy";
 import { GUIDE_PATH, PROFILE_HEADING, PROFILE_PATH } from "./paths";
@@ -128,17 +129,26 @@ test("an update that is held back lets go of the page after a few seconds, and t
   };
   const promptHeight = async () => (await page.getByTestId("update-prompt").boundingBox())?.height;
 
+  // The page's time stands still until the test moves it on: on a busy machine, the 5 s could be over
+  // before the wheel turns.
+  await page.clock.install();
+  await page.clock.pauseAt(Date.now() + 1000);
+  // A wide font, as on many Linux machines: the texts must not take a third line there either.
+  await page.evaluate(() => {
+    document.body.style.fontFamily = "Verdana, 'DejaVu Sans', sans-serif";
+  });
   // A bare mouse click: Playwright's own click first scrolls the page to bring the button into view.
   const button = await reloadButton(page).boundingBox();
   await page.mouse.click((button?.x ?? 0) + (button?.width ?? 0) / 2, (button?.y ?? 0) + (button?.height ?? 0) / 2);
 
-  await expect(page.getByText("Loading the updated vehicle data.")).toBeInViewport({ ratio: 1 });
+  await expect(page.getByText("Loading the new data.")).toBeInViewport({ ratio: 1 });
   expect(await promptHeight()).toBeLessThanOrEqual(PROMPT_HEIGHT_PX);
   await wheel();
   await page.waitForTimeout(500);
   expect(await scrolled()).toBe(0);
 
-  await expect(page.getByText("Still updating. You can keep reading.")).toBeInViewport({ ratio: 1, timeout: TAKEOVER_TIMEOUT_MS });
+  await page.clock.runFor(HOLD_LIMIT_MS);
+  await expect(page.getByText("Still loading. You can read on.")).toBeInViewport({ ratio: 1 });
   await expect(page.getByRole("button", { name: "Updating…" })).toBeVisible();
   expect(await promptHeight()).toBeLessThanOrEqual(PROMPT_HEIGHT_PX);
   await wheel();

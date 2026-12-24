@@ -124,9 +124,10 @@ function useServiceWorker(basePath: string): { readonly worker: WorkerState; rea
   return { worker, waiting };
 }
 
+/** Short: at 320 px each must fit two lines, also in a wide font (--cs-prompt-height in globals.css). */
 function promptText(updating: boolean, isLate: boolean): string {
   if (!updating) return "Updated vehicle data is available.";
-  return isLate ? "Still updating. You can keep reading." : "Loading the updated vehicle data.";
+  return isLate ? "Still loading. You can read on." : "Loading the new data.";
 }
 
 /**

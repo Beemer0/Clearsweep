@@ -174,7 +174,7 @@ describe("ServiceWorkerRegistration update prompt", () => {
     expect(button).toHaveAttribute("aria-disabled", "true");
     expect(button).toHaveFocus();
     expect(screen.queryByText("Updated vehicle data is available.")).not.toBeInTheDocument();
-    expect(screen.getByText("Loading the updated vehicle data.")).toBeInTheDocument();
+    expect(screen.getByText("Loading the new data.")).toBeInTheDocument();
     expect(document.documentElement).toHaveAttribute("data-updating");
     await user.click(button);
     await waitFor(() => expect(next.postMessage).toHaveBeenCalledTimes(1));
@@ -207,7 +207,7 @@ describe("ServiceWorkerRegistration update prompt", () => {
         vi.advanceTimersByTime(HOLD_LIMIT_MS);
       });
 
-      expect(screen.getByText("Still updating. You can keep reading.")).toBeInTheDocument();
+      expect(screen.getByText("Still loading. You can read on.")).toBeInTheDocument();
       expect(screen.getByRole("button", { name: "Updating…" })).toBeInTheDocument();
       expect(document.documentElement).not.toHaveAttribute("data-updating");
     } finally {
