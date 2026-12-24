@@ -95,7 +95,7 @@ function loadWorker(options: WorkerOptions = {}) {
   };
   const manifest = options.manifest === undefined ? MANIFEST : options.manifest;
   const source = manifest === null ? SOURCE : injectPrecacheManifest(SOURCE, manifest);
-  vm.runInNewContext(source, { self, caches: storage, fetch, Response, URL, setTimeout });
+  vm.runInNewContext(source, { self, caches: storage, fetch, Response, URL, setTimeout, Date });
 
   const dispatch = (type: string, event: unknown) => {
     const handler = handlers.get(type);
@@ -117,9 +117,9 @@ function loadWorker(options: WorkerOptions = {}) {
     });
     return responded;
   };
-  const message = (data: unknown) => {
+  const message = (data: unknown, ports: readonly unknown[] = []) => {
     let pending: Promise<unknown> = Promise.resolve();
-    dispatch("message", { data, waitUntil: (promise: Promise<unknown>) => (pending = promise) });
+    dispatch("message", { data, ports, waitUntil: (promise: Promise<unknown>) => (pending = promise) });
     return pending;
   };
   return { self, fetch, storage, install: () => lifecycle("install"), activate: () => lifecycle("activate"), request, message };
@@ -383,6 +383,85 @@ describe("service worker update", () => {
     await vi.runAllTimersAsync();
 
     expect(page.navigate).not.toHaveBeenCalled();
+  });
+});
+
+/**
+ * Before the page asks an update to take over, it asks the worker in use for a quiet moment: Chrome
+ * holds the update back for 30 s if a page asks for something just then.
+ */
+describe("service worker quiet moment", () => {
+  beforeEach(() => {
+    vi.useFakeTimers();
+  });
+  afterEach(() => {
+    vi.useRealTimers();
+  });
+
+  /** An installed worker whose network answers only when told to, and a page asking for quiet. */
+  async function busyWorker() {
+    const worker = loadWorker();
+    await worker.install();
+    let answerRequest = () => {};
+    worker.fetch.mockImplementation(() => new Promise((resolve) => (answerRequest = () => resolve(new Response("late")))));
+    const port = { postMessage: vi.fn() };
+    const ask = () => worker.message({ type: "WHEN_QUIET" }, [port]);
+    return { worker, port, ask, answerRequest: () => answerRequest() };
+  }
+  const UNSAVED = `${SCOPE}not-saved.txt`;
+
+  it("answers a quarter of a second later when idle: a link that just came into view may still be asked for", async () => {
+    const { port, ask } = await busyWorker();
+    await vi.advanceTimersByTimeAsync(60_000);
+
+    const settled = ask();
+    await vi.advanceTimersByTimeAsync(200);
+    expect(port.postMessage).not.toHaveBeenCalled();
+    await vi.advanceTimersByTimeAsync(50);
+    await settled;
+
+    expect(port.postMessage).toHaveBeenCalledTimes(1);
+  });
+
+  it("waits while a request is in progress, and a little longer in case another follows", async () => {
+    const { worker, port, ask, answerRequest } = await busyWorker();
+    const request = worker.request(UNSAVED);
+    void ask();
+
+    await vi.advanceTimersByTimeAsync(1000);
+    expect(port.postMessage).not.toHaveBeenCalled();
+
+    answerRequest();
+    await request;
+    await vi.advanceTimersByTimeAsync(200);
+    expect(port.postMessage).not.toHaveBeenCalled();
+
+    await vi.advanceTimersByTimeAsync(150);
+    expect(port.postMessage).toHaveBeenCalledTimes(1);
+  });
+
+  it("counts a failed request as over", async () => {
+    const { worker, port, ask } = await busyWorker();
+    worker.fetch.mockRejectedValue(new TypeError("Failed to fetch"));
+    await expect(worker.request(UNSAVED)).rejects.toThrow(/Failed to fetch/);
+    void ask();
+
+    await vi.advanceTimersByTimeAsync(350);
+
+    expect(port.postMessage).toHaveBeenCalledTimes(1);
+  });
+
+  it("answers after 2 seconds even if it is still busy, so the update is never stuck behind it", async () => {
+    const { worker, port, ask } = await busyWorker();
+    void worker.request(UNSAVED);
+    const settled = ask();
+
+    await vi.advanceTimersByTimeAsync(1900);
+    expect(port.postMessage).not.toHaveBeenCalled();
+    await vi.advanceTimersByTimeAsync(200);
+
+    expect(port.postMessage).toHaveBeenCalledTimes(1);
+    await expect(settled).resolves.toBeUndefined();
   });
 });
 

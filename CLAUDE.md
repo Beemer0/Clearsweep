@@ -82,6 +82,7 @@ src/
   lib/search.ts, search-dataset.ts, normalize.ts   # client search (MiniSearch), dataset builder, compact()
   lib/filters.ts, diagram.ts, pins.ts   # card filters; schematic geometry; numbered pins
   lib/hazards.ts, labels.ts      # hazard severity/tone/caution copy; user-facing labels
+  lib/take-update.ts             # "Reload" on the update prompt: hold the page still, wait for a quiet worker, then switch
   lib/coverage.ts                # About page counts: profiles, voids by level, due for re-review
   lib/build/                     # postbuild steps: flatten-segments, csp, precache
   lib/research/                  # dev-only citation tooling for scripts/ (download, quote checks); never imported by the app

@@ -1,15 +1,17 @@
 // @vitest-environment jsdom
-import { act, render, screen } from "@testing-library/react";
+import { act, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { renderToString } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { ServiceWorkerRegistration } from "@/components/ServiceWorkerRegistration";
+import { HOLD_LIMIT_MS } from "@/lib/take-update";
 import "../support/dom";
 
 /** Just enough of the Service Worker API to drive the component through each state. */
 class FakeWorker extends EventTarget {
   state: ServiceWorkerState = "installing";
-  readonly postMessage = vi.fn();
+  /** Answers at once when asked for a quiet moment (WHEN_QUIET), as an idle worker does. */
+  readonly postMessage = vi.fn((_message: unknown, transfer?: readonly MessagePort[]) => transfer?.[0]?.postMessage("quiet"));
   setState(state: ServiceWorkerState) {
     this.state = state;
     this.dispatchEvent(new Event("statechange"));
@@ -146,11 +148,73 @@ describe("ServiceWorkerRegistration offline status", () => {
     expect(screen.getByText("Updated vehicle data is available.")).toBeInTheDocument();
     expect(status()).toHaveTextContent("Available offline.");
     await user.click(screen.getByRole("button", { name: "Reload" }));
-    expect(next.postMessage).toHaveBeenCalledWith({ type: "SKIP_WAITING" });
+    await waitFor(() => expect(next.postMessage).toHaveBeenCalledWith({ type: "SKIP_WAITING" }));
   });
 });
 
 describe("ServiceWorkerRegistration update prompt", () => {
+  async function updateWaiting() {
+    const active = new FakeWorker();
+    const next = new FakeWorker();
+    container.controller = active;
+    container.registration.active = active;
+    container.registration.waiting = next;
+    render(<ServiceWorkerRegistration basePath="" />);
+    await act(async () => {});
+    return { active, next };
+  }
+
+  it("says it is updating once Reload is pressed, and asks only once however often it is pressed", async () => {
+    const user = userEvent.setup();
+    const { active, next } = await updateWaiting();
+
+    await user.click(screen.getByRole("button", { name: "Reload" }));
+
+    const button = screen.getByRole("button", { name: "Updating…" });
+    expect(button).toHaveAttribute("aria-disabled", "true");
+    expect(button).toHaveFocus();
+    expect(screen.queryByText("Updated vehicle data is available.")).not.toBeInTheDocument();
+    expect(screen.getByText("Loading the updated vehicle data.")).toBeInTheDocument();
+    expect(document.documentElement).toHaveAttribute("data-updating");
+    await user.click(button);
+    await waitFor(() => expect(next.postMessage).toHaveBeenCalledTimes(1));
+    expect(active.postMessage).toHaveBeenCalledTimes(1);
+  });
+
+  it("offers Reload again when an even newer build arrives meanwhile", async () => {
+    const user = userEvent.setup();
+    await updateWaiting();
+    await user.click(screen.getByRole("button", { name: "Reload" }));
+    const newest = new FakeWorker();
+
+    act(() => {
+      container.registration.installing = newest;
+      container.registration.dispatchEvent(new Event("updatefound"));
+      newest.setState("installed");
+    });
+
+    expect(screen.getByRole("button", { name: "Reload" })).toHaveAttribute("aria-disabled", "false");
+    expect(document.documentElement).not.toHaveAttribute("data-updating");
+  });
+
+  it("says so when the update takes long, and lets the reader carry on", async () => {
+    await updateWaiting();
+    vi.useFakeTimers({ toFake: ["setTimeout", "clearTimeout"] });
+    try {
+      fireEvent.click(screen.getByRole("button", { name: "Reload" }));
+
+      act(() => {
+        vi.advanceTimersByTime(HOLD_LIMIT_MS);
+      });
+
+      expect(screen.getByText("Still updating. You can keep reading.")).toBeInTheDocument();
+      expect(screen.getByRole("button", { name: "Updating…" })).toBeInTheDocument();
+      expect(document.documentElement).not.toHaveAttribute("data-updating");
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
   it("sits outside the footer, whose glass filter would pin it to the end of the page", async () => {
     const active = new FakeWorker();
     container.controller = active;
@@ -246,7 +310,7 @@ describe("ServiceWorkerRegistration update prompt", () => {
     });
     await user.click(screen.getByRole("button", { name: "Reload" }));
 
-    expect(next.postMessage).toHaveBeenCalledWith({ type: "SKIP_WAITING" });
+    await waitFor(() => expect(next.postMessage).toHaveBeenCalledWith({ type: "SKIP_WAITING" }));
   });
 
   it("does not offer a waiting worker that already controls the page", async () => {

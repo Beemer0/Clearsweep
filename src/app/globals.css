@@ -268,6 +268,24 @@ html:has(.update-prompt) {
   scroll-padding-bottom: calc(var(--cs-prompt-height) + 1rem);
 }
 
+/*
+ * "Reload" on the update prompt holds the page still until it reloads, about a second (why:
+ * src/lib/take-update.ts). Where the scrollbar takes up room, that room is kept, so nothing shifts.
+ */
+@media screen {
+  html[data-updating] {
+    overflow: hidden;
+  }
+
+  html[data-updating="scrollbar"] {
+    scrollbar-gutter: stable;
+  }
+
+  html[data-updating] body {
+    pointer-events: none;
+  }
+}
+
 /* Print field sheet: black on white, every card, no controls. */
 @media print {
   :root,

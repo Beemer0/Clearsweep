@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { offlineStatus, type OfflineState } from "@/lib/footer-status";
+import { holdPageStill, takeUpdate } from "@/lib/take-update";
 
 interface Props {
   readonly basePath: string;
@@ -123,6 +124,11 @@ function useServiceWorker(basePath: string): { readonly worker: WorkerState; rea
   return { worker, waiting };
 }
 
+function promptText(updating: boolean, isLate: boolean): string {
+  if (!updating) return "Updated vehicle data is available.";
+  return isLate ? "Still updating. You can keep reading." : "Loading the updated vehicle data.";
+}
+
 /**
  * "Updated vehicle data is available", with Reload. It goes at the end of <body>, not in the footer:
  * the footer's backdrop-filter would position it against the footer, at the end of the page and out
@@ -130,18 +136,34 @@ function useServiceWorker(basePath: string): { readonly worker: WorkerState; rea
  * The status region is there before the prompt is, or screen readers would not announce it.
  */
 function UpdatePrompt({ waiting }: { readonly waiting: ServiceWorker | null }) {
+  // Both hold the worker they are about: a newer build that arrives meanwhile gets its own Reload.
+  const [asked, setAsked] = useState<ServiceWorker | null>(null);
+  const [late, setLate] = useState<ServiceWorker | null>(null);
+  const updating = waiting !== null && asked === waiting;
+  const isLate = updating && late === waiting;
+
+  useEffect(() => (updating ? holdPageStill(() => setLate(waiting)) : undefined), [updating, waiting]);
+
+  const reload = (update: ServiceWorker) => {
+    if (updating) return;
+    setAsked(update);
+    void takeUpdate(navigator.serviceWorker.controller, update);
+  };
+
   return createPortal(
     <div role="status" className="no-print sticky bottom-0 z-50">
       {waiting !== null && (
         <div data-testid="update-prompt" className="update-prompt border-t-2 border-accent glass-strong px-4 py-3">
           <div className="mx-auto flex max-w-6xl items-center justify-between gap-3">
-            <p className="text-ink">Updated vehicle data is available.</p>
+            <p className="text-ink">{promptText(updating, isLate)}</p>
+            {/* aria-disabled, not disabled: the button keeps keyboard focus. */}
             <button
               type="button"
-              onClick={() => waiting.postMessage({ type: "SKIP_WAITING" })}
+              aria-disabled={updating}
+              onClick={() => reload(waiting)}
               className="min-h-11 shrink-0 rounded-lg bg-accent px-4 font-semibold text-accent-ink"
             >
-              Reload
+              {updating ? "Updating…" : "Reload"}
             </button>
           </div>
         </div>

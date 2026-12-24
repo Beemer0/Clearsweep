@@ -12,6 +12,8 @@ import { GUIDE_PATH, PROFILE_HEADING, PROFILE_PATH } from "./paths";
 
 /** Touch-target minimum (CLAUDE.md UI rules). */
 const MIN_TARGET_PX = 44;
+/** --cs-prompt-height in globals.css: what the page keeps clear for the prompt. */
+const PROMPT_HEIGHT_PX = 80;
 /** WCAG 2.2 reflow width. */
 const REFLOW_WIDTH_PX = 320;
 const WCAG_TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"];
@@ -77,12 +79,70 @@ test("the update prompt is on screen at the top of a long page, and Reload bring
   expect(await page.evaluate(() => window.scrollY)).toBe(0);
   await expect(page.getByText("Updated vehicle data is available.")).toBeInViewport({ ratio: 1 });
   await expect(reloadButton(page)).toBeInViewport({ ratio: 1 });
-  // Link prefetches done, so the old worker is idle when the new one takes over.
-  await page.waitForLoadState("networkidle");
   await reloadButton(page).click();
 
   await expect(footer(page)).toContainText(dataVersionOf(EXPORT_ROOT));
   await expect(reloadButton(page)).toHaveCount(0);
+});
+
+test("Reload works at once right after a jump down the page, and holds the page still meanwhile", async ({ page }) => {
+  await returnAfterDeploy(page, "/");
+
+  // In one go: the links that come into view are fetched just after the button is pressed.
+  const { before, after, overflow } = await page.evaluate(async () => {
+    const look = () => {
+      const header = document.querySelector("header")?.getBoundingClientRect();
+      return { scrolled: window.scrollY, headerTop: header?.top, headerWidth: header?.width };
+    };
+    window.scrollTo(0, document.documentElement.scrollHeight / 2);
+    const atPress = look();
+    document.querySelector<HTMLButtonElement>("[data-testid=update-prompt] button")?.click();
+    await new Promise((resolve) => setTimeout(resolve, 0));
+    return { before: atPress, after: look(), overflow: getComputedStyle(document.documentElement).overflowY };
+  });
+
+  expect(before.scrolled).toBeGreaterThan(0);
+  expect(after).toEqual(before);
+  expect(overflow).toBe("hidden");
+  // Well inside the 30 s Chrome takes when the old worker is busy (src/lib/take-update.ts).
+  await expect(footer(page)).toContainText(dataVersionOf(EXPORT_ROOT), { timeout: TAKEOVER_TIMEOUT_MS });
+  await expect(reloadButton(page)).toHaveCount(0);
+  await expect.poll(() => page.evaluate(() => getComputedStyle(document.documentElement).overflowY)).not.toBe("hidden");
+});
+
+test("an update that is held back lets go of the page after a few seconds, and the prompt says so", async ({ page, browserName, isMobile }) => {
+  test.skip(browserName === "webkit" && isMobile, "Playwright cannot turn a mouse wheel in mobile WebKit.");
+  await page.setViewportSize({ width: REFLOW_WIDTH_PX, height: 640 });
+  await returnAfterDeploy(page, GUIDE_PATH);
+  // The update never hears that it may take over, as when Chrome holds it back.
+  await page.evaluate(() => {
+    const post = ServiceWorker.prototype.postMessage;
+    ServiceWorker.prototype.postMessage = function (this: ServiceWorker, message: { type: string }, options?: object) {
+      if (message.type !== "SKIP_WAITING") post.call(this, message, options);
+    };
+  });
+  const scrolled = () => page.evaluate(() => window.scrollY);
+  const wheel = async () => {
+    await page.mouse.move(REFLOW_WIDTH_PX / 2, 300);
+    await page.mouse.wheel(0, 400);
+  };
+  const promptHeight = async () => (await page.getByTestId("update-prompt").boundingBox())?.height;
+
+  // A bare mouse click: Playwright's own click first scrolls the page to bring the button into view.
+  const button = await reloadButton(page).boundingBox();
+  await page.mouse.click((button?.x ?? 0) + (button?.width ?? 0) / 2, (button?.y ?? 0) + (button?.height ?? 0) / 2);
+
+  await expect(page.getByText("Loading the updated vehicle data.")).toBeInViewport({ ratio: 1 });
+  expect(await promptHeight()).toBeLessThanOrEqual(PROMPT_HEIGHT_PX);
+  await wheel();
+  await page.waitForTimeout(500);
+  expect(await scrolled()).toBe(0);
+
+  await expect(page.getByText("Still updating. You can keep reading.")).toBeInViewport({ ratio: 1, timeout: TAKEOVER_TIMEOUT_MS });
+  await expect(page.getByRole("button", { name: "Updating…" })).toBeVisible();
+  expect(await promptHeight()).toBeLessThanOrEqual(PROMPT_HEIGHT_PX);
+  await wheel();
+  await expect.poll(scrolled).toBeGreaterThan(0);
 });
 
 test("the update prompt fits a 320 px screen, passes axe in both themes and covers no focused control", async ({ page }) => {
@@ -143,7 +203,6 @@ test("a page left open since the first visit takes the update too, and stays whe
   await other.goto(at("/"));
   await other.close();
   await expect(reloadButton(page)).toBeAttached({ timeout: SAVE_TIMEOUT_MS });
-  await page.waitForLoadState("networkidle");
   await reloadButton(page).click();
 
   await expect(footer(page)).toContainText(dataVersionOf(EXPORT_ROOT));
@@ -153,14 +212,18 @@ test("a page left open since the first visit takes the update too, and stays whe
 test("a page caught halfway by the update ends up whole, on the new version", async ({ page, context, browserName }) => {
   test.skip(
     browserName === "chromium",
-    "With Playwright attached to the service worker, Chromium sometimes never activates an update while the old worker is busy, which is the case under test. Without it, it does (timed in plain Chromium).",
+    "Chromium holds an update back for about 30 s while the old worker is busy, which is the case under test.",
   );
   await returnAfterDeploy(page, "/");
 
   // The old worker answers this page; by the time it asks for its styles and scripts, they are gone.
   const halfway = await context.newPage();
   const opening = halfway.goto(at(PROFILE_PATH), { waitUntil: "commit" }).catch(() => undefined);
-  await reloadButton(page).click({ noWaitAfter: true });
+  // Straight to the update, as pages of builds before src/lib/take-update.ts do: no quiet moment first.
+  await page.evaluate(async () => {
+    const registration = await navigator.serviceWorker.getRegistration();
+    registration?.waiting?.postMessage({ type: "SKIP_WAITING" });
+  });
   await opening;
 
   await expect(footer(halfway)).toContainText(dataVersionOf(EXPORT_ROOT), { timeout: TAKEOVER_TIMEOUT_MS });

@@ -14,6 +14,8 @@
  *   takes over at once. Old caches are deleted on activate, including those of earlier workers
  *   that cached pages as they were opened.
  * - After "Reload", pages caught halfway between the two builds are opened again (takeOver).
+ * - Before that, the page asks the worker in use for a quiet moment (quietMoment), or Chrome may take
+ *   30 s to switch.
  * No background sync, push or other permissions.
  */
 const PRECACHE = /* @precache-manifest */ null;
@@ -26,6 +28,11 @@ const MATCH_OPTIONS = { ignoreVary: true };
 const ANSWERED_METHODS = ["GET", "HEAD"];
 // Downloads at a time during install: quick on a good link, gentle on a weak one.
 const PRECACHE_CONCURRENCY = 6;
+// A quiet moment: this long without a request. One often leads to the next, so just "none now" is not enough.
+const QUIET_MS = 250;
+const QUIET_CHECK_MS = 50;
+// The longest a page waits for one, so another busy tab cannot block the update.
+const QUIET_LIMIT_MS = 2000;
 // How long open pages get to reload themselves after an update takes over.
 const SELF_RELOAD_MS = 2000;
 
@@ -36,6 +43,9 @@ const activated = new Promise((resolve) => {
 let takeOverStarted = false;
 // Ids of the pages answered while an update takes over. In memory only, never their addresses.
 const answeredPages = new Set();
+// Only a count and a time, for quietMoment: nothing about what was asked for.
+let requestsInProgress = 0;
+let lastRequestEnded = 0;
 
 const OFFLINE_PAGE = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Not available offline · ClearSweep</title></head>
 <body><h1>This page is not available offline</h1>
@@ -123,8 +133,24 @@ async function takeOver() {
   await Promise.all(pages.filter((page) => !answeredPages.has(page.id)).map(reopen));
 }
 
+/**
+ * Waits until no page has asked this worker for anything for a moment, counted from now: links that
+ * just came into view may not have been asked for yet. An update that takes over then is in use at
+ * once; while requests keep coming, Chrome holds it back until 30 s after the last.
+ */
+async function quietMoment() {
+  const asked = Date.now();
+  const isQuiet = () => requestsInProgress === 0 && Date.now() - Math.max(asked, lastRequestEnded) >= QUIET_MS;
+  while (!isQuiet() && Date.now() - asked < QUIET_LIMIT_MS) {
+    await new Promise((resolve) => setTimeout(resolve, QUIET_CHECK_MS));
+  }
+}
+
 self.addEventListener("message", (event) => {
-  if (event.data && event.data.type === "SKIP_WAITING") event.waitUntil(takeOver());
+  const type = event.data && event.data.type;
+  if (type === "SKIP_WAITING") event.waitUntil(takeOver());
+  // The page in front is about to replace this worker (src/lib/take-update.ts).
+  if (type === "WHEN_QUIET") event.waitUntil(quietMoment().then(() => event.ports[0].postMessage("quiet")));
 });
 
 function headersOnly(response) {
@@ -169,9 +195,19 @@ async function respond(request) {
   }
 }
 
+async function respondAndCount(request) {
+  requestsInProgress += 1;
+  try {
+    return await respond(request);
+  } finally {
+    requestsInProgress -= 1;
+    lastRequestEnded = Date.now();
+  }
+}
+
 self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (!ANSWERED_METHODS.includes(request.method) || !request.url.startsWith(SCOPE)) return;
   if (takeOverStarted && event.resultingClientId) answeredPages.add(event.resultingClientId);
-  event.respondWith(respond(request));
+  event.respondWith(respondAndCount(request));
 });
