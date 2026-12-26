@@ -187,7 +187,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove compartments"
       },
       "brief": "Upper, if fitted: push the button. Lower: pull the latch left. Locked? Use the key.",
@@ -219,7 +219,7 @@
         "title": "2023 Super Duty Owner's Manual",
         "publisher": "Ford Motor Company",
         "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2023_Ford_Super_Duty_Owners_Manual_version_1_om_EN-US.pdf",
-        "reference": "Storage: glove compartments, p. 197; Airbags, pp. 57, 59–61",
+        "reference": "Instrument Panel, p. 32, callouts F, H; Storage: glove compartments, p. 197; Airbags, pp. 57, 59–61",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -228,12 +228,12 @@
           "title": "2027 Super Duty Owner's Manual",
           "publisher": "Ford Motor Company",
           "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-SuperDuty-OM-enUSA-V1.pdf",
-          "reference": "Storage: glove compartments, p. 183; Airbags, pp. 49, 51–53",
+          "reference": "Interior Overview, p. 26, callout G; Storage: glove compartments, p. 183; Airbags, pp. 49, 51–53",
           "accessedDate": "2026-12-09"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "sd-jack-and-tools",

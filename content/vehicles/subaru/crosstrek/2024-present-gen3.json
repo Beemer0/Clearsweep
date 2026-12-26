@@ -270,7 +270,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull the handle to open it.",
@@ -302,8 +302,8 @@
         "title": "2024 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2407A)",
         "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
         "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2024-crosstrek-owners-manual/0245158001686340145",
-        "reference": "Storage Compartment: Glove Box, p. 285; SRS Airbag: Components, p. 81; airbag tag, p. 83",
-        "accessedDate": "2026-12-10"
+        "reference": "Interior, p. 19, item 5; Storage Compartment: Glove Box, p. 285; SRS Airbag: Components, p. 81; airbag tag, p. 83",
+        "accessedDate": "2026-12-26"
       },
       "additionalSources": [
         {
@@ -311,19 +311,19 @@
           "title": "2027 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2707A)",
           "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
           "url": "https://viewer.joomag.com/2027-crosstrek-owners-manual/0323373001792697178",
-          "reference": "Storage Compartment: Glove Box, p. 287; SRS Airbag: Components, p. 84; airbag tag, p. 86",
-          "accessedDate": "2026-12-10"
+          "reference": "Interior, p. 19, item 5; Storage Compartment: Glove Box, p. 287; SRS Airbag: Components, p. 84; airbag tag, p. 86",
+          "accessedDate": "2026-12-26"
         },
         {
           "type": "oem_owners_manual",
           "title": "2026 Crosstrek Hybrid Owner's Manual (Subaru Canada online edition, MSA5M2608A)",
           "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
           "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2026-crosstrek-hybrid-owners-manual/0287552001761140421",
-          "reference": "Storage Compartment: Glove Box, p. 277; SRS Airbag: Components, p. 99; airbag tag, p. 101",
-          "accessedDate": "2026-12-10"
+          "reference": "Interior, p. 17, item 4; Storage Compartment: Glove Box, p. 277; SRS Airbag: Components, p. 99; airbag tag, p. 101",
+          "accessedDate": "2026-12-26"
         }
       ],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "ct3-driver-knee-airbag-area",

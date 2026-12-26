@@ -197,7 +197,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull the handle. Locked? Use the key or the emergency key.",
@@ -229,8 +229,8 @@
         "title": "2019 Forester Owner's Manual (Subaru Canada online edition, A8240BE-E)",
         "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
         "url": "https://viewer.joomag.com/subaru-forester-manuals-2019-forester-owners-manual/0589499001532700831",
-        "reference": "Storage compartment: Glove box, p. 278; SRS airbag: Components, p. 81; airbag tag, p. 83",
-        "accessedDate": "2026-12-10"
+        "reference": "Interior, p. 15, item 6; Storage compartment: Glove box, p. 278; SRS airbag: Components, p. 81; airbag tag, p. 83",
+        "accessedDate": "2026-12-26"
       },
       "additionalSources": [
         {
@@ -238,11 +238,11 @@
           "title": "2025 Forester Wilderness Owner's Manual (Subaru Canada online edition)",
           "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
           "url": "https://viewer.joomag.com/subaru-forester-manuals-2025-forester-wilderness-owners-manual/0731312001737483908",
-          "reference": "Storage compartment: Glove box, p. 282; SRS airbag: Components, p. 84; airbag tag, p. 86",
-          "accessedDate": "2026-12-10"
+          "reference": "Interior, p. 15, item 6; Storage compartment: Glove box, p. 282; SRS airbag: Components, p. 84; airbag tag, p. 86",
+          "accessedDate": "2026-12-26"
         }
       ],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "fo5-driver-knee-airbag-area",

@@ -67,7 +67,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Lift up on the lever.",
@@ -99,7 +99,7 @@
         "title": "2018 Chevrolet Equinox Owner Manual",
         "publisher": "General Motors LLC",
         "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Equinox_OM_U_en_US_23143657D_2017AUG18_4P.pdf",
-        "reference": "Glove Box, p. 108; Where Are the Airbags?, p. 80; Passenger Compartment Air Filter, pp. 196–197",
+        "reference": "Instrument Panel, p. 6; Glove Box, p. 108; Where Are the Airbags?, p. 80; Passenger Compartment Air Filter, pp. 196–197",
         "accessedDate": "2026-12-10"
       },
       "additionalSources": [
@@ -108,11 +108,11 @@
           "title": "2024 Chevrolet Equinox Owner Manual",
           "publisher": "General Motors LLC",
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Equinox_OM_en_US_U_85150510B_2023JUL27_2P_INS1.pdf",
-          "reference": "Glove Box, p. 76; Where Are the Airbags?, p. 50; Passenger Compartment Air Filter, pp. 174–175",
+          "reference": "Instrument Panel Overview, p. 5; Glove Box, p. 76; Airbags, p. 50; Passenger Compartment Air Filter, pp. 174–175",
           "accessedDate": "2026-12-10"
         }
       ],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "eqx-cabin-air-filter-access",

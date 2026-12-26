@@ -165,7 +165,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove boxes"
       },
       "brief": "Upper: lift the handle or push the button. Lower: pull the handle. Locked? Use the key.",
@@ -193,7 +193,7 @@
         "title": "2019 Chevrolet Silverado 1500 Owner Manual",
         "publisher": "General Motors LLC",
         "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Silverado_1500_OM_en_US_U_23400204D_2019MAR01_4P.pdf",
-        "reference": "Glove Box, p. 125; Keys, p. 33; Where Are the Airbags?, pp. 88–89",
+        "reference": "Instrument Panel, p. 6; Glove Box, p. 125; Keys, p. 33; Where Are the Airbags?, pp. 88–89",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -202,7 +202,7 @@
           "title": "2019 GMC Sierra/Sierra Denali Owner Manual",
           "publisher": "General Motors LLC",
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_GMC_Sierra_Sierra_Denali_OM_en_US_U_23400205D_2019MAY14_4P.pdf",
-          "reference": "Glove Box, p. 126; Keys, p. 33; Where Are the Airbags?, pp. 89–90",
+          "reference": "Instrument Panel, p. 6; Glove Box, p. 126; Keys, p. 33; Where Are the Airbags?, pp. 89–90",
           "accessedDate": "2026-12-09"
         },
         {
@@ -210,7 +210,7 @@
           "title": "2026 Chevrolet Silverado 1500 Owner Manual",
           "publisher": "General Motors LLC",
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/silverado_1500/26_CHEV_Silverado_1500_OM_en_US_U_86595939C_2026JUN15_3P.pdf",
-          "reference": "Glove Box, p. 94; Where Are the Airbags?, pp. 60–61",
+          "reference": "Instrument Panel Overview, pp. 4–5, callouts 10, 11; Glove Box, p. 94; Where Are the Airbags?, pp. 60–61",
           "accessedDate": "2026-12-09"
         },
         {
@@ -218,12 +218,12 @@
           "title": "2026 GMC Sierra/Sierra Denali 1500 Owner Manual",
           "publisher": "General Motors LLC",
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/sierra_1500/26_GMC_Sierra_Sierra_Denali_1500_OM_en_US_U_86595943C_2026JUN15_3P.pdf",
-          "reference": "Glove Box, p. 98; Where Are the Airbags?, pp. 64–65",
+          "reference": "Instrument Panel Overview, pp. 4–5, callouts 10, 11; Glove Box, p. 98; Where Are the Airbags?, pp. 64–65",
           "accessedDate": "2026-12-09"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "gmpu-center-console",

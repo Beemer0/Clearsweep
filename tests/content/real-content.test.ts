@@ -40,6 +40,22 @@ describe("committed content", () => {
     expect(unsupported.map(({ entry }) => entry.id)).toEqual([]);
   });
 
+  it("marks the same side as a location step that names only a side", () => {
+    const { files, errors, warnings } = readContentFiles(path.join(process.cwd(), "content"));
+    const { content } = validateContent(files, errors, warnings);
+    const voids = [...(content?.vehicles ?? []), ...(content?.platforms ?? [])].flatMap((file) => file.data.voids);
+    const onlyASide = /^(?:front )?(driver|passenger)(?:'s)? side$/i;
+    const stated = voids.flatMap((entry) =>
+      entry.locationPath.flatMap((step) => {
+        const side = onlyASide.exec(step)?.[1]?.toLowerCase();
+        return side === undefined ? [] : [{ id: entry.id, side, pinned: entry.pin.side }];
+      }),
+    );
+    expect(stated.length).toBeGreaterThan(0);
+
+    expect(stated.filter(({ side, pinned }) => side !== pinned).map(({ id, pinned }) => `${id}: ${pinned}`)).toEqual([]);
+  });
+
   it("takes every short line from its own card: no side the card does not state, no sizes, no all-clear", () => {
     const { files, errors, warnings } = readContentFiles(path.join(process.cwd(), "content"));
     const { content } = validateContent(files, errors, warnings);

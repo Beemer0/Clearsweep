@@ -298,7 +298,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glovebox"
       },
       "brief": "Touch Controls, then Glovebox, on the touchscreen. It may need a PIN.",

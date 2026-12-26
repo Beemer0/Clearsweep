@@ -76,7 +76,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull up the lever. Some can lock: use the mechanical key.",
@@ -145,7 +145,7 @@
           "accessedDate": "2026-12-08"
         }
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "rav4-console-box",

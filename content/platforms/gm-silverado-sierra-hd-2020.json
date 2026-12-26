@@ -19,7 +19,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove boxes"
       },
       "brief": "Upper: lift the handle or press the button. Lower: pull the handle. Locked? Use the key.",
@@ -47,7 +47,7 @@
         "title": "2020 Chevrolet Silverado Owner Manual",
         "publisher": "General Motors LLC",
         "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CHEV_Silverado_OM_en_US_U_84186886C_2020JAN30_3P.pdf",
-        "reference": "Glove Box, p. 110; Where Are the Airbags?, pp. 71–72",
+        "reference": "Instrument Panel Overview, p. 5; Glove Box, p. 110; Where Are the Airbags?, pp. 71–72",
         "accessedDate": "2026-12-10"
       },
       "additionalSources": [
@@ -56,7 +56,7 @@
           "title": "2020 GMC Sierra/Sierra Denali Owner Manual",
           "publisher": "General Motors LLC",
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_GMC_Sierra_OM_en_US_U_84186890A_2019APR11.pdf",
-          "reference": "Glove Box, p. 113; Where Are the Airbags?, pp. 74–75",
+          "reference": "Instrument Panel Overview, p. 5; Glove Box, p. 113; Where Are the Airbags?, pp. 74–75",
           "accessedDate": "2026-12-10"
         },
         {
@@ -64,7 +64,7 @@
           "title": "2027 Chevrolet Silverado 2500HD/3500HD Owner Manual",
           "publisher": "General Motors LLC",
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/silverado_hd/27_CHEV_Silverado_2500_3500_HD_OM_en_US_U_85042324B_2026OCT15_2P.pdf",
-          "reference": "Glove Box, p. 93; Where Are the Airbags?, p. 60",
+          "reference": "Instrument Panel Overview, pp. 5–6, callouts 10, 11; Glove Box, p. 93; Where Are the Airbags?, p. 60",
           "accessedDate": "2026-12-10"
         },
         {
@@ -72,12 +72,12 @@
           "title": "2027 GMC Sierra/Sierra Denali 2500HD/3500HD Owner Manual",
           "publisher": "General Motors LLC",
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/sierra_hd/27_GMC_Sierra_Sierra_Denali_2500_3500_HD_OM_en_US_U_85042329B_2026OCT15_2P.pdf",
-          "reference": "Glove Box, p. 96; Where Are the Airbags?, p. 63",
+          "reference": "Instrument Panel Overview, pp. 4–5, callouts 10, 11; Glove Box, p. 96; Where Are the Airbags?, p. 63",
           "accessedDate": "2026-12-10"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "gmhd-center-console",

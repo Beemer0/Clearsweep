@@ -251,7 +251,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove compartment"
       },
       "brief": "Pull the latch to the left. The cabin air filter sits behind it.",
@@ -279,7 +279,7 @@
         "title": "Bronco Sport Owner's Manual (edition 202609, 2027 catalog file)",
         "publisher": "Ford Motor Company",
         "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Bronco-Sport-OM-EN-US-v1.pdf",
-        "reference": "Opening the Glove Compartment, p. 139; Locating and Replacing the Cabin Air Filter, p. 119",
+        "reference": "Interior Overview, p. 26 (F); Opening the Glove Compartment, p. 139; Locating and Replacing the Cabin Air Filter, p. 119",
         "accessedDate": "2026-12-10"
       },
       "additionalSources": [
@@ -288,11 +288,11 @@
           "title": "2021 Bronco Sport Owner's Manual (Second Printing)",
           "publisher": "Ford Motor Company",
           "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Sport-Owners-Manual-version-2_om_EN-US_01_2021.pdf",
-          "reference": "Locating the Cabin Air Filter, p. 132",
+          "reference": "Instrument Panel, p. 20, callout H; Locating the Cabin Air Filter, p. 132",
           "accessedDate": "2026-12-10"
         }
       ],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "bsp-driver-knee-airbag-under-dash",

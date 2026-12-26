@@ -124,7 +124,6 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
-        "Passenger side",
         "Glove box"
       ],
       "pin": {
@@ -133,7 +132,7 @@
         "label": "Glove box"
       },
       "brief": "Lift up on the lever.",
-      "summary": "The glove box in the passenger side of the instrument panel opens by lifting up on its lever. The front outboard passenger frontal airbag is in the passenger side instrument panel.",
+      "summary": "The glove box opens by lifting up on its lever. The front outboard passenger frontal airbag is in the passenger side instrument panel.",
       "safetyHazards": [
         "srs_airbag_wiring",
         "blind_reach_sharps"
@@ -174,7 +173,7 @@
           "accessedDate": "2026-12-10"
         }
       ],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "trav-center-console",

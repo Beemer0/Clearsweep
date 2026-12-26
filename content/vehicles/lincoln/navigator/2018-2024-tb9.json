@@ -248,7 +248,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove compartment"
       },
       "brief": "Pull the latch to the left.",
@@ -278,7 +278,7 @@
         "title": "2022 Navigator Owner's Manual",
         "publisher": "Ford Motor Company",
         "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Lincoln-Navigator-Owners-Manual-version-1_om_EN-US_11_2021.pdf",
-        "reference": "Opening the Glove Compartment, p. 199; Replacing the Cabin Air Filter, p. 165",
+        "reference": "Instrument Panel, pp. 31–32, callout E; Opening the Glove Compartment, p. 199; Replacing the Cabin Air Filter, p. 165",
         "accessedDate": "2026-12-10"
       },
       "additionalSources": [
@@ -291,7 +291,7 @@
           "accessedDate": "2026-12-10"
         }
       ],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "nav-overhead-console",
