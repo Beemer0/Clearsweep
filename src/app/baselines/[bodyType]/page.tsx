@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { InspectionView } from "@/components/InspectionView";
-import { PageHeader } from "@/components/PageHeader";
-import { SafetyBriefing } from "@/components/SafetyBriefing";
+import { AboutPanel } from "@/components/AboutPanel";
+import { PageTitle } from "@/components/PageTitle";
+import { SafetyChecklist } from "@/components/SafetyChecklist";
+import { SpotExplorer } from "@/components/SpotExplorer";
 import { findBaselineEntry, getCatalog } from "@/lib/catalog";
+import { BODY_NAMES } from "@/lib/labels";
 import { baselineDescription, pageMetadata } from "@/lib/page-metadata";
-import { ZONE_IDS, type ZoneId } from "@/schemas/enums";
+import { ZONE_IDS } from "@/schemas/enums";
 
 interface Params {
   readonly bodyType: string;
@@ -31,27 +33,33 @@ export default async function BaselinePage({ params }: { params: Promise<Params>
   const entry = findBaselineEntry(bodyType);
   if (entry === undefined) notFound();
   const { baseline } = entry;
-  const zoneText = (pick: (zone: ZoneId) => string) =>
-    Object.fromEntries(ZONE_IDS.map((zone) => [zone, pick(zone)])) as Record<ZoneId, string>;
-  const isOverlay = baseline.overlay !== undefined;
 
   return (
-    <main className="mx-auto max-w-6xl space-y-8 px-4 py-6">
-      <PageHeader eyebrow={isOverlay ? "High-voltage overlay guide" : "Universal body-type guide"} title={baseline.name}>
-        <p className="max-w-3xl text-lg text-muted">{baseline.description}</p>
-        <p className="max-w-3xl text-muted">
-          General anatomy, not specific to any model. Check vehicle-specific details against the owner&apos;s manual
-          or OEM emergency response guide. Last reviewed {baseline.lastReviewed}.
-        </p>
-      </PageHeader>
-      <SafetyBriefing highVoltage={isOverlay} />
-      <InspectionView
+    <main className="mx-auto max-w-[77.5rem] space-y-4 px-3.5 pb-8 sm:px-5">
+      <SafetyChecklist highVoltage={baseline.overlay !== undefined} />
+      <SpotExplorer
         bodyType={baseline.silhouette}
-        highVoltage={isOverlay}
+        paint={baseline.id}
         voids={entry.voids}
-        zoneLabels={zoneText((zone) => baseline.zones[zone].label)}
-        zoneOverviews={zoneText((zone) => baseline.zones[zone].overview)}
+        powertrains={[]}
+        title={<PageTitle name={BODY_NAMES[baseline.id]} detail="Typical layout" printedDetail="Typical layout, not a specific model" />}
+        note="Typical spots, not a specific model. Not to scale."
       />
+      <AboutPanel>
+        <p>{baseline.description}</p>
+        <p>
+          General anatomy, not specific to any model. Check vehicle-specific details against the owner&apos;s manual or OEM
+          emergency response guide. Last reviewed {baseline.lastReviewed}.
+        </p>
+        <dl className="space-y-3">
+          {ZONE_IDS.map((zone) => (
+            <div key={zone}>
+              <dt className="font-semibold">{baseline.zones[zone].label}</dt>
+              <dd className="text-muted">{baseline.zones[zone].overview}</dd>
+            </div>
+          ))}
+        </dl>
+      </AboutPanel>
     </main>
   );
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "honda/cr-v/2023-2027-gen6",
   "make": "honda",
   "model": "cr-v",
@@ -87,6 +87,7 @@
         "side": "passenger",
         "label": "Glove box"
       },
+      "brief": "Pull the handle. Locked? Use the built-in key.",
       "summary": "Glove box on the front passenger side of the dashboard. It opens with its handle and can be locked with the built-in key. The front passenger airbag is in the dashboard, and the passenger knee airbag is stored under the glove box.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -162,6 +163,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Pull the handle. Some have a lift-out tray.",
       "summary": "Console compartment between the front seats, opened with its handle. Some models have a removable tray that can be stored on the underside of the armrest.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -229,6 +231,7 @@
         "side": "both",
         "label": "Door pockets"
       },
+      "brief": "Pockets with beverage holders in the front and rear doors.",
       "summary": "Side pockets with beverage holders on the front and rear doors. Each front door also contains a pressure sensor that controls side airbag deployment.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -291,6 +294,7 @@
         "side": "not_stated",
         "label": "Spare tire, cargo floor"
       },
+      "brief": "Pull the strap on the cargo floor and lift.",
       "summary": "On gas models the cargo floor lid lifts by its strap and can also be set in a lower position for tall items. Beneath it is the spare tire well with the compact spare, held by a wing bolt and spacer cone. The jack sits in its holder in the spare tire area, and the tool bag is kept in the cargo area.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -384,6 +388,7 @@
         "side": "driver",
         "label": "Tire repair kit"
       },
+      "brief": "Take off the cover on the left side of the cargo area.",
       "summary": "On the CR-V Hybrid the tire repair kit, held by a strap, sits behind a removable cover on the left side of the cargo area. The hybrid manual describes no spare tire. Honda's ERG places the high-voltage battery behind the rear seats in the rear cargo compartment.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -472,6 +477,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the cargo floor. Leave the lid on.",
       "summary": "On the CR-V Hybrid the high-voltage battery sits behind the rear seats in the rear cargo compartment. Honda's ERG reaches it by removing the cargo area floor lid, which it says is screwed down at the front cargo hooks. The hybrid owner's manual lists no storage under the cargo floor.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -543,6 +549,7 @@
         "side": "passenger",
         "label": "HV battery air inlet"
       },
+      "brief": "Air inlet under the passenger-side rear seat.",
       "summary": "On the CR-V Hybrid, Honda's emergency response guide places the high-voltage battery cooling air inlet underneath the passenger-side rear seat, reached from the passenger rear door. It is part of the high-voltage battery system, not storage.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -602,6 +609,7 @@
         "side": "not_stated",
         "label": "Engine bay high voltage"
       },
+      "brief": "Orange cables run through the engine bay.",
       "summary": "On the CR-V Hybrid, Honda's emergency response guide says orange high-voltage cables run throughout the engine compartment. The owner's manual has the power system turned off before the hood is opened.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -669,6 +677,7 @@
         "side": "not_stated",
         "label": "Tailgate access cover"
       },
+      "brief": "Small cover on the inside. Lift it with a wrapped flat screwdriver.",
       "summary": "A small cover on the inner side of the tailgate gives access to the tailgate release lever. The manual removes it with a cloth-wrapped flat-tip screwdriver when the tailgate cannot be opened.",
       "safetyHazards": [
         "blind_reach_sharps"

@@ -1,13 +1,15 @@
 import { describe, expect, it } from "vitest";
 import type { RawContentFile, ValidationResult } from "@/lib/content/types";
 import { validateContent } from "@/lib/content/validate";
-import { MAX_PINS } from "@/lib/pins";
+import { MAX_SPOTS } from "@/lib/spots";
+import { ZONE_IDS } from "@/schemas/enums";
 import type { RuleCode } from "@/schemas/issues";
 import {
   ALIASES_PATH,
   VEHICLE_PATH,
   makeAliases,
   makeBaseline,
+  makeBaselineVoid,
   makePlatform,
   makeRegistry,
   makeValidTree,
@@ -207,38 +209,33 @@ describe("X4–X6 platform references", () => {
   });
 });
 
-describe("X11 pins", () => {
+describe("X11 spots", () => {
   const own = (count: number) => Array.from({ length: count }, (_, index) => makeVoid({ id: `bin-${index}` }));
-  const unpinned = (id: string) => omit(makeVoid({ id }), "pin");
   const alone = (voids: ReturnType<typeof makeVoid>[]) => omit(makeVehicle({ voids }), "platformId");
   /** The platform then has no profile, which is a warning (X10), not an error. */
   const errorsFor = (profile: unknown) => errorRules(validWith(VEHICLE_PATH, profile));
 
-  it("accepts a profile with a pin on every void", () => {
+  it("accepts a profile with a few spots", () => {
     expect(errorsFor(alone(own(2)))).toEqual([]);
   });
 
-  it("rejects a profile's void without a pin, and names it", () => {
-    const result = validWith(VEHICLE_PATH, alone([...own(1), unpinned("left-out")]));
+  it("rejects a guide with more spots than its drawing has room for", () => {
+    const path = "baselines/suv.json";
+    const guide = (count: number) => makeBaseline("suv", {
+      voids: Array.from({ length: count }, (_, index) => makeBaselineVoid(ZONE_IDS[index % ZONE_IDS.length] ?? "dash_console", { id: `guide-${index}` })),
+    });
 
-    expect(errorRules(result)).toEqual(["X11"]);
-    expect(result.errors[0]?.message).toContain("left-out");
+    expect(errorRules(validWith(path, guide(MAX_SPOTS)))).toEqual([]);
+    expect(validWith(path, guide(MAX_SPOTS + 1)).errors.map(({ rule, file }) => [rule, file])).toEqual([["X11", path]]);
   });
 
-  it("rejects a platform's void without a pin, once, in the platform's own file", () => {
-    const path = "platforms/example-platform.json";
-    const result = validWith(path, makePlatform({ voids: [unpinned("left-out")] }));
-
-    expect(result.errors.map(({ rule, file }) => [rule, file])).toEqual([["X11", path]]);
-  });
-
-  it("rejects more pins than the schematic has room for, counting the platform's but not excluded ones", () => {
+  it("rejects more spots than the drawing has room for, counting the platform's but not excluded ones", () => {
     const excludedPlatformVoids = ["platform-rocker-cavity"];
 
-    expect(errorsFor(alone(own(MAX_PINS)))).toEqual([]);
-    expect(errorsFor(alone(own(MAX_PINS + 1)))).toEqual(["X11"]);
-    expect(errorsFor(makeVehicle({ voids: own(MAX_PINS) }))).toEqual(["X11"]);
-    expect(errorsFor(makeVehicle({ voids: own(MAX_PINS), excludedPlatformVoids }))).toEqual([]);
+    expect(errorsFor(alone(own(MAX_SPOTS)))).toEqual([]);
+    expect(errorsFor(alone(own(MAX_SPOTS + 1)))).toEqual(["X11"]);
+    expect(errorsFor(makeVehicle({ voids: own(MAX_SPOTS) }))).toEqual(["X11"]);
+    expect(errorsFor(makeVehicle({ voids: own(MAX_SPOTS), excludedPlatformVoids }))).toEqual([]);
   });
 });
 

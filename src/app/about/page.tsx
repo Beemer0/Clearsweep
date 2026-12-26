@@ -1,17 +1,19 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { Chevron } from "@/components/Chevron";
+import { PILL_LINK_CLASS } from "@/components/AboutPanel";
 import { Badge, NEUTRAL_BADGE_CLASS, ORIGIN_BADGE_CLASS } from "@/components/Badge";
 import { getContent } from "@/lib/content/repository";
 import { REVIEW_INTERVAL_MONTHS, summarizeCoverage, type CoverageSummary } from "@/lib/coverage";
 import { DATA_VERSION } from "@/lib/data-version";
 import { DISCLAIMER } from "@/lib/disclaimer";
-import { BODY_TYPE_LABELS, ORIGIN_LABELS, VERIFICATION_LABELS, type VoidOrigin } from "@/lib/labels";
+import { BODY_NAMES, ORIGIN_LABELS, VERIFICATION_LABELS, type VoidOrigin } from "@/lib/labels";
 import { baselineHref } from "@/lib/routes";
 import { BASELINE_IDS, VERIFICATION_LEVELS, type VerificationLevel } from "@/schemas/enums";
 
 export const metadata: Metadata = {
-  title: "About and data integrity",
+  title: "About and sources",
   description: "How ClearSweep is organized and sourced, what it covers, how it handles privacy, its licenses and how to contribute.",
 };
 
@@ -19,9 +21,9 @@ const ORIGINS: readonly VoidOrigin[] = ["vehicle", "platform", "baseline"];
 
 const ORIGIN_MEANINGS: Readonly<Record<VoidOrigin, string>> = {
   vehicle: "Documented for this model generation.",
-  platform: "Documented for a platform this vehicle shares with other models. Listed on the profiles built on it, unless a profile excludes it.",
+  platform: "Documented for a platform this vehicle shares with other models. Shown on the pages built on it, unless a page excludes it.",
   baseline:
-    "General guidance for the body type (and, for hybrid and electric models, the EV / Hybrid guide), not a fact about this model. Shown by default; profile pages let you hide these.",
+    "Typical for the body type (and, for hybrid and electric models, the high-voltage guide), not a fact about this model. In the guides, and at the end of a vehicle's printed sheet.",
 };
 
 const LEVEL_MEANINGS: Readonly<Record<VerificationLevel, string>> = {
@@ -34,7 +36,7 @@ const LEVEL_MEANINGS: Readonly<Record<VerificationLevel, string>> = {
 };
 
 const BUILD_CHECKS: readonly string[] = [
-  "Every inspection area has a source, a verification level and at least one safety hazard (or “none noted”). Hazards are always shown first.",
+  "Every inspection area has a source, a verification level and at least one safety hazard (or “none noted”). A card starts with its warning; the printed sheet gives every hazard in full.",
   "Each verification level accepts only matching sources: OEM documents for OEM documented, field notes for Community verified.",
   "General anatomy appears only in the body-type guides.",
   "Fastener and tool-size notes appear only on OEM-documented areas.",
@@ -74,14 +76,21 @@ const PRIVACY_FACTS: readonly string[] = [
 
 const LINK_CLASS = "inline-flex min-h-11 items-center font-semibold text-accent underline";
 
+/** A closed section, so the page opens short. Paper gets everything. */
 function Section({ id, title, children }: { readonly id: string; readonly title: string; readonly children: ReactNode }) {
   return (
-    <section aria-labelledby={id} className="print-avoid-break space-y-3">
-      <h2 id={id} className="text-2xl font-bold tracking-tight text-ink">
-        {title}
-      </h2>
-      {children}
-    </section>
+    <details className="print-open group/section rounded-2xl bg-surface">
+      <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 px-5 [&::-webkit-details-marker]:hidden">
+        <h2 id={id} className="text-lg font-bold">
+          {title}
+        </h2>
+        <Chevron className="group-open/section:rotate-180" />
+      </summary>
+      <div className="space-y-3 px-5 pb-5 pt-1 print:px-0">
+        <p className="hidden text-lg font-bold print:block">{title}</p>
+        {children}
+      </div>
+    </details>
   );
 }
 
@@ -99,7 +108,7 @@ function Legend({ entries }: { readonly entries: ReadonlyArray<{ key: string; ba
   return (
     <dl className="space-y-3">
       {entries.map(({ key, badge, meaning }) => (
-        <div key={key} className="rounded-xl border border-glass-line glass p-4">
+        <div key={key} className="rounded-xl bg-raised p-4">
           <dt>{badge}</dt>
           <dd className="mt-2 text-ink">{meaning}</dd>
         </div>
@@ -112,26 +121,24 @@ function Organization() {
   return (
     <Section id="organization-heading" title="How the reference is organized">
       <p className="text-ink">
-        <strong>Body-type guides</strong> describe construction common to each body type. EV / Hybrid is an overlay: it is added to
-        every profile with a hybrid or electric powertrain.
+        <strong>Vehicle pages</strong> cover one model generation each. The drawing shows every spot documented for that vehicle
+        and for its shared platform.
+      </p>
+      <p className="text-ink">
+        <strong>Body-type guides</strong> show what is typical for a body type. Hybrid &amp; EV shows where high voltage usually runs.
       </p>
       {/* role="list": Safari drops list semantics when list-style is none. */}
       <ul role="list" className="flex flex-wrap gap-2" aria-label="Body-type guides">
         {BASELINE_IDS.map((id) => (
           <li key={id}>
-            <Link href={baselineHref(id)} className="inline-flex min-h-11 items-center rounded-lg border-2 border-line bg-surface px-3 font-semibold text-ink hover:border-accent">
-              {BODY_TYPE_LABELS[id]}
+            <Link href={baselineHref(id)} className={`${PILL_LINK_CLASS} bg-raised`}>
+              {BODY_NAMES[id]}
             </Link>
           </li>
         ))}
       </ul>
       <p className="text-ink">
-        <strong>Vehicle profiles</strong> cover one model generation each. A profile lists the areas documented for that vehicle and
-        for its shared platform. After those, in each zone, come the matching body-type guide&apos;s general areas, plus the EV / Hybrid
-        guide&apos;s for hybrid and electric models.
-      </p>
-      <p className="text-ink">
-        When a model has no profile, search says so and points to the matching body-type guide. ClearSweep never shows another
+        When a model has no page, ClearSweep says so and points to the matching body-type guide. ClearSweep never shows another
         model&apos;s or generation&apos;s areas as if they applied.
       </p>
       <h3 className="pt-2 text-lg font-bold text-ink">Where a card comes from</h3>
@@ -149,7 +156,7 @@ function Organization() {
 function Verification() {
   return (
     <Section id="verification-heading" title="Verification levels">
-      <p className="text-ink">Every card shows how its facts were verified.</p>
+      <p className="text-ink">Every card says how its facts were verified, next to its source.</p>
       <Legend
         entries={VERIFICATION_LEVELS.map((level) => ({
           key: level,
@@ -173,9 +180,9 @@ function Fact({ term, children }: { readonly term: string; readonly children: Re
 function Coverage({ summary }: { readonly summary: CoverageSummary }) {
   return (
     <Section id="coverage-heading" title="Data version and coverage">
-      <dl className="grid gap-4 rounded-xl border border-glass-line glass p-4 sm:grid-cols-2">
+      <dl className="grid gap-4 rounded-xl bg-raised p-4 sm:grid-cols-2">
         <Fact term="Data version (build date + commit)">{DATA_VERSION}</Fact>
-        <Fact term="Verified vehicle profiles">{summary.profiles}</Fact>
+        <Fact term="Vehicle pages">{summary.profiles}</Fact>
         <Fact term="Shared platforms">{summary.platforms}</Fact>
         <Fact term="Body-type guides">{summary.baselines}</Fact>
         {VERIFICATION_LEVELS.map((level) => (
@@ -183,10 +190,10 @@ function Coverage({ summary }: { readonly summary: CoverageSummary }) {
             {summary.voidsByLevel[level]}
           </Fact>
         ))}
-        <Fact term={`Profiles due for re-review (not reviewed in ${REVIEW_INTERVAL_MONTHS} months)`}>{summary.profilesDueForReview}</Fact>
+        <Fact term={`Vehicle pages due for re-review (not reviewed in ${REVIEW_INTERVAL_MONTHS} months)`}>{summary.profilesDueForReview}</Fact>
       </dl>
       <p className="text-muted">
-        Counts are taken when this data version is built. Each profile page shows the date it was last reviewed.
+        Counts are taken when this data version is built. Each vehicle page shows the date it was last reviewed.
       </p>
     </Section>
   );
@@ -229,14 +236,13 @@ export default function AboutPage() {
   const summary = summarizeCoverage(getContent(), new Date().toISOString().slice(0, 10));
 
   return (
-    <main className="mx-auto max-w-3xl space-y-10 px-4 py-8">
-      <header className="space-y-2">
-        <p className="text-sm font-bold uppercase tracking-wide text-muted">About</p>
-        <h1 className="text-3xl font-bold tracking-tight text-ink sm:text-4xl">How ClearSweep works and where its data comes from</h1>
-        <p className="text-lg text-muted">
-          ClearSweep is a free, open-source field reference of factory voids, OEM storage and safety hazards in US and Canada market
-          vehicles. It is read-only and runs entirely in your browser.
+    <main className="mx-auto max-w-3xl space-y-3 px-3.5 pb-8 pt-3 sm:px-5">
+      <header className="space-y-3 pb-3">
+        <h1 className="text-[clamp(1.75rem,4vw,2.5rem)] font-bold leading-none tracking-tight">About ClearSweep</h1>
+        <p className="text-lg">
+          Factory storage and voids in US and Canada market vehicles, drawn in place. Free, open source and read-only.
         </p>
+        <p className="text-muted">{DISCLAIMER}</p>
       </header>
       <Organization />
       <Verification />
@@ -250,9 +256,6 @@ export default function AboutPage() {
       <Scope />
       <Section id="privacy-heading" title="Privacy and offline use">
         <BulletList items={PRIVACY_FACTS} />
-      </Section>
-      <Section id="disclaimer-heading" title="Disclaimer">
-        <p className="rounded-xl border-2 border-line glass p-4 text-ink">{DISCLAIMER}</p>
       </Section>
       <LicensesAndContributing />
     </main>

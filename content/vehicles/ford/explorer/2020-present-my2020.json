@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "ford/explorer/2020-present-my2020",
   "make": "ford",
   "model": "explorer",
@@ -71,6 +71,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Lift the handle to open the cover. A bin or another cover sits beneath.",
       "summary": "If equipped, storage sits in the floor of the cargo area; removing an additional cover reaches the spare tire, fuel filler funnel and tow hook (2020). The 2027 manual puts a removable storage bin and the temporary mobility kit under the cargo floor, opened by lifting the handle; the bin can be replaced with the spare, wheel and jack. The jack is kept with the spare in its storage compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -140,6 +141,7 @@
         "side": "passenger",
         "label": "High-voltage battery"
       },
+      "brief": "Under the vehicle on the right side, ahead of the rear wheel.",
       "summary": "Ford's 2020 and 2021–2024 emergency response guides place the Explorer Hybrid's high-voltage battery under the vehicle, on the right-hand side, forward of the rear wheel; high-voltage wiring runs underneath from it to the engine compartment. The manuals also say the pack is underneath the vehicle, and that high-voltage power flows through wiring labeled as such or covered with solid orange convolute or orange striped tape.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -221,6 +223,7 @@
         "side": "not_stated",
         "label": "Second 12V battery"
       },
+      "brief": "Behind the trim panel in the luggage compartment. Leave it closed.",
       "summary": "On the Hybrid the 2023, 2024 and 2027 manuals say the primary battery is in the engine compartment and the secondary battery is located behind the trim panel in the luggage compartment. Ford's 2020 and 2021–2024 emergency response guides also place the auxiliary 12-volt battery in the loadspace compartment. None of them states a side. The 2020, 2021 and 2022 manuals mention only a battery in the engine compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -331,6 +334,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Pull the latch. Power points are inside.",
       "summary": "Pull the latch to open the center console (2024 and 2027 manuals); power points are inside it (2020 manual).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -391,6 +395,7 @@
         "side": "not_stated",
         "label": "Glove compartment"
       },
+      "brief": "Pull the latch toward the driver side. Locked? Use the key.",
       "summary": "Pull the latch toward the driver side to open the glove compartment; it can be locked with the key (2027 manual). The cabin air filter is behind it.",
       "safetyHazards": [
         "srs_airbag_wiring",

@@ -26,7 +26,7 @@ export function checkRegistryReferences(content: ContentSet): CrossCheckResult {
       errors: content.vehicles.map((file) =>
         contentIssue(file.relPath, "X3", `${REGISTRY_PATH} is missing, so make and model cannot be checked`, "make"),
       ),
-      warnings: [contentIssue(REGISTRY_PATH, "X3", "registry not found: search and the picker will list no models")],
+      warnings: [contentIssue(REGISTRY_PATH, "X3", "registry not found: search and the home page will list no models")],
     };
   }
   return { errors: content.vehicles.flatMap((file) => checkMakeModel(file, registry.data)), warnings: [] };

@@ -24,8 +24,8 @@ export interface VehicleSummary {
 
 export function vehicleDescription(vehicle: VehicleSummary): string {
   const identity = `${vehicle.name} ${formatYears(vehicle.yearStart, vehicle.yearEnd)}: ${BODY_TYPE_LABELS[vehicle.bodyType]}, ${vehicle.powertrains.join(" / ")}.`;
-  const coverage = `${areas(modelSpecificCount(vehicle.voids), "verified model-specific")} with cited sources, shown with the matching body-type guide.`;
-  return `${identity} ${coverage} Safety hazards are listed first on every card.`;
+  const coverage = `${areas(modelSpecificCount(vehicle.voids), "verified model-specific")} with cited sources, drawn in place with how to open each one.`;
+  return `${identity} ${coverage}`;
 }
 
 export interface BaselineSummary {
@@ -36,7 +36,7 @@ export interface BaselineSummary {
 
 export function baselineDescription(baseline: BaselineSummary): string {
   const kind = baseline.isOverlay ? "high-voltage overlay guide" : "guide";
-  return `${baseline.name} ${kind}: ${areas(baseline.voidCount, "general-anatomy")} across six zones, with safety hazards listed first. Not specific to any model.`;
+  return `${baseline.name} ${kind}: ${areas(baseline.voidCount, "general-anatomy")} drawn in place. Not specific to any model.`;
 }
 
 /** Title (the layout template adds the site name), description and a basic Open Graph card. */

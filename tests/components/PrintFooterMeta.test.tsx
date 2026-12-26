@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { act, render, screen } from "@testing-library/react";
+import { act, fireEvent, render, screen } from "@testing-library/react";
 import { renderToString } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { PrintFooterMeta } from "@/components/PrintFooterMeta";
@@ -19,6 +19,7 @@ describe("PrintFooterMeta", () => {
   });
 
   afterEach(() => {
+    vi.unstubAllGlobals();
     vi.useRealTimers();
   });
 
@@ -68,5 +69,24 @@ describe("PrintFooterMeta", () => {
     });
 
     expect(line()).toHaveTextContent(/· http:\/\/[^ ]+\/about\/$/);
+  });
+
+  it("opens the page's closed parts for a browser that cannot do it in CSS, and closes them after", () => {
+    vi.stubGlobal("CSS", { supports: () => false });
+    render(
+      <>
+        <details className="print-open" open />
+        <details className="print-open" />
+        <details />
+        <PrintFooterMeta />
+      </>,
+    );
+    const open = () => [...document.querySelectorAll("details")].map((part) => part.open);
+
+    fireEvent(window, new Event("beforeprint"));
+    expect(open()).toEqual([true, true, false]);
+
+    fireEvent(window, new Event("afterprint"));
+    expect(open()).toEqual([true, false, false]);
   });
 });

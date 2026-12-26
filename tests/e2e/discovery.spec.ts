@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { PINNED_PROFILE_PATH } from "./paths";
+import { VEHICLE_PATH } from "./paths";
 
 /** Install icons, crawler files and share metadata in the built export (static files only). */
 const PNG_ICONS = [
@@ -33,7 +33,7 @@ test("robots.txt allows crawling and sitemap.xml is a valid sitemap document", a
 });
 
 test("a vehicle page describes itself factually for search results and link previews", async ({ page }) => {
-  await page.goto(PINNED_PROFILE_PATH);
+  await page.goto(VEHICLE_PATH);
   const description = await page.locator('meta[name="description"]').getAttribute("content");
 
   expect(description).toMatch(/^Ford Maverick 2022–present: Pickup Truck, ICE \/ Hybrid\. \d+ verified model-specific inspection areas? with cited sources/);
@@ -45,6 +45,6 @@ test("a vehicle page describes itself factually for search results and link prev
 test("a guide page describes itself as general anatomy", async ({ page }) => {
   await page.goto("/baselines/suv/");
 
-  await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", /general-anatomy inspection areas across six zones.*Not specific to any model\.$/);
+  await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", /general-anatomy inspection areas drawn in place.*Not specific to any model\.$/);
   await expect(page.locator('meta[property="og:type"]')).toHaveAttribute("content", "website");
 });

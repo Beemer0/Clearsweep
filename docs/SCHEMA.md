@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| Status | Draft v0.1, for maintainer review |
-| Schema version | 1 |
+| Status | v0.3 |
+| Schema version | 3 |
 | Related | [PRD.md](PRD.md) · [CLAUDE.md](../CLAUDE.md) |
 
 This document defines every content file, enum, validation rule and resolution rule. The Zod schemas in `src/schemas/` implement it exactly (one module per entity, all re-exported from `src/schemas/catalog.ts`), and TypeScript types are inferred from them (`z.infer`). If code and this document disagree, fix one of them in the same PR.
@@ -17,7 +17,7 @@ The code blocks are sketches of shape and intent; match the exact Zod API to the
 3. **Verified or absent.** Vehicle-specific facts need a source and a verification level. Missing facts stay missing.
 4. **Hazards are mandatory.** Every void declares at least one `safetyHazards` value.
 5. **Stable ids.** Content ids are lowercase kebab-case slugs. Enum values are snake_case (or the exact casing in §3). Published ids never change without a migration note.
-6. **Versioned.** Every top-level file has `"schemaVersion": 2`.
+6. **Versioned.** Every top-level file has `"schemaVersion": 3`.
 7. **Placeholders in examples.** Examples use `example-make`, `example-model`, `example-platform` and `https://example.com/...`. They show shape, not content.
 
 ## 2. Directory layout and file naming
@@ -91,14 +91,14 @@ export const PinArea = z.enum([
   "engine_bay",
   "instrument_panel", "front_console",
   "overhead", "front_footwell", "front_seats", "behind_front_seats", "rear_seat",
-  "front_doors", "rear_doors",
-  "cargo_area", "tailgate",
-  "under_front", "under_cabin", "under_rear",
+  "front_doors", "rear_doors", "pillars", "rockers",
+  "cargo_area", "cargo_front", "tailgate",
+  "under_front", "under_cabin", "under_rear", "bumpers",
 ]);
 export const PinSide = z.enum(["driver", "center", "passenger", "both", "not_stated"]);
 ```
 
-### 3.1 `ZoneId`: six zones, 1:1 with SVG regions
+### 3.1 `ZoneId`: six zones, 1:1 with groups in the SVG drawing
 
 | Value | Default label | Covers |
 |---|---|---|
@@ -137,7 +137,7 @@ export const PinSide = z.enum(["driver", "center", "passenger", "both", "not_sta
 ### 3.5 `BaselineId`
 `sedan` | `suv` | `pickup` | `minivan` | `cargo_van` | `ev_hybrid`.
 
-### 3.6 `BodyType` (schematic silhouettes)
+### 3.6 `BodyType` (the drawings)
 `sedan` | `suv` | `pickup` | `minivan` | `cargo_van`: the `BaselineId` values without `ev_hybrid`. Every registry model and every profile has exactly one. Map to the closest silhouette: coupes and hatchbacks → `sedan`; wagons and crossovers → `suv`; minivans and MPVs → `minivan`; cargo, passenger and cutaway vans → `cargo_van`; pickups, including "utility" trucks → `pickup`. Take the category from the OEM's own lineup page; when it disagrees with the model's own page (a pickup listed under SUVs), follow the model's page, and leave out a model whose OEM wording fits no silhouette.
 
 ### 3.7 `AccessLevel`
@@ -166,18 +166,18 @@ Generic tools only, never sizes. Sizes belong in `fastenerNotes`, which only `oe
 
 ### 3.10 `PinArea` and `PinSide`
 
-Where a numbered pin points on the schematic (§6). Each area belongs to one zone, and a void's pin must use an area of its own zone (V13).
+Where the drawing marks a spot (§6). Each area belongs to one zone, and a void's pin must use an area of its own zone (V13).
 
 | `PinArea` | Zone |
 |---|---|
 | `engine_bay` | `engine_bay_firewall` |
 | `instrument_panel`, `front_console` | `dash_console` |
 | `overhead`, `front_footwell`, `front_seats`, `behind_front_seats`, `rear_seat` | `cabin_seats_floor` |
-| `front_doors`, `rear_doors` | `doors_pillars_rockers` |
-| `cargo_area`, `tailgate` | `cargo_trunk_quarters` |
-| `under_front`, `under_cabin`, `under_rear` | `undercarriage_bumpers` |
+| `front_doors`, `rear_doors`, `pillars`, `rockers` | `doors_pillars_rockers` |
+| `cargo_area`, `cargo_front` (its front end, behind the seats), `tailgate` | `cargo_trunk_quarters` |
+| `under_front`, `under_cabin`, `under_rear`, `bumpers` (front and rear) | `undercarriage_bumpers` |
 
-`PinSide` is `driver`, `center`, `passenger`, `both` or `not_stated`. Use a side only when the void's cited sources state it; `both` when they name both sides. Otherwise, or when it differs by model year or version, use `not_stated`, which the page shows as a dashed pin. A door has no `center`, and the front console has only `center` or `not_stated`. Never infer one from what is usual, or from a drawing nobody checked.
+`PinSide` is `driver`, `center`, `passenger`, `both` or `not_stated`. Use a side only when the void's cited sources state it; `both` when they name both sides. Otherwise, or when it differs by model year or version, use `not_stated`, which the drawing of a vehicle shows with a dashed outline. In a baseline, `side` says where the part typically is, and nothing is dashed. A door, pillar or rocker has no `center`, and the front console has only `center` or `not_stated`. Never infer one from what is usual, or from a drawing nobody checked.
 
 ## 4. Entities
 
@@ -190,6 +190,7 @@ export const IsoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/); // refined to a 
 // URLs are plain strings at this level; V5 requires https:// with a hostname.
 export const ModelYear = z.number().int().min(1980).max(2100);
 export const ShortText = z.string().trim().min(1).max(120);
+export const Brief = z.string().trim().min(1).max(90);    // one line on a phone card
 export const BodyText = z.string().trim().min(1).max(600);
 export const NoteId = z.string().regex(/^FN-[0-9A-Z]{6}$/); // opaque; encodes nothing
 ```
@@ -221,12 +222,13 @@ export const Void = z.object({
   zone: ZoneId,
   category: VoidCategory,                             // oem_storage | oem_cavity | common_inspection_area
   locationPath: z.array(ShortText).min(1).max(5),     // ["Cargo area", "Floor", "Storage bin"]
-  pin: z.object({                                     // required on every platform and vehicle void (X11)
+  pin: z.object({                                     // where the drawing marks it
     area: PinArea,
     otherArea: PinArea.optional(),                    // a second place the card covers, e.g. both rows of doors
     side: PinSide,                                    // "not_stated" unless the cited sources say
-    label: z.string().min(1).max(28),                 // short name for its row; `title` says it in full
-  }).strict().optional(),
+    label: z.string().min(1).max(28),                 // short name on the drawing; `title` says it in full
+  }).strict(),
+  brief: Brief,                                       // how it opens, or where to look if it is look-only
   summary: BodyText,                                  // where it is, in plain words
   safetyHazards: z.array(SafetyHazard),               // ≥ 1, checked by V3
   safetyNote: BodyText.optional(),                    // void-specific caution, covered by a cited source
@@ -248,7 +250,9 @@ export const Void = z.object({
 }).strict();
 ```
 
-Card display order is fixed (PRD FR-6): hazard banner (with `safetyNote`) → title, `locationPath`, origin / category / verification badges → `summary` → access, tools, applies-to → `inspectionSteps` → normal vs anomaly indicators → sources. On a profile page the title and hazards are also in the row that opens the card, and the indicators and sources fold away; print keeps the full order. Every statement on a card must be supported by `source` or one of `additionalSources`.
+Card display order is fixed (PRD FR-6). On screen: warning line (§6) → `pin.label` → `brief` → side, access and applies-to as short labels → closed: `summary`, `inspectionSteps`, `safetyNote`, normal vs anomaly indicators, verification level and sources. In print: hazard banner (with `safetyNote`) → `title`, `locationPath`, origin / category / verification badges → access, tools, applies-to → `summary` → `inspectionSteps` → indicators → sources. Every statement on a card must be supported by `source` or one of `additionalSources`.
+
+**`brief`** is written from the same card and adds nothing to it: no side, size or step that the card does not have. It says how to open the spot ("Pull the handle. Locked? Use the key inside the fob."), or for a look-only spot what to look for and where. An open recall that changes how the vehicle must be handled goes here too. Plain sentences, ending in a period. It never says "safe", and never asks to open or touch a `visual_only` or `specialist` spot with high voltage. `tests/content/real-content.test.ts` checks these on every committed void.
 
 ### 4.4 `ZoneInfo`
 
@@ -263,7 +267,7 @@ export const ZoneInfo = z.object({
 
 ```ts
 export const Baseline = z.object({
-  schemaVersion: z.literal(2),
+  schemaVersion: z.literal(3),
   id: BaselineId,
   name: ShortText,                                // "Pickup"
   description: BodyText,
@@ -281,7 +285,7 @@ Baseline voids are all `general_anatomy`, and each still cites a real `source` (
 
 ```ts
 export const Platform = z.object({
-  schemaVersion: z.literal(2),
+  schemaVersion: z.literal(3),
   id: Slug,
   name: ShortText,                       // display name
   description: BodyText,
@@ -297,7 +301,7 @@ A platform never lists its member vehicles. Membership is claimed by each profil
 
 ```ts
 export const VehicleProfile = z.object({
-  schemaVersion: z.literal(2),
+  schemaVersion: z.literal(3),
   id: z.string(),                          // "<make>/<model>/<basename>"
   make: Slug,                              // registry make id
   model: Slug,                             // registry model id
@@ -333,12 +337,12 @@ export const RegistryMake = z.object({
 }).strict();
 
 export const Registry = z.object({
-  schemaVersion: z.literal(2),
+  schemaVersion: z.literal(3),
   makes: z.array(RegistryMake).min(1),
 }).strict();
 ```
 
-The registry holds names and default body types only: no years, generations, powertrains, trims or aliases. Entries are US/Canada-market models (current or discontinued) confirmed on public OEM sites. One entry per OEM model line: versions sold under the same model name (Hybrid, Plug-in Hybrid, Cargo / Passenger, sedan / hatchback) share it. A make may list no models yet; search then shows it with "no models listed yet" and the body-type guides.
+The registry holds names and default body types only: no years, generations, powertrains, trims or aliases. Entries are US/Canada-market models (current or discontinued) confirmed on public OEM sites. One entry per OEM model line: versions sold under the same model name (Hybrid, Plug-in Hybrid, Cargo / Passenger, sedan / hatchback) share it. A make may list no models yet; search then shows it with "no models listed yet".
 
 ### 4.9 `AliasTable` (`content/aliases.json`)
 
@@ -351,14 +355,14 @@ export const AliasEntry = z.object({
 }).strict();
 
 export const AliasTable = z.object({
-  schemaVersion: z.literal(2),
+  schemaVersion: z.literal(3),
   aliases: z.array(AliasEntry).min(1),
 }).strict();
 ```
 
 The single source of search aliases. Optional: without it, search still matches names through `compact()` (§8.2).
 
-## 5. Resolution rules (profile page)
+## 5. Resolution rules (vehicle page)
 
 Implemented in `src/lib/resolve.ts`; the build-time catalog (`src/lib/catalog.ts`) applies it to every profile.
 
@@ -374,13 +378,11 @@ resolve(profile):
   per zone (ZONE_IDS order): sort by origin precedence, then AccessLevel order, then title
 ```
 
-- Body-type baseline voids are inherited on every profile page and shown by default, each tagged "Body-Type Baseline". A "Show body-type baseline areas" toggle hides them.
-- Baseline voids that need a combustion engine (engine compartment and firewall, underbody fuel system, exhaust) carry `appliesTo.powertrains: ["ICE", "Hybrid"]`, so an EV-only profile does not inherit them. Every `ev_hybrid` overlay void is scoped too: the high-voltage cards carry `["Hybrid", "EV"]` and the front trunk card `["EV"]`, so a Hybrid profile without an EV powertrain gets no front trunk card, and choosing `ICE` in the powertrain filter hides every overlay card. The baseline guide pages still show every baseline void.
-- The schematic's high-voltage band follows the powertrain filter: with no powertrain chosen it shows for any profile with `Hybrid` or `EV`; once one is chosen it shows only for `Hybrid` or `EV` (`ICE` hides it).
-- Filters (`src/lib/filters.ts`): zone, category, "No tools only" (`visual_only`/`no_tools`), "Safety alerts only" (any hazard other than `none_noted`), the baseline toggle, and a powertrain filter on profiles with more than one powertrain. Filters only hide cards on screen: print always includes every card.
-- Each zone's diagram badge counts its cards under every filter except the zone filter.
-- Every card is linkable as `#<void-id>` (unique per page, X5); `#zone-<zoneId>` selects a zone.
-- A profile page numbers its vehicle and platform voids front to rear (`placePins` in `src/lib/pins.ts`), a pin and a row each, and the baseline voids follow in one closed section (PRD FR-4).
+- The drawing and the cards on screen use the vehicle and platform voids only. The baseline voids are the "General guidance" part of the printed sheet; on screen the page links to the guides.
+- Baseline voids that need a combustion engine (engine compartment and firewall, underbody fuel system, exhaust) carry `appliesTo.powertrains: ["ICE", "Hybrid"]`, so an EV-only profile does not inherit them. Every `ev_hybrid` overlay void is scoped too: the high-voltage cards carry `["Hybrid", "EV"]` and the front trunk card `["EV"]`, so a Hybrid profile without an EV powertrain gets no front trunk card. The baseline guide pages show every baseline void.
+- Choosing a powertrain on a vehicle page takes the spots whose `appliesTo.powertrains` leave it out off the screen. Print always includes every card.
+- Every card is linkable as `#<void-id>` (unique per page, X5); `#zone-<zoneId>` opens the first spot in that zone.
+- Spots are numbered front to rear (`layOutSpots` in `src/lib/spots.ts`): the order of the Previous and Next arrows, and the numbers on the printed sheet.
 
 ## 6. Hazard and zone metadata (code contract)
 
@@ -388,14 +390,18 @@ resolve(profile):
 // src/lib/hazards.ts
 export const HAZARDS: Readonly<Record<SafetyHazard, {
   label: string;
-  shortLabel: string;                    // for the profile pages' rows and pins, e.g. "Possible sharps"
   severity: 1 | 2 | 3 | 4 | 5 | 6 | 7;  // §3.2
   tone: "danger" | "warning" | "none";   // banner colour: red for severity 1–3, amber for 4–6
-  caution: string;                       // standard copy, shown on every card with this hazard
+  caution: string;                       // standard copy, printed on every card with this hazard
 }>>;
+
+/** The one warning line on screen: null without an airbag, high-voltage, fuel or hot-part hazard. */
+export function hazardLine(hazards, accessLevel): { kind: "voltage" | "alert"; names: string; text: string } | null;
 ```
 
-Caution copy (needs maintainer review):
+**Warning line** (on screen): the serious hazards of the void by severity, then what not to do about the most severe. "Airbag here. Don't pry or unplug.", "High voltage. Look, don't touch.", "High voltage nearby. Don't touch orange cables." when the spot opens by hand, "Fuel lines. No prying, no sparks.", "Hot parts. Let them cool.". `kind` picks a bolt or a triangle. The spot's name on the drawing has the same icon, and names the hazards for screen readers. `blind_reach_sharps` and `sharp_sheet_metal` give no line: the steps and the printed banner cover them.
+
+Caution copy, for the printed banner (needs maintainer review):
 
 | Hazard | Caution |
 |---|---|
@@ -409,9 +415,12 @@ Caution copy (needs maintainer review):
 
 Zone, category, access, tool, verification, origin and body-type labels live in `src/lib/labels.ts`.
 
-**Schematic contract** (`src/lib/diagram.ts`, `src/components/VehicleDiagram.tsx`, on guide pages): a top-down, not-to-scale layout per body type with the front at left. Each zone is one keyboard-operable group (`role="button"`, `aria-pressed`) of one or more shapes, with a badge showing its card count. A decorative top layer draws a one-word label per zone (`ZONE_DIAGRAM_LABELS`; placed by `diagramLayout().labels`: below the badge, above the body for doors, below the rear for the underbody) and, beside the badge, a marker for the zone's most severe hazard among the cards shown (`topHazardByZone`): a solid triangle for danger hazards, an outline triangle for cautions, none for `none_noted`. The marker is a shape, so it survives grayscale print. The zone's accessible name carries the same facts, for example "Dash & console: 1 inspection area. Most severe hazard: Airbag / SRS". `ev_hybrid` uses the sedan layout (or the vehicle's own body type) plus a decorative hatched high-voltage band labeled "HV". Paint order is zone shapes, the band, count badges, then labels and markers, so the band never covers a badge; each zone keeps an invisible hit area under its badge, and no zone drawn later covers any part of another zone's badge (the center console ends short of the cabin badge), so a click anywhere on a badge selects its zone. Tests check both on every body type, and that the "HV" label stays inside the band and clear of every badge, label and marker. Tests assert that every body type has all six zones inside the view box, with large main regions, and that each zone's shapes together span at least 44 px both ways at 320 px wide; a door strip or bumper alone is narrower. On phones the zone chips beside the diagram are the 44 px touch targets.
+**Drawing contract** (`src/lib/vehicle-bodies.ts`, `src/lib/spots.ts`, `src/components/CarDrawing.tsx`, `src/components/SpotStage.tsx`, on vehicle and guide pages): one vehicle per body type, seen from above with the front at the top, not to scale. `ev_hybrid` uses the sedan in its own color.
 
-**Pinned schematic contract** (`src/lib/pins.ts`, `src/components/PinnedSchematic.tsx`, on profile pages): the same layout and six zone buttons, in a taller view box with a row of pins above the vehicle (passenger side) and one below. Each pin is an `<a href="#<void-id>">` with a 154-unit square target (44 px at the 288 px a 320 px screen leaves), a number, a hazard marker and a line to its spot. Pins with one side go to that side, up to the ten it holds; the rest go to the side with fewer. A side with more than six pins alternates them between a near and a far row, and a far pin's line runs straight in between the near pins; that makes room for 20 (`MAX_PINS`). Targets never overlap. A pin for both sides or two areas joins its spots with one line. `not_stated` draws the pin dashed and its spot hollow, on the center line, or on both doors. Tests check spacing, order and bounds for every body type.
+- `layOutSpots(voids, bodyType)` gives each void its boxes from `pin.area`, `pin.otherArea` and `pin.side`, a side of the drawing for its name, and a row. Voids that would be drawn in the same place divide it, whichever of their two areas it is. A box for a `not_stated` side is centered, or on both doors, and on a vehicle dashed. The build fails when a side has more than 10 names or a place too many spots to press.
+- Names stand on `LABEL_ROWS` rows as tall as the drawing, at least `LABEL_STEP` units apart: 44 px on a 320 px screen. A name goes to the side its spot is on; the rest go to the side with fewer. The view grows when a side has more names than the vehicle is long. That makes room for `MAX_SPOTS` (20).
+- Each name is an `<a href="#<void-id>">`, the keyboard and screen-reader control; the drawing itself is `aria-hidden`, and pressing a mark does the same as its name. Marks are grouped in one `<g data-zone="…">` per zone, larger ones first so a small one is never covered.
+- Tests check, for every body type, area and side, that boxes stay inside the body, and for every committed page that names keep their distance and follow the spots front to rear.
 
 ## 7. Build outputs and data version
 
@@ -453,7 +462,7 @@ export const compact = (s: string) =>
 
 - Names are indexed in compact form, so `F-150`, `f 150` and `f150` all hit `f150`, and `CR-V`, `cr v` and `crv` all hit `crv`. No alias is needed for these.
 - Aliases come from `content/aliases.json` (§4.9). They are mainly for slang and abbreviations that normalization cannot produce: make `chevrolet` ← `chevy`; baseline `pickup` ← `truck`; baseline `ev_hybrid` ← `electric`, `phev`. Common spellings that normalization already covers (`f150`, `crv`) may be listed as documentation, but an alias identical to its target's name is rejected (X8).
-- **Query processing** (`parseQuery` in `src/lib/search.ts`): the query is lowercased, accents and punctuation are stripped, and it is split into words. A word matching `^(19|20)\d{2}$` within the model-year range becomes the year filter. A word of 4+ letters without digits that is not, and does not begin, any indexed word is corrected when swapping one pair of neighboring letters gives an indexed word ("grnad" → "grand"; `correctSwap`). An entry then matches when it matches **every** word, or the words joined into one compacted string (in `keys` or `names`, exact or as a prefix, never fuzzy: "f 150", "rav 4", "town and country"), or, when the first one or two words are a make name or make alias, the rest joined up within that make ("chevy silverado 1500"). So "dodge charger" never lists another Dodge's profile. When nothing matches, the longest runs of neighboring words that do match are used, so words the catalog does not know (trims, colors) never hide a model ("grand caravan sxt", "dodge ram 1500"); a run naming only a make never counts. Failing that ("dodge dart", a model not in the registry), the query falls back to make and body-type guide entries only, never to a vehicle profile. With a year, `vehicle` entries whose range does not contain it are dropped; a matching model then carries a note ("No verified profile for 2009. Profiles cover 2011–2020.").
+- **Query processing** (`parseQuery` in `src/lib/search.ts`): the query is lowercased, accents and punctuation are stripped, and it is split into words. A word matching `^(19|20)\d{2}$` within the model-year range becomes the year filter. A word of 4+ letters without digits that is not, and does not begin, any indexed word is corrected when swapping one pair of neighboring letters gives an indexed word ("grnad" → "grand"; `correctSwap`). An entry then matches when it matches **every** word, or the words joined into one compacted string (in `keys` or `names`, exact or as a prefix, never fuzzy: "f 150", "rav 4", "town and country"), or, when the first one or two words are a make name or make alias, the rest joined up within that make ("chevy silverado 1500"). So "dodge charger" never lists another Dodge's profile. When nothing matches, the longest runs of neighboring words that do match are used, so words the catalog does not know (trims, colors) never hide a model ("grand caravan sxt", "dodge ram 1500"); a run naming only a make never counts. Failing that ("dodge dart", a model not in the registry), the query falls back to make and body-type guide entries only, never to a vehicle profile. With a year, `vehicle` entries whose range does not contain it are dropped; a matching model then carries a note ("No page for 2009. We have 2011–2020.").
 
 ### 8.3 MiniSearch options
 
@@ -477,19 +486,19 @@ The dataset is plain JSON built at build time and passed as props to the home pa
 
 | Route | Generated from | Shows |
 |---|---|---|
-| `/` | — | Omnibox search, Make → Model → Year picker, six body-type guide cards, verified profile list with body-type filter chips and powertrain badges |
-| `/about/` | all content (counts) | About and data integrity (PRD FR-9): knowledge model, card badges, verification levels, sourcing policy, data version and coverage counts, scope, privacy, disclaimer, licenses |
-| `/baselines/[bodyType]/` | the 6 baselines | Body-type guide: diagram, filters, cards |
-| `/vehicles/[make]/[model]/[gen]/` | vehicle profiles | Profile page; `[gen]` = file basename, e.g. `2011-2020-gen5` |
+| `/` | — | Search, the six body types, the makes, and the vehicles of the one chosen (`#suv`, `#make-<make>`) |
+| `/about/` | all content (counts) | About and sources (PRD FR-9): disclaimer, then closed sections: knowledge model, where a card comes from, verification levels, sourcing policy, data version and coverage counts, scope, privacy, licenses |
+| `/baselines/[bodyType]/` | the 6 baselines | Body-type guide: drawing and cards |
+| `/vehicles/[make]/[model]/[gen]/` | vehicle profiles | Vehicle page: drawing and cards; `[gen]` = file basename, e.g. `2011-2020-gen5` |
 | `/manifest.webmanifest`, `/sw.js`, `/icon.svg`, `/icon-192.png`, `/icon-512.png`, `/apple-touch-icon.png` | — | PWA |
 | `/sitemap.xml` | `src/app/sitemap.ts` (`force-static`) | Home, About, the 6 guides and every profile, under `NEXT_PUBLIC_SITE_URL`; empty when that is unset |
 | `/robots.txt`, `/_headers` | `public/` | Crawler rules (allow all); edge security headers for Cloudflare Pages and Netlify |
 
-The home page search and picker cover what per-make and per-model pages would show. Unknown paths get the app's own 404 page.
+The home page covers what per-make and per-model pages would show. Unknown paths get the app's own 404 page.
 
-Deep links: `#<void-id>` for a card and `#zone-<zoneId>` for a zone, on guide and profile pages; `#inspection-diagram` returns to the schematic.
+Deep links: `#<void-id>` for a card and `#zone-<zoneId>` for a zone's first card, on guide and vehicle pages.
 
-Profile pages serialize only their model-specific (vehicle and platform) cards. The baselines are in the client JavaScript instead, one script per body type with its guide and the EV/Hybrid overlay (`src/lib/guides/`). `VehicleInspection` loads the page's one (`loadGuideFiles` in `src/lib/baseline-voids.ts`) and `PinnedInspectionView` adds the inherited guide cards with `resolveGuideVoids` from `src/lib/resolve.ts`, the same function the build uses, so the static HTML still holds every card. If that script does not arrive, the page stays as its static HTML and tries again. Guide pages serialize their own cards and load none of it. Every dynamic route uses `generateStaticParams` with `dynamicParams = false`.
+Vehicle pages serialize only their own (vehicle and platform) cards. The baselines are in the client JavaScript instead, one script per body type with its guide and the EV/Hybrid overlay (`src/lib/guides/`). `GuideSheet` loads the page's one (`loadGuideFiles` in `src/lib/baseline-voids.ts`) and renders the inherited cards for print with `resolveGuideVoids` from `src/lib/resolve.ts`, the same function the build uses, so the static HTML still holds every card. If that script does not arrive, the page stays as its static HTML, where names still open their cards as links, and tries again. Guide pages serialize their own cards and load none of it. Every dynamic route uses `generateStaticParams` with `dynamicParams = false`.
 
 ## 10. Validation
 
@@ -507,18 +516,18 @@ Besides the rule codes below, reports use:
 | # | Rule |
 |---|---|
 | V1 | Objects are `.strict()`: unknown keys fail (catches typos) |
-| V2 | `schemaVersion === 2` |
+| V2 | `schemaVersion === 3` |
 | V3 | `safetyHazards`: at least 1, unique; `none_noted` only on its own |
 | V4 | `verificationLevel` is compatible with the type of `source` and of every `additionalSources` entry (§3.9) |
 | V5 | `Source`: `oem_*` / `general_reference` have `url` or `reference` and no `noteId`; `field_note` has `noteId` and no `url`; URLs are `https://` |
 | V6 | `fastenerNotes` only when `verificationLevel === "oem_documented"` |
-| V7 | `appliesTo.years.start ≤ end`; `tools` unique; void `id`s unique in the file |
+| V7 | `appliesTo.years.start ≤ end`; `tools` unique; void `id`s unique in the file, and clear of the page's own anchors (`main`, `theme-init`, `zone-…`, `name-…`, `…-name`) |
 | V8 | Baselines: `zones` has all six keys; every void is `general_anatomy`; every zone of a body baseline has ≥ 1 void, while the `ev_hybrid` overlay needs ≥ 1 void overall (it covers only zones with typical high-voltage parts, and its zone overviews say where there is nothing to add); `overlay` present only and always on `ev_hybrid`; body baselines have `silhouette === id` |
 | V9 | Platforms and vehicles: every void is `oem_documented` or `community_verified` |
 | V10 | Vehicles: `powertrains` unique; `yearEnd` is `null` or ≥ `yearStart`; `identitySources` are all `oem_*`; `appliesTo.powertrains` ⊆ `powertrains`; `appliesTo.years` inside the generation range; `excludedPlatformVoids` only with `platformId` |
 | V11 | Aliases: each entry targets exactly one of a make, a make + model, or a baseline |
 | V12 | One citation per document: within one void, no two of `source` and `additionalSources` share a URL. URLs are compared after parsing, ignoring the `#fragment` and the case of the host. Merge a repeat into one citation whose `reference` lists every section and page (for example `"Storage, p. 12; Airbags, p. 64"`, within the 120-character limit). The error names the void id and the repeated URL |
-| V13 | `pin.area` belongs to the void's `zone` and has that `side` (§3.10); `pin.otherArea`, if any, is another area of the same zone; no `pin` on a `general_anatomy` void |
+| V13 | `pin.area` belongs to the void's `zone` and has that `side` (§3.10); `pin.otherArea`, if any, is another area of the same zone |
 
 ### 10.2 Cross-file
 
@@ -534,7 +543,7 @@ Besides the rule codes below, reports use:
 | X8 | Registry: unique make ids; model ids and `compact()`ed model names unique within a make. Names (makes, models, baselines) must keep at least one letter or digit after `compact()`, and two makes, or two baselines, may not share a compacted name. The same model name under two different makes is allowed. `aliases.json`: every alias points to an existing make, model or baseline; after `compact()` it is not empty, not shared with another alias, and not equal to a different make's, model's or baseline's name; and it is not identical (ignoring case) to its own target's name |
 | X9 | PII guard on the raw JSON of every file, including files that fail their schema, and on the raw text of invalid JSON. String values, numbers and object keys must not contain a VIN-like token (17 of `[A-HJ-NPR-Z0-9]`, case-insensitive, with at least one digit, not inside a longer alphanumeric run), an email address, or a North American phone number (separated, `(555) 123-4567`, or 10 bare digits). Reports name the kind and location of a match, never the matched text; PII-like keys show as `<redacted key>`. There is no allowlist: if a legitimate OEM part or document number trips X9, raise it in review |
 | X10 | Warning (not error): a platform that no profile references |
-| X11 | Every void a profile shows from itself and its platform (minus `excludedPlatformVoids`) has a `pin`, and there are at most 20: what fits around the schematic (`MAX_PINS`) |
+| X11 | The spots on one page fit its drawing, at most 20 (`MAX_SPOTS`): a baseline's own, or a profile's with its platform's (minus `excludedPlatformVoids`) |
 
 ## 11. Examples (illustrative only, not content)
 
@@ -547,6 +556,8 @@ Besides the rule codes below, reports use:
   "zone": "cargo_trunk_quarters",
   "category": "oem_storage",
   "locationPath": ["Trunk", "Under the floor cover", "Spare tire well"],
+  "pin": { "area": "cargo_area", "side": "center", "label": "Spare tire well" },
+  "brief": "Lift the trunk floor cover.",
   "summary": "Recessed well under the trunk floor cover that holds the spare tire or inflator kit.",
   "safetyHazards": ["blind_reach_sharps", "sharp_sheet_metal"],
   "accessLevel": "no_tools",
@@ -575,7 +586,7 @@ Besides the rule codes below, reports use:
 
 ```json
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "example-make/example-model/2019-2024-gen3",
   "make": "example-make",
   "model": "example-model",
@@ -600,6 +611,7 @@ Besides the rule codes below, reports use:
       "category": "oem_storage",
       "locationPath": ["Cargo area", "Floor", "Underfloor bin"],
       "pin": { "area": "cargo_area", "side": "not_stated", "label": "Underfloor bin" },
+      "brief": "Lift the cargo floor panel, then the bin liner.",
       "summary": "OEM storage bin under the rear cargo floor panel.",
       "safetyHazards": ["blind_reach_sharps"],
       "accessLevel": "no_tools",
@@ -629,7 +641,7 @@ Besides the rule codes below, reports use:
 
 ```jsonc
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "example-platform",
   "name": "Example Platform",
   "description": "Shared unibody platform used by several Example Motor Co. crossovers.",
@@ -645,7 +657,7 @@ Besides the rule codes below, reports use:
 
 ```jsonc
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "makes": [
     { "id": "chevrolet", "name": "Chevrolet", "models": [] },          // no models listed yet
     {
@@ -661,7 +673,7 @@ Besides the rule codes below, reports use:
 
 ```jsonc
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "aliases": [
     { "alias": "chevy", "make": "chevrolet" },                      // slang → make
     { "alias": "f150", "make": "ford", "model": "f-150" },          // spelling → model (compact() also covers it)
@@ -674,4 +686,4 @@ Besides the rule codes below, reports use:
 
 - Adding an optional field does not change `schemaVersion`.
 - A breaking change (renaming or removing a field, changing an enum, tightening a rule that existing content fails) bumps `schemaVersion`, adds `docs/migrations/NNNN-<name>.md`, migrates every content file in the same PR, and updates this document.
-- Changing `ZoneId` or `SafetyHazard` is always breaking. It must also update the SVG schematics, `src/lib/labels.ts` / `src/lib/hazards.ts`, the print stylesheet, and PRD.md.
+- Changing `ZoneId` or `SafetyHazard` is always breaking. It must also update the SVG drawing, `src/lib/labels.ts` / `src/lib/hazards.ts`, the print stylesheet, and PRD.md.

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "honda/ridgeline/2017-present-gen2",
   "make": "honda",
   "model": "ridgeline",
@@ -77,6 +77,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Pull the lever. Locked? Use the built-in key.",
       "summary": "Lockable glove box in the instrument panel. It opens with its lever and locks with the built-in key. The trunk main switch, which disables the release button on the In-Bed Trunk lid, is inside it.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -136,6 +137,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Press the button on the lid. Some lids then slide back.",
       "summary": "Storage compartment in the console between the front seats. The 2017 and 2023 manuals describe a lid that unlocks with a button and slides rearward, a sliding tray, and a USB port and an accessory power socket inside; the 2024 manual says to press the button to open the compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -202,6 +204,7 @@
         "side": "both",
         "label": "Under the rear seat"
       },
+      "brief": "Raise the armrest, pull the handle, lift each cushion until it locks.",
       "summary": "Storage space under the rear seat. The left and right rear cushions lift independently and lock against the back support to make room for cargo; each cushion's leg retracts as it rises. Honda's 2017 press kit lists 2.9 cu ft of rear under-seat storage.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -265,6 +268,7 @@
         "side": "both",
         "label": "Door pockets"
       },
+      "brief": "On the lower inner panels of the front and rear doors.",
       "summary": "Pockets on the lower section of the front and rear inner door panels, which carry the door-side beverage holders.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -316,6 +320,7 @@
         "side": "not_stated",
         "label": "Interior fuse box"
       },
+      "brief": "Under the dashboard. A label on the side panel shows the fuse positions.",
       "summary": "Interior fuse box located under the dashboard, with fuse positions shown on a label on the side panel. Its fuse chart includes an SRS circuit.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -374,6 +379,7 @@
         "side": "not_stated",
         "label": "In-Bed Trunk"
       },
+      "brief": "Unlock the doors, push up the lid button. Or open the tailgate and use the key.",
       "summary": "Lockable, washable trunk under the pickup bed floor (7.3 cu ft per Honda). The lid opens with the release button on the lid once the doors are unlocked, or with the key after swinging open the tailgate. It has a drain plug, three grocery-bag hooks at the back and an inside emergency release lever.",
       "safetyHazards": [
         "hot_components",
@@ -444,6 +450,7 @@
         "side": "not_stated",
         "label": "Spare tire tray"
       },
+      "brief": "Pull-out tray in the In-Bed Trunk, with the jack strapped to it.",
       "summary": "The compact spare, jack and tools are stored in the In-Bed Trunk. The spare sits on a pull-out tire tray held by two holding bolts, with the jack strapped to the tray. A wing bolt secures a tool box and spacer cone that come off before the spare; the tool box holds the spacer washer and the refueling funnel.",
       "safetyHazards": [
         "hot_components"
@@ -511,6 +518,7 @@
         "side": "not_stated",
         "label": "In-Bed Box"
       },
+      "brief": "In the bed side lining. With the vehicle off, turn the knobs left and open the lid.",
       "summary": "Lidded box in the pickup bed, opened by turning its knobs to the left. On equipped models it houses the 115-volt AC power outlet; Honda's 2017 press kit places that outlet in the right side lining pocket, which has a hinged lid.",
       "safetyHazards": [
         "blind_reach_sharps"

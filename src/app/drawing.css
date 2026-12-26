@@ -1,0 +1,322 @@
+/*
+ * The drawn vehicles (CarDrawing), the spots on them with their names at both sides (SpotStage), and
+ * the card of the chosen spot (SpotCard). Classes, not style attributes: the Content-Security-Policy
+ * allows no inline styles.
+ */
+
+:root {
+  --car-floor: #f3f4f3;
+  --car-seat: #b9c0c6;
+  --car-seat-high: #cfd5d9;
+  --car-trim: #dfe3e5;
+  --car-tyre: #2a2e33;
+}
+
+.dark {
+  --car-floor: #262b32;
+  --car-seat: #626b77;
+  --car-seat-high: #7c8693;
+  --car-trim: #3b434d;
+  --car-tyre: #4a535e;
+}
+
+/* One paint per body type. The same in both themes. */
+.paint-sedan {
+  --paint: #b5533f;
+  --paint-shade: #8d3d2e;
+}
+
+.paint-suv {
+  --paint: #4f8a6b;
+  --paint-shade: #386750;
+}
+
+.paint-pickup {
+  --paint: #3f77b5;
+  --paint-shade: #2c5889;
+}
+
+.paint-minivan {
+  --paint: #7d6bb0;
+  --paint-shade: #5e4f8b;
+}
+
+.paint-cargo_van {
+  --paint: #dfe2e2;
+  --paint-shade: #b4babc;
+}
+
+.paint-ev_hybrid {
+  --paint: #e8e6df;
+  --paint-shade: #bdbab0;
+}
+
+.car-shadow { fill: var(--cs-shadow); }
+.car-tyre { fill: var(--car-tyre); }
+.car-paint { fill: var(--paint); }
+.car-shade { fill: var(--paint-shade); }
+.car-crease { fill: none; stroke: var(--paint-shade); stroke-width: 5; }
+.car-glass { fill: #9dc5d3; }
+.car-floor { fill: var(--car-floor); }
+.car-trim { fill: var(--car-trim); }
+.car-rib { fill: none; stroke: var(--car-trim); stroke-width: 6; }
+.car-seat { fill: var(--car-seat); }
+.car-seat-back { fill: var(--car-seat); stroke: var(--car-floor); stroke-width: 2.5; }
+.car-seat-high { fill: var(--car-seat-high); }
+.car-seat-line { fill: none; stroke: var(--car-seat); stroke-width: 4; }
+.car-wheel { fill: none; stroke: var(--car-seat-high); stroke-width: 7; }
+.car-headlight { fill: #fff3cf; }
+.car-taillight { fill: #e2463a; }
+.car-bolt { fill: #ffa63d; stroke: #262b32; stroke-width: 5; stroke-linejoin: round; }
+
+/*
+ * The stage: names, drawing, names. The drawing's box is exactly as wide as its column and the names
+ * stand on LABEL_ROWS rows as tall as it, so each line meets its name at every size.
+ */
+.spot-stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 42% minmax(0, 1fr);
+  /* On a phone the names use most of the page's own margin. */
+  margin-inline: -8px;
+}
+
+.spot-drawing {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.spot-names {
+  /* As tall as the drawing, whatever the names need: without this, 120 rows would each grow to fit one. */
+  contain: size;
+  display: grid;
+  grid-template-rows: repeat(120, minmax(0, 1fr));
+}
+
+.spot-names > li {
+  align-self: center;
+}
+
+.spot-name {
+  --spot: var(--cs-accent);
+  position: relative;
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  border-radius: 10px;
+  background-color: var(--cs-surface);
+  padding: 2px 6px;
+  font-size: 0.8125rem;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.spot-name[data-kind="voltage"] {
+  --spot: var(--cs-warn);
+}
+
+.spot-names[data-side="left"] .spot-name {
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.spot-name:hover {
+  background-color: var(--cs-raised);
+}
+
+.spot-name[aria-current] {
+  background-color: var(--spot);
+  color: var(--cs-accent-ink);
+}
+
+/* On a phone the hazard mark sits on the name's outer corner, clear of the words. */
+.spot-mark {
+  position: absolute;
+  top: -7px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--cs-bg);
+  padding: 3px;
+}
+
+.spot-names[data-side="left"] .spot-mark { left: -5px; }
+.spot-names[data-side="right"] .spot-mark { right: -5px; }
+
+.mark-voltage { color: var(--cs-warn); }
+.mark-alert { color: var(--cs-danger); }
+
+.spot-shape {
+  --spot: var(--cs-accent);
+  fill: var(--spot);
+  fill-opacity: 0.22;
+  stroke: var(--spot);
+  stroke-width: 2.6;
+  transition: fill-opacity 0.15s;
+}
+
+[data-kind="voltage"] > .spot-shape { --spot: var(--cs-warn); }
+.spot-shape[data-side-unknown] { stroke-dasharray: 8 6; }
+.spot { cursor: pointer; }
+.spot:hover > .spot-shape { fill-opacity: 0.45; }
+
+.spot-line {
+  fill: none;
+  stroke: var(--cs-muted);
+  stroke-width: 1.4px;
+  opacity: 0.6;
+  vector-effect: non-scaling-stroke;
+}
+
+.spot-dot { fill: var(--cs-ink); }
+
+[data-current] > .spot-shape { fill-opacity: 0.92; stroke-width: 4; }
+[data-current] > .spot-line { stroke: var(--cs-accent); stroke-width: 2.6px; opacity: 1; }
+[data-current][data-kind="voltage"] > .spot-line { stroke: var(--cs-warn); }
+
+/* The narrowest phones: three lines of a name still fit in 44 px. */
+@media (max-width: 23.49rem) {
+  .spot-name {
+    padding: 2px 5px;
+    font-size: 0.75rem;
+    letter-spacing: -0.03em;
+    line-height: 1.1;
+  }
+
+  .spot-mark { top: -10px; }
+}
+
+@media (min-width: 40rem) {
+  .spot-stage {
+    margin-inline: 0;
+    /* At least 29rem: ten names a side at 44 px (MAX_NAMES_PER_SIDE in src/lib/spots.ts). */
+    --stage-height: clamp(29rem, min(100dvh - 11.5rem, 58vw), 46rem);
+    grid-template-columns: minmax(0, 12.5rem) auto minmax(0, 12.5rem);
+    justify-content: center;
+  }
+
+  .spot-drawing {
+    width: auto;
+    height: var(--stage-height);
+  }
+
+  .spot-name {
+    gap: 8px;
+    border-radius: 12px;
+    padding: 4px 11px;
+    font-size: 0.875rem;
+    letter-spacing: normal;
+    line-height: 1.18;
+  }
+
+  .spot-mark {
+    position: static;
+    flex: none;
+    width: 18px;
+    height: 18px;
+    background-color: transparent;
+    padding: 0;
+  }
+
+  .spot-names[data-side="left"] .spot-mark { order: -1; margin-right: auto; }
+  .spot-names[data-side="right"] .spot-mark { margin-left: auto; }
+  .spot-name[aria-current] .spot-mark { color: var(--cs-accent-ink); }
+}
+
+@media (min-width: 72rem) {
+  .spot-name { font-size: 0.9375rem; }
+}
+
+/*
+ * One card on screen: the chosen spot's. Until the page's script runs, the address picks it
+ * (#<spot id>), so links and presses work from the start.
+ */
+@media screen {
+  .spot-card:not([data-current]) { display: none; }
+  .spot-explorer:not([data-live]) .spot-card:target { display: block; }
+  .spot-explorer:not([data-live]):has(.spot-card:target) .spot-card[data-current]:not(:target) { display: none; }
+}
+
+/* A link to a card opens the page at its top, drawing and card together. */
+.spot-card { scroll-margin-top: 100vh; }
+
+/* Phones: the card is a sheet at the bottom of the screen, under the drawing. Not on a very short screen. */
+@media screen and (max-width: 63.99rem) and (min-height: 30rem) {
+  .spot-cards {
+    position: sticky;
+    bottom: var(--cs-prompt-height);
+    z-index: 10;
+  }
+
+  .spot-card {
+    max-height: calc(72dvh - var(--cs-prompt-height));
+    overflow-y: auto;
+  }
+
+  /* An open card scrolls on its own; on a short one a swipe moves the page. */
+  .spot-card:has(details[open]) { overscroll-behavior: contain; }
+
+  html:has(.spot-cards) { scroll-padding-bottom: calc(var(--cs-prompt-height) + 17rem); }
+  html:has(.spot-card[data-current] details[open]) { scroll-padding-bottom: calc(72dvh + 1rem); }
+}
+
+@media print {
+  :root,
+  .dark {
+    --car-floor: #ffffff;
+    --car-seat: #d0d0d0;
+    --car-seat-high: #e2e2e2;
+    --car-trim: #ececec;
+    --car-tyre: #8a8a8a;
+  }
+
+  [class*="paint-"] {
+    --paint: #f1f1f1;
+    --paint-shade: #d5d5d5;
+  }
+
+  .spot-stage {
+    grid-template-columns: 48mm auto 48mm;
+    margin-inline: 0;
+    break-inside: avoid;
+    filter: grayscale(1);
+  }
+
+  .spot-drawing {
+    width: auto;
+    height: 118mm;
+  }
+
+  .spot-name,
+  .spot-name[aria-current] {
+    min-height: 0;
+    background: none;
+    transition: none;
+    padding: 0 2mm;
+    color: #000000;
+    font-size: 8.5pt;
+    text-decoration: none;
+  }
+
+  .spot-mark,
+  .spot-name[aria-current] .spot-mark {
+    position: static;
+    flex: none;
+    order: 0;
+    width: 3.2mm;
+    height: 3.2mm;
+    margin: 0 1mm;
+    background: none;
+    padding: 0;
+    color: #000000;
+  }
+
+  /* Paper has no choice: every spot looks the same. */
+  .spot > .spot-shape { fill-opacity: 0.18; stroke-width: 2.6; }
+  .spot > .spot-line { stroke: #000000; stroke-width: 0.8px; opacity: 1; }
+}

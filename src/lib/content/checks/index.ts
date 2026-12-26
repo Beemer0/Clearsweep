@@ -3,7 +3,7 @@ import { checkRegistryAndAliases } from "./aliases";
 import { checkBaselines } from "./baselines";
 import { checkFileIds } from "./file-ids";
 import { checkGenerationOverlap } from "./generations";
-import { checkPins } from "./pins";
+import { checkSpots } from "./spots";
 import { checkPlatformReferences, checkRegistryReferences } from "./references";
 import { checkVoidAnchors } from "./void-ids";
 
@@ -17,7 +17,7 @@ export function crossValidate(content: ContentSet): CrossCheckResult {
     { errors: checkGenerationOverlap(content), warnings: [] },
     { errors: checkRegistryAndAliases(content), warnings: [] },
     { errors: checkVoidAnchors(content), warnings: [] },
-    { errors: checkPins(content), warnings: [] },
+    { errors: checkSpots(content), warnings: [] },
   ];
   return {
     errors: results.flatMap((result) => result.errors),

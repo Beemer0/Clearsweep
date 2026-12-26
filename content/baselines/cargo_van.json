@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "cargo_van",
   "name": "Cargo Van",
   "description": "General anatomy for cargo vans: a cab with front seats and an open cargo area behind them, often separated by a cargo barrier.",
@@ -48,6 +48,12 @@
         "Engine compartment",
         "Firewall and cowl"
       ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay and firewall"
+      },
+      "brief": "The wall between the engine and the cabin.",
       "summary": "The firewall separates the engine compartment from the passenger compartment; the cowl is the area at the base of the windshield.",
       "safetyHazards": [
         "hot_components",
@@ -105,6 +111,12 @@
         "Passenger side",
         "Glove compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
+      "brief": "Open it by its handle.",
       "summary": "A storage compartment built into the dashboard over the front passenger's footwell.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -158,6 +170,12 @@
         "Between front seats",
         "Center console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Open each lid and tray by hand.",
       "summary": "The center console runs between the front seats over the transmission tunnel and often includes storage compartments and cupholders.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -203,6 +221,12 @@
         "Driver side",
         "Lower instrument panel"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Lower dash, driver side"
+      },
+      "brief": "The space behind and below the lower dash.",
       "summary": "Space behind and below the lower instrument panel. Many vehicles mount a driver knee airbag in the lower instrument panel on the driver side.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -257,6 +281,12 @@
         "Seats",
         "Under and around seat bases"
       ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Under the seats"
+      },
+      "brief": "Look under and around each seat with a light.",
       "summary": "Spaces under and around the seats. Front side airbags are commonly mounted in the seat frames of the driver and front passenger seats.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -313,6 +343,12 @@
         "Roof",
         "Headliner and roof rails"
       ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Headliner and roof rails"
+      },
+      "brief": "Look for a sagging, uneven or lowered roof lining.",
       "summary": "The headliner is a composite covering adhered to the inside of the roof. Curtain airbags are commonly mounted along the roof edge between the front and rear pillars.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -365,6 +401,12 @@
         "Inside each door",
         "Behind the door trim panel"
       ],
+      "pin": {
+        "area": "front_doors",
+        "side": "both",
+        "label": "Inside the doors"
+      },
+      "brief": "The space behind the trim panel of each door.",
       "summary": "A trim panel (door card) covers the inside of each door. The door body holds the retracting window and the latch, and many doors have an anti-intrusion beam spanning their length.",
       "safetyHazards": [
         "sharp_sheet_metal",
@@ -422,6 +464,12 @@
         "Below the door openings",
         "Rocker panels"
       ],
+      "pin": {
+        "area": "rockers",
+        "side": "both",
+        "label": "Rocker panels"
+      },
+      "brief": "The body section below the door openings.",
       "summary": "The rocker is the body section below the base of the door openings.",
       "safetyHazards": [
         "sharp_sheet_metal",
@@ -467,6 +515,12 @@
         "Cargo area",
         "Floor, walls and roof"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Cargo area"
+      },
+      "brief": "Light the floor, wall panels and roof.",
       "summary": "Cargo vans leave the space behind the front seats open for goods.",
       "safetyHazards": [
         "sharp_sheet_metal",
@@ -514,6 +568,12 @@
         "Front wall",
         "Barrier behind the front seats"
       ],
+      "pin": {
+        "area": "cargo_front",
+        "side": "not_stated",
+        "label": "Cargo barrier"
+      },
+      "brief": "Many vans have a barrier behind the front seats. Look at it from both sides.",
       "summary": "Many commercial vans have a cargo barrier behind the front seats.",
       "safetyHazards": [
         "sharp_sheet_metal"
@@ -556,6 +616,12 @@
         "Window pillars",
         "A / B pillar trim"
       ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "Window pillars"
+      },
+      "brief": "The roof supports at the windshield and behind the front doors.",
       "summary": "The A pillar supports the roof at the windshield; the B pillar is behind the front door.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -611,6 +677,12 @@
         "Front and rear",
         "Behind the bumper covers"
       ],
+      "pin": {
+        "area": "bumpers",
+        "side": "not_stated",
+        "label": "Behind the bumpers"
+      },
+      "brief": "Behind the plastic covers. Look from the ground with a light.",
       "summary": "Modern bumpers are a plastic outer cover (fascia) over a reinforcement bar and an energy-absorbing core.",
       "safetyHazards": [
         "sharp_sheet_metal",
@@ -661,6 +733,12 @@
         "Underbody",
         "Fuel tank and fuel lines"
       ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "Fuel tank and lines"
+      },
+      "brief": "Under the vehicle. Tank location varies by model.",
       "summary": "The fuel tank and fuel lines are under the vehicle. Tank location varies by model; fuel lines run along the underbody.",
       "safetyHazards": [
         "fuel_lines",
@@ -731,6 +809,12 @@
         "Underbody",
         "Exhaust system"
       ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "Exhaust system"
+      },
+      "brief": "Under the vehicle. It stays hot for minutes after a stop.",
       "summary": "The exhaust system runs under the vehicle. Its components can reach about 400 °C and stay hot for minutes after the vehicle stops.",
       "safetyHazards": [
         "hot_components"

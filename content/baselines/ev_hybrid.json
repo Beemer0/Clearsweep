@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "ev_hybrid",
   "name": "EV / Hybrid",
   "description": "High-voltage overlay for hybrid, plug-in hybrid and electric vehicles. Use it together with the body-type baseline: it adds where high-voltage parts typically sit.",
@@ -57,6 +57,12 @@
         "Front compartment",
         "Power electronics and cabling"
       ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Orange cables, under hood"
+      },
+      "brief": "High-voltage cables have an orange outer covering.",
       "summary": "High-voltage power cables are identified by an orange outer covering.",
       "safetyNote": "A silent vehicle may still be on: confirm it is off and secured per the OEM emergency response guide before inspecting.",
       "inspectionSteps": [
@@ -122,6 +128,12 @@
         "Front compartment",
         "Front trunk"
       ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "center",
+        "label": "Front trunk (frunk)"
+      },
+      "brief": "Some electric vehicles have storage up front.",
       "summary": "Some electric vehicles have a front storage compartment, occasionally called a frunk.",
       "inspectionSteps": [
         "Open the front lid per the owner's manual.",
@@ -168,6 +180,12 @@
         "Center console",
         "Beneath (some models)"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Battery under console"
+      },
+      "brief": "On some models the battery is under the center console.",
       "summary": "On some models the high-voltage battery is under the center console.",
       "inspectionSteps": [
         "A silent vehicle may still be on: confirm it is off and secured per the OEM emergency response guide before inspecting.",
@@ -214,6 +232,12 @@
         "Cabin",
         "Under the rear seat or floor"
       ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Battery, rear seat or floor"
+      },
+      "brief": "Commonly under the rear seats or under the floor.",
       "summary": "High-voltage batteries are commonly mounted under the rear seats or under the floor.",
       "inspectionSteps": [
         "A silent vehicle may still be on: confirm it is off and secured per the OEM emergency response guide before inspecting.",
@@ -270,6 +294,12 @@
         "Luggage compartment",
         "Under or behind the floor or rear seat (some models)"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Battery in cargo area"
+      },
+      "brief": "On some models the battery is in the luggage compartment.",
       "summary": "On some models the high-voltage battery is in the luggage compartment.",
       "inspectionSteps": [
         "A silent vehicle may still be on: confirm it is off and secured per the OEM emergency response guide before inspecting.",
@@ -318,6 +348,12 @@
         "Underbody",
         "Battery pack and cable runs"
       ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "Underbody battery, cables"
+      },
+      "brief": "Under the vehicle. Look from the ground only.",
       "summary": "High-voltage batteries can be mounted in the undercarriage, and orange high-voltage cables run under the vehicle.",
       "inspectionSteps": [
         "A silent vehicle may still be on: confirm it is off and secured per the OEM emergency response guide before inspecting.",

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "nissan/altima/2019-present-gen6",
   "make": "nissan",
   "model": "altima",
@@ -78,6 +78,7 @@
         "side": "not_stated",
         "label": "Under the trunk floor"
       },
+      "brief": "Lift the luggage floor. The spare tire is under the tool storage cover.",
       "summary": "Under the trunk's luggage floor, the jack and wheel nut wrench sit in a tool storage cover. Removing the tool storage cover gives access to the spare tire, which is held down by a clamp.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -139,6 +140,7 @@
         "side": "center",
         "label": "Console box"
       },
+      "brief": "Press in on the lever and raise the lid.",
       "summary": "To open the console box, press in on the lever and raise the lid; to close, push the lid down until the lock latches.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -196,6 +198,7 @@
         "side": "passenger",
         "label": "Glove box"
       },
+      "brief": "Pull the handle. Locked? Use the master key.",
       "summary": "Open the glove box by pulling the handle; the manuals say to keep the lid closed while driving. The 2019 manual describes locking and unlocking it with the master key; the 2027 manual describes no lock.",
       "safetyHazards": [
         "srs_airbag_wiring",

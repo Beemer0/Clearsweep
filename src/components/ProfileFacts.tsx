@@ -4,7 +4,7 @@ import { SourceCitation } from "./SourceCitation";
 
 /**
  * What the profile covers and where that comes from: generation, powertrains, platform, review date
- * and sources. The page keeps it folded under "About this profile".
+ * and sources. The page keeps it folded under "About this page".
  */
 export function ProfileFacts({ entry }: { readonly entry: ProfileEntry }) {
   const { profile } = entry;

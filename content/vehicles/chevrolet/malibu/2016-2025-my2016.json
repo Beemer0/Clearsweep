@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "chevrolet/malibu/2016-2025-my2016",
   "make": "chevrolet",
   "model": "malibu",
@@ -63,6 +63,7 @@
         "side": "passenger",
         "label": "Glove box"
       },
+      "brief": "Pull the handle up.",
       "summary": "The glove box opens by pulling the handle up. The manuals place the front outboard passenger frontal airbag in the passenger side instrument panel and the front outboard passenger knee airbag below the glove box. The passenger compartment air filter is reached behind it (see the air filter card).",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -121,6 +122,7 @@
         "side": "not_stated",
         "label": "Air filter, glove box"
       },
+      "brief": "Open the glove box, free the dampener arm, squeeze the sides to open it further.",
       "summary": "The manuals reach the passenger compartment air filter by opening the glove box completely, disconnecting the door dampener arm and squeezing both sides of the glove box door to open it beyond the stops. The filter is behind a service door held by retainer clips.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -182,6 +184,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Pull up the latch and lift the armrest.",
       "summary": "The center console has storage under the armrest; pull up the latch and lift to open.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -236,6 +239,7 @@
         "side": "not_stated",
         "label": "Spare tire well, trunk"
       },
+      "brief": "Lift the cover. It holds a spare tire or a tire sealant kit.",
       "summary": "Under the trunk cover the manuals describe either a tire sealant and compressor kit in a bag held by a wing nut, or a spare tire held by a retainer nut under the spare tire cover, with the jack and tools stored below the spare in a container. With the kit, there may be no spare tire or tire changing equipment.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -294,6 +298,7 @@
         "side": "driver",
         "label": "12V battery, trunk"
       },
+      "brief": "On the driver side of the trunk. Leave the trim in place.",
       "summary": "On the Malibu Hybrid the manuals put the 12-volt battery in the trunk on the driver side (non-hybrid models have it under the hood). Hybrid vehicles also have a high voltage battery.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -364,6 +369,7 @@
         "side": "not_stated",
         "label": "HV battery air intake"
       },
+      "brief": "Under the rear seat. It draws cooling air from the cabin.",
       "summary": "On the Malibu Hybrid the high voltage battery is cooled with air drawn from the vehicle interior; the manuals put its cold air intake under the rear seat and say not to block the area in front of it. They say high voltage components are identified by labels and not to remove, open, take apart or modify them.",
       "safetyHazards": [
         "ev_high_voltage"

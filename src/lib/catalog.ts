@@ -1,9 +1,10 @@
 import "server-only";
-import { BASELINE_IDS, type BaselineId } from "@/schemas/enums";
+import { BASELINE_IDS, hasHighVoltage, type BaselineId } from "@/schemas/enums";
 import type { Baseline } from "@/schemas/baseline";
 import type { VehicleProfile } from "@/schemas/vehicle";
 import { getContent } from "./content/repository";
-import { formatYears } from "./labels";
+import type { BrowseData } from "./browse";
+import { formatYears, formatYearsShort } from "./labels";
 import type { ContentSet } from "./content/types";
 import { resolveBaselineVoids, resolveModelVoids, resolveProfileVoids, type ResolvedVoid } from "./resolve";
 import { buildSearchDataset, type SearchDataset } from "./search-dataset";
@@ -40,23 +41,18 @@ export interface BaselineEntry {
   readonly voids: readonly ResolvedVoid[];
 }
 
-export interface PickerModel {
-  readonly id: string;
-  readonly name: string;
+/** A registry model, and whether any profile covers it. */
+export interface CatalogModel {
+  readonly make: string;
+  readonly model: string;
   readonly bodyType: BaselineId;
-  readonly profiles: ReadonlyArray<{ readonly id: string; readonly label: string; readonly yearStart: number; readonly yearEnd: number | null }>;
-}
-
-export interface PickerMake {
-  readonly id: string;
-  readonly name: string;
-  readonly models: readonly PickerModel[];
+  readonly hasProfile: boolean;
 }
 
 export interface Catalog {
   readonly profiles: readonly ProfileEntry[];
   readonly baselines: readonly BaselineEntry[];
-  readonly picker: readonly PickerMake[];
+  readonly models: readonly CatalogModel[];
   readonly search: SearchDataset;
 }
 
@@ -92,20 +88,11 @@ function profileEntry(content: ContentSet, profile: VehicleProfile): ProfileEntr
   };
 }
 
-function pickerMakes(content: ContentSet): PickerMake[] {
-  return (content.registry?.data.makes ?? []).map((make) => ({
-    id: make.id,
-    name: make.name,
-    models: make.models.map((model) => ({
-      id: model.id,
-      name: model.name,
-      bodyType: model.bodyType,
-      profiles: content.vehicles
-        .map((file) => file.data)
-        .filter((profile) => profile.make === make.id && profile.model === model.id)
-        .map((profile) => ({ id: profile.id, label: profile.generation.label, yearStart: profile.generation.yearStart, yearEnd: profile.generation.yearEnd })),
-    })),
-  }));
+function registryModels(content: ContentSet): CatalogModel[] {
+  const profiled = new Set(content.vehicles.map(({ data }) => `${data.make}/${data.model}`));
+  return (content.registry?.data.makes ?? []).flatMap((make) =>
+    make.models.map((model) => ({ make: make.name, model: model.name, bodyType: model.bodyType, hasProfile: profiled.has(`${make.id}/${model.id}`) })),
+  );
 }
 
 export function buildCatalog(content: ContentSet): Catalog {
@@ -119,7 +106,7 @@ export function buildCatalog(content: ContentSet): Catalog {
       .map((file) => profileEntry(content, file.data))
       .sort((a, b) => `${a.makeName} ${a.modelName}`.localeCompare(`${b.makeName} ${b.modelName}`)),
     baselines,
-    picker: pickerMakes(content),
+    models: registryModels(content),
     search: buildSearchDataset(content),
   };
 }
@@ -137,4 +124,19 @@ export function findProfile(make: string, model: string, gen: string): ProfileEn
 
 export function findBaselineEntry(id: string): BaselineEntry | undefined {
   return getCatalog().baselines.find((entry) => entry.baseline.id === id);
+}
+
+/** What the home page lists: every profile, and every registry model without one. */
+export function browseData({ profiles, models }: Catalog): BrowseData {
+  return {
+    vehicles: profiles.map(({ profile, makeName, modelName }) => ({
+      id: profile.id,
+      make: makeName,
+      model: modelName,
+      years: formatYearsShort(profile.generation.yearStart, profile.generation.yearEnd),
+      bodyType: profile.bodyType,
+      isElectrified: hasHighVoltage(profile.powertrains),
+    })),
+    unlisted: models.filter(({ hasProfile }) => !hasProfile).map(({ make, model, bodyType }) => ({ make, model, bodyType })),
+  };
 }

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "gm-silverado-sierra-hd-2020",
   "name": "Chevrolet Silverado HD and GMC Sierra HD 2500/3500 (2020–present)",
   "description": "Voids documented with the same wording in the Chevrolet Silverado and GMC Sierra owner manuals for the 2500HD/3500HD generation introduced for 2020 (2020 manuals, which cover the 1500 and 2500/3500 series, and 2027 HD manuals checked). Each void cites both brands' manuals; the battery card also cites the shared 2020 Duramax 6.6L supplement.",
@@ -22,6 +22,7 @@
         "side": "not_stated",
         "label": "Glove boxes"
       },
+      "brief": "Upper: lift the handle or press the button. Lower: pull the handle. Locked? Use the key.",
       "summary": "2020: pull up the handle to open the upper glove box; unlock the lower glove box with the key and pull down on its handle. 2027: pull up the upper handle or, on other trims, press the button to the left of the upper glove box; pull the lower glove box handle from the side; the mechanical key in the remote key locks and unlocks it.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -93,6 +94,7 @@
         "side": "center",
         "label": "Center console or seatback"
       },
+      "brief": "Bucket seats: press the latch and lift. Bench: pull the strap on the center seatback.",
       "summary": "With a bench seat, pull the strap on the side of the center seatback to reach its storage area and cupholders; bench storage, if equipped, opens by pressing the latch and lifting. With bucket seats, press the latch and lift to open the center console.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -163,6 +165,7 @@
         "side": "center",
         "label": "Front center seat storage"
       },
+      "brief": "Unlock it with the key, press the latch and lift.",
       "summary": "If equipped with front center seat storage, unlock it with the ignition key (2027: the mechanical key in the remote key), press the latch and lift to open.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -237,6 +240,7 @@
         "side": "not_stated",
         "label": "Rear seat storage door"
       },
+      "brief": "Pull the tab to open it. Push the door closed.",
       "summary": "There may be storage in the rear seat, opened by pulling a tab; push the storage door to close it. The door must be closed before child restraints are installed.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -309,6 +313,7 @@
         "side": "not_stated",
         "label": "Under the rear seat"
       },
+      "brief": "Lift up on the seat bench. Push it toward the floor to close.",
       "summary": "There may be storage under the rear passenger seat: lift up on the seat bench to reach it and push the bench toward the floor to close.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -381,6 +386,7 @@
         "side": "not_stated",
         "label": "Jack and tools"
       },
+      "brief": "Raise the second-row seat. Regular cab: reach behind the front seats.",
       "summary": "The jack and tire-changing equipment are under the second-row seats if equipped, or behind the front-row seats on regular cab models; the jack and tools go back to their original location after use.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -456,6 +462,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "In a carrier under the rear of the truck. Look from behind.",
       "summary": "The spare tire is underbody-mounted in the spare tire carrier under the rear of the truck and is lowered with the jack handle extensions and wheel wrench. A spare tire lock, if equipped, sits behind a cover on the bumper and is removed with the key.",
       "safetyHazards": [
         "none_noted"
@@ -529,6 +536,7 @@
         "side": "not_stated",
         "label": "Batteries, under hood"
       },
+      "brief": "Open the hood with the engine off and cooled. The manual shows where they are.",
       "summary": "The engine compartment overviews show a battery and an auxiliary battery for the Duramax diesel (2020 supplement, 2027 manuals) and an auxiliary battery for the 6.6L gas V8 (2020 and 2027 manuals).",
       "safetyHazards": [
         "hot_components"

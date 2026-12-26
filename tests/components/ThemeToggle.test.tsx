@@ -12,7 +12,6 @@ describe("ThemeToggle", () => {
     render(<ThemeToggle />);
 
     const button = screen.getByRole("button", { name: "Switch to light mode" });
-    expect(button).toHaveTextContent("Light mode");
     expect(button).not.toHaveAttribute("aria-pressed");
   });
 
@@ -24,7 +23,7 @@ describe("ThemeToggle", () => {
       document.documentElement.classList.remove("dark");
     });
 
-    expect(screen.getByRole("button", { name: "Switch to dark mode" })).toHaveTextContent("Dark mode");
+    expect(screen.getByRole("button", { name: "Switch to dark mode" })).toBeInTheDocument();
   });
 
   it("switches themes and saves only the theme choice", async () => {

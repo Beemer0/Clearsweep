@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "kia/sorento/2021-present-gen4",
   "make": "kia",
   "model": "sorento",
@@ -55,6 +55,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Pull up the luggage box cover. The jack and tools are inside.",
       "summary": "The jack, jack handle and wheel lug nut wrench are stored in the luggage compartment: pull up the luggage box cover to reach them. The gas and Hybrid / Plug-in Hybrid manuals say the same.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -111,6 +112,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "Some have one, directly below the cargo area. Look from behind.",
       "summary": "On vehicles with a spare tire (if equipped), it is stored underneath the vehicle, directly below the cargo area, in both the gas and the Hybrid / Plug-in Hybrid manuals. The 2021 gas manual also covers a tire mobility kit (if equipped).",
       "safetyHazards": [
         "none_noted"
@@ -171,6 +173,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the front seats. Look only: do not reach under them.",
       "summary": "Kia's 2022, 2023 and 2024 manuals place the high-voltage battery system under the passenger side seat floor on the Hybrid and under the 1st-row seats on the Plug-in Hybrid. Later manuals still name the passenger side seat floor but give no location for the Plug-in Hybrid. The hybrid cooling duct is below the right side of the front seats, though the 2027 warning names an air intake behind the rear seats. A drawing in Kia Canada's 2022 Hybrid emergency response guide instead shows the battery on the driver's side.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -278,6 +281,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Pull up the lever to open the lid.",
       "summary": "To open the center console storage, pull up the lever.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -331,6 +335,7 @@
         "side": "passenger",
         "label": "Glove box"
       },
+      "brief": "Pull the handle. Locked? Use the mechanical key.",
       "summary": "The glove box locks and unlocks with the mechanical key; pull the handle and it opens automatically. The front passenger air bag is in the front passenger's panel above the glove box.",
       "safetyHazards": [
         "srs_airbag_wiring",

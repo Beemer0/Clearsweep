@@ -26,7 +26,7 @@ describe("committed content", () => {
       both: (text: string) => /\b(both|each|either|bookends?|front seats|front and rear (pillars|inner door panels))\b/i.test(text) || (driver.test(text) && passenger.test(text)),
     } as const;
     const sided = [...(content?.vehicles ?? []), ...(content?.platforms ?? [])].flatMap((file) =>
-      file.data.voids.flatMap((entry) => (entry.pin === undefined || entry.pin.side === "not_stated" ? [] : [{ entry, side: entry.pin.side }])),
+      file.data.voids.flatMap((entry) => (entry.pin.side === "not_stated" ? [] : [{ entry, side: entry.pin.side }])),
     );
     expect(sided.length).toBeGreaterThan(0);
 
@@ -38,5 +38,32 @@ describe("committed content", () => {
       return !states[side]([...entry.locationPath, entry.summary, ...citations].join("\n"));
     });
     expect(unsupported.map(({ entry }) => entry.id)).toEqual([]);
+  });
+
+  it("takes every short line from its own card: no side the card does not state, no sizes, no all-clear", () => {
+    const { files, errors, warnings } = readContentFiles(path.join(process.cwd(), "content"));
+    const { content } = validateContent(files, errors, warnings);
+    const voids = [...(content?.vehicles ?? []), ...(content?.platforms ?? []), ...(content?.baselines ?? [])].flatMap((file) => file.data.voids);
+    const sides = [/\b(driver|left)\b/i, /\b(passenger|right)\b/i];
+    const wrong = voids.filter((entry) => {
+      const card = [entry.title, ...entry.locationPath, entry.summary, ...entry.inspectionSteps, entry.safetyNote ?? ""].join("\n");
+      const inventsSide = sides.some((side) => side.test(entry.brief) && !side.test(card));
+      return inventsSide || /\b(safe|safely|pry|force)\b|\b\d+\s?(mm|cm|in|inch|inches|nm)\b/i.test(entry.brief) || !entry.brief.endsWith(".");
+    });
+
+    expect(voids.length).toBeGreaterThan(500);
+    expect(wrong.map(({ id, brief }) => `${id}: ${brief}`)).toEqual([]);
+  });
+
+  it("never asks to open or touch a high-voltage spot that is for looking or for specialists only", () => {
+    const { files, errors, warnings } = readContentFiles(path.join(process.cwd(), "content"));
+    const { content } = validateContent(files, errors, warnings);
+    const handsOff = [...(content?.vehicles ?? []), ...(content?.platforms ?? []), ...(content?.baselines ?? [])]
+      .flatMap((file) => file.data.voids)
+      .filter((entry) => entry.safetyHazards.includes("ev_high_voltage") && ["visual_only", "specialist"].includes(entry.accessLevel));
+    const command = /(^|[.:] )(open|lift|pull|push|press|remove|unlock|turn|slide|raise|fold|reach|touch)\b/i;
+
+    expect(handsOff.length).toBeGreaterThan(20);
+    expect(handsOff.filter(({ brief }) => command.test(brief)).map(({ id, brief }) => `${id}: ${brief}`)).toEqual([]);
   });
 });

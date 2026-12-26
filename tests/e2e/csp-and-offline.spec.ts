@@ -1,9 +1,9 @@
 import { expect, test, type Page } from "@playwright/test";
 import { startExportServer } from "../../scripts/export-server";
 import { SAVE_TIMEOUT_MS } from "./offline-copy";
-import { HOME_HEADING, PINNED_PROFILE_PATH, PROFILE_PATH } from "./paths";
+import { ABOUT_HEADING, HOME_HEADING, PICKUP_GUIDE_HEADING, PLATFORM_VEHICLE_PATH, VEHICLE_HEADING, VEHICLE_PATH, expectHeading } from "./paths";
 
-const PAGES = ["/", "/about/", "/baselines/sedan/", "/baselines/ev_hybrid/", PROFILE_PATH, "/no-such-page/"] as const;
+const PAGES = ["/", "/about/", "/baselines/sedan/", "/baselines/ev_hybrid/", PLATFORM_VEHICLE_PATH, "/no-such-page/"] as const;
 
 /** Collects Content-Security-Policy violations, from the page event and from the console. */
 async function watchViolations(page: Page): Promise<() => Promise<string[]>> {
@@ -30,12 +30,14 @@ for (const path of PAGES) {
   });
 }
 
-test("searching and filtering on the client cause no violations", async ({ page }) => {
+test("searching, and choosing a spot, cause no violations", async ({ page }) => {
   const violations = await watchViolations(page);
   await page.goto("/");
   await page.getByRole("searchbox").fill("grand caravan");
   await page.getByRole("link", { name: /Dodge Grand Caravan/ }).first().click();
-  await page.locator("svg [role=button]").first().click();
+  await expect(page.locator(".spot-explorer")).toHaveAttribute("data-live", "");
+  await page.locator(".spot-name:not([aria-current])").first().click();
+  await page.locator("article[data-current]").getByText("Steps and source").click();
 
   expect(await violations()).toEqual([]);
 });
@@ -48,7 +50,6 @@ test("works offline after one visit, including pages never opened", async ({ pag
   const server = await startExportServer(0);
   const at = (path: string) => `${server.origin}${path}`;
   try {
-    const heading = page.getByRole("heading", { level: 1 });
     await page.goto(at("/"));
     await page.waitForFunction(() => navigator.serviceWorker.controller !== null);
     const status = page.getByTestId("offline-status");
@@ -58,30 +59,30 @@ test("works offline after one visit, including pages never opened", async ({ pag
     await context.setOffline(true);
     await expect(status).toHaveText("Offline — using saved copy.");
     await page.reload();
-    await expect(heading).toHaveText(HOME_HEADING);
+    await expectHeading(page, HOME_HEADING);
     await expect(status).toHaveText("Offline — using saved copy.");
 
     await page.goto(at("/baselines/pickup/"));
-    await expect(heading).toHaveText("Pickup Truck");
+    await expectHeading(page, PICKUP_GUIDE_HEADING);
 
-    await page.getByRole("link", { name: "About", exact: true }).click();
-    await expect(heading).toHaveText("How ClearSweep works and where its data comes from");
+    await page.getByRole("link", { name: "About and sources" }).click();
+    await expectHeading(page, ABOUT_HEADING);
 
-    await page.goto(at(PINNED_PROFILE_PATH));
-    await page.getByRole("link", { name: /^Pin 1:/ }).click();
-    await expect(page.locator("article").first()).toBeVisible();
+    await page.goto(at(VEHICLE_PATH));
+    await expectHeading(page, VEHICLE_HEADING);
     // Works only with the guide's own script, so that is saved too.
-    await page.getByRole("button", { name: "Engine only" }).click();
-    await expect(page.getByRole("link", { name: /^Pin \d+: High-voltage/ })).toHaveCount(0);
+    await expect(page.locator(".spot-explorer")).toHaveAttribute("data-live", "");
+    await page.getByRole("button", { name: "Gas" }).click();
+    await expect(page.locator(".spot-name[data-kind=voltage]").filter({ visible: true })).toHaveCount(0);
 
     await page.goto(at("/about"));
     await expect(page).toHaveURL(at("/about/"));
-    await expect(heading).toHaveText("How ClearSweep works and where its data comes from");
+    await expectHeading(page, ABOUT_HEADING);
 
     await page.goto(at("/no-such-page/"));
-    await expect(heading).toHaveText("This page is not available offline");
+    await expectHeading(page, "This page is not available offline");
     await page.getByRole("link", { name: "Go to the home page" }).click();
-    await expect(heading).toHaveText(HOME_HEADING);
+    await expectHeading(page, HOME_HEADING);
   } finally {
     await context.setOffline(false);
     await server.close();
@@ -106,7 +107,7 @@ test("the footer says the offline copy is being saved on a first visit, then tha
   expect(seen.at(-1)).toBe("Available offline.");
 });
 
-for (const path of ["/", "/about/", "/baselines/sedan/", PROFILE_PATH] as const) {
+for (const path of ["/", "/about/", "/baselines/sedan/", PLATFORM_VEHICLE_PATH] as const) {
   test(`${path} hydrates with no console errors, so no hydration mismatch`, async ({ page }) => {
     const errors: string[] = [];
     page.on("console", (message) => {

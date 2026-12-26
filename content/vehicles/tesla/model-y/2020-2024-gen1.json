@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "tesla/model-y/2020-2024-gen1",
   "make": "tesla",
   "model": "model-y",
@@ -78,6 +78,7 @@
         "side": "not_stated",
         "label": "Front trunk (frunk)"
       },
+      "brief": "Opens from the touchscreen, key fob or app. The hood then pulls open by hand.",
       "summary": "Storage compartment under the hood, in the space an engine would normally occupy. With the vehicle in Park it is released from the touchscreen, key fob or mobile app, then the hood is pulled open by hand. The tow eye is stowed here. Without low-voltage power it cannot be released this way; the owner's manual documents a separate no-power procedure.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -154,6 +155,7 @@
         "side": "not_stated",
         "label": "Low-voltage battery"
       },
+      "brief": "Under the hood, beneath the clipped panel next to the windshield.",
       "summary": "The low-voltage battery sits under a clipped plastic panel at the rear of the front-trunk area, next to the windshield. The manual calls it the maintenance panel or underhood apron; the ERG calls it the access panel. It lifts off by hand. Fremont-built vehicles from before about December 2021 have a lead-acid battery, later ones a lithium-ion battery (Controls > Software > Additional Vehicle Information shows which). Space here is limited.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -219,6 +221,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Front: the cover slides forward. Main: the cover pulls up.",
       "summary": "Console between the front seats with two storage compartments: a front one whose cover slides forward and a main one whose cover pulls upward. Two USB ports are on the rear wall of the front compartment and a low-voltage power outlet is in the console's rear compartment. The console also houses the key-card RFID transmitter and a wireless phone charger (if equipped).",
       "safetyHazards": [
         "ev_high_voltage",
@@ -298,6 +301,7 @@
         "side": "not_stated",
         "label": "Glovebox"
       },
+      "brief": "Touch Controls, then Glovebox, on the touchscreen. It may need a PIN.",
       "summary": "Glovebox in the passenger side of the instrument panel. It opens from the touchscreen (Controls > Glovebox) and closes by pushing it up until it clicks. An optional 4-digit Glovebox PIN can protect it, and it locks when the car is locked with the app, key card or Walk-Away Door Lock, or in Valet mode. Depending on build date it has a USB port with a pre-formatted flash drive.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -383,6 +387,7 @@
         "side": "not_stated",
         "label": "Under the trunk floor"
       },
+      "brief": "Under the cargo cover, which pulls up by its strap.",
       "summary": "The rear trunk has an upper cargo area and a lower compartment beneath a cargo cover, which pulls up by its strap and folds forward or lifts out. Some vehicles have a parcel shelf over the cargo area. Tesla limits the lower compartment to 88 lb (40 kg).",
       "safetyHazards": [
         "ev_high_voltage",
@@ -449,6 +454,7 @@
         "side": "driver",
         "label": "Trunk side trim"
       },
+      "brief": "Left wall of the trunk, by the power outlet. Leave the trim closed.",
       "summary": "The left side wall of the rear trunk carries a low-voltage power outlet, the switches that fold the second-row seat backs, and, in a trim opening, the charge port's manual release cable with a ring or strap handle. The charge port, which the ERG lists as a high-voltage component, is on the left rear behind a door in the tail light assembly.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -532,6 +538,7 @@
         "side": "both",
         "label": "Rear door pockets"
       },
+      "brief": "Lift out the mat at the bottom. Some have an access door under it.",
       "summary": "Each rear door has a door pocket with a removable mat at the bottom. On vehicles with a manual rear-door release, an access door under the mat, removed by pressing its red tab, covers a mechanical release cable. Not all Model Y vehicles have this release.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -582,6 +589,7 @@
         "side": "not_stated",
         "label": "Tow eye covers"
       },
+      "brief": "One front, one rear. Push the top-right edge and it tips inward.",
       "summary": "The front and rear of the vehicle each have a tow eye cover over the opening the tow eye fits into; the tow eye itself is stowed in the front trunk. A cover comes off by pushing its top-right edge so it tips inward. Behind the front cover are two wires (one red, one black) whose terminals release the hood latches.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -648,6 +656,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the cabin floor. It takes up much of the undercarriage.",
       "summary": "A floor-mounted lithium-ion high-voltage battery takes up much of the undercarriage under the cabin floor. Orange high-voltage cables run along the underside of the pack, shielded by an extrusion. Tesla allows lifting only at designated body lift points, never under the battery or side rails.",
       "safetyHazards": [
         "ev_high_voltage"

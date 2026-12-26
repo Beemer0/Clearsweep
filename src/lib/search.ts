@@ -1,6 +1,6 @@
 import MiniSearch, { type SearchOptions, type SearchResult } from "minisearch";
 import { MAX_MODEL_YEAR, MIN_MODEL_YEAR } from "@/schemas/limits";
-import { formatYears } from "./labels";
+import { formatYearsShort } from "./labels";
 import type { SearchDataset, SearchDoc, SearchDocKind } from "./search-dataset";
 
 /**
@@ -78,10 +78,10 @@ function covers(range: readonly [number, number | null], year: number): boolean 
 
 function yearNoteFor(doc: SearchDoc, year: number | null): string | null {
   if (year === null || doc.kind !== "model") return null;
-  if (doc.profileRanges.length === 0) return "No model-specific profile yet.";
+  if (doc.profileRanges.length === 0) return "No page yet.";
   if (doc.profileRanges.some((range) => covers(range, year))) return null;
-  const ranges = doc.profileRanges.map(([start, end]) => formatYears(start, end)).join(", ");
-  return `No verified profile for ${year}. Profiles cover ${ranges}.`;
+  const ranges = doc.profileRanges.map(([start, end]) => formatYearsShort(start, end)).join(", ");
+  return `No page for ${year}. We have ${ranges}.`;
 }
 
 function rank(doc: SearchDoc, score: number, year: number | null): number | null {

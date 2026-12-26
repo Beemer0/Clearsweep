@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "kia/telluride/2020-2025-my2020",
   "make": "kia",
   "model": "telluride",
@@ -54,6 +54,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Grasp the handle on the edge of the cover and lift.",
       "summary": "The luggage box holds items such as a first aid kit, a reflector triangle and tools; grasp the handle on the edge of the cover and lift it.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -107,6 +108,7 @@
         "side": "not_stated",
         "label": "Jack, side trim"
       },
+      "brief": "Remove the tray cover in the cargo area. The jack and tools are behind it.",
       "summary": "The jack and tools are stored in the luggage side trim, behind the tray cover shown in the manual's illustration.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -163,6 +165,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "Under the back of the vehicle. Look from behind it.",
       "summary": "The spare tire is stored underneath the back of the vehicle.",
       "safetyHazards": [
         "none_noted"
@@ -220,6 +223,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Pull up the lever to open the lid.",
       "summary": "To open the center console storage, pull up the lever.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -273,6 +277,7 @@
         "side": "passenger",
         "label": "Glove box"
       },
+      "brief": "Pull the lever. Locked? Use the mechanical key.",
       "summary": "The glove box locks and unlocks with the mechanical key; pull the lever to open it.",
       "safetyHazards": [
         "srs_airbag_wiring",

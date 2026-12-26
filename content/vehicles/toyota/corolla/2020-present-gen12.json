@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "toyota/corolla/2020-present-gen12",
   "make": "toyota",
   "model": "corolla",
@@ -63,6 +63,7 @@
         "side": "not_stated",
         "label": "Under the trunk floor"
       },
+      "brief": "Lift the deck mat. Under it: a spare tire and tools, or a repair kit.",
       "summary": "Under the trunk deck mat the manuals describe either a spare tire with a tool tray (jack, jack handle and wheel nut wrench) held by a center fastener, or, on vehicles without a spare, an emergency tire puncture repair kit (2027 Hybrid: in the tool tray under the deck mat). The 2020 manuals also list auxiliary boxes under the trunk deck mat. The manuals do not tie spare or kit to gas or Hybrid, except that the 2027 gas manual covers the spare only.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -137,6 +138,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the rear seats, with an air intake vent that cools it.",
       "summary": "On the Corolla Hybrid the manuals place the hybrid battery (traction battery) under the rear seats, cooled through an air intake vent under the right side (2020–2022) or left side (from 2023) of the rear seat. They say not to block the vent, and never to try to open the service plug access hole under the right side of the rear seat.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -240,6 +242,7 @@
         "side": "not_stated",
         "label": "Console box"
       },
+      "brief": "If the lid slides, slide it fully back. Pull up the knob and lift.",
       "summary": "Lift the console box lid while pulling up the knob. Where fitted, the lid slides forward or backward; slide it to its rearmost position before opening.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -311,6 +314,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Pull up the lever to open it.",
       "summary": "Pull up the lever to open the glove box; the manuals say to keep it closed. No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",

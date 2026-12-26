@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "honda/pilot/2023-present-gen4",
   "make": "honda",
   "model": "pilot",
@@ -70,6 +70,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Pull the handle to open the lid. Some store the 2nd-row center seat here.",
       "summary": "Storage area under the rear cargo floor. Pull the handle to open the cargo floor lid; the lid can be flipped over and set in an upper or lower position, and the cargo dividers inside (not on all models) are detachable. On models with a removable second-row center seat, the seat is stored here, held by a seat storage strap kept in a pocket on the area's rear wall. Honda's 2023 press kit gives up to 3 cu. ft. with the floor panel in its upper position (EX-L, Touring, Elite).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -140,6 +141,7 @@
         "side": "not_stated",
         "label": "Tool case"
       },
+      "brief": "In the cargo area. Turn the knobs counter-clockwise and remove the cover.",
       "summary": "The manuals say the tools are stored in the cargo area, in a tool case whose cover comes off by turning its knobs counter-clockwise. It holds the jack, wheel nut wrench, jack handle bar and box wrench; on models with a compact spare, the tire storage bag is in the tool case too.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -198,6 +200,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "Under the cargo area, on a cable hoist.",
       "summary": "The spare tire is located under the cargo area on a cable hoist. The hoist shaft is reached from the cargo area, under the floor lid, behind a cover and a rubber plug in the cargo area lining; the supplied wheel nut wrench turns it to lower the spare to the ground. Models carry a compact or a full-size spare (Honda's 2023 press kit: full-size on TrailSport); a full-size flat tire is hoisted back up against the underbody.",
       "safetyHazards": [
         "none_noted"
@@ -269,6 +272,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Press the button. The bin can hold a full-size tablet.",
       "summary": "Storage compartment in the console between the front seats; press the button to open it (the 2027 manual lists it as the center console box). Honda's 2023 press kit describes a massive console bin that can swallow a full-size tablet.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -330,6 +334,7 @@
         "side": "passenger",
         "label": "Glove box"
       },
+      "brief": "Pull the handle. Locked? Use the built-in key.",
       "summary": "Pull the handle to open the glove box; it locks with the built-in key. The manuals warn to keep it closed while driving.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -397,6 +402,7 @@
         "side": "passenger",
         "label": "Dash shelf"
       },
+      "brief": "On the passenger side of the instrument panel, for small items.",
       "summary": "Honda's 2023 press kit describes the return of a passenger-side instrument panel shelf, meant for small items such as sunglasses and earbuds. The owner's manuals checked do not describe it.",
       "safetyHazards": [
         "srs_airbag_wiring",

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "toyota/grand-highlander/2024-present-gen1",
   "make": "toyota",
   "model": "grand-highlander",
@@ -55,6 +55,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the second-row seats, with its air intake vents.",
       "summary": "On hybrid models the 2024 through 2027 manuals place the hybrid battery (traction battery) under the second seats, with the air intake vents that cool it and the service plug access hole also under the second seats. Their page on hybrid sounds also says behind the second seats. They say not to block the vents with anything such as a seat cover, plastic cover or luggage, and not to get water or foreign materials in them.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -151,6 +152,7 @@
         "side": "passenger",
         "label": "12V battery, cargo area"
       },
+      "brief": "Right-hand side, under the side deck board and a cover. Leave them closed.",
       "summary": "On hybrid models the 2024 through 2027 manuals state that the 12-volt battery is located in the right-hand side of the luggage compartment. They reach the battery by opening the deck board, then removing the side deck board (7 claws) and a cover (4 claws).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -225,6 +227,7 @@
         "side": "center",
         "label": "Center deck board"
       },
+      "brief": "Pull the strap up. The jack and luggage cover go under the board.",
       "summary": "Pull the strap upwards to open the center deck board over the deck under tray. The manuals take the jack out from under the center deck board (held by a tightening strap), stow the luggage cover unit there, and warn to keep the deck board closed while driving. The wheel lock key (if equipped) is stored in the tray inside the luggage compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -282,6 +285,7 @@
         "side": "not_stated",
         "label": "Compact spare tire"
       },
+      "brief": "Remove the center and side deck boards, the cover, then the tray.",
       "summary": "The manuals reach the compact spare tire by removing the center deck board, the side deck board (7 claws), a cover (5 claws) and the center deck under tray, then loosening the center fastener that secures the tire. They warn not to catch fingers between the spare tire and the body when storing it.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -341,6 +345,7 @@
         "side": "center",
         "label": "Console box"
       },
+      "brief": "Push the tab and slide the lid. The tray inside slides or lifts out.",
       "summary": "Push the tab and slide the console box lid to open it. The tray inside slides forward or backward and can be stowed inside the console box when not in use; Toyota's launch release says the console fits a tablet with the internal tray removed.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -405,6 +410,7 @@
         "side": "not_stated",
         "label": "Dash trays and box"
       },
+      "brief": "The trays are open. Push the tab to open the driver's side box.",
       "summary": "The manuals list open trays on the instrument panel and at the front of the console, plus a driver's side instrument panel auxiliary box opened by pushing the tab, which they say to keep closed while driving.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -457,6 +463,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Pull the lever. Locked? Use the mechanical key.",
       "summary": "The glove box opens by pulling its lever and locks and unlocks with the mechanical key (drawing labels in the manuals). Its light turns on when the tail lights are on.",
       "safetyHazards": [
         "srs_airbag_wiring",

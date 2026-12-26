@@ -3,12 +3,12 @@
 A free, open-source, read-only technical training reference of factory vehicle voids, OEM storage compartments, and safety-aware inspection guides. US & Canada market vehicles.
 
 - 100% static site: no server, no accounts, no tracking. Search runs on your device.
-- Hazards first: every entry leads with its safety hazards.
+- Easy to read: a drawing with every spot named, and one short card at a time. A card starts with a one-line warning where there is an airbag, high voltage, fuel or something hot; the printed sheet has every hazard in full.
 - Verified or absent: every vehicle-specific fact cites its source and verification level.
 
 **Live site:** https://beemer0.github.io/Clearsweep/
 
-**Status:** v1.0, live on GitHub Pages. `.github/workflows/pages.yml` builds and deploys it on every push to `main`. Content: 78 verified vehicle generation profiles across all five body types, 7 shared platforms, and 6 universal guides (five body types plus the EV/Hybrid guide). Also in place: search and the make/model/year picker, the About page, the print field sheet, offline use after one visit, and the Playwright end-to-end suite with an axe WCAG 2.2 A/AA audit in dark and light mode. M1–M6 are complete, including the M5 accessibility pass.
+**Status:** v1.0, live on GitHub Pages. `.github/workflows/pages.yml` builds and deploys it on every push to `main`. Content: 78 verified vehicle generation profiles across all five body types, 7 shared platforms, and 6 universal guides (five body types plus the EV/Hybrid guide). Also in place: search, browsing by body type and make, the About page, the print field sheet, offline use after one visit, and the Playwright end-to-end suite with an axe WCAG 2.2 A/AA audit in dark and light mode. M1–M6 are complete, including the M5 accessibility pass.
 
 ## Docs
 

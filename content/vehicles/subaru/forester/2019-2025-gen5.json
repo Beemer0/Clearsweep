@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "subaru/forester/2019-2025-gen5",
   "make": "subaru",
   "model": "forester",
@@ -86,6 +86,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Pull the strap on the center part of the floor lid, then lift the lid out.",
       "summary": "A storage compartment under the cargo area floor (2019: if equipped) opens by pulling the strap on the center part of the cargo floor lid and lifting the lid out. The jack, jack handle, maintenance tools, tool bucket and spare tire are stored under the cargo floor; the spare comes out after the tool bucket is taken out and its attaching bolt is turned.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -144,6 +145,7 @@
         "side": "center",
         "label": "Console box"
       },
+      "brief": "Open the lid. Its top is also the armrest.",
       "summary": "The center console box between the front seats provides a storage space, and its top serves as an armrest. The 2019 manual's drawing labels a coin tray and an accessory tray.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -198,6 +200,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Pull the handle. Locked? Use the key or the emergency key.",
       "summary": "The glove box opens with its handle and locks with the key; on models with keyless access with push-button start, the emergency key locks and unlocks it. An airbag tag is attached to the glove box lid.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -256,6 +259,7 @@
         "side": "driver",
         "label": "Driver knee airbag"
       },
+      "brief": "Under the steering column, on the driver's side.",
       "summary": "The driver's SRS knee airbag is under the steering column. The manuals say not to put any objects under the driver's side of the instrument panel, where they could interfere with the knee airbag.",
       "safetyHazards": [
         "srs_airbag_wiring"

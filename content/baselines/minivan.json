@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "minivan",
   "name": "Minivan",
   "description": "General anatomy for minivans: sliding rear side doors, up to three seating rows, and a rear cargo area. Many have seats that fold into the floor.",
@@ -48,6 +48,12 @@
         "Engine compartment",
         "Firewall and cowl"
       ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay and firewall"
+      },
+      "brief": "The wall between the engine and the cabin.",
       "summary": "The firewall separates the engine compartment from the passenger compartment; the cowl is the area at the base of the windshield.",
       "safetyHazards": [
         "hot_components",
@@ -105,6 +111,12 @@
         "Passenger side",
         "Glove compartment"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
+      "brief": "Open it by its handle.",
       "summary": "A storage compartment built into the dashboard over the front passenger's footwell.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -158,6 +170,12 @@
         "Between front seats",
         "Center console"
       ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Open each lid and tray by hand.",
       "summary": "The center console runs between the front seats over the transmission tunnel and often includes storage compartments and cupholders.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -203,6 +221,12 @@
         "Driver side",
         "Lower instrument panel"
       ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Lower dash, driver side"
+      },
+      "brief": "The space behind and below the lower dash.",
       "summary": "Space behind and below the lower instrument panel. Many vehicles mount a driver knee airbag in the lower instrument panel on the driver side.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -257,6 +281,13 @@
         "Seats",
         "Under and around seat bases"
       ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "rear_seat",
+        "side": "both",
+        "label": "Under the seats"
+      },
+      "brief": "Look under and around each seat with a light.",
       "summary": "Spaces under and around the seats. Front side airbags are commonly mounted in the seat frames of the driver and front passenger seats.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -313,6 +344,12 @@
         "Roof",
         "Headliner and roof rails"
       ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Headliner and roof rails"
+      },
+      "brief": "Look for a sagging, uneven or lowered roof lining.",
       "summary": "The headliner is a composite covering adhered to the inside of the roof. Curtain airbags are commonly mounted along the roof edge between the front and rear pillars.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -365,6 +402,13 @@
         "Inside each door",
         "Behind the door trim panel"
       ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Inside the doors"
+      },
+      "brief": "The space behind the trim panel of each door.",
       "summary": "A trim panel (door card) covers the inside of each door. The door body holds the retracting window and the latch, and many doors have an anti-intrusion beam spanning their length.",
       "safetyHazards": [
         "sharp_sheet_metal",
@@ -422,6 +466,12 @@
         "Window pillars",
         "A / B / C / D pillar trim"
       ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "Window pillars"
+      },
+      "brief": "The roof supports around the windows, behind trim.",
       "summary": "Pillars are the near-vertical roof supports around the window area: the A pillar at the windshield, the B pillar between front and rear side glass, and C and D pillars toward the rear.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -477,6 +527,12 @@
         "Below the door openings",
         "Rocker panels"
       ],
+      "pin": {
+        "area": "rockers",
+        "side": "both",
+        "label": "Rocker panels"
+      },
+      "brief": "The body section below the door openings.",
       "summary": "The rocker is the body section below the base of the door openings.",
       "safetyHazards": [
         "sharp_sheet_metal",
@@ -523,6 +579,12 @@
         "Floor",
         "Seat storage areas"
       ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "not_stated",
+        "label": "Fold-flat seat wells"
+      },
+      "brief": "With the seats up, open the floor covers that open by hand.",
       "summary": "Many minivans have seats that fold flat into the floor. With the seats up, those floor spaces can be opened and inspected.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -566,6 +628,12 @@
         "Cargo area",
         "Behind the last seating row"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "center",
+        "label": "Rear cargo area"
+      },
+      "brief": "Open the liftgate. On many, the third row folds in here.",
       "summary": "The cargo area behind the rear seats, reached through the liftgate. On many models the third row folds into the floor here.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -610,6 +678,12 @@
         "Sides",
         "Quarter panels and side trim"
       ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "both",
+        "label": "Quarter panels"
+      },
+      "brief": "Behind the side trim. Open access doors that open by hand.",
       "summary": "The quarter panel is the body panel between the rear door and the trunk or rear opening; it typically wraps around the rear wheel well. Interior side trim covers it.",
       "safetyHazards": [
         "sharp_sheet_metal",
@@ -654,6 +728,12 @@
         "Underbody",
         "Spare tire cradle"
       ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "Some have a cradle underneath. Look from the ground.",
       "summary": "Besides the trunk or cargo floor, spare tires may be stored in a cradle underneath the vehicle.",
       "safetyHazards": [
         "sharp_sheet_metal",
@@ -699,6 +779,12 @@
         "Front and rear",
         "Behind the bumper covers"
       ],
+      "pin": {
+        "area": "bumpers",
+        "side": "not_stated",
+        "label": "Behind the bumpers"
+      },
+      "brief": "Behind the plastic covers. Look from the ground with a light.",
       "summary": "Modern bumpers are a plastic outer cover (fascia) over a reinforcement bar and an energy-absorbing core.",
       "safetyHazards": [
         "sharp_sheet_metal",
@@ -749,6 +835,12 @@
         "Underbody",
         "Fuel tank and fuel lines"
       ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "Fuel tank and lines"
+      },
+      "brief": "Under the vehicle. Tank location varies by model.",
       "summary": "The fuel tank and fuel lines are under the vehicle. Tank location varies by model; fuel lines run along the underbody.",
       "safetyHazards": [
         "fuel_lines",
@@ -819,6 +911,12 @@
         "Underbody",
         "Exhaust system"
       ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "Exhaust system"
+      },
+      "brief": "Under the vehicle. It stays hot for minutes after a stop.",
       "summary": "The exhaust system runs under the vehicle. Its components can reach about 400 °C and stay hot for minutes after the vehicle stops.",
       "safetyHazards": [
         "hot_components"

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "ford/bronco-sport/2021-present-my2021",
   "make": "ford",
   "model": "bronco-sport",
@@ -78,6 +78,7 @@
         "side": "not_stated",
         "label": "Under the rear seat"
       },
+      "brief": "Push the latch and lift the seat cushion. A rubber bin sits inside.",
       "summary": "A storage compartment under the rear seat cushion, if equipped: push the latch and lift the seat cushion to reach it. It has a rubber bin that the manual says to keep in place when the vehicle is moving.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -142,6 +143,7 @@
         "side": "not_stated",
         "label": "Spare tire, cargo floor"
       },
+      "brief": "Lift out the carpeted floor. A wing nut holds the spare.",
       "summary": "The cargo load floor can be set in a higher position for a flat load area. Lifting and removing the carpeted cargo floor reaches the spare tire compartment, where the spare is held by a wing nut and the jack and wrench sit with it. The 2021 manual puts the fuel filler funnel under the luggage compartment floor covering.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -203,6 +205,7 @@
         "side": "center",
         "label": "Center console, media bin"
       },
+      "brief": "Main bin in the console. Some have a media bin below the instrument panel.",
       "summary": "The 2021 manual puts a power outlet inside the main center console bin and another inside the media bin below the instrument panel; the wireless charging area is on the center console or in the media bin.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -251,6 +254,7 @@
         "side": "not_stated",
         "label": "Glove compartment"
       },
+      "brief": "Pull the latch to the left. The cabin air filter sits behind it.",
       "summary": "Pull the latch to the left to open the glove compartment (2027 manual). The cabin air filter is behind the glove box; the 2027 manual says to have a dealer or qualified technician replace it, as incorrect handling may damage interior parts.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -305,6 +309,7 @@
         "side": "driver",
         "label": "Driver knee airbag"
       },
+      "brief": "Under the instrument panel on the driver side.",
       "summary": "The manuals place the driver knee airbag under the instrument panel. Treat the lower driver-side dash as an airbag area.",
       "safetyHazards": [
         "srs_airbag_wiring"

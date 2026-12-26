@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "chevrolet/equinox/2018-2024-my2018",
   "make": "chevrolet",
   "model": "equinox",
@@ -70,6 +70,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Lift up on the lever.",
       "summary": "The glove box opens by lifting up on the lever. The front outboard passenger frontal airbag is in the passenger side instrument panel. The passenger compartment air filter is reached behind it (see the air filter card).",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -128,6 +129,7 @@
         "side": "not_stated",
         "label": "Air filter, glove box"
       },
+      "brief": "Open the glove box, free the damper, squeeze the sides and lower the bin.",
       "summary": "The manuals reach the passenger compartment air filter by opening the glove box, disconnecting the door damper, and squeezing both sides of the glove box bin inward to lower it beyond the stops. The filter is behind a service door released by latches on either side. The 2024 manual adds removing two screws that secure the door.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -190,6 +192,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Lift the lever on the front and open the lid.",
       "summary": "There is storage in the center console, opened by lifting the lever on the front. The 2018 manual lists two USB ports for data and charging inside, if equipped.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -244,6 +247,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Lift the load floor and fold it forward.",
       "summary": "There may be a storage area under the load floor, reached by lifting the load floor and folding it forward. The 2018 manual stores the cargo cover under the load floor and, on vehicles with a tire sealant and compressor kit, keeps the kit in a bag in the rear compartment storage area held by a retainer nut.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -301,6 +305,7 @@
         "side": "not_stated",
         "label": "Spare tire and jack"
       },
+      "brief": "Under the load floor and the spare tire cover. The jack sits below the spare.",
       "summary": "The manuals reach the spare tire by folding the rear part of the load floor forward, pulling it rearward off its clips and lifting it out, then pulling the spare tire cover forward and up. A retainer nut holds the spare, and the jack and tools are stored below the spare tire in a container.",
       "safetyHazards": [
         "blind_reach_sharps"

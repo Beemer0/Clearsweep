@@ -22,7 +22,7 @@ describe("vehicleDescription", () => {
     });
 
     expect(text).toBe(
-      "Example Make Example Model 2020–present: Pickup Truck, ICE / Hybrid. 3 verified model-specific inspection areas with cited sources, shown with the matching body-type guide. Safety hazards are listed first on every card.",
+      "Example Make Example Model 2020–present: Pickup Truck, ICE / Hybrid. 3 verified model-specific inspection areas with cited sources, drawn in place with how to open each one.",
     );
   });
 
@@ -43,13 +43,13 @@ describe("vehicleDescription", () => {
 describe("baselineDescription", () => {
   it("describes a body-type guide as general anatomy with its area count", () => {
     expect(baselineDescription({ name: "Example Body", isOverlay: false, voidCount: 12 })).toBe(
-      "Example Body guide: 12 general-anatomy inspection areas across six zones, with safety hazards listed first. Not specific to any model.",
+      "Example Body guide: 12 general-anatomy inspection areas drawn in place. Not specific to any model.",
     );
   });
 
   it("calls the overlay a high-voltage overlay guide", () => {
     expect(baselineDescription({ name: "EV / Hybrid", isOverlay: true, voidCount: 1 })).toBe(
-      "EV / Hybrid high-voltage overlay guide: 1 general-anatomy inspection area across six zones, with safety hazards listed first. Not specific to any model.",
+      "EV / Hybrid high-voltage overlay guide: 1 general-anatomy inspection area drawn in place. Not specific to any model.",
     );
   });
 });

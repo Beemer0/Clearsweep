@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "cadillac/escalade/2021-present-gen5",
   "make": "cadillac",
   "model": "escalade",
@@ -77,6 +77,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "2021-2024: pull the handle; the key unlocks it. 2025 on: use the infotainment screen.",
       "summary": "Glove box in the instrument panel. The 2021–2024 manuals say to pull the handle to open it and to lock or unlock it with the vehicle key (2024: the mechanical key in the remote key). From 2025 it opens with the Glove Box Release control on the infotainment screen; the 2027 manual says it will not open if the 12-volt battery is dead. No key lock is described for 2025 or later.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -153,6 +154,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Press the button and lift. There is more storage at the rear of the console.",
       "summary": "Center console between the front seats. Press the button and lift to open; inside are an auxiliary jack, USB ports, an accessory power outlet, a tote compartment and a device holder. The rear of the console has auxiliary jacks, a power outlet and a storage area.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -213,6 +215,7 @@
         "side": "center",
         "label": "Console refrigerator"
       },
+      "brief": "Lift the armrest. A light turns on when it is up.",
       "summary": "If equipped, a refrigerator/freezer in the center console is reached by lifting the armrest; a light turns on when the armrest is up. The 2021 manual says its bottom mat is removable. Refrigerator/freezer mode works only while the engine is running.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -275,6 +278,7 @@
         "side": "center",
         "label": "Rear center console"
       },
+      "brief": "Press the cover and release it. On some, lift the armrest instead.",
       "summary": "If equipped, storage in the back center console opens by pressing the cover and releasing it. In the 2027 manual, lifting the armrest opens the rear center console, which may hold two folding tray tables.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -331,6 +335,7 @@
         "side": "not_stated",
         "label": "Air filter, glove box"
       },
+      "brief": "Open the glove box, press the bin's sides in and rotate it down.",
       "summary": "The passenger compartment air filter door sits behind the glove box bin, which is lowered and removed by hand. From the 2025 manual on, a power cable is attached to the right side of the filter door.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -392,6 +397,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Lift the load floor by its handle. A bag under it holds the jacking tools.",
       "summary": "Storage in the floor of the rear cargo area, opened by lifting the handle. The jacking tools are under the load floor in a tool bag secured with velcro straps.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -453,6 +459,7 @@
         "side": "driver",
         "label": "Jack, cargo side panel"
       },
+      "brief": "Pull the driver-side panel door open. If the third-row seat blocks it, fold the seat.",
       "summary": "The jack and wheel blocks are stowed behind a door in the driver-side trim panel over the wheelhouse. The third-row driver-side seat may need folding to reach the door. The manuals' drawing shows the short wheelbase; the extended wheelbase is similar.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -514,6 +521,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "On a hoist under the rear. Look from behind the vehicle.",
       "summary": "The spare tire is carried under the rear of the vehicle on a hoist. The spare tire lock is behind a cover on the rear bumper (2021: the hoist shaft access cover; 2027: the spare tire lock cover, with the lock removed using the mechanical key). The 2021 and 2025 manuals say a flat tire must be stored inside the vehicle with 275/60R20 or 275/50R22 tires; the 2027 manual says always, with the hoist raised without a tire.",
       "safetyHazards": [
         "blind_reach_sharps"

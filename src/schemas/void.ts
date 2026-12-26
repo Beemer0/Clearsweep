@@ -13,7 +13,7 @@ import {
 import { ALLOWED_SOURCE_TYPES, PIN_AREA_ZONES, hasPinSide, type VerificationLevel } from "./enums";
 import { addRuleIssue, findDuplicates, type RefineCtx, type RuleCode } from "./issues";
 import { PIN_LABEL_MAX } from "./limits";
-import { BodyTextSchema, IsoDateSchema, ModelYearSchema, ShortTextSchema, SlugSchema } from "./primitives";
+import { BodyTextSchema, BriefSchema, IsoDateSchema, ModelYearSchema, ShortTextSchema, SlugSchema } from "./primitives";
 import { SourceSchema, citedDocumentKey } from "./source";
 
 export const MAX_INSPECTION_STEPS = 8;
@@ -28,7 +28,10 @@ const AppliesToSchema = z.strictObject({
   trimNote: ShortTextSchema.optional(), // e.g. "If equipped" or the trims the source names
 });
 
-/** Where the schematic's pin points, as far as the cited sources state it, and its short name. */
+/**
+ * Where the drawing shows the spot, and its short name. On platform and vehicle voids, as far as the
+ * cited sources state it; on body-type guides, where it typically is.
+ */
 const PinSchema = z.strictObject({
   area: PinAreaSchema,
   otherArea: PinAreaSchema.optional(), // a second place the card covers: another version, or both rows of doors
@@ -42,7 +45,9 @@ const VoidObject = z.strictObject({
   zone: ZoneIdSchema,
   category: VoidCategorySchema,
   locationPath: z.array(ShortTextSchema).min(1).max(MAX_LOCATION_SEGMENTS), // "Cargo area" › "Floor" › …
-  pin: PinSchema.optional(),
+  pin: PinSchema,
+  /** One line from this card's own text: how the spot opens, or where it is if it is look-only. */
+  brief: BriefSchema,
   summary: BodyTextSchema,
   safetyHazards: z.array(SafetyHazardSchema),
   safetyNote: BodyTextSchema.optional(),
@@ -131,15 +136,17 @@ function checkFastenerNotes(entry: VoidFields, ctx: RefineCtx): void {
 }
 
 /** Element ids the pages already use; void ids become card anchors (`#<void-id>`). */
-export const RESERVED_ANCHOR_IDS: readonly string[] = [
-  "main", "picker", "body-types", "omnibox", "before-you-start",
-  "search-heading", "picker-heading", "body-types-heading", "profiles-heading",
-];
+export const RESERVED_ANCHOR_IDS: readonly string[] = ["main", "theme-init", "list-heading", "omnibox"];
+/** Zone links (#zone-…) and the names on the drawing (#name-<void-id>). */
+const RESERVED_PREFIXES = ["zone-", "name-"];
+/** The cards' headings (<void-id>-name). */
+const HEADING_SUFFIX = "-name";
 
-/** V7: an id that cannot clash with page anchors, zone anchors (#zone-…) or card headings (…-title). */
+/** V7: an id that cannot clash with another anchor on the page. */
 function checkAnchorId(entry: VoidFields, ctx: RefineCtx): void {
-  if (RESERVED_ANCHOR_IDS.includes(entry.id) || entry.id.startsWith("zone-") || entry.id.endsWith("-title")) {
-    addRuleIssue(ctx, "V7", `void id "${entry.id}" clashes with a page anchor`, ["id"]);
+  const { id } = entry;
+  if (RESERVED_ANCHOR_IDS.includes(id) || RESERVED_PREFIXES.some((prefix) => id.startsWith(prefix)) || id.endsWith(HEADING_SUFFIX)) {
+    addRuleIssue(ctx, "V7", `void id "${id}" clashes with a page anchor`, ["id"]);
   }
 }
 
@@ -158,12 +165,8 @@ function checkInternalConsistency(entry: VoidFields, ctx: RefineCtx): void {
   }
 }
 
-/** V13: a pin points into the void's own zone, and only on a particular vehicle's void. */
+/** V13: a pin points into the void's own zone, at a side its area has. */
 function checkPin(entry: VoidFields, ctx: RefineCtx): void {
-  if (entry.pin === undefined) return;
-  if (entry.verificationLevel === "general_anatomy") {
-    addRuleIssue(ctx, "V13", "general_anatomy voids describe no particular vehicle, so they have no pin", ["pin"]);
-  }
   const { area, otherArea, side } = entry.pin;
   for (const [key, value] of [["area", area], ["otherArea", otherArea]] as const) {
     if (value === undefined) continue;

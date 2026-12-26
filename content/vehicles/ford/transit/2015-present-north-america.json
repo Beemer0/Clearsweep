@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "ford/transit/2015-present-north-america",
   "make": "ford",
   "model": "transit",
@@ -127,6 +127,7 @@
         "side": "not_stated",
         "label": "Glove compartment"
       },
+      "brief": "In the instrument panel. It can hold the fuel funnel and locking wheel nut key.",
       "summary": "Glove compartment in the instrument panel. The 2020 and 2025-edition manuals name it, with the front right-hand stepwell compartment, as the place for the fuel filler funnel and the locking wheel nut key; the 2025 edition adds the wheel chock on battery electric models and puts the passenger airbag on/off switch, if fitted, inside it. The 2020 manual places the cabin air filter behind it.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -186,6 +187,7 @@
         "side": "passenger",
         "label": "Stepwell storage"
       },
+      "brief": "Open the front right-hand door to find it. Straps hold the tools.",
       "summary": "Storage compartment in the front right-hand side stepwell. The 2020 and 2025-edition manuals keep the jack, jack handle and wheel nut wrench there, plus the wheel trim removal tool, and say to secure the tools with the straps when stowing; the 2015 manual lists only the jack handle and lug wrench there. The 2020 and 2025-edition manuals also name it for the fuel filler funnel and the locking wheel nut key, and the 2025 edition for the battery electric models' wheel chock. With rear climate control the jack is in the load space instead.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -251,6 +253,7 @@
         "side": "both",
         "label": "Front door storage"
       },
+      "brief": "One in each front door. Open the door to see it.",
       "summary": "Storage in both front doors. The manual suggests the passenger side front door storage for a first aid kit and the driver side front door storage for a warning triangle.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -299,6 +302,7 @@
         "side": "driver",
         "label": "12V battery, driver seat"
       },
+      "brief": "Gas and electric models have it under the driver seat. Leave it closed.",
       "summary": "The 12V battery is under the driver seat on gasoline and battery electric models; the 2025-edition manual's gasoline procedure also covers a second battery on vehicles with dual batteries. The high current fuse box is also under the driver seat, behind a trim panel.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -374,6 +378,7 @@
         "side": "passenger",
         "label": "Under the passenger seat"
       },
+      "brief": "Some have a tire inflator kit or the jack here.",
       "summary": "Ford's manuals stow roadside equipment under the passenger seat: the 2025-edition manual places the tire sealant and inflator kit under the front passenger seat, and the 2015 manual places the vehicle jack under the passenger seat. The manuals do not describe a cover or how the space is reached.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -443,6 +448,7 @@
         "side": "not_stated",
         "label": "Overhead storage"
       },
+      "brief": "Optional console and storage shelf, overhead in the cab.",
       "summary": "Optional overhead storage: an overhead console and an overhead storage shelf rated for 44 lb (20 kg) evenly spread. The 2020 manual also lists a rear overhead storage shelf. The 2025-edition manual puts the passenger airbag status indicators on the overhead console (the 2020 manual says the overhead panel). The manuals show where these are only in illustrations.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -509,6 +515,7 @@
         "side": "not_stated",
         "label": "Spare wheel, rear underbody"
       },
+      "brief": "Under the rear of the vehicle, on a cable winch.",
       "summary": "On gas and diesel models the spare wheel is carried under the rear of the vehicle on a cable winch. On vans the winch socket is reached with the rear doors open by removing a grommet, and the wheel nut wrench or jack handle lowers the wheel. Chassis cab and cutaway models also carry the spare at the rear and have their own lowering steps in the manual.",
       "safetyHazards": [
         "sharp_sheet_metal"
@@ -583,6 +590,7 @@
         "side": "not_stated",
         "label": "E-Transit spare and battery"
       },
+      "brief": "Spare: under the front (E-LWB van: rear). Battery: behind the underbody shield.",
       "summary": "On battery electric models the spare wheel is under the front of the vehicle, except on the E-LWB van, where it is at the rear. On vans the winch is on the chassis rail in front of the right front wheel; on the E-LWB van its socket is reached with the rear doors open, under a grommet. The high voltage battery is under the vehicle behind an underbody air shield, across its width in Ford's drawings, and orange high voltage cables run underneath to the underhood area.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -657,6 +665,7 @@
         "side": "not_stated",
         "label": "Power cord, load floor"
       },
+      "brief": "In the rear load space, under the load floor. Leave it closed.",
       "summary": "On battery electric vans the owner's manual says the mobile power cord is kept in the rear luggage compartment under the load floor and is put back there, wrapped, after charging. The manual does not describe how the load floor opens.",
       "safetyHazards": [
         "blind_reach_sharps"

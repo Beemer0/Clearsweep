@@ -1,18 +1,22 @@
 @import "tailwindcss";
+@import "./drawing.css";
 
 /* Class-based dark mode: dark is the default (set on <html>), light is opt-in. */
 @custom-variant dark (&:where(.dark, .dark *));
 
+/* The rows the names beside a drawing stand on (LABEL_ROWS in src/lib/spots.ts). */
+@source inline("row-start-{1..120}");
+
 @theme inline {
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  /* 360 px. Below it the site header closes up its gaps, so a wide system font still fits at 320 px. */
-  --breakpoint-xs: 22.5rem;
   --color-bg: var(--cs-bg);
+  --color-lane: var(--cs-lane);
   --color-surface: var(--cs-surface);
   --color-raised: var(--cs-raised);
   --color-ink: var(--cs-ink);
   --color-muted: var(--cs-muted);
   --color-line: var(--cs-line);
+  --color-field: var(--cs-field);
   --color-accent: var(--cs-accent);
   --color-accent-ink: var(--cs-accent-ink);
   --color-danger: var(--cs-danger);
@@ -21,172 +25,63 @@
   --color-warn: var(--cs-warn);
   --color-warn-bg: var(--cs-warn-bg);
   --color-warn-ink: var(--cs-warn-ink);
-  --color-zone: var(--cs-zone);
-  --color-glass-line: var(--cs-glass-line);
-  --color-zone-active: var(--cs-zone-active);
+  --shadow-card: 0 24px 50px -24px var(--cs-shadow);
+  --shadow-sheet: 0 -14px 34px -14px var(--cs-shadow);
 }
 
-/* Light palette (opt-in). Body text contrast ≥ 7:1. */
+/*
+ * Light palette (opt-in): concrete, with white lane paint. Text reaches 4.5:1 on every surface it is
+ * used on, body text 7:1; field borders reach 3:1 (tests/build/palette.test.ts).
+ */
 :root {
   color-scheme: light;
-  --cs-bg: #f6f7f9;
+  --cs-bg: #d9dcdb;
+  --cs-lane: #ffffff;
   --cs-surface: #ffffff;
-  --cs-raised: #eef1f5;
-  --cs-ink: #0d1117;
-  --cs-muted: #3b4453;
-  --cs-line: #b8c1cd;
-  --cs-accent: #0a58b8;
+  --cs-raised: #eef0ef;
+  --cs-ink: #1a1e22;
+  --cs-muted: #424b54;
+  --cs-line: #a9b0b5;
+  --cs-field: #6d767e;
+  --cs-accent: #006257;
   --cs-accent-ink: #ffffff;
   --cs-focus: #0a58b8;
-  --cs-danger: #b3121b;
-  --cs-danger-bg: #fde7e8;
-  --cs-danger-ink: #5c070b;
-  --cs-warn: #8f5a00;
-  --cs-warn-bg: #fff3d6;
-  --cs-warn-ink: #3f2900;
-  --cs-zone: #dde4ee;
-  --cs-zone-active: #0a58b8;
-
-  /* Blueprint backdrop and glass. Literal rgb(… / α), not color-mix(): color-mix
-     lands in Safari 16.2 and the support floor is 16.0 (docs/PRD.md §10).
-     Light glass sits higher in opacity than dark: the same alpha over a light
-     backdrop reads far heavier. */
-  --cs-wash-accent: rgb(10 88 184 / 0.08);
-  --cs-wash-warm: rgb(143 90 0 / 0.05);
-  --cs-grid-line: rgb(13 17 23 / 0.05);
-  --cs-glass: rgb(255 255 255 / 0.80);
-  --cs-glass-strong: rgb(255 255 255 / 0.92);
-  --cs-glass-line: rgb(13 17 23 / 0.12);
-  --cs-glass-sheen: rgb(255 255 255 / 0.65);
-  --cs-glass-filter: blur(10px) saturate(125%);
-  --cs-glass-shadow: 0 10px 30px -14px rgb(13 17 23 / 0.25);
+  /* Airbag and fuel. */
+  --cs-danger: #b52a1a;
+  --cs-danger-bg: #fde6e2;
+  --cs-danger-ink: #6b150b;
+  /* High voltage and hot parts. */
+  --cs-warn: #9a4c00;
+  --cs-warn-bg: #ffe9cd;
+  --cs-warn-ink: #5a2d00;
+  --cs-shadow: rgb(20 26 30 / 0.2);
 }
 
-/* Dark palette (default): high contrast for night shifts. */
+/* Dark palette (default): asphalt at night. */
 .dark {
   color-scheme: dark;
-  --cs-bg: #0a0c10;
-  --cs-surface: #12161d;
-  --cs-raised: #1b212b;
-  --cs-ink: #f3f6fa;
-  --cs-muted: #c2cad6;
-  --cs-line: #3d4756;
-  --cs-accent: #7cc0ff;
-  --cs-accent-ink: #04121f;
+  --cs-bg: #1d2126;
+  --cs-lane: #e9ecef;
+  --cs-surface: #282d34;
+  --cs-raised: #323841;
+  --cs-ink: #f4f5f2;
+  --cs-muted: #b4bbc3;
+  --cs-line: #444c57;
+  --cs-field: #7c8693;
+  --cs-accent: #6fe0cf;
+  --cs-accent-ink: #06231f;
   --cs-focus: #ffd166;
-  --cs-danger: #ff6b6b;
-  --cs-danger-bg: #3a0d10;
-  --cs-danger-ink: #ffe3e3;
-  --cs-warn: #ffbf3c;
-  --cs-warn-bg: #30240a;
-  --cs-warn-ink: #ffedc4;
-  --cs-zone: #232b37;
-  --cs-zone-active: #7cc0ff;
-
-  --cs-wash-accent: rgb(124 192 255 / 0.10);
-  --cs-wash-warm: rgb(255 191 60 / 0.06);
-  --cs-grid-line: rgb(124 192 255 / 0.055);
-  --cs-glass: rgb(18 22 29 / 0.72);
-  --cs-glass-strong: rgb(18 22 29 / 0.88);
-  --cs-glass-line: rgb(243 246 250 / 0.12);
-  --cs-glass-sheen: rgb(243 246 250 / 0.07);
-  --cs-glass-filter: blur(14px) saturate(130%);
-  --cs-glass-shadow: 0 10px 30px -12px rgb(0 0 0 / 0.55);
+  --cs-danger: #ff8a7a;
+  --cs-danger-bg: #4a2521;
+  --cs-danger-ink: #ffe4df;
+  --cs-warn: #ffa63d;
+  --cs-warn-bg: #4b3010;
+  --cs-warn-ink: #ffecd0;
+  --cs-shadow: rgb(0 0 0 / 0.34);
 }
 
-/*
- * Blueprint backdrop. Glass refracts what is behind it, and a flat --cs-bg gives it nothing
- * to pick up, so the page carries a colour wash and a faint drafting grid.
- *
- * The background lives on <html>, not <body>: an opaque body background would paint over
- * these z-index:-1 pseudo-elements. Both layers are decoration — no DOM node, nothing to
- * announce, nothing to hit.
- */
 html {
   background-color: var(--cs-bg);
-}
-
-body::before,
-body::after {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-}
-
-/* Wash: two low-alpha pools, accent cool against a warm counter-tone. */
-body::before {
-  background-image:
-    radial-gradient(60rem 40rem at 12% -5%, var(--cs-wash-accent), transparent 60%),
-    radial-gradient(50rem 36rem at 92% 18%, var(--cs-wash-warm), transparent 60%),
-    radial-gradient(44rem 44rem at 50% 108%, var(--cs-wash-accent), transparent 62%);
-}
-
-/* Grid: 1 px drafting rule, faded off at the edges so it never fights dense card text. */
-body::after {
-  --cs-grid-pitch: 32px;
-  background-image:
-    repeating-linear-gradient(to right, var(--cs-grid-line) 0 1px, transparent 1px var(--cs-grid-pitch)),
-    repeating-linear-gradient(to bottom, var(--cs-grid-line) 0 1px, transparent 1px var(--cs-grid-pitch));
-  -webkit-mask-image: radial-gradient(ellipse 110% 80% at 50% 0%, #000 30%, transparent 100%);
-  mask-image: radial-gradient(ellipse 110% 80% at 50% 0%, #000 30%, transparent 100%);
-}
-
-/*
- * Glass surfaces. The inset top highlight is what reads as glass; blur alone reads as a grey
- * box. Borders stay on the component (border-glass-line) so existing border widths survive.
- *
- * glass        containers — header, footer, panels, picker cards
- * glass-strong text-bearing surfaces, higher opacity to protect the contrast floor
- * glass-card   the look with no backdrop-filter, for surfaces that repeat (VoidCard runs to
- *              27 on a Maverick profile; 27 compositing layers would not hold Lighthouse ≥ 95)
- */
-@utility glass {
-  background-color: var(--cs-glass);
-  -webkit-backdrop-filter: var(--cs-glass-filter);
-  backdrop-filter: var(--cs-glass-filter);
-  box-shadow:
-    inset 0 1px 0 var(--cs-glass-sheen),
-    var(--cs-glass-shadow);
-}
-
-@utility glass-strong {
-  background-color: var(--cs-glass-strong);
-  -webkit-backdrop-filter: var(--cs-glass-filter);
-  backdrop-filter: var(--cs-glass-filter);
-  box-shadow:
-    inset 0 1px 0 var(--cs-glass-sheen),
-    var(--cs-glass-shadow);
-}
-
-@utility glass-card {
-  background-color: var(--cs-glass-strong);
-  box-shadow:
-    inset 0 1px 0 var(--cs-glass-sheen),
-    var(--cs-glass-shadow);
-}
-
-/*
- * Two ways out of translucency, both by making the tokens opaque so every utility above
- * follows without a second rule. Print has its own reset further down.
- */
-@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  :root,
-  .dark {
-    --cs-glass: var(--cs-surface);
-    --cs-glass-strong: var(--cs-surface);
-    --cs-glass-filter: none;
-  }
-}
-
-@media (prefers-reduced-transparency: reduce) {
-  :root,
-  .dark {
-    --cs-glass: var(--cs-surface);
-    --cs-glass-strong: var(--cs-surface);
-    --cs-glass-filter: none;
-  }
 }
 
 :focus-visible {
@@ -194,43 +89,26 @@ body::after {
   outline-offset: 2px;
 }
 
-/* SVG zone buttons: outlines do not render on <g>, so ring the shapes instead. */
-.zone-button:focus-visible rect {
-  stroke: var(--cs-focus);
-  stroke-width: 12;
+/* The search box: one ring around the whole field, not one around the typing area inside it. */
+@supports selector(:has(a)) {
+  .search-field:has(input:focus-visible) {
+    border-color: var(--cs-focus);
+    box-shadow: 0 0 0 2px var(--cs-focus);
+  }
+
+  .search-field input:focus-visible {
+    outline: 2px solid transparent;
+  }
 }
 
-.pin-link:focus-visible circle {
-  stroke: var(--cs-focus);
-  stroke-width: 16;
-  stroke-dasharray: none;
+/* The home page's vehicle list waits for a choice, except where no script can make one. */
+.until-chosen {
+  display: none;
 }
 
-/*
- * Filter panel (InspectionView): a closed, bordered <details> on phones. From lg (64rem) the sidebar
- * has room, so the card, the summary and the padding go and the content shows. Browsers without
- * ::details-content (Safari before 18.4) keep the phone panel at every width, so the filters stay
- * one tap away behind a summary that still looks like a control.
- */
-@supports selector(::details-content) {
-  @media (min-width: 64rem) {
-    .filter-disclosure {
-      border-width: 0;
-      background-color: transparent;
-    }
-
-    .filter-disclosure > summary {
-      display: none;
-    }
-
-    .filter-disclosure-body {
-      padding: 0;
-    }
-
-    .filter-disclosure::details-content {
-      display: block;
-      content-visibility: visible;
-    }
+@media (scripting: none) {
+  .until-chosen {
+    display: revert;
   }
 }
 
@@ -244,25 +122,14 @@ body::after {
 }
 
 /*
- * The site header is sticky, so whatever the page scrolls to stops below it: a card opens with its
- * hazard banner, and the header must never cover that. The header is a 44 px row with 0.5rem above
- * and below plus a 1 px rule; the laptop sidebar (InspectionView) sticks under it from the same
- * value. tests/e2e/sticky-header.spec.ts fails if the header outgrows it.
+ * The update prompt (ServiceWorkerRegistration) sticks to the bottom of the screen: 44 px or two
+ * lines of text, plus its padding. While it is there, a control that takes focus stops above it, and
+ * the card at the bottom of a phone's screen (drawing.css) moves up.
  */
 :root {
-  --cs-header-height: calc(3.75rem + 1px);
   --cs-prompt-height: 0rem;
 }
 
-html {
-  scroll-padding-top: calc(var(--cs-header-height) + 1rem);
-}
-
-/*
- * The update prompt (ServiceWorkerRegistration) sticks to the bottom of the screen: 44 px or two
- * lines of text, plus its padding. While it is there, a control that takes focus stops above it, and
- * the guide pages' side panel (InspectionView), which scrolls on its own, ends above it.
- */
 html:has(.update-prompt) {
   --cs-prompt-height: 5rem;
   scroll-padding-bottom: calc(var(--cs-prompt-height) + 1rem);
@@ -286,17 +153,19 @@ html:has(.update-prompt) {
   }
 }
 
-/* Print field sheet: black on white, every card, no controls. */
+/* Print field sheet: black on white, every card in full, no controls. */
 @media print {
   :root,
   .dark {
     color-scheme: light;
     --cs-bg: #ffffff;
+    --cs-lane: #666666;
     --cs-surface: #ffffff;
     --cs-raised: #ffffff;
     --cs-ink: #000000;
     --cs-muted: #222222;
     --cs-line: #666666;
+    --cs-field: #666666;
     --cs-accent: #000000;
     --cs-accent-ink: #ffffff;
     --cs-danger: #000000;
@@ -305,20 +174,7 @@ html:has(.update-prompt) {
     --cs-warn: #000000;
     --cs-warn-bg: #ffffff;
     --cs-warn-ink: #000000;
-    --cs-zone: #eeeeee;
-    --cs-zone-active: #9a9a9a;
-    --cs-glass: #ffffff;
-    --cs-glass-strong: #ffffff;
-    --cs-glass-line: #666666;
-    --cs-glass-sheen: transparent;
-    --cs-glass-filter: none;
-    --cs-glass-shadow: none;
-  }
-
-  /* No wash, no grid: the field sheet is black on white. */
-  body::before,
-  body::after {
-    display: none;
+    --cs-shadow: transparent;
   }
 
   @page {
@@ -342,9 +198,8 @@ html:has(.update-prompt) {
     break-after: avoid;
   }
 
-  /* Pinned vehicle pages: every collapsed part prints open, without its on-screen control line.
-     Browsers without ::details-content open them from useOpenForPrint instead; a part still closed
-     there keeps its line, so paper never loses a row's number, name and hazards. */
+  /* Every collapsed part prints open, without its on-screen control line. Browsers without
+     ::details-content open them from useOpenForPrint instead. */
   .print-open[open] > summary {
     display: none;
   }
@@ -358,15 +213,6 @@ html:has(.update-prompt) {
       display: block;
       content-visibility: visible;
     }
-  }
-
-  a.pin-link {
-    text-decoration: none;
-  }
-
-  .print-diagram svg {
-    filter: grayscale(1);
-    max-height: 70mm;
   }
 
   a {

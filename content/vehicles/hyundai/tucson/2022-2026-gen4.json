@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "hyundai/tucson/2022-2026-gen4",
   "make": "hyundai",
   "model": "tucson",
@@ -63,6 +63,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Lift the luggage board and tray cover. Gas models keep the spare here.",
       "summary": "The luggage tray (hybrid manual: if equipped) holds items such as a first aid kit, a reflector triangle (front tray) and tools; the cargo security screen stows in it. The gas manual covers only a spare tire: the jack and wheel lug wrench are under the luggage box cover and the spare is stored in the same compartment. The hybrid/plug-in hybrid manual covers only a tire mobility kit.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -121,6 +122,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the rear seat. Some plug-in hybrids: under the front seat.",
       "summary": "Hyundai's 2022–2026 hybrid manuals place the Hybrid's high-voltage battery under the rear seat. They place the Plug-in Hybrid's under the front seat in 2022, 2023 and 2024, and under the rear seats in 2025 and 2026. They describe a hybrid battery cooling duct; the 2022 manual warns about liquid spills. Hyundai's 2025 Tucson Hybrid guide also says under the rear seat; the 2022 guides say under the chassis, with orange cables under the floor.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -228,6 +230,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Press the button, then open the lid.",
       "summary": "To open the center console storage, press the button.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -281,6 +284,7 @@
         "side": "passenger",
         "label": "Glove box"
       },
+      "brief": "Pull the lever to open it.",
       "summary": "To open the glove box, pull the lever. No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",

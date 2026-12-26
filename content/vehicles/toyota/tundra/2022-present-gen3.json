@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "toyota/tundra/2022-present-gen3",
   "make": "toyota",
   "model": "tundra",
@@ -63,6 +63,7 @@
         "side": "not_stated",
         "label": "Under the rear seat"
       },
+      "brief": "In Park, parking brake set, front seats forward: stow the buckles and raise the cushion.",
       "summary": "On gas Tundras the rear bottom cushions raise (each separately) to open a storage box underneath, whose partition can be removed or moved. The manuals say not to let anyone sit on the storage box while driving. The 2022 HV manual lists no storage box, and its cushion-raising section warns about the hybrid battery cover instead.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -134,6 +135,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the rear seats. Leave the battery cover closed.",
       "summary": "On the Tundra HV the manuals place the hybrid battery (traction battery) under the rear seats, with air intake vents under the rear seat that cool it, the service plug access hole under the right side and the 12-volt battery under the left-hand side, reached by raising the bottom cushion. The cushion-raising section says not to let anyone sit on the hybrid battery cover while driving. Toyota's 2021 release puts the 288V nickel-metal hydride battery under the rear passenger seats.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -224,6 +226,7 @@
         "side": "not_stated",
         "label": "Jack and tool bag"
       },
+      "brief": "Fold the head restraint, pull the strap and fold the rear seatback down.",
       "summary": "The manuals take out the jack and tool bag by folding the head restraint, pulling the strap and folding the rear seatback down, then loosening the jack and unhooking the tightening strap that holds the tool bag. A Type D auxiliary box (if equipped) is also reached by folding down the rear seatbacks.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -300,6 +303,7 @@
         "side": "not_stated",
         "label": "Console box"
       },
+      "brief": "Press either button and open the lid. Then slide the auxiliary box.",
       "summary": "Press either button to open the console box. When the auxiliary box is slid, the console box can be accessed, and its partition can be removed. The manuals say to keep the console box closed while driving.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -372,6 +376,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Pull up the lever. Locked? Use the mechanical key. The tray lifts and slides out.",
       "summary": "Pull up the lever to open the glove box; it locks and unlocks with the mechanical key (drawing labels). The tray inside lifts and slides out. The 2022 HV and both 2025 manuals store the wheel lock key (if equipped) in the glove box.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -445,6 +450,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "In its carrier. Look from behind and beneath the truck.",
       "summary": "The Tundra carries its spare tire under the vehicle. The manuals lower it with the jack handle extension in the lowering screw, completely to the ground before removing it from under the vehicle, then remove the holding bracket. When stowing, the handle takes up slack in the chain and the tire is checked so it is not loose or hung on surrounding parts.",
       "safetyHazards": [
         "none_noted"

@@ -1,7 +1,7 @@
 import type { VoidOrigin } from "@/lib/labels";
 
 /**
- * Card badge styles, shared by void cards and the About page legend. Meaning is always in the text.
+ * Card badge styles, shared by printed cards and the About page legend. Meaning is always in the text.
  * Browsers leave background colours off paper, so a filled badge prints as an outline.
  */
 export const ORIGIN_BADGE_CLASS: Readonly<Record<VoidOrigin, string>> = {

@@ -4,7 +4,7 @@ import { EXPORT_ROOT, startExportServer, type ExportServer } from "../../scripts
 import { HOLD_LIMIT_MS } from "../../src/lib/take-update";
 import { dataVersionOf, makeOlderExport, type OlderExport } from "../support/older-export";
 import { SAVE_TIMEOUT_MS } from "./offline-copy";
-import { GUIDE_PATH, PROFILE_HEADING, PROFILE_PATH } from "./paths";
+import { GUIDE_PATH, VEHICLE_HEADING, VEHICLE_PATH, expectHeading } from "./paths";
 
 /**
  * A returning visitor has an earlier build saved on the device. These tests play a deploy: the site is
@@ -53,7 +53,7 @@ async function returnAfterDeploy(page: Page, path: string) {
 const promptTop = async (page: Page) => (await page.getByTestId("update-prompt").boundingBox())?.y ?? 0;
 
 const stylesLoaded = (page: Page) =>
-  page.evaluate(() => getComputedStyle(document.querySelector("header") ?? document.body).position === "sticky");
+  page.evaluate(() => getComputedStyle(document.querySelector("header") ?? document.body).display === "flex");
 
 // Each test saves two whole builds.
 test.describe.configure({ timeout: 60_000 });
@@ -165,7 +165,7 @@ test("the update prompt fits a 320 px screen, passes axe in both themes and cove
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(REFLOW_WIDTH_PX);
 
   // A control just under the prompt comes out above it when it takes focus (WCAG 2.4.11).
-  const control = page.locator("article").filter({ visible: true }).nth(3).getByRole("link").first();
+  const control = page.locator("summary", { hasText: "About this page" });
   await control.evaluate((element) => window.scrollBy(0, element.getBoundingClientRect().bottom - window.innerHeight));
   await control.evaluate((element: HTMLElement) => element.focus());
   const controlBottom = async () => {
@@ -186,26 +186,24 @@ test("the update prompt fits a 320 px screen, passes axe in both themes and cove
   }
 });
 
-test("the update prompt covers nothing in the side panel, which scrolls on its own", async ({ page }) => {
-  await page.setViewportSize({ width: 1280, height: 720 });
+test("on a phone the card at the bottom of the screen moves up above the prompt", async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 700 });
   await returnAfterDeploy(page, GUIDE_PATH);
-  const panel = page.locator("aside");
-
-  // Down the page, where the panel is stuck at its place on the screen; then to the panel's own end.
-  await page.evaluate(() => window.scrollBy(0, window.innerHeight));
-  await panel.evaluate((element) => element.scrollTo(0, element.scrollHeight));
+  const card = page.locator("article").filter({ visible: true });
 
   await expect
     .poll(async () => {
-      const box = await panel.boundingBox();
-      return box !== null && box.y + box.height <= (await promptTop(page));
+      const box = await card.boundingBox();
+      return box !== null && box.y + box.height <= (await promptTop(page)) + 1;
     })
     .toBe(true);
+  // Not 1: Safari places the sheet on a fraction of a pixel.
+  await expect(card.locator("summary")).toBeInViewport({ ratio: 0.95 });
 });
 
 test("a page left open since the first visit takes the update too, and stays where the reader is", async ({ page, context }) => {
   await saveOlderExport(page);
-  await page.getByRole("banner").getByRole("link", { name: "About" }).click();
+  await page.getByRole("contentinfo").getByRole("link", { name: "About and sources" }).click();
   await expect(page).toHaveURL(at("/about/"));
   await deployCurrentExport();
 
@@ -228,7 +226,7 @@ test("a page caught halfway by the update ends up whole, on the new version", as
 
   // The old worker answers this page; by the time it asks for its styles and scripts, they are gone.
   const halfway = await context.newPage();
-  const opening = halfway.goto(at(PROFILE_PATH), { waitUntil: "commit" }).catch(() => undefined);
+  const opening = halfway.goto(at(VEHICLE_PATH), { waitUntil: "commit" }).catch(() => undefined);
   // Straight to the update, as pages of builds before src/lib/take-update.ts do: no quiet moment first.
   await page.evaluate(async () => {
     const registration = await navigator.serviceWorker.getRegistration();
@@ -237,7 +235,7 @@ test("a page caught halfway by the update ends up whole, on the new version", as
   await opening;
 
   await expect(footer(halfway)).toContainText(dataVersionOf(EXPORT_ROOT), { timeout: TAKEOVER_TIMEOUT_MS });
-  await expect(halfway.getByRole("heading", { level: 1 })).toHaveText(PROFILE_HEADING);
+  await expectHeading(halfway, VEHICLE_HEADING);
   // Styles applied, and the scripts ran: this line is filled in by them.
   await expect.poll(() => stylesLoaded(halfway)).toBe(true);
   await expect(halfway.getByTestId("offline-status")).toHaveText("Available offline.");

@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildCatalog, findBaselineEntry, findProfile, getCatalog } from "@/lib/catalog";
+import { browseData, buildCatalog, findBaselineEntry, findProfile, getCatalog } from "@/lib/catalog";
 import { orderVoids, resolveProfileVoids, type ResolvedVoid } from "@/lib/resolve";
 import { validateContent } from "@/lib/content/validate";
 import type { ContentSet } from "@/lib/content/types";
@@ -124,21 +124,37 @@ describe("getCatalog (committed content)", () => {
 });
 
 describe("buildCatalog", () => {
-  it("builds profiles, all six baselines in order, the picker and the search dataset", () => {
+  it("builds profiles, all six baselines in order, the models and the search dataset", () => {
     const catalog = buildCatalog(contentWith());
 
     expect(catalog.profiles.map((entry) => entry.profile.id)).toEqual(["example-make/example-model/2019-2024-gen3"]);
     expect(catalog.profiles[0]).toMatchObject({ makeName: "Example Make", modelName: "Example Model", platformName: "Example Platform" });
     expect(catalog.baselines.map((entry) => entry.baseline.id)).toEqual(["sedan", "suv", "pickup", "minivan", "cargo_van", "ev_hybrid"]);
-    expect(catalog.picker[0]?.models[0]?.profiles[0]).toEqual({
-      id: "example-make/example-model/2019-2024-gen3",
-      label: "3rd generation",
-      yearStart: 2019,
-      yearEnd: 2024,
-    });
+    expect(catalog.models).toEqual([{ make: "Example Make", model: "Example Model", bodyType: "suv", hasProfile: true }]);
     expect(catalog.search.docs.map((doc) => doc.kind).sort()).toEqual(
       ["baseline", "baseline", "baseline", "baseline", "baseline", "baseline", "make", "model", "vehicle"],
     );
+  });
+});
+
+describe("browseData", () => {
+  it("lists every profile for the home page, and every model without one", () => {
+    const { vehicles, unlisted } = browseData(buildCatalog(contentWith()));
+
+    expect(vehicles).toEqual([
+      { id: "example-make/example-model/2019-2024-gen3", make: "Example Make", model: "Example Model", years: "2019–2024", bodyType: "suv", isElectrified: true },
+    ]);
+    expect(unlisted).toEqual([]);
+  });
+
+  it("accounts for every committed registry model once: a page, or no page yet", () => {
+    const catalog = getCatalog();
+    const { vehicles, unlisted } = browseData(catalog);
+    const names = (entries: ReadonlyArray<{ make: string; model: string }>) => new Set(entries.map(({ make, model }) => `${make} ${model}`));
+
+    expect(vehicles).toHaveLength(catalog.profiles.length);
+    expect(names(vehicles).size + names(unlisted).size).toBe(catalog.models.length);
+    expect([...names(unlisted)].filter((name) => names(vehicles).has(name))).toEqual([]);
   });
 });
 

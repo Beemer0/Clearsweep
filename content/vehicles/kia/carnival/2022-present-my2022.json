@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "kia/carnival/2022-present-my2022",
   "make": "kia",
   "model": "carnival",
@@ -55,6 +55,7 @@
         "side": "not_stated",
         "label": "3rd-row well, luggage box"
       },
+      "brief": "The 3rd-row seat stows in the well. Pull up the cover to open the box.",
       "summary": "The 3rd-row seat folds and stows in the luggage compartment. In the gas manuals, the jack and wheel lug nut wrench are stored in the luggage compartment: pull up the luggage box cover to reach them.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -128,6 +129,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "Below the 2nd-row seat area on gas models. Look from the side.",
       "summary": "The gas manuals store the spare tire underneath the vehicle, directly below the 2nd-row seat area; its fixing bolt cover is reached through the right side sliding door. The Hybrid manual covers a tire mobility kit (if equipped) instead.",
       "safetyHazards": [
         "none_noted"
@@ -198,6 +200,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the console floor. Its air ports are on the bottom of the front seats.",
       "summary": "Kia's 2025, 2026 and 2027 Carnival Hybrid manuals place the high-voltage battery under the console floor, with the 12-volt auxiliary battery integrated within it. The battery's air intake port is on the bottom of the front passenger seat and its exhaust port on the bottom of the driver's seat. The duct warning, in contrast, refers to the battery as in the luggage compartment.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -293,6 +296,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Pull up the lever to open the lid.",
       "summary": "To open the center console storage, pull up the lever.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -346,6 +350,7 @@
         "side": "passenger",
         "label": "Glove box"
       },
+      "brief": "Pull the handle. It opens automatically.",
       "summary": "Pull the handle and the glove box opens automatically. No lock is described. The front passenger air bag is in the front passenger's panel above the glove box.",
       "safetyHazards": [
         "srs_airbag_wiring",

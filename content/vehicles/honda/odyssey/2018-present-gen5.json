@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "honda/odyssey/2018-present-gen5",
   "make": "honda",
   "model": "odyssey",
@@ -70,6 +70,7 @@
         "side": "not_stated",
         "label": "Spare tire, under the floor"
       },
+      "brief": "Between front and 2nd-row seats: remove the mat, lift the lid by its handle.",
       "summary": "The compact spare tire is under the floor between the front seats and the second-row seats. The manuals reach it by removing the second-row floor mat and lifting the floor lid by its handle; the tool case with the jack and wheel nut wrench sits in the spare tire well.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -136,6 +137,7 @@
         "side": "not_stated",
         "label": "3rd-row seat well"
       },
+      "brief": "Recess behind the raised 3rd row. The cargo floor has a flap on the left side.",
       "summary": "The third-row Magic Seat folds down into a large recess in the cargo floor (press kit; its features list calls it a Rear Storage Well). The manuals describe tucking the third-row seats into the cargo area and a non-recessed part of the cargo floor, and a flap on the left side of the cargo floor.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -196,6 +198,7 @@
         "side": "passenger",
         "label": "Tools, cargo side panel"
       },
+      "brief": "In the right side panel of the cargo area.",
       "summary": "The manuals say the tools are stored in front of the second-row seat (the spare tire well) and in the right side panel of the cargo area.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -249,6 +252,7 @@
         "side": "driver",
         "label": "Built-in vacuum"
       },
+      "brief": "Driver's side of the cargo area. Open the upper lid, pull out the hose.",
       "summary": "HondaVAC is an in-car vacuum system, not available on all models; its manual drawings show opening the upper lid and pulling out the hose. Honda's 2018 press kit places it, with its nozzle accessories, in a dedicated space on the driver's side bulkhead of the rear cargo area. The 2018 and 2021 manuals describe it; the 2022 and later manuals do not.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -320,6 +324,7 @@
         "side": "center",
         "label": "Center floor console"
       },
+      "brief": "Varies: pull the handle and slide the box, or press the knob and slide the lid.",
       "summary": "Depending on the model, the console box opens by pulling the handle and sliding the box forward (its divider can be removed), the console compartment opens by pressing the knob and sliding the lid rearward (2027: removable tray), and the center pocket opens with its handle.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -379,6 +384,7 @@
         "side": "passenger",
         "label": "Glove box"
       },
+      "brief": "Pull the handle. Locked? Use the built-in key.",
       "summary": "Pull the handle to open the glove box; it locks with the built-in key.",
       "safetyHazards": [
         "srs_airbag_wiring",

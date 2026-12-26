@@ -4,20 +4,17 @@ const CHECKLIST: readonly string[] = [
   "Wear cut-resistant gloves, and look before you reach into any space you cannot see.",
 ];
 
-export const BRIEFING_CLASS = "print-avoid-break rounded-xl border-2 border-warn bg-warn-bg text-warn-ink";
-
-/** The three steps of "Before you start" (PRD FR-7), the same on every page. */
-export function SafetyChecklist({ id, className = "" }: { readonly id?: string; readonly className?: string }) {
+/** "Before you start", at the top of every printed sheet (docs/PRD.md FR-7). Not shown on screen. */
+export function SafetyChecklist({ highVoltage }: { readonly highVoltage: boolean }) {
   return (
-    <ul id={id} className={`mt-2 list-disc space-y-1 pl-5 ${className}`}>
-      {CHECKLIST.map((item) => (
-        <li key={item}>{item}</li>
-      ))}
-    </ul>
+    <section className="print-avoid-break mb-4 hidden border-2 border-line p-3 print:block">
+      <h2 className="font-bold">Before you start</h2>
+      {highVoltage && <p className="font-bold">This vehicle has a high-voltage system: a silent vehicle may still be on.</p>}
+      <ul className="mt-1 list-disc space-y-1 pl-5">
+        {CHECKLIST.map((item) => (
+          <li key={item}>{item}</li>
+        ))}
+      </ul>
+    </section>
   );
-}
-
-/** Never inside the part that closes. */
-export function HighVoltageWarning({ className }: { readonly className: string }) {
-  return <p className={`font-bold ${className}`}>This vehicle has a high-voltage system: a silent vehicle may still be on.</p>;
 }

@@ -3,7 +3,7 @@ import type { BaselineId, BodyType } from "@/schemas/enums";
 import type { RegistryMake, RegistryModel } from "@/schemas/registry";
 import type { VehicleProfile } from "@/schemas/vehicle";
 import type { ContentSet } from "./content/types";
-import { BODY_TYPE_LABELS, formatYears } from "./labels";
+import { BODY_NAMES, formatYearsShort } from "./labels";
 import { baselineHref, vehicleHref } from "./routes";
 import { compact } from "./normalize";
 
@@ -58,7 +58,7 @@ function makeDoc(make: RegistryMake, aliases: AliasIndex): SearchDoc {
   const count = make.models.length;
   return {
     ...emptyDoc(`make:${make.id}`, "make", make.name),
-    subtitle: count === 0 ? "No models listed yet" : `${count} model${count === 1 ? "" : "s"} listed`,
+    subtitle: count === 0 ? "No models listed yet" : `${count} model${count === 1 ? "" : "s"}`,
     keys: joinKeys([compact(make.name), ...(aliases.get(make.id) ?? [])]),
   };
 }
@@ -71,7 +71,7 @@ function modelDoc(make: RegistryMake, model: RegistryModel, profiles: readonly V
   const title = `${make.name} ${model.name}`;
   return {
     ...emptyDoc(`model:${make.id}/${model.id}`, "model", title),
-    subtitle: BODY_TYPE_LABELS[model.bodyType],
+    subtitle: BODY_NAMES[model.bodyType],
     keys: modelKeys(make, model, aliases),
     makeKeys: joinKeys([compact(make.name), ...(aliases.get(make.id) ?? [])]),
     bodyType: model.bodyType,
@@ -84,7 +84,7 @@ function vehicleDoc(make: RegistryMake, model: RegistryModel, profile: VehiclePr
   const title = `${make.name} ${model.name}`;
   return {
     ...emptyDoc(`vehicle:${profile.id}`, "vehicle", title),
-    subtitle: `${formatYears(yearStart, yearEnd)} · ${label}`,
+    subtitle: formatYearsShort(yearStart, yearEnd),
     names: `${title} ${label}`,
     keys: modelKeys(make, model, aliases),
     makeKeys: joinKeys([compact(make.name), ...(aliases.get(make.id) ?? [])]),
@@ -111,7 +111,7 @@ function registryDocs(content: ContentSet, aliases: AliasIndex): SearchDoc[] {
 function baselineDocs(content: ContentSet, aliases: AliasIndex): SearchDoc[] {
   return content.baselines.map(({ data }) => ({
     ...emptyDoc(`baseline:${data.id}`, "baseline", data.name),
-    subtitle: "Universal body-type guide",
+    subtitle: "Typical layout",
     keys: joinKeys([compact(data.name), compact(data.id), ...(aliases.get(data.id) ?? [])]),
     href: baselineHref(data.id),
     bodyType: data.id,

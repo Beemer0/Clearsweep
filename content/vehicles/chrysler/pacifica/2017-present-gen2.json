@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "chrysler/pacifica/2017-present-gen2",
   "make": "chrysler",
   "model": "pacifica",
@@ -70,6 +70,7 @@
         "side": "not_stated",
         "label": "Engine bay high voltage"
       },
+      "brief": "Ignition OFF first. The hood lever is under the driver's side of the dash.",
       "summary": "On Hybrid models the engine compartment also holds high-voltage parts. The emergency response guide's diagrams show the power electronics (PIM) and the high-voltage A/C compressor at the front of the vehicle, fed by high-voltage cables from the battery under the cabin floor. The 2024 and 2026 manuals place the Hybrid's 12-volt battery on the driver's side of the engine compartment, and the 2025 handbook places the 12V remote jump-start posts there. The 2019 emergency response guide instead places the 12V battery at the driver's-side rear.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -148,6 +149,7 @@
         "side": "passenger",
         "label": "Glove compartment"
       },
+      "brief": "Pull the handle. Locked? Use the key inside the fob.",
       "summary": "Glove compartment on the passenger side of the instrument panel, opened with its release handle and lockable with the emergency key from the key fob. The cabin air filter sits in the fresh-air inlet behind it; the manual's filter procedure lowers the door past its travel stops to reach that space.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -210,6 +212,7 @@
         "side": "center",
         "label": "Storage drawer"
       },
+      "brief": "Push the button above it.",
       "summary": "A storage drawer in the lower center of the instrument panel, or built into the center console on some models. Pushing the access button above it releases the drawer, which is actuator-assisted; it then pulls out to its fully open position.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -268,6 +271,7 @@
         "side": "not_stated",
         "label": "Ultra Console"
       },
+      "brief": "Two storage levels, with a pass-through underneath.",
       "summary": "On Pinnacle models the Ultra Console blends into the instrument panel and offers storage on two levels, with a large pass-through underneath. Pinnacle models use removable 2nd-row seats instead of 2nd-row Stow 'n Go to make room for it.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -314,6 +318,7 @@
         "side": "not_stated",
         "label": "Overhead sunglass storage"
       },
+      "brief": "Push the dent in the door. It swings open.",
       "summary": "A compartment at the front of the overhead console, sized for one pair of sunglasses. Pushing the indentation releases the door, which rotates slowly to fully open.",
       "safetyHazards": [
         "none_noted"
@@ -352,6 +357,7 @@
         "side": "passenger",
         "label": "Under the passenger seat"
       },
+      "brief": "Look only: a module of the airbag system is under this seat.",
       "summary": "The Occupant Classification Module, part of the passenger air bag system, is underneath the front passenger seat, and its sensor is beneath the seat cushion foam. Both front seats have side air bags in their outboard sides that deploy through the seatback seam.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -404,6 +410,7 @@
         "side": "not_stated",
         "label": "2nd-row floor bins"
       },
+      "brief": "Remove any mat, slide the front seats back, unlock the lock rod, pull the floor latch.",
       "summary": "Storage bins below the load floor in front of the 2nd-row seats; some have removable plastic storage bins. The 2nd-row Stow 'n Go seats fold into these spaces; with the seats upright they are open storage. Each cover opens with a floor latch near the 2nd-row seat once the lock rod lets the load floor fold.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -494,6 +501,7 @@
         "side": "not_stated",
         "label": "High-voltage floor panel"
       },
+      "brief": "Carpeted panel over the battery disconnect. Leave it closed.",
       "summary": "On Hybrid models the lithium-ion high-voltage battery is under the middle of the vehicle, below and in front of the 2nd-row seats, and the 2nd-row seats do not fold into the floor. The battery's service disconnect is under a carpeted access panel in the floor between the 1st and 2nd rows, in front of the 2nd-row passenger seating.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -585,6 +593,7 @@
         "side": "not_stated",
         "label": "Umbrella holder, door sill"
       },
+      "brief": "Molded into the front door sill.",
       "summary": "The 2017 owner's manual describes an umbrella holder molded into the front door entry scuff moldings.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -633,6 +642,7 @@
         "side": "not_stated",
         "label": "3rd-row seat well"
       },
+      "brief": "Raise the 3rd-row seats. The well is behind them.",
       "summary": "A storage well in the rear cargo floor behind the 3rd row. The 3rd-row Stow 'n Go seats tumble rearward into it, by pull straps or, on some models, by a power switch bank in the rear trim; with the seats up it is open storage. Hybrid models keep 3rd-row Stow 'n Go.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -711,6 +721,7 @@
         "side": "driver",
         "label": "Jack and spare, side panel"
       },
+      "brief": "Take off the left side panel.",
       "summary": "The jack, an inflatable spare tire and either a portable air compressor or a Tire Service Kit are stowed behind an access panel on the left side, in the cargo area's side compartment. The spare is held by a wing nut, the wrench and fuel funnel sit in a foam tray and the jack is stowed behind the tire. Equipment varies by trim: the 2024 manual straps the Tire Service Kit under the 2nd-row load floor on some trims, and the 2017 manual keeps it in the storage bin behind the rear cargo trim panel.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -792,6 +803,7 @@
         "side": "driver",
         "label": "Cargo side bin (Hybrid)"
       },
+      "brief": "Open the bin door. It holds the charging cord.",
       "summary": "On Hybrid models the cargo-area storage bin on the driver's side holds the portable charging cord set (EVSE) in its bag. The manuals also describe a storage bin behind the rear cargo trim panel with the emergency fuel-door release, whose green handle sits behind an access cover in the bin's upper right corner; they do not say whether it is the same bin. The 2019 guide keeps the Tire Service Kit (if equipped) there and a fuel funnel in the left rear quarter-trim bin; later manuals say the kit's place varies by trim.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -882,6 +894,7 @@
         "side": "driver",
         "label": "Built-in vacuum"
       },
+      "brief": "Two spots: behind the sliding door and behind the 3rd row.",
       "summary": "If equipped, the integrated vacuum is in the rear trim panel behind the driver's-side sliding door, with the nozzle storage location and a front attachment compartment there. In the 2024 manual its debris bin and hose access port are behind an access panel behind the 3rd-row seat on the driver's side, and the hose extension hangs in a bag on a grocery hook behind that seat; the 2017 manual describes upper and lower access panels, with the debris bin behind the lower one and the hose extension in the upper one.",
       "safetyHazards": [
         "blind_reach_sharps"

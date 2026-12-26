@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { VoidSchema } from "@/schemas/void";
-import { fieldNoteSource, generalSource, makeVoid, oemSource } from "../support/factories";
+import { fieldNoteSource, generalSource, makeVoid, oemSource, omit } from "../support/factories";
 import { rulesOf } from "../support/rules";
 
 describe("VoidSchema", () => {
@@ -53,9 +53,9 @@ describe("VoidSchema", () => {
   describe("pin (V13)", () => {
     const pin = { area: "cargo_area", side: "not_stated", label: "Floor bin" } as const;
 
-    it("accepts a pin in the void's own zone, and no pin at all", () => {
+    it("accepts a pin in the void's own zone, and needs one", () => {
       expect(VoidSchema.safeParse(makeVoid({ pin })).success).toBe(true);
-      expect(VoidSchema.safeParse(makeVoid()).success).toBe(true);
+      expect(VoidSchema.safeParse(omit(makeVoid(), "pin")).success).toBe(false);
     });
 
     it("rejects a pin area that belongs to another zone", () => {
@@ -85,8 +85,18 @@ describe("VoidSchema", () => {
       expect(VoidSchema.safeParse(makeVoid({ zone: "dash_console", pin: { ...console, side: "center" } })).success).toBe(true);
     });
 
-    it("rejects a pin on general anatomy, which describes no particular vehicle", () => {
-      const entry = makeVoid({ verificationLevel: "general_anatomy", source: generalSource(), pin });
+    it.each([
+      ["pillars", "doors_pillars_rockers"],
+      ["rockers", "doors_pillars_rockers"],
+      ["cargo_front", "cargo_trunk_quarters"],
+      ["bumpers", "undercarriage_bumpers"],
+    ] as const)("accepts the %s area, which body-type guides use, in %s", (area, zone) => {
+      const entry = makeVoid({ zone, verificationLevel: "general_anatomy", source: generalSource(), pin: { ...pin, area, side: "both" } });
+      expect(VoidSchema.safeParse(entry).success).toBe(true);
+    });
+
+    it.each(["pillars", "rockers"] as const)("rejects %s in the center of the vehicle", (area) => {
+      const entry = makeVoid({ zone: "doors_pillars_rockers", pin: { ...pin, area, side: "center" } });
       expect(rulesOf(VoidSchema.safeParse(entry))).toEqual(["V13"]);
     });
 
@@ -97,6 +107,16 @@ describe("VoidSchema", () => {
     it("keeps the label short enough for one line of the list", () => {
       expect(VoidSchema.safeParse(makeVoid({ pin: { ...pin, label: "x".repeat(29) } })).success).toBe(false);
       expect(VoidSchema.safeParse(makeVoid({ pin: { ...pin, label: " " } })).success).toBe(false);
+    });
+  });
+
+  describe("brief", () => {
+    it("is required, and holds one line of at most 90 characters", () => {
+      expect(VoidSchema.safeParse(omit(makeVoid(), "brief")).success).toBe(false);
+      expect(VoidSchema.safeParse(makeVoid({ brief: "x".repeat(90) })).success).toBe(true);
+      expect(VoidSchema.safeParse(makeVoid({ brief: "x".repeat(91) })).success).toBe(false);
+      expect(VoidSchema.safeParse(makeVoid({ brief: "  " })).success).toBe(false);
+      expect(VoidSchema.safeParse(makeVoid({ brief: "Lift the lid.\nLook inside." })).success).toBe(false);
     });
   });
 
@@ -116,7 +136,8 @@ describe("VoidSchema", () => {
       ["duplicate applicable powertrains", makeVoid({ appliesTo: { powertrains: ["ICE", "ICE"] } })],
       ["an id reserved by the page", makeVoid({ id: "main" })],
       ["an id that looks like a zone anchor", makeVoid({ id: "zone-dash-console" })],
-      ["an id that looks like a card heading", makeVoid({ id: "glovebox-title" })],
+      ["an id that looks like a card heading", makeVoid({ id: "glovebox-name" })],
+      ["an id that looks like a name on the drawing", makeVoid({ id: "name-glovebox" })],
     ])("rejects %s", (_label, entry) => {
       expect(rulesOf(VoidSchema.safeParse(entry))).toContain("V7");
     });

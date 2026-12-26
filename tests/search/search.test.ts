@@ -201,8 +201,8 @@ describe("everyday queries", () => {
   });
 
   it("says a model year has no profile yet rather than implying coverage", () => {
-    expect(catalog.search("2019 sentra").hits[0]?.yearNote).toBe("No model-specific profile yet.");
-    expect(catalog.search("2019 elantra").hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2021–2026.");
+    expect(catalog.search("2019 sentra").hits[0]?.yearNote).toBe("No page yet.");
+    expect(catalog.search("2019 elantra").hits[0]?.yearNote).toBe("No page for 2019. We have 2021–2026.");
   });
 
   it("keeps a predecessor's name from reaching its successor's profile: \"kia sedona\" is not the Carnival", () => {
@@ -330,7 +330,7 @@ describe("vehicle profiles", () => {
     expect(topId("2024 honda cr-v")).toBe(CRV_GEN6);
     const later = catalog.search("2028 cr-v");
     expect(later.hits[0]?.doc.id).toBe("model:honda/cr-v");
-    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2028. Profiles cover 2023–2027.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2028. We have 2023–2027.");
     expect(later.hasProfileMatch).toBe(false);
   });
 
@@ -352,28 +352,28 @@ describe("vehicle profiles", () => {
     expect(topId("2022 tesla model y")).toBe(MODEL_Y_GEN1);
     const later = catalog.search("2025 model y");
     expect(later.hits[0]?.doc.id).toBe("model:tesla/model-y");
-    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2025. Profiles cover 2020–2024.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2025. We have 2020–2024.");
   });
 
   it("resolves a Model 3 year to the 2017–2023 profile and explains a later year", () => {
     expect(topId("2019 tesla model 3")).toBe(MODEL_3_GEN1);
     const later = catalog.search("2024 model 3");
     expect(later.hits[0]?.doc.id).toBe("model:tesla/model-3");
-    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2024. Profiles cover 2017–2023.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2024. We have 2017–2023.");
   });
 
   it("resolves a Charger year to the 2011–2023 profile and explains a later year", () => {
     expect(topId("2016 dodge charger")).toBe(CHARGER_GEN7);
     const later = catalog.search("2024 charger");
     expect(later.hits[0]?.doc.id).toBe("model:dodge/charger");
-    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2024. Profiles cover 2011–2023.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2024. We have 2011–2023.");
   });
 
   it("resolves a RAV4 year to the fifth-generation profile and explains a later year", () => {
     expect(topId("2021 toyota rav4")).toBe(RAV4_GEN5);
     const later = catalog.search("2026 rav4");
     expect(later.hits[0]?.doc.id).toBe("model:toyota/rav4");
-    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2026. Profiles cover 2019–2025.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2026. We have 2019–2025.");
   });
 
   it("resolves a Civic year to the 11th-generation profile and explains an earlier year", () => {
@@ -381,7 +381,7 @@ describe("vehicle profiles", () => {
     expect(topId("2025 civic hybrid")).toBe(CIVIC_GEN11);
     const earlier = catalog.search("2021 civic");
     expect(earlier.hits[0]?.doc.id).toBe("model:honda/civic");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2021. Profiles cover 2022–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2021. We have 2022–now.");
   });
 
   it("resolves a Transit or E-Transit year to the 2015–present profile, never the Transit Connect", () => {
@@ -390,14 +390,14 @@ describe("vehicle profiles", () => {
     expect(topId("transit connect")).toBe("model:ford/transit-connect");
     const earlier = catalog.search("2014 transit");
     expect(earlier.hits[0]?.doc.id).toBe("model:ford/transit");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2014. Profiles cover 2015–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2014. We have 2015–now.");
   });
 
   it("resolves a Sprinter year to the 2019–2025 profile and explains a later year", () => {
     expect(topId("2020 mercedes sprinter")).toBe(SPRINTER_GEN3);
     const later = catalog.search("2026 sprinter");
     expect(later.hits[0]?.doc.id).toBe("model:mercedes-benz/sprinter");
-    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2026. Profiles cover 2019–2025.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2026. We have 2019–2025.");
   });
 
   it("resolves a Camry year to the eighth-generation profile and explains a later year", () => {
@@ -405,7 +405,7 @@ describe("vehicle profiles", () => {
     expect(topId("2022 toyota camry hybrid")).toBe(CAMRY_GEN8);
     const later = catalog.search("2025 camry");
     expect(later.hits[0]?.doc.id).toBe("model:toyota/camry");
-    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2025. Profiles cover 2018–2024.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2025. We have 2018–2024.");
   });
 
   it("resolves gas and electric ProMaster years to the 2014–present profile", () => {
@@ -414,7 +414,7 @@ describe("vehicle profiles", () => {
     expect(topId("promaster city")).toBe("model:ram/promaster-city");
     const earlier = catalog.search("2013 promaster");
     expect(earlier.hits[0]?.doc.id).toBe("model:ram/promaster");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2013. Profiles cover 2014–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2013. We have 2014–now.");
   });
 
   it("resolves Tahoe and Suburban years to their 2021–present profiles, each to its own model", () => {
@@ -422,7 +422,7 @@ describe("vehicle profiles", () => {
     expect(topId("2023 chevrolet suburban")).toBe(SUBURBAN_2021);
     const earlier = catalog.search("2020 tahoe");
     expect(earlier.hits[0]?.doc.id).toBe("model:chevrolet/tahoe");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2020. We have 2021–now.");
   });
 
   it("resolves Yukon and Yukon XL years to their 2021–present profiles, each to its own model", () => {
@@ -431,7 +431,7 @@ describe("vehicle profiles", () => {
     expect(topId("2027 gmc yukon xl denali")).toBe(YUKON_XL_2021);
     const earlier = catalog.search("2019 yukon");
     expect(earlier.hits[0]?.doc.id).toBe("model:gmc/yukon");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2021–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2019. We have 2021–now.");
   });
 
   it("resolves Escalade and Escalade ESV years to the fifth-generation profile", () => {
@@ -439,7 +439,7 @@ describe("vehicle profiles", () => {
     expect(topId("2025 escalade esv")).toBe(ESCALADE_GEN5);
     const earlier = catalog.search("2020 escalade");
     expect(earlier.hits[0]?.doc.id).toBe("model:cadillac/escalade");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2020. We have 2021–now.");
   });
 
 
@@ -448,7 +448,7 @@ describe("vehicle profiles", () => {
     expect(topId("2027 durango srt hellcat")).toBe(DURANGO_GEN3);
     const earlier = catalog.search("2010 durango");
     expect(earlier.hits[0]?.doc.id).toBe("model:dodge/durango");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2010. Profiles cover 2011–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2010. We have 2011–now.");
   });
 
 
@@ -457,7 +457,7 @@ describe("vehicle profiles", () => {
     expect(topId("2024 gladiator rubicon")).toBe(GLADIATOR_2020);
     const earlier = catalog.search("2019 gladiator");
     expect(earlier.hits[0]?.doc.id).toBe("model:jeep/gladiator");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2020–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2019. We have 2020–now.");
   });
 
 
@@ -466,7 +466,7 @@ describe("vehicle profiles", () => {
     expect(topId("2016 4runner")).toBe(FOURRUNNER_GEN5);
     const later = catalog.search("2025 4runner");
     expect(later.hits[0]?.doc.id).toBe("model:toyota/4runner");
-    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2025. Profiles cover 2010–2024.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2025. We have 2010–2024.");
   });
 
 
@@ -475,7 +475,7 @@ describe("vehicle profiles", () => {
     expect(topId("2019 tacoma double cab")).toBe(TACOMA_GEN3);
     const later = catalog.search("2024 tacoma");
     expect(later.hits[0]?.doc.id).toBe("model:toyota/tacoma");
-    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2024. Profiles cover 2016–2023.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2024. We have 2016–2023.");
   });
 
 
@@ -484,7 +484,7 @@ describe("vehicle profiles", () => {
     expect(topId("2021 odyssey")).toBe(ODYSSEY_GEN5);
     const earlier = catalog.search("2017 odyssey");
     expect(earlier.hits[0]?.doc.id).toBe("model:honda/odyssey");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2017. Profiles cover 2018–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2017. We have 2018–now.");
   });
 
 
@@ -493,7 +493,7 @@ describe("vehicle profiles", () => {
     expect(topId("2024 sienna")).toBe(SIENNA_GEN4);
     const earlier = catalog.search("2020 sienna");
     expect(earlier.hits[0]?.doc.id).toBe("model:toyota/sienna");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2020. We have 2021–now.");
   });
 
 
@@ -502,7 +502,7 @@ describe("vehicle profiles", () => {
     expect(topId("2023 rogue")).toBe(ROGUE_GEN3);
     const earlier = catalog.search("2020 rogue");
     expect(earlier.hits[0]?.doc.id).toBe("model:nissan/rogue");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2020. We have 2021–now.");
   });
 
 
@@ -512,7 +512,7 @@ describe("vehicle profiles", () => {
     expect(topId("grand highlander")).toBe(GRAND_HIGHLANDER_2024);
     const earlier = catalog.search("2019 highlander");
     expect(earlier.hits[0]?.doc.id).toBe("model:toyota/highlander");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2020–2026.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2019. We have 2020–2026.");
   });
 
 
@@ -521,7 +521,7 @@ describe("vehicle profiles", () => {
     expect(topId("2020 accord hybrid")).toBe(ACCORD_GEN10);
     const later = catalog.search("2023 accord");
     expect(later.hits[0]?.doc.id).toBe("model:honda/accord");
-    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2023. Profiles cover 2018–2022.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2023. We have 2018–2022.");
   });
 
 
@@ -530,7 +530,7 @@ describe("vehicle profiles", () => {
     expect(topId("2022 corolla hybrid")).toBe(COROLLA_GEN12);
     const earlier = catalog.search("2019 corolla");
     expect(earlier.hits[0]?.doc.id).toBe("model:toyota/corolla");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2020–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2019. We have 2020–now.");
   });
 
 
@@ -539,7 +539,7 @@ describe("vehicle profiles", () => {
     expect(topId("2024 f-250")).toBe(SUPER_DUTY_2023);
     const earlier = catalog.search("2022 f-350");
     expect(earlier.hits[0]?.doc.id).toBe("model:ford/super-duty");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2022. Profiles cover 2023–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2022. We have 2023–now.");
   });
 
 
@@ -549,7 +549,7 @@ describe("vehicle profiles", () => {
     expect(topId("bronco sport")).toBe(BRONCO_SPORT_2021);
     const earlier = catalog.search("1996 bronco");
     expect(earlier.hits[0]?.doc.id).toBe("model:ford/bronco");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 1996. Profiles cover 2021–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 1996. We have 2021–now.");
   });
 
 
@@ -558,7 +558,7 @@ describe("vehicle profiles", () => {
     expect(topId("2021 explorer hybrid")).toBe(EXPLORER_2020);
     const earlier = catalog.search("2019 explorer");
     expect(earlier.hits[0]?.doc.id).toBe("model:ford/explorer");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2019. Profiles cover 2020–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2019. We have 2020–now.");
   });
 
 
@@ -567,7 +567,7 @@ describe("vehicle profiles", () => {
     expect(topId("2025 maverick hybrid")).toBe(MAVERICK_2022);
     const earlier = catalog.search("2021 maverick");
     expect(earlier.hits[0]?.doc.id).toBe("model:ford/maverick");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2021. Profiles cover 2022–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2021. We have 2022–now.");
   });
 
 
@@ -575,10 +575,10 @@ describe("vehicle profiles", () => {
     expect(topId("jeep grand cherokee")).toBe(GRAND_CHEROKEE_GEN5);
     expect(topId("2023 grand cherokee 4xe")).toBe(GRAND_CHEROKEE_GEN5);
     expect(topId("jeep cherokee")).toBe("model:jeep/cherokee");
-    expect(catalog.search("2019 jeep cherokee").hits[0]?.yearNote).toBe("No model-specific profile yet.");
+    expect(catalog.search("2019 jeep cherokee").hits[0]?.yearNote).toBe("No page yet.");
     const earlier = catalog.search("2020 grand cherokee");
     expect(earlier.hits[0]?.doc.id).toBe("model:jeep/grand-cherokee");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2020. Profiles cover 2021–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2020. We have 2021–now.");
   });
 
 
@@ -587,7 +587,7 @@ describe("vehicle profiles", () => {
     expect(topId("2024 prius prime")).toBe(PRIUS_2023);
     const earlier = catalog.search("2018 prius");
     expect(earlier.hits[0]?.doc.id).toBe("model:toyota/prius");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2018. Profiles cover 2023–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2018. We have 2023–now.");
   });
 
 
@@ -603,7 +603,7 @@ describe("vehicle profiles", () => {
     expect(topId("2025 ioniq 5")).toBe(IONIQ5_2022);
     const earlier = catalog.search("2021 ioniq 5");
     expect(earlier.hits[0]?.doc.id).toBe("model:hyundai/ioniq-5");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2021. Profiles cover 2022–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2021. We have 2022–now.");
   });
 
 
@@ -612,7 +612,7 @@ describe("vehicle profiles", () => {
     expect(topId("2023 kia telluride")).toBe(TELLURIDE_2020);
     const later = catalog.search("2026 palisade");
     expect(later.hits[0]?.doc.id).toBe("model:hyundai/palisade");
-    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2026. Profiles cover 2020–2025.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2026. We have 2020–2025.");
   });
 
 
@@ -622,7 +622,7 @@ describe("vehicle profiles", () => {
     expect(topId("kia sportage")).toBe(SPORTAGE_GEN5);
     const earlier = catalog.search("2022 sportage");
     expect(earlier.hits[0]?.doc.id).toBe("model:kia/sportage");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2022. Profiles cover 2023–present.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2022. We have 2023–now.");
   });
 
 
@@ -635,7 +635,7 @@ describe("vehicle profiles", () => {
     // The HD profile covers 2027 and may rank first; the 1500 model still explains its gap.
     const later = catalog.search("2027 silverado");
     const silverado = later.hits.find((hit) => hit.doc.id === "model:chevrolet/silverado");
-    expect(silverado?.yearNote).toBe("No verified profile for 2027. Profiles cover 2019–2026.");
+    expect(silverado?.yearNote).toBe("No page for 2027. We have 2019–2026.");
     expect(later.hits.map((hit) => hit.doc.id)).not.toContain(SILVERADO_2019);
   });
 
@@ -646,7 +646,7 @@ describe("vehicle profiles", () => {
     expect(topId("2014 grand caravan")).toBe(GRAND_CARAVAN);
     const earlier = catalog.search("2010 town and country");
     expect(earlier.hits[0]?.doc.id).toBe("model:chrysler/town-and-country");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2010. Profiles cover 2011–2016.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2010. We have 2011–2016.");
   });
 
 
@@ -656,7 +656,7 @@ describe("vehicle profiles", () => {
     expect(topId("2018 malibu hybrid")).toBe(MALIBU_2016);
     const earlier = catalog.search("2015 malibu");
     expect(earlier.hits[0]?.doc.id).toBe("model:chevrolet/malibu");
-    expect(earlier.hits[0]?.yearNote).toBe("No verified profile for 2015. Profiles cover 2016–2025.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2015. We have 2016–2025.");
   });
 
   it("resolves Outback years to the sixth-generation profile and notes later years", () => {
@@ -664,7 +664,7 @@ describe("vehicle profiles", () => {
     expect(topId("2022 outback")).toBe(OUTBACK_GEN6);
     const later = catalog.search("2026 outback");
     expect(later.hits[0]?.doc.id).toBe("model:subaru/outback");
-    expect(later.hits[0]?.yearNote).toBe("No verified profile for 2026. Profiles cover 2020–2025.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2026. We have 2020–2025.");
   });
 
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
@@ -720,14 +720,14 @@ describe("year-to-generation matching", () => {
     expect(response.hasProfileMatch).toBe(false);
     expect(response.hits.map((hit) => hit.doc.id)).not.toContain(GRAND_CARAVAN);
     expect(response.hits[0]?.doc.id).toBe("model:dodge/grand-caravan");
-    expect(response.hits[0]?.yearNote).toBe("No verified profile for 2009. Profiles cover 2011–2020.");
+    expect(response.hits[0]?.yearNote).toBe("No page for 2009. We have 2011–2020.");
   });
 
   it("notes when a model has no profile at all", () => {
     const hit = catalog.search("2019 jeep compass").hits[0];
 
     expect(hit?.doc.id).toBe("model:jeep/compass");
-    expect(hit?.yearNote).toBe("No model-specific profile yet.");
+    expect(hit?.yearNote).toBe("No page yet.");
   });
 
   it.each(["f150 lightning", "ford f-150 lightning", "2024 f150 lightning"])(
@@ -745,7 +745,7 @@ describe("year-to-generation matching", () => {
     const hit = catalog.search("2019 f150").hits[0];
 
     expect(hit?.doc.id).toBe("model:ford/f-150");
-    expect(hit?.yearNote).toBe("No verified profile for 2019. Profiles cover 2021–present.");
+    expect(hit?.yearNote).toBe("No page for 2019. We have 2021–now.");
     expect(topId("2023 ford f-150")).toBe(F150_2021);
   });
 

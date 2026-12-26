@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "toyota/prius/2023-present-my2023",
   "make": "toyota",
   "model": "prius",
@@ -70,6 +70,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the rear seats. Prime or Plug-in Hybrid: under the seats or the floor.",
       "summary": "On the Prius the manuals place the hybrid battery (traction battery) under the rear seats, cooled through an air intake vent under the left side of the rear seat, and say never to try to open the service plug access hole underneath the rear seats. On the Prius Prime / Plug-in Hybrid the battery is under the rear seats or under the floor; its service plug access hole is in the luggage compartment (2023–2025 manuals) or underneath the rear seats (2027).",
       "safetyHazards": [
         "ev_high_voltage"
@@ -152,6 +153,7 @@
         "side": "passenger",
         "label": "12V battery, cargo area"
       },
+      "brief": "Right-hand side, under the deck board and a cover. Leave the cover closed.",
       "summary": "All four manuals state that the 12-volt battery is located in the right-hand side of the luggage compartment, under a cover reached by opening the deck board.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -221,6 +223,7 @@
         "side": "not_stated",
         "label": "Under the deck board"
       },
+      "brief": "Most hold a tire repair kit. Some have a spare tire.",
       "summary": "Storage sits in the deck under tray beneath the deck board; the manuals say to keep the deck board closed. Most versions carry an emergency tire puncture repair kit instead of a spare (the 2023 Prius manual also shows spare-tire versions). On the 2023–2025 Prius Prime / Plug-in Hybrid the service plug access hole is in the luggage compartment.",
       "safetyHazards": [
         "blind_reach_sharps",
@@ -295,6 +298,7 @@
         "side": "not_stated",
         "label": "Console box"
       },
+      "brief": "Push the button and open the lid.",
       "summary": "Push the button to release the lock and open the console box lid; its shape lets power cables pass through with the lid closed.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -363,6 +367,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Pull up the lever to open it.",
       "summary": "Pull up the lever to open the glove box; its light turns on when the tail lights are on. No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",

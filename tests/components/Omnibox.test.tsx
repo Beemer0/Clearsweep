@@ -42,19 +42,22 @@ function dataset(): SearchDataset {
 
 /** Types a query and waits for the search engine, which loads on first use, to answer it. */
 async function search(text: string) {
-  render(<Omnibox dataset={dataset()} />);
+  render(<Omnibox dataset={dataset()} onMake={onMake} />);
   await userEvent.setup().type(screen.getByRole("searchbox"), text);
   await screen.findByText(/^\d+ results$/);
 }
 
+const onMake = vi.fn<(name: string) => void>();
+
 beforeEach(() => {
+  onMake.mockClear();
   vi.mocked(createCatalogSearch).mockClear();
   router.push.mockClear();
 });
 
 describe("Omnibox", () => {
   it("loads the search engine only when the search box is used", async () => {
-    render(<Omnibox dataset={dataset()} />);
+    render(<Omnibox dataset={dataset()} onMake={onMake} />);
     expect(createCatalogSearch).not.toHaveBeenCalled();
 
     await userEvent.setup().click(screen.getByRole("searchbox"));
@@ -63,7 +66,7 @@ describe("Omnibox", () => {
   });
 
   it("shows that search is loading while the engine arrives, then the results", async () => {
-    render(<Omnibox dataset={dataset()} />);
+    render(<Omnibox dataset={dataset()} onMake={onMake} />);
     fireEvent.change(screen.getByRole("searchbox"), { target: { value: "other model" } });
 
     const status = screen.getByRole("status");
@@ -78,7 +81,7 @@ describe("Omnibox", () => {
     vi.mocked(createCatalogSearch).mockImplementationOnce(() => {
       throw new Error("chunk failed to load");
     });
-    render(<Omnibox dataset={dataset()} />);
+    render(<Omnibox dataset={dataset()} onMake={onMake} />);
     fireEvent.focus(screen.getByRole("searchbox"));
 
     expect(await screen.findByText(SEARCH_LOAD_ERROR)).toBeInTheDocument();
@@ -89,42 +92,52 @@ describe("Omnibox", () => {
     expect(screen.queryByText(SEARCH_LOAD_ERROR)).not.toBeInTheDocument();
   });
 
-  it("points a model with no profile to its body-type guide, with the EV / Hybrid reminder", async () => {
+  it("says plainly that a model has no page, and links the typical layout and the high-voltage guide", async () => {
     await search("other model");
 
-    const hit = screen.getByText("Example Make Other Model").closest("li");
-    expect(hit).not.toBeNull();
-    const card = within(hit as HTMLElement);
-    expect(card.getByText(/No verified profile for Example Make Other Model yet\./)).toBeInTheDocument();
-    expect(card.getByRole("link", { name: "Open the Sedan guide" })).toHaveAttribute("href", baselineHref("sedan"));
-    expect(screen.getByText(/If you see orange high-voltage cables or EV\/hybrid badging/)).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Open the EV / Hybrid guide" })).toHaveAttribute("href", baselineHref("ev_hybrid"));
+    const row = screen.getByText("Example Make Other Model").closest("li");
+    if (row === null) throw new Error("the model is not in a list");
+    expect(within(row).getByText("No page yet.")).toBeInTheDocument();
+    expect(within(row).getByRole("link", { name: "Typical Sedan layout" })).toHaveAttribute("href", baselineHref("sedan"));
+    expect(screen.getByRole("link", { name: "See where high voltage runs" })).toHaveAttribute("href", baselineHref("ev_hybrid"));
   });
 
-  it("shows the EV / Hybrid reminder once, before the results, however many models lack a profile", async () => {
+  it("offers the high-voltage guide once, however many models lack a page", async () => {
     await search("model");
 
     expect(screen.getByText("Example Make Other Model")).toBeInTheDocument();
     expect(screen.getByText("Example Make Third Model")).toBeInTheDocument();
-    const reminders = screen.getAllByRole("link", { name: "Open the EV / Hybrid guide" });
-    expect(reminders).toHaveLength(1);
-    const firstResult = screen.getAllByRole("listitem")[0];
-    expect(reminders[0]?.compareDocumentPosition(firstResult as Node)).toBe(Node.DOCUMENT_POSITION_FOLLOWING);
+    expect(screen.getAllByRole("link", { name: "See where high voltage runs" })).toHaveLength(1);
   });
 
-  it("falls back to the body-type guides when nothing has a profile", async () => {
+  it("points to the body types below when nothing matches", async () => {
     await search("zzqx");
 
     expect(screen.getByRole("note")).toHaveTextContent(NO_PROFILE_MESSAGE);
-    expect(screen.getByRole("link", { name: "Go to body-type guides" })).toHaveAttribute("href", "#body-types");
+    expect(screen.queryByRole("list")).toBeNull();
   });
 
-  it("leaves the EV / Hybrid reminder out when no listed model lacks a profile", async () => {
+  it("leaves the high-voltage guide out when every result has a page", async () => {
     await search("minivan");
 
     expect(screen.getAllByRole("listitem").length).toBeGreaterThan(0);
-    expect(screen.queryByText(/If you see orange high-voltage cables/)).not.toBeInTheDocument();
-    expect(screen.queryByRole("link", { name: "Open the EV / Hybrid guide" })).not.toBeInTheDocument();
+    expect(screen.queryByRole("link", { name: "See where high voltage runs" })).toBeNull();
+  });
+
+  it("lists a make's vehicles when the make is chosen, and empties the box", async () => {
+    await search("example");
+
+    await userEvent.setup().click(screen.getByRole("button", { name: /^Example Make 3 models$/ }));
+
+    expect(onMake).toHaveBeenCalledWith("Example Make");
+    expect(screen.getByRole("searchbox")).toHaveValue("");
+  });
+
+  it("asks for a make or model when only a year is typed", async () => {
+    render(<Omnibox dataset={dataset()} onMake={onMake} />);
+    await userEvent.setup().type(screen.getByRole("searchbox"), "2024");
+
+    expect(await screen.findByText("Add a make or model, like “2024 Pacifica”.")).toBeInTheDocument();
   });
 });
 
@@ -132,13 +145,13 @@ describe("Omnibox before the page script loads", () => {
   it("keeps text typed before hydration and searches it", async () => {
     const data = dataset();
     const container = document.body.appendChild(document.createElement("div"));
-    container.innerHTML = renderToString(<Omnibox dataset={data} />);
+    container.innerHTML = renderToString(<Omnibox dataset={data} onMake={onMake} />);
     // The reader types while the page is still loading: the box holds text that React never saw.
     const typedEarly = container.querySelector("input");
     if (typedEarly === null) throw new Error("no search box in the server HTML");
     typedEarly.value = "other model";
 
-    render(<Omnibox dataset={data} />, { container, hydrate: true });
+    render(<Omnibox dataset={data} onMake={onMake} />, { container, hydrate: true });
 
     expect(await screen.findByText("Example Make Other Model")).toBeInTheDocument();
     expect(screen.getByRole("searchbox")).toHaveValue("other model");
@@ -148,9 +161,9 @@ describe("Omnibox before the page script loads", () => {
   it("starts empty, with the engine not loaded, when nothing was typed", () => {
     const data = dataset();
     const container = document.body.appendChild(document.createElement("div"));
-    container.innerHTML = renderToString(<Omnibox dataset={data} />);
+    container.innerHTML = renderToString(<Omnibox dataset={data} onMake={onMake} />);
 
-    render(<Omnibox dataset={data} />, { container, hydrate: true });
+    render(<Omnibox dataset={data} onMake={onMake} />, { container, hydrate: true });
 
     expect(screen.getByRole("searchbox")).toHaveValue("");
     expect(createCatalogSearch).not.toHaveBeenCalled();
@@ -160,14 +173,13 @@ describe("Omnibox before the page script loads", () => {
 describe("Omnibox Clear button", () => {
   it("appears only with a query, clears it and puts focus back in the box", async () => {
     const user = userEvent.setup();
-    render(<Omnibox dataset={dataset()} />);
+    render(<Omnibox dataset={dataset()} onMake={onMake} />);
     const box = screen.getByRole("searchbox");
     expect(screen.queryByRole("button", { name: "Clear search" })).toBeNull();
 
     await user.type(box, "sedan");
     const clear = screen.getByRole("button", { name: "Clear search" });
-    expect(clear).toHaveTextContent("Clear");
-    expect(clear).toHaveClass("min-h-11", "min-w-11");
+    expect(clear).toHaveClass("h-11", "w-11");
     await user.click(clear);
 
     expect(box).toHaveValue("");
@@ -205,12 +217,23 @@ describe("Omnibox keyboard navigation", () => {
     expect(activeLink()).toBe(links[0]);
   });
 
-  it("skips results that have no page of their own", async () => {
+  it("skips models that have no page", async () => {
+    await search("other model");
+
+    await userEvent.keyboard("{ArrowDown}");
+
+    expect(box()).not.toHaveAttribute("aria-activedescendant");
+  });
+
+  it("chooses a highlighted make on Enter", async () => {
     await search("example");
+    const rows = [...document.querySelectorAll("#omnibox-results [id^=omnibox-option]")];
+    const make = rows.findIndex((row) => row.tagName === "BUTTON");
 
-    await userEvent.keyboard("{ArrowDown}{ArrowDown}");
+    await userEvent.keyboard(`${"{ArrowDown}".repeat(make + 1)}{Enter}`);
 
-    expect(activeLink()).toHaveAttribute("href", "/vehicles/example-make/example-model/2019-2024-gen3/");
+    expect(onMake).toHaveBeenCalledWith("Example Make");
+    expect(router.push).not.toHaveBeenCalled();
   });
 
   it("opens the highlighted result on Enter", async () => {

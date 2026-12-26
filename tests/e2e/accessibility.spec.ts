@@ -1,10 +1,10 @@
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
-import { PINNED_PROFILE_PATH } from "./paths";
+import { VEHICLE_PATH } from "./paths";
 
 /**
  * WCAG 2.2 A/AA audit of the static export (CLAUDE.md UI rules): axe on representative pages in
- * the default dark theme and in light, keyboard operation of the schematic, and the 44 px
+ * the default dark theme and in light, keyboard operation of the drawing, and the 44 px
  * touch-target rule for controls.
  *
  * The offline worker is blocked here: it is tested in csp-and-offline.spec.ts, and Playwright's
@@ -14,11 +14,12 @@ test.use({ serviceWorkers: "block" });
 
 const PAGES = [
   { path: "/", name: "home page" },
+  { path: "/#make-ford", name: "home page with a make chosen" },
   { path: "/about/", name: "about page" },
   { path: "/baselines/suv/", name: "SUV guide" },
-  { path: PINNED_PROFILE_PATH, name: "Maverick profile (numbered pins)" },
-  { path: PINNED_PROFILE_PATH, name: "Maverick profile with every part open", openAll: true },
-  { path: "/vehicles/chevrolet/tahoe/2021-present-my2021/", name: "Tahoe profile (shared platform)" },
+  { path: VEHICLE_PATH, name: "Maverick page" },
+  { path: `${VEHICLE_PATH}#mav-hybrid-hv-battery-underbody`, name: "Maverick page with the battery's card, every part open", openAll: true },
+  { path: "/vehicles/chevrolet/tahoe/2021-present-my2021/", name: "Tahoe page (shared platform)" },
 ] as const;
 
 const WCAG_TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22a", "wcag22aa"];
@@ -32,8 +33,7 @@ const FOCUS_RING_MIN_PX = 2;
  * The key that moves focus to the next link, or null when this engine has none. Safari (WebKit)
  * leaves links out of plain Tab unless "Press Tab to highlight each item" is on, and Option+Tab
  * adds them, but Playwright's WebKit honors Option+Tab on macOS only (its own focus tests run that
- * case on darwin alone); on Windows it reaches links with neither key. Elements with tabindex="0",
- * such as the schematic zones, are on plain Tab in every engine.
+ * case on darwin alone); on Windows it reaches links with neither key.
  */
 async function linkTabKey(page: Page, browserName: string): Promise<string | null> {
   if (browserName !== "webkit") return "Tab";
@@ -79,11 +79,14 @@ async function smallTargets(page: Page): Promise<string[]> {
 /** Opens a page, and with `openAll` every collapsed part: axe and the target check skip what is closed. */
 async function openPage(page: Page, { path, openAll = false }: { readonly path: string; readonly openAll?: boolean }): Promise<void> {
   await page.goto(path);
+  // WebKit can fire load before the page's script runs, and a button does nothing until then.
+  const explorer = page.locator(".spot-explorer");
+  if ((await explorer.count()) > 0) await expect(explorer).toHaveAttribute("data-live", "");
   if (!openAll) return;
   await page.locator("details").evaluateAll((parts) => {
     for (const part of parts) part.setAttribute("open", "");
   });
-  await expect(page.locator("article").filter({ visible: true })).toHaveCount(await page.locator("article").count());
+  await expect(page.locator("article").filter({ visible: true }).getByRole("heading", { name: "Source" })).toBeVisible();
 }
 
 test("the audit is live: it reports a planted violation", async ({ page }) => {
@@ -152,7 +155,7 @@ test("the skip link is the first stop, at least 44 × 44 px once visible, and mo
   );
   // Anywhere else an unreachable link is a failure, not a skip.
   if (next === null) throw new Error(`no key moves focus to a link in ${browserName} on ${process.platform}`);
-  await page.goto(PINNED_PROFILE_PATH);
+  await page.goto(VEHICLE_PATH);
   await page.keyboard.press(next);
   const skip = page.getByRole("link", { name: "Skip to content" });
   await expect(skip).toBeFocused();
@@ -171,28 +174,34 @@ test("the skip link is the first stop, at least 44 × 44 px once visible, and mo
   expect(await page.evaluate(() => document.getElementById("main")?.contains(document.activeElement))).toBe(true);
 });
 
-test("the schematic works by keyboard alone: Tab to a zone, select it, then clear it", async ({ page }) => {
-  await page.goto(PINNED_PROFILE_PATH);
-  const status = page.getByRole("status").filter({ hasText: /^Showing \d+ of \d+ inspection areas/ });
-  const total = Number((await status.textContent())?.match(/of (\d+)/)?.[1]);
-  const allShown = new RegExp(`^Showing ${total} of ${total} inspection areas`);
-  const zone = page.locator('svg [role="button"]').first();
+test("the drawing works by keyboard alone: Tab to a name, Enter goes to its card, Tab to its steps", async ({ page, browserName }) => {
+  const next = await linkTabKey(page, browserName);
+  test.skip(next === null && process.platform === "win32", "Playwright's WebKit on Windows has no key that reaches a link (see the skip link's test)");
+  if (next === null) throw new Error(`no key moves focus to a link in ${browserName} on ${process.platform}`);
+  await page.goto(VEHICLE_PATH);
+  await expect(page.locator(".spot-explorer")).toHaveAttribute("data-live", "");
+  const name = page.locator(".spot-name:not([aria-current])").first();
+  const id = (await name.getAttribute("href"))?.slice(1) ?? "";
+  const target = page.locator(`[id="name-${id}"]`);
 
-  let reached = false;
-  for (let presses = 0; presses < 60 && !reached; presses += 1) {
-    await page.keyboard.press("Tab");
-    reached = await zone.evaluate((element) => element === document.activeElement);
-  }
-  expect(reached).toBe(true);
-  await expect(zone).toHaveAttribute("aria-pressed", "false");
-  const ringWidth = await zone.evaluate((element) => parseFloat(getComputedStyle(element.querySelector("rect") ?? element).strokeWidth));
-  expect(ringWidth).toBeGreaterThanOrEqual(FOCUS_RING_MIN_PX);
+  const tabTo = async (reached: () => Promise<boolean>) => {
+    for (let presses = 0; presses < 60; presses += 1) {
+      await page.keyboard.press(next);
+      if (await reached()) return true;
+    }
+    return false;
+  };
+  expect(await tabTo(() => target.evaluate((element) => element === document.activeElement))).toBe(true);
+  expect(await target.evaluate((element) => parseFloat(getComputedStyle(element).outlineWidth))).toBeGreaterThanOrEqual(FOCUS_RING_MIN_PX);
 
   await page.keyboard.press("Enter");
-  await expect(zone).toHaveAttribute("aria-pressed", "true");
-  await expect(status).not.toHaveText(allShown);
+  const card = page.locator(`article[id="${id}"]`);
+  await expect(card).toBeVisible();
+  await expect(target).toHaveAttribute("aria-current", "true");
+  await expect(card).toBeFocused();
 
-  await page.keyboard.press("Space");
-  await expect(zone).toHaveAttribute("aria-pressed", "false");
-  await expect(status).toHaveText(allShown);
+  await page.keyboard.press(next);
+  await expect(card.locator("summary")).toBeFocused();
+  await page.keyboard.press("Enter");
+  await expect(card.getByRole("heading", { name: "Source" })).toBeVisible();
 });

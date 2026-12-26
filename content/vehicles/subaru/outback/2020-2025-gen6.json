@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "subaru/outback/2020-2025-gen6",
   "make": "subaru",
   "model": "outback",
@@ -70,6 +70,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Pull the tab or handle up and hook the lid. The spare is below the compartment.",
       "summary": "The subfloor storage compartment (2025: if equipped) is under the cargo floor and opens by pulling the tab or handle up; its lid can be hooked up. The lifting cargo cover can be stowed in it and the maintenance tools are stored in it. The temporary spare tire is stored under the under-floor storage compartment: the compartment is taken out and an attaching bolt turned to remove the spare.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -128,6 +129,7 @@
         "side": "center",
         "label": "Console box"
       },
+      "brief": "The upper and lower compartments open with separate levers.",
       "summary": "The center console box has a two-layer structure with an upper and a lower compartment, opened with separate levers (drawing labels: upper lid lever, upper and lower lid lever).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -181,6 +183,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "In the instrument panel. Locked? Use the key or the emergency key.",
       "summary": "The glove box locks by inserting the key and turning it; on models with keyless access, the emergency key locks and unlocks it.",
       "safetyHazards": [
         "srs_airbag_wiring",

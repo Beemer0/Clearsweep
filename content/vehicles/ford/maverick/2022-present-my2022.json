@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "ford/maverick/2022-present-my2022",
   "make": "ford",
   "model": "maverick",
@@ -71,6 +71,7 @@
         "side": "not_stated",
         "label": "Under the rear seat"
       },
+      "brief": "Lift the front edge of the seat cushion.",
       "summary": "If equipped, under-seat storage is reached by lifting the front of the rear seat cushion; Ford's model page lists rear under-seat storage bins. The 2027 manual keeps the tire inflator kit under the rear seat and, on hybrid models, says the 12-volt battery is under the rear seat.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -131,6 +132,7 @@
         "side": "not_stated",
         "label": "Bed storage"
       },
+      "brief": "Turn the latch.",
       "summary": "If equipped, the pickup bed storage opens by turning its latch; where it sits in the bed is shown only in the manuals' drawing.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -187,6 +189,7 @@
         "side": "passenger",
         "label": "Jack and tool bag"
       },
+      "brief": "Move the rear passenger-side seat to reach it.",
       "summary": "The vehicle jack and tool bag are on the rear passenger side, behind the passenger seat; the fuel filler funnel and (2022) the emergency opening tool are kept with them.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -243,6 +246,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "Look from behind the truck, just ahead of the bumper.",
       "summary": "The spare tire is located under the vehicle, just forward of the rear bumper.",
       "safetyHazards": [
         "none_noted"
@@ -300,6 +304,7 @@
         "side": "passenger",
         "label": "High-voltage battery"
       },
+      "brief": "Under the cabin. Orange cables run to the engine bay.",
       "summary": "On the Maverick Hybrid, Ford's specifications place the high-voltage battery under the cabin on the passenger side (2022, 2023, 2025 and 2026; the drawings in its emergency response guides show the same side for 2024 and 2027). Its emergency response guides say high-voltage cabling (all orange) runs underneath the vehicle from the battery to the underhood compartments. The 2022-2025 guide mentions the left-hand side, so treat the whole underbody as live. The manuals say the orange wiring must not be touched.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -409,6 +414,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Push the latch.",
       "summary": "Push the latch to open the center console (2027 manual).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -451,6 +457,7 @@
         "side": "not_stated",
         "label": "Glove compartment"
       },
+      "brief": "Pull the latch to the left. The air filter is behind it.",
       "summary": "Pull the latch to the left to open the glove compartment (2027 manual); the cabin air filter is behind it. No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",

@@ -8,7 +8,7 @@
 
 ## Content review checklist (docs/PRD.md §11)
 
-- [ ] Every void has a verified `source` (public OEM documentation for profiles and platforms), a `verificationLevel` and `safetyHazards`
+- [ ] Every void has a verified `source` (public OEM documentation for profiles and platforms), a `verificationLevel` and `safetyHazards`, and a `brief` that says nothing its card does not
 - [ ] Every source is real, identifiable, and actually supports the claim
 - [ ] `identitySources` back the profile's generation, model years, powertrains and platform
 - [ ] Hazards checked against the OEM emergency response guide where one exists

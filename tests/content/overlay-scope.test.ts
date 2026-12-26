@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { getCatalog } from "@/lib/catalog";
-import { DEFAULT_FILTERS, matchesFilters } from "@/lib/filters";
+import { resolveGuideVoids } from "@/lib/resolve";
 import { OVERLAY_BASELINE_ID, hasHighVoltage } from "@/schemas/enums";
 
 const HIGH_VOLTAGE_CARDS = [
@@ -18,7 +18,7 @@ function overlayCardIds(): Set<string> {
   return new Set(overlay.baseline.voids.map((entry) => entry.id));
 }
 
-/** The committed EV/Hybrid overlay follows the profile's powertrains and the powertrain filter. */
+/** The committed EV/Hybrid overlay follows the profile's powertrains. */
 describe("committed EV/Hybrid overlay scope", () => {
   it("scopes the high-voltage cards to Hybrid and EV, and the frunk to EV", () => {
     const overlay = getCatalog().baselines.find((entry) => entry.baseline.id === OVERLAY_BASELINE_ID)?.baseline;
@@ -39,18 +39,12 @@ describe("committed EV/Hybrid overlay scope", () => {
     }
   });
 
-  it("hides every overlay card when ICE is chosen on a profile with ICE and Hybrid or EV", () => {
+  it("gives a vehicle with only a gas engine no overlay card", () => {
+    const { baselines } = getCatalog();
     const overlayIds = overlayCardIds();
-    const mixed = getCatalog().profiles.filter(
-      ({ profile }) => profile.powertrains.includes("ICE") && hasHighVoltage(profile.powertrains),
-    );
+    const guideCards = resolveGuideVoids((id) => baselines.find(({ baseline }) => baseline.id === id)?.baseline, "pickup", ["ICE"]);
 
-    expect(mixed.length).toBeGreaterThan(0);
-    for (const { profile, voids } of mixed) {
-      const shownOnIce = voids
-        .filter((entry) => entry.origin === "baseline" && overlayIds.has(entry.id))
-        .filter((entry) => matchesFilters(entry, { ...DEFAULT_FILTERS, powertrain: "ICE" }));
-      expect(shownOnIce.map((entry) => entry.id), profile.id).toEqual([]);
-    }
+    expect(guideCards.length).toBeGreaterThan(0);
+    expect(guideCards.filter(({ id }) => overlayIds.has(id))).toEqual([]);
   });
 });

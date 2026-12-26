@@ -5,38 +5,9 @@ import type {
   Powertrain,
   VerificationLevel,
   VoidCategory,
-  ZoneId,
 } from "@/schemas/enums";
 
 /** User-facing labels for content enums (docs/SCHEMA.md §3). */
-
-export const ZONE_LABELS: Readonly<Record<ZoneId, string>> = {
-  engine_bay_firewall: "Engine bay & firewall",
-  dash_console: "Dash & console",
-  cabin_seats_floor: "Cabin, seats & floor",
-  doors_pillars_rockers: "Doors, pillars & rockers",
-  cargo_trunk_quarters: "Cargo, trunk & quarters",
-  undercarriage_bumpers: "Undercarriage & bumpers",
-};
-
-export const ZONE_SHORT_LABELS: Readonly<Record<ZoneId, string>> = {
-  engine_bay_firewall: "Engine bay",
-  dash_console: "Dash",
-  cabin_seats_floor: "Cabin",
-  doors_pillars_rockers: "Doors",
-  cargo_trunk_quarters: "Cargo",
-  undercarriage_bumpers: "Under / bumpers",
-};
-
-/** One-word zone labels drawn on the schematic, where space is tight. */
-export const ZONE_DIAGRAM_LABELS: Readonly<Record<ZoneId, string>> = {
-  engine_bay_firewall: "Engine",
-  dash_console: "Dash",
-  cabin_seats_floor: "Cabin",
-  doors_pillars_rockers: "Doors",
-  cargo_trunk_quarters: "Cargo",
-  undercarriage_bumpers: "Underbody",
-};
 
 export const CATEGORY_LABELS: Readonly<Record<VoidCategory, string>> = {
   oem_storage: "OEM Storage",
@@ -86,15 +57,25 @@ export const BODY_TYPE_LABELS: Readonly<Record<BaselineId, string>> = {
   ev_hybrid: "EV / Hybrid",
 };
 
-/** Plain words for the powertrain choice on pinned pages. */
-export const POWERTRAIN_LABELS: Readonly<Record<Powertrain, string>> = { ICE: "Engine only", Hybrid: "Hybrid", EV: "Electric" };
+/** Short names for the home page, guide titles and links. */
+export const BODY_NAMES: Readonly<Record<BaselineId, string>> = {
+  sedan: "Sedan",
+  suv: "SUV",
+  pickup: "Pickup",
+  minivan: "Minivan",
+  cargo_van: "Van",
+  ev_hybrid: "Hybrid & EV",
+};
 
-/** "1 inspection area", "3 inspection areas" */
-export function countLabel(count: number, singular: string, plural = `${singular}s`): string {
-  return `${count} ${count === 1 ? singular : plural}`;
-}
+/** Plain words for the powertrain choice and the cards. */
+export const POWERTRAIN_NAMES: Readonly<Record<Powertrain, string>> = { ICE: "Gas", Hybrid: "Hybrid", EV: "Electric" };
 
-/** "2011–2020" or "2025–present" */
+/** "2011–2020" or "2025–present": printed sheets and descriptions. */
 export function formatYears(yearStart: number, yearEnd: number | null): string {
   return `${yearStart}–${yearEnd ?? "present"}`;
+}
+
+/** "2011–2020" or "2025–now": on screen. */
+export function formatYearsShort(yearStart: number, yearEnd: number | null): string {
+  return `${yearStart}–${yearEnd ?? "now"}`;
 }

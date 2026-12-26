@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "jeep/grand-cherokee/2021-present-gen5",
   "make": "jeep",
   "model": "grand-cherokee",
@@ -71,6 +71,7 @@
         "side": "driver",
         "label": "12V battery, driver's seat"
       },
+      "brief": "Under the driver's front seat. 4xe: in the rear, under the spare tire.",
       "summary": "The 2021 Grand Cherokee L and 2022 Grand Cherokee manuals state that the battery is located under the driver's front seat, with remote jump-start terminals under the hood. A June 2022 Mopar dealer newsletter puts the main battery there for 2021 to 2023. A 2022 recall guide for the 2021-2022 L says vehicles with stop-start may have one battery under each front seat. On the 4xe the 12-volt battery is elsewhere: the 2022 hybrid supplement and a 2026 manual put it in the rear, underneath the spare tire.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -166,6 +167,7 @@
         "side": "passenger",
         "label": "Under the passenger seat"
       },
+      "brief": "An airbag system module sits here, plus a fuse box (not on the 4xe).",
       "summary": "The manuals place the airbag system's Occupant Classification Module underneath the front passenger seat, and the rear power distribution center (fuse box) underneath the passenger seat. The 2022 hybrid supplement puts the 4xe's rear power distribution center under the left rear quarter trim panel instead. On 2021-2022 L models with stop-start, a recall guide says there may be a 12-volt battery under each front seat.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -246,6 +248,7 @@
         "side": "driver",
         "label": "Cargo side bin"
       },
+      "brief": "Left side of the cargo area. More storage under the floor lid: lift its handle.",
       "summary": "There is (2026–2027: if equipped) a removable storage bin on the left side of the rear cargo area, with more storage under the storage lid, opened by lifting its handle. The scissor-type jack and tire changing tools are under the load floor; their location varies between two- and three-row vehicles. On the 4xe the charging cord can be stored below the load floor.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -320,6 +323,7 @@
         "side": "not_stated",
         "label": "Spare tire (two-row)"
       },
+      "brief": "Lift the cargo load floor. On the 4xe, the 12-volt battery is under the tire.",
       "summary": "On vehicles with second-row seating only, the spare tire (if equipped) is in the rear cargo area under the load floor. The 2022 hybrid supplement says the 4xe's 12-volt battery is in the rear underneath the spare tire.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -395,6 +399,7 @@
         "side": "not_stated",
         "label": "Spare tire (three-row L)"
       },
+      "brief": "Look from behind the vehicle. A cable winch holds it up under the rear.",
       "summary": "On three-row vehicles the spare tire (if equipped) is stowed under the rear of the vehicle by a cable winch mechanism; the winch nut is under a plastic cover at the center-rear of the cargo floor, just inside the liftgate.",
       "safetyHazards": [
         "none_noted"
@@ -463,6 +468,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Upper and lower storage open with latches. A sunglasses bin is at the front.",
       "summary": "The front center console has an upper and a lower storage area, with a sunglasses compartment at its front.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -525,6 +531,7 @@
         "side": "center",
         "label": "Rear center console"
       },
+      "brief": "In the second row. You can also reach its storage from the third row.",
       "summary": "If equipped, the rear full center console has an upper and a lower storage area, and its storage compartment can also be reached from the third row.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -588,6 +595,7 @@
         "side": "passenger",
         "label": "Glove compartment"
       },
+      "brief": "Pull the release handle.",
       "summary": "The glove compartment is on the passenger side of the instrument panel and opens with its release handle. No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -651,6 +659,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Fire recall on some: until fixed, don't charge it, park away from buildings and cars.",
       "summary": "On the Grand Cherokee 4xe the high-voltage battery is located underneath the vehicle; Jeep's release says the battery units mount under the floor, protected by skid plates. The high-voltage battery service disconnect is under the load floor of the cargo area at the front left side.",
       "safetyHazards": [
         "ev_high_voltage"

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "ford/escape/2020-2026-my2020",
   "make": "ford",
   "model": "escape",
@@ -119,6 +119,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Lift the floor by its handle. Spare tire or inflator kit below.",
       "summary": "The 2020 manual describes a cargo management system in the cargo-area floor (if equipped) that opens by lifting a handle, and an adjustable load floor with two positions on vehicles with the standard-size spare. The spare tire, jack and wheel nut wrench sit under the carpeted cargo floor, and the tire sealant and inflator kit, if equipped, is under the load floor. The 2026 order guide lists the spare tire and jack as an option that does not replace the inflator kit.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -188,6 +189,7 @@
         "side": "not_stated",
         "label": "12V battery, cargo area"
       },
+      "brief": "In the cargo compartment, within the spare tire well.",
       "summary": "Ford's 2020–2026 emergency response guide places the 12-volt battery of the Hybrid and the Plug-in Hybrid in the cargo compartment, within the spare tire well, and the 2024 manual places it in the luggage compartment. The battery section of the 2020 and 2022 manuals says engine compartment without naming a version; the 2024 manual says that only of EcoBoost models. The 2020 manual's storage advice also covers a 12-volt battery in the luggage compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -268,6 +270,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the vehicle. Hybrid: right side, ahead of the rear wheel. Plug-in: full width.",
       "summary": "Ford's 2020–2026 emergency response guide places the Hybrid's lithium-ion high-voltage battery under the vehicle, on the right-hand side, forward of the rear wheel. For the Plug-in Hybrid it says only under the vehicle, and Ford's drawings show that battery across the full width. High-voltage cabling under the vehicle and under the hood is all orange, and the manuals say not to come in contact with the orange-covered high-voltage wiring.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -362,6 +365,7 @@
         "side": "center",
         "label": "Center floor console"
       },
+      "brief": "Lift the armrest, then open the bin. Two media bins: front and center.",
       "summary": "The 2026 order guide lists a center floor console with armrest, with front-row storage in the center console armrest and two media bins, in front and in the center of the console. It also lists an optional Console Vault in-vehicle safe for the center console. The 2020 manual lists a 12-volt power point that may be inside the center console and puts the wireless charging area on the console or lower instrument panel.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -419,6 +423,7 @@
         "side": "not_stated",
         "label": "Glove compartment"
       },
+      "brief": "In the instrument panel, with the cabin air filter behind it.",
       "summary": "The glove compartment (glove box) is in the instrument panel, with the cabin air filter behind it.",
       "safetyHazards": [
         "srs_airbag_wiring",

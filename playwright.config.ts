@@ -18,8 +18,8 @@ export default defineConfig({
   retries: 0,
   reporter: isCI ? "github" : "list",
   use: { baseURL: BASE_URL, trace: "retain-on-failure" },
-  // Every spec runs on every project: laptop layout (split pane) and phone layout (stacked, filters
-  // collapsed), in each engine docs/PRD.md §10 promises (Chrome/Edge, Safari/iOS Safari, Firefox).
+  // Every spec runs on every project: laptop layout (card beside the drawing) and phone layout (card at
+  // the bottom of the screen), in each engine docs/PRD.md §10 promises (Chrome/Edge, Safari/iOS Safari, Firefox).
   projects: [
     { name: "desktop", use: { ...devices["Desktop Chrome"] } },
     { name: "phone", use: { ...devices["Pixel 7"] } },

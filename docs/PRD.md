@@ -2,15 +2,15 @@
 
 | | |
 |---|---|
-| Status | Draft v0.1, for maintainer review |
-| Date | 2026-12-07 |
+| Status | v0.2: one drawing and one short card at a time |
+| Date | 2026-12-25 |
 | Related | [SCHEMA.md](SCHEMA.md) · [CLAUDE.md](../CLAUDE.md) |
 
 ## 1. Summary
 
 ClearSweep is a free, open-source, read-only web app: a technical training reference of factory vehicle voids, OEM storage compartments, and safety-aware inspection guides. It shows where voids and compartments are, how to inspect them without damage, and what can hurt you while doing it.
 
-It is a 100% static site with no server, no accounts and no tracking. Users find a vehicle with fuzzy search or a Make → Model → Year picker. They then see an interactive SVG zone schematic and scannable cards that lead with safety hazards. When ClearSweep has no verified profile for a vehicle, it says so and falls back to a Universal Body-Type Baseline, so every search is useful from day one.
+It is a 100% static site with no server, no accounts and no tracking. Users find a vehicle with fuzzy search, a body type or a make. They then see a drawing of the vehicle with every documented spot named in place, and one short card for the spot they choose: a warning line if it needs one, and how to open it. When ClearSweep has no verified profile for a vehicle, it says so and falls back to a Universal Body-Type Baseline, so every search is useful from day one.
 
 ## 2. Problem
 
@@ -22,11 +22,12 @@ It is a 100% static site with no server, no accounts and no tracking. Users find
 ## 3. Goals
 
 1. Reach guidance for any vehicle in ≤ 3 taps or one search query.
-2. Show safety hazards before any inspection instruction, every time.
+2. Say what can hurt you before how to open it, in one short line, and only where it matters: airbags, high voltage, fuel and hot parts. The printed sheet gives every hazard in full.
 3. Make every vehicle-specific fact traceable to a cited source, with a visible verification level.
 4. Be useful on day one with zero vehicle profiles, through six Universal Body-Type Baselines.
-5. Work in the field: dark by default, glove-friendly, laptop and phone layouts, printable, offline.
-6. Stay free, open and private: no accounts, no tracking, no data leaving the device.
+5. Read at a glance: a name, a line and a drawing first; everything else one press away.
+6. Work in the field: dark by default, glove-friendly, laptop and phone layouts, printable, offline.
+7. Stay free, open and private: no accounts, no tracking, no data leaving the device.
 
 ## 4. Non-goals
 
@@ -43,7 +44,7 @@ It is a 100% static site with no server, no accounts and no tracking. Users find
 | Persona | Need | Context |
 |---|---|---|
 | Vehicle technician or inspector | Quick, safe orientation on an unfamiliar vehicle | Poor light, phone or laptop, gloves |
-| Inspection specialist | Per-zone detail, tamper indicators, platform knowledge | Laptop, longer inspections |
+| Inspection specialist | Every spot of a vehicle, tamper indicators, platform knowledge | Laptop, longer inspections |
 | Instructor | Baselines and printable field sheets for teaching | Classroom, printer |
 
 **Devices:** laptops (often touchscreen, 1366×768 and up, sometimes mounted at an angle), phones (375 px wide and up), desktops.
@@ -53,13 +54,13 @@ It is a 100% static site with no server, no accounts and no tracking. Users find
 
 1. **Static and browser-only.** Next.js static export. No backend, database or API keys.
 2. **Open and read-only.** No login, accounts, forms, tracking, cookies or personal data (PII).
-3. **No VIN lookup.** Discovery by search, picker and body-type guides only.
-4. **No photos.** SVG schematics and text cards only.
+3. **No VIN lookup.** Discovery by search, body type, make and body-type guides only.
+4. **No photos.** SVG drawings and text cards only.
 5. **Honest coverage.** Never imply a verified profile exists when it does not.
 6. **Verified or absent.** Vehicle-specific facts come only from cited sources, never from memory or guesswork. Every void carries a `source` and a `verificationLevel`: `oem_documented`, `general_anatomy` or `community_verified`.
-7. **Hazards first.** Every void declares `safetyHazards` from `none_noted`, `srs_airbag_wiring`, `ev_high_voltage`, `fuel_lines`, `sharp_sheet_metal`, `blind_reach_sharps`, `hot_components`, and they are the first thing on every card.
-8. **Six standard zones**, mapped 1:1 to SVG schematic regions: `engine_bay_firewall`, `dash_console`, `cabin_seats_floor`, `doors_pillars_rockers`, `cargo_trunk_quarters`, `undercarriage_bumpers`.
-9. **Field ergonomics.** Dark by default, ≥ 44 px targets, split-pane and stacked layouts, print sheet, offline.
+7. **Hazards first.** Every void declares `safetyHazards` from `none_noted`, `srs_airbag_wiring`, `ev_high_voltage`, `fuel_lines`, `sharp_sheet_metal`, `blind_reach_sharps`, `hot_components`. On screen a card starts with one short line, only for airbags, high voltage, fuel lines and hot parts. On paper a card starts with every hazard in full.
+8. **Six standard zones**, mapped 1:1 to groups in the SVG drawing: `engine_bay_firewall`, `dash_console`, `cabin_seats_floor`, `doors_pillars_rockers`, `cargo_trunk_quarters`, `undercarriage_bumpers`.
+9. **Field ergonomics.** Dark by default, ≥ 44 px targets, laptop and phone layouts, print sheet, offline.
 
 ## 7. Content scope and disclaimer
 
@@ -75,7 +76,7 @@ It is a 100% static site with no server, no accounts and no tracking. Users find
 - Concealment techniques, or advice that would help anyone avoid detection.
 - Defeating locks, immobilizers or security systems. Destructive entry methods.
 
-**Disclaimer** (in the footer, on the About page and on every printed sheet)
+**Disclaimer** (on the About page and on every printed sheet; the footer on screen has the short form, "Training reference. Check the vehicle's own manual.")
 > ClearSweep is a technical training and vehicle anatomy reference. Verify vehicle-specific details against the cited OEM documentation, and consult a qualified technician when in doubt.
 
 ## 8. Knowledge model
@@ -83,100 +84,96 @@ It is a 100% static site with no server, no accounts and no tracking. Users find
 ### Layer 1: Universal Body-Type Baselines
 Six baselines: `sedan`, `suv`, `pickup`, `minivan`, `cargo_van`, `ev_hybrid`. Each covers all six zones with general vehicle anatomy (`verificationLevel: general_anatomy`), and each still cites a real source.
 
-`ev_hybrid` is a powertrain **overlay**. It has its own guide page, and it is added alongside the body-type baseline for any vehicle whose `powertrains` include `Hybrid` or `EV`.
+`ev_hybrid` is a powertrain **overlay**. It has its own guide page. A vehicle page links the body-type guide, and this one too when its `powertrains` include `Hybrid` or `EV`; the printed sheet includes the cards of both.
 
 ### Layer 2: Platforms and vehicle generation profiles
 - **Platforms** (`content/platforms/`): voids shared by vehicles built on the same platform, written once and referenced by profiles.
 - **Vehicle generation profiles** (`content/vehicles/<make>/<model>/<years>-<gen>.json`): one file per model generation. Each tracks `powertrains` (`ICE`, `Hybrid`, `EV`), optionally references a platform, and adds vehicle-specific voids. Only `oem_documented` and `community_verified` voids are allowed. The profile's identity facts (generation, model years, powertrains, platform) must cite OEM sources.
 
 ### Registry
-`content/registry/makes.json` lists US/Canada makes and models with a default body type and search aliases, but no years or generations. It lets search and the picker recognize a model that has no profile yet and send the reader to the right baseline.
+`content/registry/makes.json` lists US/Canada makes and models with a default body type and search aliases, but no years or generations. It lets search and the make lists recognize a model that has no profile yet and send the reader to the right baseline.
 
 ### What the reader sees
 
 | Situation | Display |
 |---|---|
-| Model and generation have a profile | Profile page: schematic, vehicle and platform voids, baseline fallback in any empty zone |
-| Model is in the registry, no profile | "No verified profile for <Make Model> yet." + link to the <body type> baseline + "If you see orange high-voltage cables or EV/hybrid badging, also use the EV/Hybrid guide." (search shows this reminder once, above the results, whenever any listed model has no profile) |
-| Model has profiles, but not for the chosen year | "No verified profile for <year>. Profiles exist for <ranges>." + baseline link |
-| Nothing matches | Body-type chooser, "What does the vehicle look like?", with six tiles |
-| Any profile page | Model-specific and shared-platform cards first, then the inherited body-type baseline cards, each tagged "Body-Type Baseline" (a toggle hides them) |
+| Model and generation have a profile | Vehicle page: the drawing with every vehicle and platform void, one card at a time, and a link to the typical layout |
+| Model is in the registry, no profile | "<Make Model> No page yet." + link "Typical <body type> layout". Search adds one line below the results: "Hybrid or electric? See where high voltage runs". A make's list ends with "No page yet. Typical layout instead:" and its other models |
+| Model has profiles, but not for the chosen year | "No page for <year>. We have <ranges>." + link "Typical <body type> layout" |
+| Nothing matches | "No page for that yet. Pick a body type below for the typical layout.", above the six body types |
+| Any vehicle page | Only voids documented for that vehicle or its platform are on the drawing. General guidance is never mixed in: it is a separate page, and a separate part of the printed sheet, titled "General guidance" |
 
 ## 9. Functional requirements
 
 Each requirement lists its acceptance criteria (AC).
 
 ### FR-1 Instant fuzzy search
-- Search box on the home page and in the header of every page.
+- Search box at the top of the home page; every other page has a search button in its header that goes there.
 - AC: Matches make, model, aliases, generation label and code. `chevy` → Chevrolet; `f150`, `F-150`, `f 150` → F-150; `crv` → CR-V (registry aliases plus normalization, see SCHEMA §8).
-- AC: A 4-digit model year in the query (`2019 crv`) narrows results to the generation covering that year, or shows the "no profile for that year" state.
+- AC: A 4-digit model year in the query (`2019 crv`) narrows results to the generation covering that year, or says there is no page for that year.
 - AC: Tolerates one typo in words of 5+ characters (`silverdo` finds Silverado).
 - AC: Results update within 50 ms of a keystroke on a mid-range phone once the index is loaded. The search data ships inside the home page (built at build time), so it works offline with the page.
-- AC: Each result is labeled as a verified profile, a model without a profile, a make, or a body-type guide.
-- AC: With text in the box, a Clear button (at least 44 px) empties it and returns focus to it. Down and Up move a visible highlight through the results that open a page (wrapping at both ends, announced through the box's `aria-activedescendant` and the status line); Enter opens the highlighted result, or the first one when none is highlighted. Typing and Escape drop the highlight.
+- AC: Each result is one line: a vehicle with its years, a model with "No page yet." and the typical layout, a make with its number of models, or a body-type guide.
+- AC: With text in the box, a Clear button (at least 44 px) empties it and returns focus to it. Down and Up move a visible highlight through the results that can be chosen (wrapping at both ends, announced through the box's `aria-activedescendant` and the status line); Enter chooses the highlighted result, or the first one when none is highlighted. Typing and Escape drop the highlight.
+- AC: Text typed before the page's script has loaded is kept and searched.
 - AC: Queries never leave the device and are never stored.
 
-### FR-2 Cascading picker (Make → Model → Year/Generation)
-- AC: Three steps; every option ≥ 44 px; operable by keyboard and screen reader.
-- AC: The model step lists every registry model for the make and marks models without profiles as "no profile yet".
-- AC: The year step lists generations with their year ranges; choosing a year resolves to its generation.
-- AC: A model with no profile skips the year step and shows the no-profile state with the baseline link.
+### FR-2 Browse by body type or make
+- AC: Below the search box, six parked vehicles (Sedan, SUV, Pickup, Minivan, Van, Hybrid & EV) and every make in the registry. Pressing one lists its vehicles below, with their years, and moves to the list; pressing it again closes it. Every option ≥ 44 px, operable by keyboard and screen reader.
+- AC: A body type's list starts with its typical layout (FR-3). "Hybrid & EV" lists every vehicle sold with a hybrid or electric powertrain.
+- AC: A make's list ends with its registry models that have no profile, under "No page yet. Typical layout instead:".
+- AC: The choice is in the address (`/#suv`, `/#make-ford`) and nowhere else, so Back from a vehicle returns to the same list.
+- AC: Every vehicle and guide link is in the exported HTML. Without scripting the whole list shows.
 
 ### FR-3 Universal Body-Type Guides
-- AC: The home page shows six tiles (Sedan, SUV, Pickup, Minivan, Cargo van, EV/Hybrid) with SVG silhouettes.
-- AC: Each guide page has the zone schematic, zone overviews, and baseline void cards for all six zones.
+- AC: Each of the six guides is a page like a vehicle's (FR-4 to FR-6): the drawing with every baseline void named, one card at a time.
+- AC: It is titled "Typical layout", and the line under the drawing says "Typical spots, not a specific model. Not to scale."
 
-### FR-4 Vehicle profile page
-- AC: Every fact, warning and source of the profile is on the page, with the detail one press away. On screen, from the top: title, body type and `lastReviewed`; the "Before you start" panel in its compact form (FR-7); a powertrain choice (All, Engine only, Hybrid, Electric) when there is more than one; the schematic with numbered pins (FR-5); "On this model", one closed row per model-specific or platform void, numbered like its pin.
-- AC: A closed row shows the pin's short name and every hazard of that void (short labels, icon + text, most severe first). Opening it shows the card (FR-6).
-- AC: Below the rows, each closed until pressed: the filters; "General guidance", with the inherited body-type and overlay cards by zone; "About this profile", with the generation label, model-year range, powertrains, platform (if any) and identity sources. A profile on a shared platform links there to the other profiles on it ("Also on this platform", 44 px links).
-- AC: Rows and sections are native `<details>`: they open without JavaScript, and the browser's own page search finds text in them.
-- AC: Voids that do not apply to the chosen powertrain are hidden. When `ICE` is chosen, every overlay card and the schematic's high-voltage band are hidden; with `Hybrid` or `EV` the `ev_hybrid` overlay cards appear in their zones and a high-voltage alert strip tops each affected zone. The front trunk card applies to `EV` only.
-- AC: Selecting a zone on the schematic or in the filters narrows the page to it. Following `#<void-id>`, or pressing a pin, opens every closed part around the card and stops with the whole row below the header; `#zone-<zoneId>` selects that zone. A search or a zone opens the general guidance, so a match is never hidden in a closed section.
-- AC: Filters: a "Find on this page" keyword box (every whitespace-separated term must appear, ignoring case, in a card's title, summary, location, inspection steps, normal or anomaly indicators, or safety note; Clear button; counted as an active filter; emptied by Reset filters), zone, category (OEM Storage, OEM Cavity, Common Inspection Area), No tools only, Safety alerts only. They sit in a collapsed "Filter inspection areas" disclosure (at least 44 px tall) that counts active filters; the schematic stays visible above it. Guide pages have the same filters, always shown from `lg` up.
-- AC: A live count reads "Showing N of M inspection areas (X model-specific · Y baseline)." It shows only while a filter is active (screen readers always have it), next to a "Show all" button. A "Back to diagram" link (44 px, not printed) ends the list.
-- AC: Inherited body-type baseline cards follow the model-specific and platform cards, tagged "Body-Type Baseline"; a toggle shows or hides them.
+### FR-4 Vehicle page
+- AC: On screen, from the top: name and years, a print button and, when the vehicle comes with more than one powertrain, a choice of All, Gas, Hybrid or Electric; the drawing (FR-5) with the card of one spot (FR-6), beside it from `lg` up, otherwise at the bottom of the screen; links to the typical layouts; "About this page", closed.
+- AC: A card is open from the start: the glove compartment, else another spot in the dash, else the first from the front.
+- AC: Choosing a spot replaces the card, on screens of every size without losing the drawing. Its Previous and Next arrows go through the spots in order and wrap.
+- AC: The chosen spot is in the address (`#<void-id>`), so copying the address copies a link to it. Following `#<void-id>` opens that card; `#zone-<zoneId>` opens the first spot in that zone. Nothing is stored.
+- AC: Choosing a powertrain takes the spots that do not apply off the screen. The printed sheet keeps them.
+- AC: "About this page" has the generation label, model-year range, powertrains, platform (if any), `lastReviewed` and identity sources. A profile on a shared platform links there to the other profiles on it ("Also on this platform", 44 px links).
+- AC: Every card is in the exported HTML, and names and warnings work as links before the page's script has loaded.
 
-### FR-5 Interactive SVG zone schematic
-- AC: One reusable top-down schematic per body type (sedan, SUV, pickup, minivan, cargo van). `ev_hybrid` uses the vehicle's body schematic plus a high-voltage overlay band.
-- AC: Exactly six regions, one per zone. Each is focusable, has an accessible name, toggles with Enter/Space, and shows its selected state with outline + fill + text, not color alone.
-- AC: Hit areas are ≥ 44 px at every supported width. The schematic is labeled "Schematic — not to scale".
-- AC: On guide pages each zone shows a card count, a one-word label, and a marker for its most severe hazard: a solid triangle for a danger hazard (high voltage, airbag/SRS, fuel), an outline triangle for a caution. The zone's accessible name names the hazard and contains the visible label.
-- AC: On profile pages the schematic shows a numbered pin per model-specific void instead of zone counts and markers; the six zones stay buttons. Pins are numbered front to rear, sit above (passenger side) and below the vehicle, and point to their spot with a line. Each is a `#<void-id>` link, at least 44 px at 320 px wide, clear of the others, with a hazard marker; its accessible name gives its number, name and hazards.
-- AC: A pin's side comes only from the cited sources. When they do not state one, or it differs by year or version, the pin is dashed, and its caption, accessible name and card say so. Seat outlines are decoration, and a rear seat is drawn only when a void is pinned to it.
+### FR-5 Vehicle drawing
+- AC: One drawing from above per body type (sedan, SUV, pickup, minivan, cargo van), in that body type's color. `ev_hybrid` has a color of its own.
+- AC: Every spot is marked where it is and joined by a line to its name at the side of the drawing, front to rear. The names are the controls: links, at least 44 px, clear of each other and of the drawing at every width from 320 px. Pressing the mark itself does the same.
+- AC: A spot with a warning line (FR-6) has its icon on its name: a bolt for high voltage and hot parts, a triangle for airbags and fuel. Its accessible name names those hazards. The chosen name is filled and has `aria-current`.
+- AC: A spot's side comes only from the cited sources. When they do not state one, or it differs by year or version, its outline is dashed, and the line under the drawing says what that means.
+- AC: The line under the drawing says "Not to scale." Seats and wheels are decoration.
+- AC: The marks are grouped by the six zones, one group per zone.
+- AC: A drawing has room for 20 spots (SCHEMA §10, X11).
 
-### FR-6 Void cards and hazard display
-- AC: Card order: **hazard banner** → title, zone, verification badge → location summary → access level → inspection steps → tamper indicators → source citation.
-- AC: On profile pages the card opens under its row, which already carries the title. It starts with the same hazard banner, then location, summary, access and inspection steps. "Normal look and signs of tampering" and "Sources" (with the verification level in its title, and the origin, category and zone badges inside) are one press further. Print has them in the order above, all open.
-- AC: The hazard banner lists every hazard by severity, each with icon + label + standard caution text. `none_noted` reads "No specific hazard documented. Use standard precautions." It never says "safe".
-- AC: The verification badge distinguishes `oem_documented`, `community_verified` and `general_anatomy` with text, not only color.
-- AC: An origin tag tells the reader where the card comes from: Vehicle, Platform, Universal (body type), or EV/Hybrid overlay.
-- AC: The source line shows type, title, publisher, reference/section, URL (if any) and the date it was checked.
-- AC: Within a zone, cards sort by access level (least intrusive first), then by title.
-- AC: Each card has a Copy link control (at least 44 px, not printed): a real `#<void-id>` anchor, so it works without JavaScript and from the context menu, which on a plain click or tap also copies the card's full URL and reads "Copied" for about two seconds.
+### FR-6 Cards and hazard display
+- AC: Card order on screen: **warning line** (when there is one) → short name → one line on how to open or find it (`brief`) → side, access, powertrain, years and trim, as short labels → "Steps and source", closed.
+- AC: The warning line is one sentence with icon + text + color, only for `srs_airbag_wiring`, `ev_high_voltage`, `fuel_lines` and `hot_components`. It covers all of them that the void declares, the most severe first. The other hazards have no line on screen; the steps say to look before reaching in.
+- AC: "Steps and source" has the summary, the inspection steps, the void's own safety note, the normal look and signs of tampering, and the verification level with every source: type, title, publisher, reference/section, URL (if any) and the date it was checked. It closes again when another spot is chosen.
+- AC: Card order in print: **hazard banner** → title → location → verification and origin badges → access level and tools → summary → inspection steps → tamper indicators → sources. The banner lists every hazard by severity, each with icon + label + standard caution text. `none_noted` reads "No specific hazard documented. Use standard precautions." It never says "safe".
 
-### FR-7 "Before you start" safety panel
-- AC: Shown on every profile and guide page, and on print. Content: identify the powertrain (orange high-voltage cabling means EV or hybrid); treat SRS and high-voltage systems as live unless the OEM emergency response guide says otherwise; wear cut-resistant gloves; look before you reach.
-- AC: Collapsible on screen after first view in a session (in-memory only, nothing persisted). Always expanded in print.
-- AC: On profile pages it starts closed, with one line in place of the list ("Gloves on. Look before you reach. Treat airbags and high voltage as live."). The high-voltage warning always shows. Opening or closing it there does not change how it starts on other pages. It is a native `<details>`, so it opens without JavaScript.
+### FR-7 "Before you start" checklist
+- AC: At the top of every printed vehicle and guide sheet, not on screen. Content: identify the powertrain (orange high-voltage cabling means EV or hybrid); treat SRS and high-voltage systems as live unless the OEM emergency response guide says otherwise; wear cut-resistant gloves; look before you reach. For a vehicle with a hybrid or electric powertrain it starts with "This vehicle has a high-voltage system: a silent vehicle may still be on."
 
 ### FR-8 No-profile honesty
 - AC: Implements the "What the reader sees" table in §8 exactly. Never shows another generation's or another model's voids as if they applied.
 
 ### FR-9 About and data-integrity page
+- AC: Opens short: what ClearSweep is and the disclaimer, then closed sections. Print opens them all.
 - AC: Explains the two-layer model, verification levels, sourcing policy, content scope, disclaimer, licenses (MIT for code, CC BY-SA 4.0 for `/content`), and how to contribute through a GitHub pull request.
 - AC: Shows the data version (content build date + commit) and counts: profiles, platforms, voids by verification level, and profiles due for re-review.
 
 ### FR-10 Theme
 - AC: Dark mode by default, regardless of OS preference. Light-mode toggle in the header. The choice is stored in `localStorage` only. No flash of the wrong theme on load.
-- AC: Body text contrast ≥ 7:1 in dark mode; ≥ 4.5:1 everywhere.
-- AC: Surfaces are glass over a blueprint backdrop (a colour wash and a faint drafting grid). Hazard, warn and danger surfaces stay fully opaque in both themes.
-- AC: Readers who set `prefers-reduced-transparency: reduce`, and engines without `backdrop-filter`, get opaque surfaces with no blur. Printing resets the glass tokens to flat white and drops the backdrop.
+- AC: Body text contrast ≥ 7:1 in both themes; all text ≥ 4.5:1; form field borders ≥ 3:1.
+- AC: Flat, opaque surfaces in both themes: asphalt with white lane paint in dark, concrete in light.
 
 ### FR-11 Print field sheet
-- AC: Printing a profile or guide page gives a clean, black-on-white sheet: header (vehicle, generation, powertrains), "Before you start" panel, grayscale schematic with zone labels, **all zones expanded**, every card with its hazards boxed at the top, source citations, disclaimer, and a footer with data version, print date and page URL ("Printed <YYYY-MM-DD> · <URL>", local date, filled in by the browser and refreshed just before printing).
-- AC: Everything a profile page keeps closed prints open: every card, its tampering signs and sources, the general guidance and the profile's facts, whatever is open or filtered on screen, and the schematic prints every pin and the high-voltage band.
-- AC: No navigation, search, toggles or buttons in print. Zones avoid splitting across pages where possible.
+- AC: Printing a profile or guide page gives a clean, black-on-white sheet: header (vehicle, generation, powertrains), "Before you start" checklist, grayscale drawing with every spot numbered and named, **every card in full** with its number and its hazards boxed at the top, source citations, disclaimer, and a footer with data version, print date and page URL ("Printed <YYYY-MM-DD> · <URL>", local date, filled in by the browser and refreshed just before printing).
+- AC: A vehicle's sheet goes on with "General guidance": the cards of its body-type baseline and, for hybrids and EVs, the overlay, by zone. Then the profile's facts and identity sources.
+- AC: Everything closed or left off on screen prints, whatever spot or powertrain is chosen.
+- AC: No navigation, search, toggles or buttons in print.
 
 ### FR-12 Offline (installable PWA)
 - AC: Web app manifest + hand-written service worker. After one online visit, every exported page, the search index, and static assets work offline.
@@ -197,7 +194,7 @@ Each requirement lists its acceptance criteria (AC).
 |---|---|
 | Architecture | Next.js App Router static export (`output: "export"`, `images: { unoptimized: true }`, `trailingSlash: true`). Deployable to any static host; `basePath` configurable by env |
 | Stack | TypeScript `strict: true`, Tailwind CSS, Zod, MiniSearch, Vitest; Playwright dev-only |
-| Performance | Lighthouse mobile ≥ 95 for Performance, Accessibility and Best Practices. First-load JS ≤ ~150 KB gzipped per route, except vehicle profile pages at ≤ ~160 KB (measured: 158 to 159 KB): they load one more script, about 6.5 KB, with their body type's guide and the EV/Hybrid overlay, instead of a copy in every page's HTML. The Next.js and React runtime alone is about 138 KB. First-load JS is the gzipped size of the scripts a page loads, without the `noModule` polyfill that modern browsers skip. Search data embedded in the home page; the search engine loads on first use |
+| Performance | Lighthouse mobile ≥ 95 for Performance, Accessibility and Best Practices. First-load JS ≤ ~150 KB gzipped per route, except vehicle profile pages at ≤ ~160 KB (measured: 158 to 159 KB): they load one more script, about 6.5 KB, with their body type's guide and the EV/Hybrid overlay for the printed sheet, instead of a copy in every page's HTML. The Next.js and React runtime alone is about 138 KB. First-load JS is the gzipped size of the scripts a page loads, without the `noModule` polyfill that modern browsers skip. Search data embedded in the home page; the search engine loads on first use |
 | Accessibility | WCAG 2.2 AA minimum; AAA contrast for body text in dark mode |
 | Privacy | Zero third-party requests, cookies, analytics or fingerprinting. Only the theme is stored, in `localStorage` |
 | Security | CSP via `<meta>`, written into every exported page after the build: `default-src 'self'`, inline scripts allowed only by per-page SHA-256 hash, `object-src 'none'`, `frame-src 'none'`, `base-uri 'self'`, `form-action 'none'`. Hosts that can send headers should add `frame-ancestors 'none'`. No `dangerouslySetInnerHTML`; all content renders as text |
@@ -221,6 +218,7 @@ Each requirement lists its acceptance criteria (AC).
 
 **Review checklist (every content PR)**
 - [ ] Every void has `source`, `verificationLevel` and `safetyHazards`
+- [ ] Every `brief` restates its card: no side, size or step the card does not have
 - [ ] Every source is real, identifiable, and actually supports the claim
 - [ ] Profile identity facts (generation, years, powertrains, platform) are backed by `identitySources`
 - [ ] No fastener or tool sizes unless `oem_documented`
@@ -245,8 +243,8 @@ ClearSweep collects no usage data, so success is measured from the repository an
 |---|---|---|
 | M0 Planning | CLAUDE.md, PRD, SCHEMA | Approved by the maintainer |
 | M1 Foundation | Scaffold, config, Zod schemas, content loaders, validation suite, CI | `build` exports to `out/`; the suite enforces every rule in SCHEMA §10 |
-| M2 Baselines | Six baseline files (from maintainer-supplied sources), five body schematics + HV overlay, void cards, hazard banner, guide pages, theme | FR-3, FR-5, FR-6, FR-7, FR-10 pass |
-| M3 Discovery | Registry, search index, search UI, picker, no-profile flow, home page | FR-1, FR-2, FR-8 pass |
+| M2 Baselines | Six baseline files (from maintainer-supplied sources), five body drawings, cards, hazard display, guide pages, theme | FR-3, FR-5, FR-6, FR-7, FR-10 pass |
+| M3 Discovery | Registry, search index, search UI, browsing by body type and make, no-profile flow, home page | FR-1, FR-2, FR-8 pass |
 | M4 Profiles | Platform and vehicle pipeline, resolver, profile page, About page, first profiles from maintainer-supplied OEM sources | FR-4, FR-9 pass |
 | M5 Field polish | Print field sheet, accessibility pass, Playwright E2E suite | FR-11, FR-13 pass; Lighthouse targets met |
 | M6 Offline | Manifest, service worker, data-version stamp, update prompt | FR-12 passes, including the offline-reload E2E |
@@ -258,10 +256,10 @@ ClearSweep collects no usage data, so success is measured from the repository an
 |---|---|
 | Inaccurate vehicle facts | Verified-or-absent rule; Zod-enforced source and verification level; review checklist; visible citations |
 | Content misused for concealment | Scope limited to factory anatomy and detection; no concealment, build or defeat content; out-of-scope PRs rejected |
-| Injury during an inspection | Hazards first on every card; "Before you start" panel; conservative caution copy; no invented wait times |
+| Injury during an inspection | A warning line first on every card that needs one (airbags, high voltage, fuel, hot parts), short enough to be read; every hazard in full and the "Before you start" checklist on the printed sheet; conservative copy; no invented wait times |
 | Guidance applied beyond its sources | Disclaimer in app and print: verify against the cited OEM documentation and consult a qualified technician |
 | Stale data, especially in offline caches | `lastReviewed`, data-version stamp, update prompt, 24-month re-review flag |
-| Schematic read as exact | Generic silhouettes labeled "not to scale"; text cards carry the precise location |
+| Drawing read as exact | One drawing per body type, labeled "Not to scale"; an unknown side is dashed; the card says where the spot is |
 | Accidental data collection | No forms or analytics; CSP blocks third-party origins; only the theme is stored; review checklist |
 
 ## 15. Open questions

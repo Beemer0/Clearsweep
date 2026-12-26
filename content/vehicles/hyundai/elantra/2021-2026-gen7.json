@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "hyundai/elantra/2021-2026-gen7",
   "make": "hyundai",
   "model": "elantra",
@@ -63,6 +63,7 @@
         "side": "not_stated",
         "label": "Under the trunk floor"
       },
+      "brief": "Lift the luggage box cover. Some have a tire mobility kit instead of a spare.",
       "summary": "The 2023 gas and Hybrid manuals store the jack, jack handle and wheel lug nut wrench in the luggage compartment under the luggage box cover, with the spare tire held in the same compartment by a winged hold-down bolt. The 2026 Hybrid manual covers a tire mobility kit (if equipped) instead.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -128,6 +129,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the rear seats. Leave the seat cushion in place.",
       "summary": "Hyundai's Elantra Hybrid manuals place the high-voltage battery under the rear seats, with its cooling duct on the middle side of the rear seats; the 12-volt battery is integrated into the high-voltage battery. The 2023 manual's duct warning calls it the battery located in the luggage compartment and warns against piling items behind it.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -195,6 +197,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Hold the latch on the armrest and lift the lid.",
       "summary": "To open the center console storage, grab and hold the latch on the armrest, then lift the lid.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -248,6 +251,7 @@
         "side": "passenger",
         "label": "Glove box"
       },
+      "brief": "Pull the lever.",
       "summary": "To open the glove box, pull the lever. No lock is described. The passenger's front air bag is in the front panel pad above the glove box.",
       "safetyHazards": [
         "srs_airbag_wiring",

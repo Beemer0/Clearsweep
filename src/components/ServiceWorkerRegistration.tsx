@@ -132,8 +132,7 @@ function promptText(updating: boolean, isLate: boolean): string {
 
 /**
  * "Updated vehicle data is available", with Reload. It goes at the end of <body>, not in the footer:
- * the footer's backdrop-filter would position it against the footer, at the end of the page and out
- * of sight. Sticky, so it stays at the bottom of the screen without covering the end of the page.
+ * sticky, so it stays at the bottom of the screen without covering the end of the page.
  * The status region is there before the prompt is, or screen readers would not announce it.
  */
 function UpdatePrompt({ waiting }: { readonly waiting: ServiceWorker | null }) {
@@ -154,7 +153,7 @@ function UpdatePrompt({ waiting }: { readonly waiting: ServiceWorker | null }) {
   return createPortal(
     <div role="status" className="no-print sticky bottom-0 z-50">
       {waiting !== null && (
-        <div data-testid="update-prompt" className="update-prompt border-t-2 border-accent glass-strong px-4 py-3">
+        <div data-testid="update-prompt" className="update-prompt border-t-2 border-accent bg-surface px-4 py-3">
           <div className="mx-auto flex max-w-6xl items-center justify-between gap-3">
             <p className="text-ink">{promptText(updating, isLate)}</p>
             {/* aria-disabled, not disabled: the button keeps keyboard focus. */}

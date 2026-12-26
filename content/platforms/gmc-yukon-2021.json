@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "gmc-yukon-2021",
   "name": "GMC Yukon and Yukon XL (2021–present)",
   "description": "Voids common to the GMC Yukon and Yukon XL from the 2021 model year. GM publishes one combined Yukon/Yukon XL/Denali owner's manual per model year; each void is documented in the manuals for the years it applies to.",
@@ -21,6 +21,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Lift the handle. Locked? Use the mechanical key from the remote key.",
       "summary": "Lockable glove box in the instrument panel. It opens by lifting its handle and locks with the mechanical key from the remote key.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -80,6 +81,7 @@
         "side": "not_stated",
         "label": "Dash storage"
       },
+      "brief": "If covered, press the button. The cover slides or lifts open, depending on the year.",
       "summary": "A storage space on the instrument panel. Where it is covered, the 2021 and 2024 manuals say to press the button and slide the cover open until it locks (pressing the button again lets the door close on its own); the 2025 and 2027 manuals say the cover lifts open when the button is pressed and latches with a click when pulled down.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -156,6 +158,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Press the latch and lift. Power-sliding: slid fully back, a handle opens a second bin.",
       "summary": "Center console between the front bucket seats. The lid opens with a latch; inside there may be a removable storage tray, an SD card holder (the manuals say the navigation SD card should not be removed), an auxiliary jack and USB ports. With the power-sliding console, a control on the overhead console moves it forward and rearward; fully rearward, a storage bin under the armrest opens with a handle.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -223,6 +226,7 @@
         "side": "center",
         "label": "Hidden console drawer"
       },
+      "brief": "Look for it under the main bin with the console fully back. Leave it closed.",
       "summary": "GMC's 2021 launch release says that when the available Power Sliding Center Console (Denali, AT4 and SLT) slides back, it opens a space for a purse or bag and an additional hidden drawer underneath the console's main storage bin, for secure storage. The owner's manuals do not describe the drawer or how it opens.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -274,6 +278,7 @@
         "side": "center",
         "label": "Front center seat storage"
       },
+      "brief": "Armrest: pull down, press the button. Floor console: press the latch. Locked? Use the key.",
       "summary": "With a front bench seat, the front center armrest folds down to reveal a storage area with cupholders; its lid opens with a button and may hold a removable divider. The manuals also describe front center seat (floor console) storage that opens with a latch and locks with the mechanical key.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -334,6 +339,7 @@
         "side": "not_stated",
         "label": "Air filter, glove box"
       },
+      "brief": "Open the glove box, press the bin's sides in and rotate it down.",
       "summary": "The passenger compartment air filter sits behind a filter door that is reached by lowering and removing the glove box bin by hand.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -396,6 +402,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Lift the load floor by its handle. A bag under it holds the jacking tools.",
       "summary": "Storage in the rear cargo floor, under a load floor that lifts by its handle. The manuals also keep the jacking tools (jack handle, extensions and wheel wrench) under the load floor in a tool bag held by hook-and-loop straps.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -454,6 +461,7 @@
         "side": "driver",
         "label": "Jack, cargo side panel"
       },
+      "brief": "Pull the driver-side panel door open. If the third-row seat blocks it, fold the seat.",
       "summary": "The jack, and the wheel blocks if equipped, sit in a bracket behind a door in the driver-side trim panel over the wheelhouse, clamped by the jack knob. The third-row driver-side seat may need folding to reach the door.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -512,6 +520,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "On a hoist under the rear. Look from behind the vehicle.",
       "summary": "The spare tire is carried under the rear of the vehicle on a cable hoist, valve stem up. It is lowered with the vehicle's jack-handle extensions and wheel wrench through the hoist shaft access hole in the rear bumper, behind a cover (the 2027 manual calls it the spare tire lock cover), after the spare tire lock is removed with the mechanical key. The 2027 manual says a flat tire must be stored inside the vehicle with the hoist raised without a tire; earlier manuals say so for certain tire sizes.",
       "safetyHazards": [
         "blind_reach_sharps"

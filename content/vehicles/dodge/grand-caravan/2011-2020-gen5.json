@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "dodge/grand-caravan/2011-2020-gen5",
   "make": "dodge",
   "model": "grand-caravan",
@@ -63,6 +63,7 @@
         "side": "passenger",
         "label": "Glove compartments"
       },
+      "brief": "Upper: press the button on its left. Lower: use the release handle; it may be locked.",
       "summary": "Two glove compartments on the passenger side of the instrument panel. The upper door opens with the release button on its left side; the lower opens with its release handle, which includes the lock.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -122,6 +123,7 @@
         "side": "not_stated",
         "label": "2nd-row floor bins"
       },
+      "brief": "With the second-row seats upright, pull up the bin latch to open the cover.",
       "summary": "Storage bins in the floor in front of the second-row seats. The second-row Stow 'n Go seats fold into them; with the seats upright the bins are open storage.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -184,6 +186,7 @@
         "side": "not_stated",
         "label": "Behind the third row"
       },
+      "brief": "In the cargo floor. It is open storage when the third-row seats are up.",
       "summary": "A storage bin in the rear cargo floor behind the third row. The third-row seats tumble rearward into it when folded; with the seats up it is open storage.",
       "safetyHazards": [
         "blind_reach_sharps"

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "ram/1500/2019-present-dt",
   "make": "ram",
   "model": "1500",
@@ -95,6 +95,7 @@
         "side": "passenger",
         "label": "Glove compartments"
       },
+      "brief": "Upper: press the release button if it has a door. Lower: pull the release handle.",
       "summary": "The glove compartment on the passenger side of the instrument panel has an upper and a lower storage area. Not every truck has a door on the upper area; where fitted, it opens with a release button. The lower area opens with its release handle.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -160,6 +161,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Pull the upper handle to raise the lid. Close it, then pull the lower handle.",
       "summary": "Console between the front seats with an armrest lid over an upper storage area and a separate lower bin that holds a power inverter. A premium console adds two front bins, which may have push-open tandem doors, and a cupholder tray that slides to reach front and rear lower bins.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -226,6 +228,7 @@
         "side": "center",
         "label": "Front center seat"
       },
+      "brief": "Fold down the seatback. With it upright, lift the seat bottom for more storage.",
       "summary": "On trucks with a front bench seat, folding down the center seatback gives a console storage area and cupholders. With the seatback upright, lifting the center seat bottom reveals more storage underneath.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -282,6 +285,7 @@
         "side": "both",
         "label": "2nd-row floor bins"
       },
+      "brief": "Move the front seat forward if needed, then lift the latch handle.",
       "summary": "Lidded storage bins in the floor in front of the second-row seats, one at each end of the flat rear floor. Each has a removable liner and two cargo hooks. Ram's press material calls them RamBins.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -361,6 +365,7 @@
         "side": "not_stated",
         "label": "Under the rear seat"
       },
+      "brief": "Turn the lock in the center of the seat base, then fold the front forward.",
       "summary": "Storage under the rear seat. Rotating the lock in the center of the seat base and folding the front of the base forward opens it; the inner part of the base then flips up and locks to enlarge the space. The rear seat does not need to be folded up first.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -432,6 +437,7 @@
         "side": "passenger",
         "label": "Jack, under passenger seat"
       },
+      "brief": "Pull the front of the side cover toward you, then slide it forward.",
       "summary": "The jack and its tools are stored under the front passenger seat, held to the floor pan by a wing bolt. A plastic access cover on the side of the seat must come off first.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -502,6 +508,7 @@
         "side": "both",
         "label": "RamBox bins, bed sides"
       },
+      "brief": "Unlock with the key fob or key, push the button, then lift the lid.",
       "summary": "Lockable, lit, watertight storage bins built into both sides of the pickup bed. With the RamBox unlocked, the button on each lid opens it. Each bin has two removable drain plugs and may have a glow-in-the-dark emergency release lever on the lid latch; a power inverter outlet may be inside.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -572,6 +579,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "A cable winch holds it up under the truck. Some have a tire kit instead.",
       "summary": "The spare tire is held against the underside of the truck by a cable winch. The winch is turned with the truck's own jack tools through an access hole, behind a sliding cover, between the lower tailgate and the top of the rear bumper. Some trucks carry a tire service kit instead of a spare.",
       "safetyHazards": [
         "none_noted"

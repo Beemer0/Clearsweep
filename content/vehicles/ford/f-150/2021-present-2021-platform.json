@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "ford/f-150/2021-present-2021-platform",
   "make": "ford",
   "model": "f-150",
@@ -78,6 +78,7 @@
         "side": "not_stated",
         "label": "Glove compartments"
       },
+      "brief": "Standard upper: press the button. Lower: pull the latch left (it locks with the key).",
       "summary": "Glove compartments on the instrument panel. The standard upper one opens with a push button on the instrument panel; some trucks instead have an upper glove compartment (if equipped) that the manual places only on the instrument panel. The lower one opens by pulling its latch to the left and locks with the key.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -146,6 +147,7 @@
         "side": "center",
         "label": "Under the front center seat"
       },
+      "brief": "Press the latch and lift the cushion. Locked? Key is in the remote.",
       "summary": "Locking storage under the center (20%) seat of a 40/20/40 front bench, on trucks that have it. The 2021 manual unlocks it with the key in the remote control, then a latch releases the cushion and it lifts for access; the 2026 manual does not describe it.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -216,6 +218,7 @@
         "side": "not_stated",
         "label": "Under the rear seat"
       },
+      "brief": "Lift the rear seat. Locked? Key is in the remote.",
       "summary": "A storage bin under the rear seat, reached by lifting the seat. Its front and side panels expand and lock open, and fold back down to stow. The 2021 and 2026 manuals note a cushion lock that uses the key in the remote control.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -304,6 +307,7 @@
         "side": "passenger",
         "label": "Jack and tool bag"
       },
+      "brief": "Turn the wing bolt counterclockwise.",
       "summary": "The jack and tool bag sit on the rear passenger side, behind the passenger seat, on a jack bracket held by a wing bolt. The tools are in a strapped bag that slides through the jack's load rest.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -365,6 +369,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "Look from the ground, just ahead of the rear bumper.",
       "summary": "The spare tire is stowed under the truck just forward of the rear bumper, on a cable carrier. It is lowered by passing the assembled jack handle through the access hole in the rear bumper into the guide tube and turning it counterclockwise.",
       "safetyHazards": [
         "none_noted"
@@ -428,6 +433,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Behind a shield under the truck.",
       "summary": "On PowerBoost hybrids, Ford's emergency response guide places the high-voltage battery behind an underbody air shield under the vehicle. The vehicle drawings in its guides for 2021–2024, 2025 and 2026 on show it lying crosswise under the truck, not on one side. Orange high-voltage cables run underneath from the battery to the under-hood area. The 2027 manual still lists the Full Hybrid's high-voltage battery.",
       "safetyHazards": [
         "ev_high_voltage"

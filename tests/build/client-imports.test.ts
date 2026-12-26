@@ -15,7 +15,7 @@ const chainTo = (name: string) => graph.packages.get(name)?.join(" → ");
 describe("client import graph", () => {
   it("finds the client components", () => {
     const files = [...graph.files.keys()].map((file) => path.relative(process.cwd(), file).split(path.sep).join("/"));
-    expect(files).toEqual(expect.arrayContaining(["src/components/InspectionView.tsx", "src/components/Omnibox.tsx", "src/schemas/enums.ts"]));
+    expect(files).toEqual(expect.arrayContaining(["src/components/SpotExplorer.tsx", "src/components/Omnibox.tsx", "src/schemas/enums.ts"]));
   });
 
   it("never reaches Zod", () => {
@@ -34,8 +34,8 @@ describe("client import graph", () => {
     const baselines = (file: string) =>
       [...walkClientGraph([path.join(process.cwd(), "src", file)]).files.keys()].flatMap((found) => /content[\\/]baselines[\\/](\w+)\.json$/.exec(found)?.[1] ?? []).sort();
 
-    expect(baselines("components/InspectionView.tsx")).toEqual([]);
-    expect(baselines("components/VehicleInspection.tsx")).toEqual([]);
+    expect(baselines("components/SpotExplorer.tsx")).toEqual([]);
+    expect(baselines("components/GuideSheet.tsx")).toEqual([]);
     for (const bodyType of BODY_TYPES) expect(baselines(`lib/guides/${bodyType}.ts`)).toEqual([bodyType, "ev_hybrid"].sort());
   });
 });

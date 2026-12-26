@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "toyota/sienna/2021-present-gen4",
   "make": "toyota",
   "model": "sienna",
@@ -70,6 +70,7 @@
         "side": "both",
         "label": "High-voltage battery"
       },
+      "brief": "Under the front seats, with its air intake vents.",
       "summary": "The 2021 and 2026 manuals place the hybrid battery (traction battery) under the front seats, with air intake vents under the front seats that cool it. They say not to block the vents with anything, such as a seat cover, plastic cover or luggage, and not to get water or foreign materials in them.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -142,6 +143,7 @@
         "side": "center",
         "label": "Under the console"
       },
+      "brief": "Large open area beneath the console box, for a purse or bag.",
       "summary": "Toyota's launch release describes the Bridge Console with a large open area beneath it for items such as a purse or bag; the manuals list an open tray position under the console box. The 2021 and 2026 manuals say never to try to open the service plug access hole located underneath the console box.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -206,6 +208,7 @@
         "side": "not_stated",
         "label": "Console box"
       },
+      "brief": "Press the button to open it.",
       "summary": "Press the button to open the console box.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -262,6 +265,7 @@
         "side": "center",
         "label": "Refrigerator and vacuum"
       },
+      "brief": "Some have both, built into the front center console.",
       "summary": "The manuals describe a refrigerator and a vacuum cleaner (if equipped); where they sit is shown only in drawings. Toyota's 2025 and 2026 releases say the vacuum and FridgeBox are integrated into the front center console, standard on Platinum and available on Limited.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -325,6 +329,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Pull up the lever. Locked? Use the mechanical key.",
       "summary": "The glove box opens by pulling up its lever and locks and unlocks with the mechanical key (drawing labels in the manuals).",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -383,6 +388,7 @@
         "side": "passenger",
         "label": "12V battery, cargo area"
       },
+      "brief": "Right-hand side of the luggage compartment. Leave any cover closed.",
       "summary": "The 2021 and 2026 manuals state that the 12-volt battery is located in the right-hand side of the luggage compartment.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -442,6 +448,7 @@
         "side": "not_stated",
         "label": "Cargo side boxes"
       },
+      "brief": "In the side trim. On some, release the latch buckle to open the cover.",
       "summary": "The manuals list side auxiliary boxes in the luggage compartment: Type A and Type B (vehicles without a spare tire only), whose cover is held by a latch buckle.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -498,6 +505,7 @@
         "side": "not_stated",
         "label": "Tools and spare tire"
       },
+      "brief": "Tools are on the right-hand side. Vehicles without a spare have a repair kit instead.",
       "summary": "The wheel lock key is stored with the tools on the right-hand side of the luggage compartment. The manual's drawing shows the spare tire, jack and tools in the luggage compartment (drawing only). Vehicles without a spare tire have no jack or tools and store the emergency tire puncture repair kit in the luggage compartment.",
       "safetyHazards": [
         "blind_reach_sharps"

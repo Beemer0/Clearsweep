@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "ram-2500-3500-2019",
   "name": "Ram 2500 and 3500 Heavy Duty pickups (2019–present)",
   "description": "Voids documented in the combined Ram 2500/3500 owner's manuals for the Heavy Duty pickups redesigned for 2019 (2019 and 2026 editions cited), with Ram's 2019 and 2027 press material. Chassis Cab models are not covered.",
@@ -22,6 +22,7 @@
         "side": "passenger",
         "label": "Glove compartments"
       },
+      "brief": "Upper: press the release button if it has a door. Lower: pull the release handle.",
       "summary": "The glove compartment on the passenger side of the instrument panel has an upper and a lower storage area. Not every truck has a door over the upper area; where fitted, its release button opens it. The lower compartment opens with its release handle. Ram's 2019 press material calls the lower glove box locking and the upper one an open shelf on Tradesman and Big Horn.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -89,6 +90,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Upper handle: raises the lid. Close it, then pull the lower handle for the lower bin.",
       "summary": "Console between the front seats with an armrest lid over an upper storage area and a separate lower bin that holds a power inverter. A premium console adds two front bins, which may have tandem doors, and a cupholder tray that slides to reach front and rear lower bins. Ram's 2019 press material says the tray stows under the armrest to reveal a deep storage tub.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -158,6 +160,7 @@
         "side": "center",
         "label": "Lower dash drawer"
       },
+      "brief": "Push the button above it, then pull the drawer out.",
       "summary": "The 2019 manual places a storage drawer in the lower center of the instrument panel. Pushing the access button above it releases the drawer, which is then pulled out to its fully open position. Ram's 2019 press material ties this lower center-stack drawer to the three-across front bench configurations.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -218,6 +221,7 @@
         "side": "center",
         "label": "Front center seat"
       },
+      "brief": "Fold the center seatback down. With it upright, lift the seat bottom for more storage.",
       "summary": "On trucks with a front bench seat, folding down the center seatback gives a console storage area and cupholders. With the seatback upright, lifting the center seat bottom reveals more storage underneath.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -270,6 +274,7 @@
         "side": "both",
         "label": "2nd-row floor bins"
       },
+      "brief": "Remove any mat, move the front seat forward if needed, and lift the latch handle.",
       "summary": "Lidded storage bins in the floor in front of the second-row seats, each with a removable liner; the 2019 manual adds two cargo hooks in each bin. Ram's 2019 press material calls them Ram Bins, two of them bookending the Crew Cab floor.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -341,6 +346,7 @@
         "side": "not_stated",
         "label": "Behind the front seats"
       },
+      "brief": "A storage bin that runs the length of the cab. Look only.",
       "summary": "On Regular Cab trucks, a storage bin behind the front seats runs the length of the cab. The manuals do not describe how it opens.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -398,6 +404,7 @@
         "side": "not_stated",
         "label": "Under the rear seat"
       },
+      "brief": "Lift the seats. If there is a load floor, unsnap it at either side and lift.",
       "summary": "Crew Cab trucks have storage under the rear seats, reached by lifting the seats. Crew Cabs with a 60/40 rear seat may have a folding load floor: with the cushions raised, unsnapping the securing snap at either side and lifting the load floor opens the storage under it.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -464,6 +471,7 @@
         "side": "not_stated",
         "label": "Behind the rear seats"
       },
+      "brief": "The Mega Cab has two storage bins here. Look only.",
       "summary": "Ram's 2019 press material says the Mega Cab's interior storage includes two bins behind the rear seats. The owner's manuals cited here do not describe these bins or how they open.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -525,6 +533,7 @@
         "side": "passenger",
         "label": "Jack, under passenger seat"
       },
+      "brief": "Pull the front of the side cover toward you, then slide it forward off the seat.",
       "summary": "The jack and jack tools are stored under the front passenger seat in a bracket held to the floor pan by a wing bolt. A plastic access cover on the side of the seat must come off first.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -585,6 +594,7 @@
         "side": "both",
         "label": "RamBox bins, bed sides"
       },
+      "brief": "Unlock it with the fob or key, push the button on the lid, and lift.",
       "summary": "Lockable, lit, watertight storage bins built into both sides of the pickup bed. With the RamBox unlocked, the button on each lid opens it. Each bin has two removable drain plugs and a glow-in-the-dark emergency release lever on the lid latch (2019: if equipped); a 115-volt inverter may be inside.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -663,6 +673,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "On a cable winch against the underside of the truck. Look from the ground.",
       "summary": "The spare tire is held against the underside of the truck by a cable winch. The winch is turned with the truck's own jack tools through an access hole between the lower tailgate and the top of the rear bumper; the 2019 manual has a protective cover over the hole that slides upward. Some trucks have a Tire Service Kit instead of a spare.",
       "safetyHazards": [
         "none_noted"

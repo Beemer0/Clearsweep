@@ -1,12 +1,12 @@
 {
-  "name": "ClearSweep: vehicle void & inspection reference",
+  "name": "ClearSweep: factory vehicle compartments",
   "short_name": "ClearSweep",
-  "description": "Read-only technical training reference of factory vehicle voids, OEM storage compartments and safety-aware inspection guides.",
+  "description": "Factory storage compartments and voids in US and Canada market vehicles, drawn in place, with sources.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0a0c10",
-  "theme_color": "#0a0c10",
+  "background_color": "#1d2126",
+  "theme_color": "#1d2126",
   "icons": [
     {
       "src": "icon.svg",

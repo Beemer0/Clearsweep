@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "lexus/gx/2024-present-gx550",
   "make": "lexus",
   "model": "gx",
@@ -54,6 +54,7 @@
         "side": "not_stated",
         "label": "Under the deck board"
       },
+      "brief": "Pull the strap up. The tray and tool bag are under the board.",
       "summary": "Pull the strap upwards to open the deck board over the deck under tray, which holds accessories and a place for a warning reflector (not supplied). The tool bag is taken out after lifting the deck board, and the luggage section lists an auxiliary box (if equipped) opened by removing its cover. Lexus says two storage spaces are under the cargo area. The jack is behind a cover with a rubber strap (location in the manual's drawing).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -112,6 +113,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "Look from behind. A bracket holds it under the rear of the vehicle.",
       "summary": "The manual says the vehicle is equipped with a spare tire. In its tire-change procedure the jack handle is inserted into the lowering screw (a rag protects the rear bumper), the spare is lowered completely to the ground, then pulled out and its holding bracket removed. Its drawing shows where the spare is carried.",
       "safetyHazards": [
         "none_noted"
@@ -159,6 +161,7 @@
         "side": "center",
         "label": "Console box or cool box"
       },
+      "brief": "Between the front seats. Console box: press the button and lift the lid.",
       "summary": "The manual says the vehicle has either a console box or a cool box between the front seats. The console box opens by pressing the button and lifting the lid. The cool box is cooled by the air conditioning while the engine runs. Lexus lists the Cool Box among the grade-dependent options.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -215,6 +218,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Press the button. Locked? Use the mechanical key. The partition pulls out.",
       "summary": "The glove box opens by pressing its button and locks and unlocks with the mechanical key (drawing labels in the manual). The partition inside can be removed by pulling it. The manual lists a front passenger airbag, knee airbags for the driver and front passenger, and a front passenger seat cushion airbag.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -264,6 +268,7 @@
         "side": "both",
         "label": "Side airbags, doors, pillars"
       },
+      "brief": "Look along the pillars, roof side rails and door trim.",
       "summary": "The manual lists SRS side airbags and curtain shield airbags. It says not to attach anything to the doors, windshield, side windows, front or rear pillars, roof side rails or assist grips, and not to strike or apply significant force to SRS components, the front doors or their surrounding area.",
       "safetyHazards": [
         "srs_airbag_wiring"

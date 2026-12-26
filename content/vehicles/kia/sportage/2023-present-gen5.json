@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "kia/sportage/2023-present-gen5",
   "make": "kia",
   "model": "sportage",
@@ -63,6 +63,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Open the luggage board and the side tray cover.",
       "summary": "Under the luggage board, vehicles with a tire mobility kit have a box for a first aid kit and tools; the cargo security screen stows under the luggage board and side tray cover. With a spare, the jack, jack handle and wheel lug nut wrench are stored in the luggage compartment under the luggage box cover. Kia Media lists a dual-level cargo floor on gas and hybrid (not plug-in hybrid) models; plug-in hybrids keep the charging cable in the storage box.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -136,6 +137,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Hybrid: under the 2nd-row seats. Plug-in (2023–2024 manuals): under the 1st-row seats.",
       "summary": "Kia's 2023 through 2027 manuals place the Hybrid's high-voltage battery under the 2nd-row seats, with its cooling duct under the rear seats and the 12-volt auxiliary battery integrated within it. Only the 2023 and 2024 manuals state where the Plug-in Hybrid's battery is: under the 1st-row seats. Kia's 2025 through 2027 manuals give no location for it in their text. The 2027 manual also mentions sounds from the battery behind the rear seat.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -243,6 +245,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Pull up the lever to open the lid.",
       "summary": "To open the center console storage, pull up the lever.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -296,6 +299,7 @@
         "side": "passenger",
         "label": "Glove box"
       },
+      "brief": "Push the lever. On the hybrid, pull it.",
       "summary": "The glove box opens automatically when its lever is pushed (hybrid manual: pulled). No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",

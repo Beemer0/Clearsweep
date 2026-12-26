@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "gm-colorado-canyon-2023",
   "name": "Chevrolet Colorado and GMC Canyon (2023–present)",
   "description": "Voids documented with the same wording in the Chevrolet Colorado and GMC Canyon owner manuals for the generation introduced for 2023 (2023 and 2027 manuals checked). Each void cites both brands' manuals. GM also publishes one combined Colorado/Canyon trailer towing supplement.",
@@ -22,6 +22,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Lift up on the lever.",
       "summary": "Glove box in the passenger side of the instrument panel; lift up on the glove box lever to open it.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -93,6 +94,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Press the button and lift the armrest.",
       "summary": "There is storage under the armrest in the center console: press the button and lift the armrest to open it.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -163,6 +165,7 @@
         "side": "not_stated",
         "label": "Under the rear seat"
       },
+      "brief": "Pull the release lever and raise the seat cushion.",
       "summary": "If equipped, there is storage under the rear seat: pull the release lever and raise the seat cushion; pull the lever again to lower the cushion.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -235,6 +238,7 @@
         "side": "not_stated",
         "label": "Jack and tools"
       },
+      "brief": "Lift the rear seat. Straps secure the tool bag.",
       "summary": "Lifting the rear seat gives access to the jack, the tool bag and the wheel blocks (the 2027 manuals add a jack spacer, if equipped). Straps secure the tool bag; the jack and tools are stored by reversing the removal steps.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -307,6 +311,7 @@
         "side": "not_stated",
         "label": "Tailgate storage bin"
       },
+      "brief": "Open the tailgate. Press the lid down, rotate the handles, lift by the tabs.",
       "summary": "If equipped, there is a storage bin in the tailgate. With the tailgate open, press down on the lid, rotate its handles and raise it by the lift tabs. The bin holds up to 9 kg (20 lb) and has a drain plug that can be removed by hand; the 2027 manuals note it is not waterproof. Cargo is secured by closing and locking the tailgate.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -385,6 +390,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "In a carrier under the rear of the truck. Look from behind.",
       "summary": "The spare tire is stored under the rear of the truck in the spare tire carrier, on a hoist reached through the hoist shaft access hole (with a cover) on the bumper. A correctly stored tire sits flush in the spare tire support bracket. The 2027 manuals also cover a bed-mounted spare tire.",
       "safetyHazards": [
         "none_noted"

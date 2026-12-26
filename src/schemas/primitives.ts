@@ -1,5 +1,5 @@
 import { z } from "zod";
-import { BODY_TEXT_MAX, MAX_MODEL_YEAR, MIN_MODEL_YEAR, SCHEMA_VERSION, SHORT_TEXT_MAX } from "./limits";
+import { BODY_TEXT_MAX, BRIEF_MAX, MAX_MODEL_YEAR, MIN_MODEL_YEAR, SCHEMA_VERSION, SHORT_TEXT_MAX } from "./limits";
 
 export { BODY_TEXT_MAX, MAX_MODEL_YEAR, MIN_MODEL_YEAR, SCHEMA_VERSION, SHORT_TEXT_MAX, URL_MAX } from "./limits";
 
@@ -15,6 +15,9 @@ export const IsoDateSchema = z.iso.date("must be a real calendar date in YYYY-MM
 export const ModelYearSchema = z.int().min(MIN_MODEL_YEAR).max(MAX_MODEL_YEAR);
 
 export const ShortTextSchema = z.string().trim().min(1).max(SHORT_TEXT_MAX);
+
+/** One line of plain text, shown under the card's name. */
+export const BriefSchema = z.string().trim().min(1).max(BRIEF_MAX).regex(/^[^\r\n]*$/, "must be a single line");
 
 export const BodyTextSchema = z.string().trim().min(1).max(BODY_TEXT_MAX);
 

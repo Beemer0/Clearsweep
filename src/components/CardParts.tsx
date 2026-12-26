@@ -4,7 +4,7 @@ import type { ResolvedVoid } from "@/lib/resolve";
 import { Badge, NEUTRAL_BADGE_CLASS, ORIGIN_BADGE_CLASS } from "./Badge";
 import { SourceCitation } from "./SourceCitation";
 
-/** The parts of an inspection area's card, shared by VoidCard and the pinned pages' AreaRow. */
+/** The parts of an inspection area's card, shared by the spot cards and the printed guide cards. */
 
 interface EntryProps {
   readonly entry: ResolvedVoid;
@@ -34,13 +34,13 @@ export function Indicators({ entry }: EntryProps) {
     <div className="grid gap-3 sm:grid-cols-2">
       {entry.normalIndicators !== undefined && (
         <div>
-          <h4 className="font-bold text-ink">Normal (factory)</h4>
+          <h3 className="font-bold text-ink">Normal (factory)</h3>
           <ul className="list-disc pl-5 text-muted">{entry.normalIndicators.map((item, index) => <li key={`${index}-${item}`}>{item}</li>)}</ul>
         </div>
       )}
       {entry.anomalyIndicators !== undefined && (
         <div>
-          <h4 className="font-bold text-ink">Possible anomaly</h4>
+          <h3 className="font-bold text-ink">Possible anomaly</h3>
           <ul className="list-disc pl-5 text-muted">{entry.anomalyIndicators.map((item, index) => <li key={`${index}-${item}`}>{item}</li>)}</ul>
         </div>
       )}
@@ -48,14 +48,13 @@ export function Indicators({ entry }: EntryProps) {
   );
 }
 
-/** Where the card comes from, what kind of place it is, how it was verified and, where no heading says it, the zone. */
-export function CardBadges({ entry, zoneLabel }: EntryProps & { readonly zoneLabel?: string | undefined }) {
+/** Where the card comes from, what kind of place it is and how it was verified. */
+export function CardBadges({ entry }: EntryProps) {
   return (
     <div className="mt-2 flex flex-wrap gap-2">
       <Badge className={ORIGIN_BADGE_CLASS[entry.origin]}>{ORIGIN_LABELS[entry.origin]}</Badge>
       <Badge className={NEUTRAL_BADGE_CLASS}>{CATEGORY_LABELS[entry.category]}</Badge>
       <Badge className={NEUTRAL_BADGE_CLASS}>{VERIFICATION_LABELS[entry.verificationLevel]}</Badge>
-      {zoneLabel !== undefined && <Badge className={NEUTRAL_BADGE_CLASS}>{zoneLabel}</Badge>}
     </div>
   );
 }
@@ -77,7 +76,7 @@ export function InspectionSteps({ entry }: EntryProps) {
     <>
       {entry.fastenerNotes !== undefined && <p className="text-ink"><span className="font-bold">Fasteners (OEM): </span>{entry.fastenerNotes}</p>}
       <div>
-        <h4 className="font-bold text-ink">Inspection steps</h4>
+        <h3 className="font-bold text-ink">Steps</h3>
         <ol className="mt-1 list-decimal space-y-1 pl-6 text-ink">
           {entry.inspectionSteps.map((step, index) => <li key={`${index}-${step}`}>{step}</li>)}
         </ol>

@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "chevrolet/traverse/2018-2023-my2018",
   "make": "chevrolet",
   "model": "traverse",
@@ -70,6 +70,7 @@
         "side": "not_stated",
         "label": "Behind the radio display"
       },
+      "brief": "Press and hold the storage button on the dash. Hold it again to close.",
       "summary": "If equipped, a storage compartment sits behind the radio display. Pressing and holding the storage button opens it, and pressing and holding again closes it. A charging-only USB port is inside. The manuals say not to force the display to move by hand and to keep the storage closed when not in use.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -131,6 +132,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Lift up on the lever.",
       "summary": "The glove box in the passenger side of the instrument panel opens by lifting up on its lever. The front outboard passenger frontal airbag is in the passenger side instrument panel.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -189,6 +191,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Pull up the latch and lift. There are also bins at the front and back.",
       "summary": "The center console has storage under the armrest (pull up the latch and lift) with a removable organizer on top of the storage bin, plus a forward bin and an open storage bin on the back of the console. The 2023 manual adds available wireless charging in the front storage bin.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -249,6 +252,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Lift the load floor. The spare tire is beneath the bin.",
       "summary": "Lifting the load floor gives access to the cargo management system, a storage bin used to organize the cargo area, with two convenience hooks. The bin is held by four wing nuts and lifts out by handles on both sides; the spare tire is beneath it.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -306,6 +310,7 @@
         "side": "not_stated",
         "label": "Spare tire and tools"
       },
+      "brief": "Lift the load floor, undo four wing nuts, lift the bin out by its handles.",
       "summary": "The spare tire and tools are stored under the cargo management system, which must be removed to reach them (four wing nuts, then lift by the handles on both sides). A wing nut holds the jack and wheel wrench; the spare tire then lifts out.",
       "safetyHazards": [
         "blind_reach_sharps"

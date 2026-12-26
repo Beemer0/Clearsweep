@@ -81,7 +81,10 @@ export const OEM_SOURCE_TYPES = [
 export const SOURCE_TYPES = [...OEM_SOURCE_TYPES, "general_reference", "field_note"] as const;
 export type SourceType = (typeof SOURCE_TYPES)[number];
 
-/** Where a pin points along the vehicle. Each area belongs to one zone. */
+/**
+ * Where a pin points along the vehicle. Each area belongs to one zone. `pillars`, `rockers`,
+ * `cargo_front` (a cargo van's barrier) and `bumpers` exist for the body-type guides.
+ */
 export const PIN_AREAS = [
   "engine_bay",
   "instrument_panel",
@@ -93,8 +96,12 @@ export const PIN_AREAS = [
   "rear_seat",
   "front_doors",
   "rear_doors",
+  "pillars",
+  "rockers",
+  "cargo_front",
   "cargo_area",
   "tailgate",
+  "bumpers",
   "under_front",
   "under_cabin",
   "under_rear",
@@ -112,26 +119,31 @@ export const PIN_AREA_ZONES: Readonly<Record<PinArea, ZoneId>> = {
   rear_seat: "cabin_seats_floor",
   front_doors: "doors_pillars_rockers",
   rear_doors: "doors_pillars_rockers",
+  pillars: "doors_pillars_rockers",
+  rockers: "doors_pillars_rockers",
+  cargo_front: "cargo_trunk_quarters",
   cargo_area: "cargo_trunk_quarters",
   tailgate: "cargo_trunk_quarters",
+  bumpers: "undercarriage_bumpers",
   under_front: "undercarriage_bumpers",
   under_cabin: "undercarriage_bumpers",
   under_rear: "undercarriage_bumpers",
 };
 
 /** Areas along the sides of the vehicle: they have a driver and a passenger side, but no center. */
-export const DOOR_PIN_AREAS: ReadonlySet<PinArea> = new Set<PinArea>(["front_doors", "rear_doors"]);
+export const SIDE_PIN_AREAS: ReadonlySet<PinArea> = new Set<PinArea>(["front_doors", "rear_doors", "pillars", "rockers"]);
 
 /**
  * Which side a pin points to. `both` when the cited sources name both sides; `not_stated` when
- * they do not say, or say differently by year or version: never guess one.
+ * they do not say, or say differently by year or version: never guess one. On a body-type guide the
+ * position is the typical one.
  */
 export const PIN_SIDES = ["driver", "center", "passenger", "both", "not_stated"] as const;
 export type PinSide = (typeof PIN_SIDES)[number];
 
 /** Whether an area has that side at all: a door is never in the center, the front console always is. */
 export function hasPinSide(area: PinArea, side: PinSide): boolean {
-  if (DOOR_PIN_AREAS.has(area)) return side !== "center";
+  if (SIDE_PIN_AREAS.has(area)) return side !== "center";
   return area !== "front_console" || side === "center" || side === "not_stated";
 }
 

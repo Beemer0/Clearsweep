@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "toyota/4runner/2010-2024-gen5",
   "make": "toyota",
   "model": "4runner",
@@ -78,6 +78,7 @@
         "side": "not_stated",
         "label": "Slide deck"
       },
+      "brief": "Turn the lock release lever and slide the deck out.",
       "summary": "If equipped, the slide deck slides out to half-slide and full-slide locked positions while its lock release lever is turned. The manuals warn not to stow any objects in the space between the slide deck rails, and give a 440 lb (200 kg) load limit.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -137,6 +138,7 @@
         "side": "not_stated",
         "label": "Cargo compartments"
       },
+      "brief": "In the luggage compartment. Open the lid on each one.",
       "summary": "The manuals list luggage compartment storage compartments Type A and Type B (if equipped), opened as shown in their drawings; where each sits is shown only in the drawings and pictorial index. Toyota's 2010 launch release says models with the sliding deck have a 6.4-liter storage box behind the rear seat.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -201,6 +203,7 @@
         "side": "not_stated",
         "label": "Jack and tool bag"
       },
+      "brief": "Behind a cover in the luggage area side trim. The cover comes off by hand.",
       "summary": "The manuals take out the jack and tool bag by first removing a cover; their drawings place it in the luggage compartment side trim (drawing only).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -257,6 +260,7 @@
         "side": "not_stated",
         "label": "Console box"
       },
+      "brief": "Pull up the knob and lift the lid.",
       "summary": "The console box opens by lifting the lid while pulling up the knob to release the lock; the 2010 manual also lists a power outlet inside it. The coin holder, tissue pocket and pen holder open the same way.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -313,6 +317,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Press the lock release button. Locked? Use the master or mechanical key.",
       "summary": "The glove box opens by pressing its lock release button and locks with the master or mechanical key (2024: the mechanical key). The manuals say to lock it as circumstances demand when leaving the key with a parking attendant.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -371,6 +376,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "Under the rear of the vehicle. Look from behind and beneath.",
       "summary": "The vehicle carries a spare tire under the vehicle: the manuals lower it completely to the ground before removing it from under the vehicle, then remove its holding bracket. Their drawing shows it under the rear.",
       "safetyHazards": [
         "none_noted"

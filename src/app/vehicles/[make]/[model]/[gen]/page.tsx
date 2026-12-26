@@ -1,14 +1,17 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { notFound } from "next/navigation";
-import { PageHeader } from "@/components/PageHeader";
-import { Chevron } from "@/components/Chevron";
+import { AboutPanel, PILL_LINK_CLASS } from "@/components/AboutPanel";
+import { GuideSheet } from "@/components/GuideSheet";
+import { PageTitle } from "@/components/PageTitle";
 import { ProfileFacts } from "@/components/ProfileFacts";
-import { CompactSafetyBriefing } from "@/components/CompactSafetyBriefing";
-import { VehicleInspection } from "@/components/VehicleInspection";
-import { findBaselineEntry, findProfile, getCatalog } from "@/lib/catalog";
-import { BODY_TYPE_LABELS, ZONE_LABELS, formatYears } from "@/lib/labels";
+import { SafetyChecklist } from "@/components/SafetyChecklist";
+import { SpotExplorer } from "@/components/SpotExplorer";
+import { findProfile, getCatalog } from "@/lib/catalog";
+import { BODY_NAMES, BODY_TYPE_LABELS, formatYears, formatYearsShort } from "@/lib/labels";
 import { pageMetadata, vehicleDescription } from "@/lib/page-metadata";
-import { ZONE_IDS, hasHighVoltage, type ZoneId } from "@/schemas/enums";
+import { baselineHref } from "@/lib/routes";
+import { OVERLAY_BASELINE_ID, hasHighVoltage } from "@/schemas/enums";
 
 interface Params {
   readonly make: string;
@@ -41,41 +44,40 @@ export default async function VehiclePage({ params }: { params: Promise<Params> 
   const entry = findProfile(make, model, gen);
   if (entry === undefined) notFound();
   const { profile } = entry;
-  const baseline = findBaselineEntry(profile.bodyType)?.baseline;
-  const zoneText = (pick: (zone: ZoneId) => string) =>
-    Object.fromEntries(ZONE_IDS.map((zone) => [zone, pick(zone)])) as Record<ZoneId, string>;
+  const { yearStart, yearEnd } = profile.generation;
   const highVoltage = hasHighVoltage(profile.powertrains);
 
   return (
-    <main className="mx-auto max-w-6xl space-y-4 px-4 py-6">
-      <PageHeader
-        compact
-        title={`${entry.makeName} ${entry.modelName} ${formatYears(profile.generation.yearStart, profile.generation.yearEnd)}`}
-      >
-        <p className="text-sm text-muted">
-          {BODY_TYPE_LABELS[profile.bodyType]}
-          <span className="hidden print:inline"> · {profile.powertrains.join(" / ")}</span> · Last reviewed {profile.lastReviewed}
-        </p>
-      </PageHeader>
-      <CompactSafetyBriefing highVoltage={highVoltage} />
-      <VehicleInspection
+    <main className="mx-auto max-w-[77.5rem] space-y-4 px-3.5 pb-8 sm:px-5">
+      <SafetyChecklist highVoltage={highVoltage} />
+      <SpotExplorer
         bodyType={profile.bodyType}
-        highVoltage={highVoltage}
-        modelVoids={entry.modelVoids}
-        zoneLabels={zoneText((zone) => baseline?.zones[zone].label ?? ZONE_LABELS[zone])}
-        zoneOverviews={zoneText((zone) => baseline?.zones[zone].overview ?? "")}
+        paint={profile.bodyType}
+        voids={entry.modelVoids}
         powertrains={profile.powertrains}
+        title={
+          <PageTitle
+            name={`${entry.makeName} ${entry.modelName}`}
+            detail={formatYearsShort(yearStart, yearEnd)}
+            printedDetail={`${formatYears(yearStart, yearEnd)} · ${BODY_TYPE_LABELS[profile.bodyType]} · ${profile.powertrains.join(" / ")}`}
+          />
+        }
+        note="Not to scale. Dashed: the manual doesn't say which side."
       />
-      <details className="print-open group/about rounded-xl border-2 border-line glass">
-        <summary className="flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 px-4 font-bold text-ink [&::-webkit-details-marker]:hidden">
-          <h2>About this profile</h2>
-          <Chevron className="group-open/about:rotate-180" />
-        </summary>
-        <div className="space-y-3 p-4 pt-1">
-          <p className="hidden text-2xl font-bold text-ink print:block">About this profile</p>
-          <ProfileFacts entry={entry} />
-        </div>
-      </details>
+      <GuideSheet bodyType={profile.bodyType} powertrains={profile.powertrains} />
+      <nav aria-label="General guides" className="no-print flex flex-wrap gap-2">
+        <Link href={baselineHref(profile.bodyType)} className={PILL_LINK_CLASS}>
+          Typical {BODY_NAMES[profile.bodyType]} layout
+        </Link>
+        {highVoltage && (
+          <Link href={baselineHref(OVERLAY_BASELINE_ID)} className={PILL_LINK_CLASS}>
+            Typical {BODY_NAMES[OVERLAY_BASELINE_ID]} layout
+          </Link>
+        )}
+      </nav>
+      <AboutPanel>
+        <ProfileFacts entry={entry} />
+      </AboutPanel>
     </main>
   );
 }

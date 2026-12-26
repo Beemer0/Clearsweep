@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "ford/mustang-mach-e/2021-present-my2021",
   "make": "ford",
   "model": "mustang-mach-e",
@@ -70,6 +70,7 @@
         "side": "not_stated",
         "label": "Front trunk (frunk)"
       },
+      "brief": "The release lever is reached from the left front door. Leave the inner covers closed.",
       "summary": "The front luggage compartment (2027 manual: frunk, if equipped) opens with a release lever reached from the left front door. Inside, an interior release button, ringed with glow-in-the-dark material, lets a person trapped inside open it. Covers inside the compartment hide the 12-volt booster connection points. Ford lists the frunk as drainable; from 2026 it is optional, and the 2027 manual says vehicles without it have a technical compartment that is not for storage.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -148,6 +149,7 @@
         "side": "not_stated",
         "label": "12V terminals, front cover"
       },
+      "brief": "On the front of the vehicle, below the headlight. Leave it closed.",
       "summary": "The manuals' no-power frunk-opening procedure removes a cover at the front of the vehicle below the headlight to reach two terminals for an external 12-volt supply that releases the front lid.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -201,6 +203,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Lift the load floor. The inflator kit and charging cord are kept there.",
       "summary": "The rear load floor has low and high positions, with storage integrated underneath. The manuals keep the tire inflator kit and the mobile charging cord under the load floor; Ford's What's New 2025 adds the front recovery hook there.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -265,6 +268,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Lift the armrest and open the compartment under it. Some slide back.",
       "summary": "The floor console storage compartment opens under the armrest (2027: lift the armrest and slide the compartment back). The 2021 manual lists USB ports inside the main center console bin and in the media bin below the instrument panel.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -317,6 +321,7 @@
         "side": "not_stated",
         "label": "Glove compartment"
       },
+      "brief": "Pull the latch to the left. The cabin air filter sits behind it.",
       "summary": "Pull the latch to the left to open the glove compartment; the cabin air filter is behind it. No lock is described.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -380,6 +385,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the vehicle, behind an air shield. Leave the shield in place.",
       "summary": "Ford's emergency response guides for 2021 through 2027 say the high-voltage battery is located behind an underbody air shield under the vehicle, and that high-voltage cabling, all orange, runs underneath from the battery to the underhood compartments. The manuals say not to come in contact with the orange high-voltage wiring.",
       "safetyHazards": [
         "ev_high_voltage"

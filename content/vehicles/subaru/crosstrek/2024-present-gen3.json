@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "subaru/crosstrek/2024-present-gen3",
   "make": "subaru",
   "model": "crosstrek",
@@ -87,6 +87,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Pull the strap up to open the lid. Tools and the spare are under the bin.",
       "summary": "On gasoline models, an under-floor storage compartment under the cargo area floor opens by pulling the strap up on its lid. The maintenance tools are stored under it, and the spare tire comes out after the compartment is taken out and the attaching bolt is turned. The 2027 manual's drawing labels an under-floor storage and a subfloor storage.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -149,6 +150,7 @@
         "side": "both",
         "label": "Cargo side pockets"
       },
+      "brief": "On both sides of the cargo area.",
       "summary": "The gasoline-model manuals list apron trim side pockets on both sides of the cargo area. They do not describe how the pockets open, and the 2026 hybrid manual does not list them.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -207,6 +209,7 @@
         "side": "center",
         "label": "Console box"
       },
+      "brief": "Lift the lock release lever to open the lid. A tray is at the front.",
       "summary": "The center console box has a storage compartment; its lid opens with the lock release lever. A center console tray is on the front side of the console.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -270,6 +273,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Pull the handle to open it.",
       "summary": "The glove box opens with its handle. An airbag tag is attached to the glove box lid.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -336,6 +340,7 @@
         "side": "driver",
         "label": "Driver knee airbag"
       },
+      "brief": "Under the steering column, on the driver's side.",
       "summary": "The driver's SRS knee airbag is under the steering column. The manuals say not to put any objects under the driver's side of the instrument panel.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -399,6 +404,7 @@
         "side": "passenger",
         "label": "Passenger seat airbag"
       },
+      "brief": "In the seat cushion. A side airbag is in the door side of the seatback.",
       "summary": "An SRS seat cushion airbag is in the front passenger's seat cushion, and an SRS side airbag is in the door side of each front seatback. The manuals say not to kick the front passenger seat or subject it to severe impact.",
       "safetyHazards": [
         "srs_airbag_wiring"
@@ -461,6 +467,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "In the cargo area, at the rear. Leave any cover over it closed.",
       "summary": "On the Crosstrek Hybrid, the 2026 and 2027 manuals' component drawings place the high-voltage battery, its cooling fan and the service plug at the rear of the vehicle, and the manuals say sounds come from the high-voltage battery in the cargo area. An orange high-voltage cable runs from the front to the rear. The 2026 hybrid has no spare tire; the 2027 manual gives only a flat tire repair kit for a flat. In both, the kit is kept in the cargo area, and the screwdriver and towing hook are stored under the rear floor.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -537,6 +544,7 @@
         "side": "driver",
         "label": "HV battery air intake"
       },
+      "brief": "Beside the left rear seat. It cools the high-voltage battery.",
       "summary": "On the Crosstrek Hybrid, an air intake that cools the high-voltage battery is on the left side of the vehicle next to the rear seat. The 2026 and 2027 manuals say not to cover it or let water or foreign substances into it.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -602,6 +610,7 @@
         "side": "driver",
         "label": "Tool box, under front seat"
       },
+      "brief": "Under the left front seat. Take off the cover to reach the tools.",
       "summary": "On the Crosstrek Hybrid, a maintenance tool box under the left side front seat holds the jack handle and wheel nut wrench, and the jack if one was bought from a dealer; its cover is removed to reach them. The 2026 manual also says not to put objects under the front seats.",
       "safetyHazards": [
         "blind_reach_sharps"

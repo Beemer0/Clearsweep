@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "hyundai/santa-fe/2024-present-gen5",
   "make": "hyundai",
   "model": "santa-fe",
@@ -47,6 +47,7 @@
         "side": "center",
         "label": "Two-way console"
       },
+      "brief": "The cover opens from the front or the 2nd row, with a button for each.",
       "summary": "The console cover opens toward the 1st row (button 1) or toward the 2nd row (button 2). With the internal storage box removed, upper and lower trays hold larger items. A sliding tray for long items opens with a lever. Hyundai's releases call it a multi-console that front or rear passengers can open.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -110,6 +111,7 @@
         "side": "passenger",
         "label": "Glove box"
       },
+      "brief": "Pull the lever.",
       "summary": "To open the glove box, pull the lever. No lock is described. The passenger's front airbag is in the front panel pad above the glove box.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -165,6 +167,7 @@
         "side": "passenger",
         "label": "Passenger seat multi tray"
       },
+      "brief": "If it has a UV-C indicator light, check it is off. Then push the button.",
       "summary": "The passenger seat multi tray opens with a push button and holds small items. If equipped, it has a UV-C sterilizer system for personal belongings, with an indicator light that comes on while the UV-C LED is lit.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -220,6 +223,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Lift the luggage floor by its handle.",
       "summary": "Lift the luggage floor by its handle to reach the cargo tray, meant for small items such as tools. The gas manual stores the jack and wheel lug nut wrench in the cargo area under the luggage box cover.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -276,6 +280,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "If fitted, it sits directly below the cargo area. Look from behind.",
       "summary": "The gas manual covers a spare tire (if equipped) stored underneath the vehicle, directly below the cargo area, and a tire mobility kit (if equipped). The hybrid manual covers only a tire mobility kit (if equipped).",
       "safetyHazards": [
         "none_noted"
@@ -339,6 +344,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the front seat. Its cooling duct is below the passenger seat.",
       "summary": "Hyundai's 2024 through 2027 Santa Fe Hybrid manuals place the high-voltage battery system under the front seat and the hybrid battery cooling duct below the passenger seat, and describe the hybrid battery as under the floor.",
       "safetyHazards": [
         "ev_high_voltage"

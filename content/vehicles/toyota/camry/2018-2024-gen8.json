@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "toyota/camry/2018-2024-gen8",
   "make": "toyota",
   "model": "camry",
@@ -71,6 +71,7 @@
         "side": "not_stated",
         "label": "Under the trunk floor"
       },
+      "brief": "Lift the luggage floor cover. The spare tire is under the tool tray.",
       "summary": "The quick reference guides' Tool Location drawing places the spare tire, the jack, jack handle and wheel nut wrench under the luggage floor cover (2024 guide: also a wheel lock key, if equipped). Their printed steps remove the tool tray and loosen the center fastener that secures the spare tire.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -140,6 +141,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "The hybrid battery pack is beneath the rear seat.",
       "summary": "On the Camry Hybrid the hybrid battery pack is installed beneath the rear seat; this generation moved it there from the trunk area. It is part of the high-voltage system.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -219,6 +221,7 @@
         "side": "not_stated",
         "label": "Glove box"
       },
+      "brief": "Pull the lever. Some can lock: use the key or mechanical key.",
       "summary": "Glove box in the instrument panel (placed in the manuals' storage-features drawing). It opens with a lever. The 2018 manuals show it locking with the key or mechanical key; the 2024 manuals mention no lock.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -293,6 +296,7 @@
         "side": "center",
         "label": "Console box"
       },
+      "brief": "Push the knob to open it.",
       "summary": "The manuals list a console box (placed in their storage-features drawing). Push the knob to open it.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -365,6 +369,7 @@
         "side": "passenger",
         "label": "12V battery, trunk"
       },
+      "brief": "Under a cover on the right-hand side. Leave it closed.",
       "summary": "On the Camry Hybrid the manuals state that the 12-volt battery is on the right-hand side of the trunk, under a cover.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -423,6 +428,7 @@
         "side": "passenger",
         "label": "HV battery air intake"
       },
+      "brief": "Vent on the right side of the rear seat. On some, it is under the seat.",
       "summary": "The manuals place an air intake vent on the right side of the rear seat (2018: under it) that cools the hybrid battery (traction battery) under the rear seats. The service plug is under the right side of the rear seat.",
       "safetyHazards": [
         "ev_high_voltage"

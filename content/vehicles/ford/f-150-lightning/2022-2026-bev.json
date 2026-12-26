@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "ford/f-150-lightning/2022-2026-bev",
   "make": "ford",
   "model": "f-150-lightning",
@@ -102,6 +102,7 @@
         "side": "not_stated",
         "label": "Front trunk (frunk)"
       },
+      "brief": "Under the power hood; an instrument panel button opens it. Leave the inner covers closed.",
       "summary": "The front luggage compartment (Mega Power Frunk) opens with power controls, including an instrument panel button. Ford describes it as lockable, with a drain hole to wash it out. A load floor divider sits in molded slots, and four removable covers clip in place; the right-hand side cover carries jumper-cable symbols over the 12-volt jump points. An interior release button, ringed with glow-in-the-dark material, opens it from inside. It has four 120V Pro Power Onboard outlets and two USB chargers; the 2025 manual puts the tire sealant kit here.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -189,6 +190,7 @@
         "side": "not_stated",
         "label": "Glove compartments"
       },
+      "brief": "Upper, if fitted: push the button. Lower: pull the latch left. Locked? Use the key.",
       "summary": "The lower glove compartment opens by pulling its latch to the left and can be locked with the key. Trucks so equipped also have an upper glove compartment that opens with a button on the instrument panel.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -256,6 +258,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Open the lid. Some have a work surface that folds out.",
       "summary": "Ford's manuals list the center console and the media bin below the instrument panel among the USB port and wireless charger locations, and show a Pro Power Onboard outlet at the rear of the center console. On trucks with the work surface, the selector lever stows so the surface can fold out of the console.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -314,6 +317,7 @@
         "side": "not_stated",
         "label": "Under the rear seat"
       },
+      "brief": "Lift the seat cushion. Locked? Use the key from the remote control.",
       "summary": "Lifting the rear seat cushion reveals an under-seat storage bin. Its front and side panels unfold and lock open, a storage divider latches inside, and the bin folds flat again. The cushion locks and unlocks with the key from the remote control.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -386,6 +390,7 @@
         "side": "passenger",
         "label": "Jack and tool bag"
       },
+      "brief": "Behind the rear passenger-side seat.",
       "summary": "The manuals stow the vehicle jack and tool bag behind the rear passenger-side seat.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -439,6 +444,7 @@
         "side": "not_stated",
         "label": "Spare tire, underneath"
       },
+      "brief": "Look from behind the truck, just ahead of the rear bumper.",
       "summary": "On trucks with a spare, the manuals place it under the vehicle just forward of the rear bumper. The 2026 order guide lists an 18-inch spare wheel and tire, with a spare tire winch, as an option; the 2025 manual keeps the tire sealant kit in the frunk.",
       "safetyHazards": [
         "ev_high_voltage"
@@ -514,6 +520,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the vehicle, behind an air shield. Leave the shield in place.",
       "summary": "Ford's emergency response guides say the high-voltage battery is behind an underbody air shield under the vehicle, with a skid plate under it, and that high-voltage cabling, all orange, runs underneath to the underhood compartments. The manuals say not to come in contact with the orange-covered high-voltage wiring.",
       "safetyHazards": [
         "ev_high_voltage"

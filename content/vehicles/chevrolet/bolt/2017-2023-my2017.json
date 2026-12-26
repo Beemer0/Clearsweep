@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "id": "chevrolet/bolt/2017-2023-my2017",
   "make": "chevrolet",
   "model": "bolt",
@@ -94,6 +94,7 @@
         "side": "not_stated",
         "label": "Dash storage (2017–2021)"
       },
+      "brief": "Look near the power outlet.",
       "summary": "The 2017 and 2021 manuals list instrument panel storage near the power outlet. The 2022 and 2023 manuals list open storage areas in and under the center console instead (separate card).",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -162,6 +163,7 @@
         "side": "center",
         "label": "Open storage, under console"
       },
+      "brief": "One open area is under the console, another under the climate controls.",
       "summary": "The 2022 and 2023 manuals list a storage area under the center console and another in the center console under the climate controls.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -222,6 +224,7 @@
         "side": "center",
         "label": "Center console"
       },
+      "brief": "Use the front lever or pull up the latch. Some have a tray with storage beneath.",
       "summary": "There is storage in the center console. The 2017 manual opens it with a lever on the front; the 2021 and 2023 manuals say to pull up the latch and lift. The 2017 and 2021 manuals add that there may be a small tray, with additional storage when the tray is detached.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -287,6 +290,7 @@
         "side": "passenger",
         "label": "Glove box"
       },
+      "brief": "Pull the handle up.",
       "summary": "The 2022 and 2023 manuals open the glove box by pulling the handle up. The manuals place the front outboard passenger frontal airbag in the passenger side instrument panel and the front outboard passenger knee airbag below the glove box.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -353,6 +357,7 @@
         "side": "not_stated",
         "label": "Air filter, glove box"
       },
+      "brief": "Open the glove box, pull the damper, push the side wall and lower the box.",
       "summary": "The manuals reach the passenger compartment air filter by opening the glove box, pulling the damper and pushing the side wall to unlock the stopper, and lowering the glove box completely. The filter cover is then removed by holding its right side and pulling.",
       "safetyHazards": [
         "srs_airbag_wiring",
@@ -414,6 +419,7 @@
         "side": "not_stated",
         "label": "Under the cargo floor"
       },
+      "brief": "Pull up the load floor cover. There may be more storage under the carpet.",
       "summary": "Pulling up the load floor cover gives access to the cargo management system (if equipped, per the 2023 manual), which that manual describes as a carpeted open storage area with additional storage under the carpet and a cover. The 2017 manual stores the portable charge cord under the load floor in the rear cargo area (2023: it may be stored there), and the tire sealant and compressor kit is reached by removing the load floor.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -471,6 +477,7 @@
         "side": "not_stated",
         "label": "12V battery, under hood"
       },
+      "brief": "In the front compartment, with power modules around it. Look only.",
       "summary": "The manuals' underhood overview shows the 12-volt battery among callouts that include the HPDM (High Power Distribution Module) and the high voltage battery coolant reservoir. The manuals say high-voltage cable or wiring has orange covering. GM's 2022–2023 guide puts the battery warning label on the front compartment sight shield, right side.",
       "safetyHazards": [
         "ev_high_voltage",
@@ -536,6 +543,7 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
+      "brief": "Under the cabin floor, from the front foot well to the back of the rear seat.",
       "summary": "GM's launch material describes a flat battery pack mounted beneath the interior floor that spans the floor from the front foot well to the back of the rear seat. GM's 2022–2023 guide says the high-voltage lithium-ion pack is mounted under the vehicle, not to cut the orange high-voltage cables, and to always assume the cables and components contain high voltage.",
       "safetyHazards": [
         "ev_high_voltage"
