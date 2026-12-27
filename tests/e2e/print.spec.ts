@@ -66,7 +66,10 @@ test("in print, tags do not rely on a background colour, and headings stay with 
   // Browsers leave background colours off paper, so light text on a filled tag would vanish.
   const tag = page.getByText("Model-Specific", { exact: true }).filter({ visible: true }).first();
   await expect(tag).toHaveCSS("color", "rgb(0, 0, 0)");
-  await expect(page.getByRole("heading", { name: "General guidance" })).toHaveCSS("break-after", "avoid");
+  const guidance = page.locator("section", { has: page.getByRole("heading", { level: 2, name: "General guidance" }) });
+  const headings = await guidance.locator("h2, h3, h4, h5").evaluateAll((all) => all.map((heading) => ({ tag: heading.tagName, breakAfter: getComputedStyle(heading).breakAfter })));
+  expect([...new Set(headings.map(({ tag }) => tag))]).toEqual(["H2", "H3", "H4", "H5"]);
+  expect(headings.filter(({ breakAfter }) => breakAfter !== "avoid")).toEqual([]);
 });
 
 test("in print, source links are plain inline text with their URL written out", async ({ page }) => {

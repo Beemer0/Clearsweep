@@ -3,7 +3,7 @@ import { hazardLine } from "@/lib/hazards";
 import { VERIFICATION_LABELS } from "@/lib/labels";
 import type { ResolvedVoid } from "@/lib/resolve";
 import type { Powertrain } from "@/schemas/enums";
-import { CardBadges, CardFacts, Indicators, InspectionSteps, SourceList } from "./CardParts";
+import { CardBadges, CardFacts, Indicators, InspectionSteps, SourceList, type CardPartProps } from "./CardParts";
 import { HazardBanner } from "./HazardBanner";
 import { HazardStrip } from "./HazardStrip";
 import { Icon, ICON_BUTTON_CLASS } from "./icons";
@@ -20,16 +20,22 @@ interface SpotCardProps {
   readonly onStep: ((direction: StepDirection) => void) | undefined;
 }
 
+interface PrintedCardTopProps {
+  readonly entry: ResolvedVoid;
+  readonly number?: number;
+  readonly heading?: "h3" | "h4";
+}
+
 /** The top of a printed card: every warning in full first, then what and where. */
-export function PrintedCardTop({ entry, number }: { readonly entry: ResolvedVoid; readonly number?: number }) {
+export function PrintedCardTop({ entry, number, heading: Heading = "h3" }: PrintedCardTopProps) {
   return (
     <div className="hidden print:block">
       <HazardBanner hazards={entry.safetyHazards} note={entry.safetyNote} />
       <div className="space-y-2 px-4 pt-3">
-        <h3 className="text-xl font-bold">
+        <Heading className="text-xl font-bold">
           {number !== undefined && `${number}. `}
           {entry.title}
-        </h3>
+        </Heading>
         <p className="font-semibold">{entry.locationPath.join(" › ")}</p>
         <CardBadges entry={entry} />
         <CardFacts entry={entry} />
@@ -39,17 +45,17 @@ export function PrintedCardTop({ entry, number }: { readonly entry: ResolvedVoid
 }
 
 /** What "Steps and source" opens; always open on paper. */
-export function CardDetails({ entry }: { readonly entry: ResolvedVoid }) {
+export function CardDetails({ entry, heading: Heading = "h3" }: CardPartProps) {
   const { trimNote } = entry.appliesTo ?? {};
   return (
     <div className="space-y-4 px-5 pb-5 pt-1 text-[0.9375rem] text-muted lg:px-6 print:px-4 print:pt-3">
       <p className="text-ink">{entry.summary}</p>
       {trimNote !== undefined && <p className="print:hidden">{trimNote}.</p>}
-      <InspectionSteps entry={entry} />
+      <InspectionSteps entry={entry} heading={Heading} />
       {entry.safetyNote !== undefined && <p className="font-semibold text-ink print:hidden">{entry.safetyNote}</p>}
-      <Indicators entry={entry} />
+      <Indicators entry={entry} heading={Heading} />
       <div>
-        <h3 className="font-bold text-ink">Source</h3>
+        <Heading className="font-bold text-ink">Source</Heading>
         <p className="print:hidden">
           {VERIFICATION_LABELS[entry.verificationLevel]}
           {entry.origin === "platform" && `, shared platform: ${entry.originName}`}

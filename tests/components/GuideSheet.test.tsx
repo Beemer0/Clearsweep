@@ -19,7 +19,7 @@ vi.mock("@/lib/baseline-voids", async (importOriginal) => {
 const GUIDE_FILES: GuideFiles = {
   guide: makeBaseline("pickup", {
     voids: [
-      makeBaselineVoid("cabin_seats_floor", { id: "guide-seat", title: "General seat space", safetyHazards: ["blind_reach_sharps"] }),
+      makeBaselineVoid("cabin_seats_floor", { id: "guide-seat", title: "General seat space", safetyHazards: ["blind_reach_sharps"], normalIndicators: ["Even gaps"], anomalyIndicators: ["Fresh tool marks"] }),
       makeBaselineVoid("doors_pillars_rockers", { id: "guide-doors", title: "General door cavity" }),
     ],
   }) as Baseline,
@@ -56,6 +56,25 @@ describe("GuideSheet", () => {
     expect(document.querySelector("#guide-cables > div > *:first-child")).toHaveTextContent(/high.voltage/i);
     expect(screen.getByText("Label cabin_seats_floor")).toBeInTheDocument();
     expect(screen.queryByText("Label cargo_trunk_quarters")).toBeNull();
+  });
+
+  it("nests its headings: the sheet, then each zone, its cards and their parts", async () => {
+    await renderSheet(["ICE"]);
+
+    const outline = [...document.querySelectorAll("h1, h2, h3, h4, h5, h6")].map(({ tagName, textContent }) => `${tagName} ${textContent}`);
+    expect(outline).toEqual([
+      "H2 General guidance",
+      "H3 Label cabin_seats_floor",
+      "H4 General seat space",
+      "H5 Steps",
+      "H5 Normal (factory)",
+      "H5 Possible anomaly",
+      "H5 Source",
+      "H3 Label doors_pillars_rockers",
+      "H4 General door cavity",
+      "H5 Steps",
+      "H5 Source",
+    ]);
   });
 
   it("adds high-voltage cards only for the powertrains the vehicle comes with", async () => {

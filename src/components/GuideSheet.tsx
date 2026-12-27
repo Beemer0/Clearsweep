@@ -32,12 +32,12 @@ export function GuideSheet({ bodyType, powertrains }: GuideSheetProps) {
         const { label, overview } = files.guide.zones[zone];
         return (
           <section key={zone} className="space-y-3">
-            <h2 className="text-lg font-bold">{label}</h2>
+            <h3 className="text-lg font-bold">{label}</h3>
             <p>{overview}</p>
             {inZone.map((entry) => (
               <article key={entry.id} id={entry.id} className="print-avoid-break border border-line">
-                <PrintedCardTop entry={entry} />
-                <CardDetails entry={entry} />
+                <PrintedCardTop entry={entry} heading="h4" />
+                <CardDetails entry={entry} heading="h5" />
               </article>
             ))}
           </section>

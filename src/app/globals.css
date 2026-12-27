@@ -194,7 +194,9 @@ html:has(.update-prompt) {
   }
 
   h2,
-  h3 {
+  h3,
+  h4,
+  h5 {
     break-after: avoid;
   }
 

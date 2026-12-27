@@ -10,6 +10,11 @@ interface EntryProps {
   readonly entry: ResolvedVoid;
 }
 
+/** Headings inside a card: h3 in a spot card, h5 in the printed general guidance, whose cards sit two levels deeper. */
+export interface CardPartProps extends EntryProps {
+  readonly heading?: "h3" | "h5";
+}
+
 function appliesToText(entry: ResolvedVoid): string | null {
   const parts = [
     entry.appliesTo?.powertrains?.join(" / "),
@@ -28,19 +33,19 @@ function Fact({ term, children }: { readonly term: string; readonly children: Re
   );
 }
 
-export function Indicators({ entry }: EntryProps) {
+export function Indicators({ entry, heading: Heading = "h3" }: CardPartProps) {
   if (entry.normalIndicators === undefined && entry.anomalyIndicators === undefined) return null;
   return (
     <div className="grid gap-3 sm:grid-cols-2">
       {entry.normalIndicators !== undefined && (
         <div>
-          <h3 className="font-bold text-ink">Normal (factory)</h3>
+          <Heading className="font-bold text-ink">Normal (factory)</Heading>
           <ul className="list-disc pl-5 text-muted">{entry.normalIndicators.map((item, index) => <li key={`${index}-${item}`}>{item}</li>)}</ul>
         </div>
       )}
       {entry.anomalyIndicators !== undefined && (
         <div>
-          <h3 className="font-bold text-ink">Possible anomaly</h3>
+          <Heading className="font-bold text-ink">Possible anomaly</Heading>
           <ul className="list-disc pl-5 text-muted">{entry.anomalyIndicators.map((item, index) => <li key={`${index}-${item}`}>{item}</li>)}</ul>
         </div>
       )}
@@ -71,12 +76,12 @@ export function CardFacts({ entry }: EntryProps) {
   );
 }
 
-export function InspectionSteps({ entry }: EntryProps) {
+export function InspectionSteps({ entry, heading: Heading = "h3" }: CardPartProps) {
   return (
     <>
       {entry.fastenerNotes !== undefined && <p className="text-ink"><span className="font-bold">Fasteners (OEM): </span>{entry.fastenerNotes}</p>}
       <div>
-        <h3 className="font-bold text-ink">Steps</h3>
+        <Heading className="font-bold text-ink">Steps</Heading>
         <ol className="mt-1 list-decimal space-y-1 pl-6 text-ink">
           {entry.inspectionSteps.map((step, index) => <li key={`${index}-${step}`}>{step}</li>)}
         </ol>
