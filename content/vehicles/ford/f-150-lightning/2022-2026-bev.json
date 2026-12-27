@@ -187,7 +187,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove compartments"
       },
       "brief": "Upper, if fitted: push the button. Lower: pull the latch left. Locked? Use the key.",
@@ -219,7 +219,7 @@
         "title": "2025 F-150 Lightning Owner's Manual",
         "publisher": "Ford Motor Company",
         "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2025_Ford_F150_Lightning_OM_ENG_v1.pdf",
-        "reference": "Glove Compartment, p. 186; knee airbags, p. 57",
+        "reference": "Glove Compartment, p. 186; knee airbags, p. 57; Interior Overview, p. 33, callout F",
         "accessedDate": "2026-12-10"
       },
       "additionalSources": [
@@ -228,7 +228,7 @@
           "title": "2022 F-150 Lightning Owner's Manual (v1.1)",
           "publisher": "Ford Motor Company",
           "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022_Ford_F-150_Lightning_Owners_Manual_version_1.1_om_EN-US.pdf",
-          "reference": "Glove Compartment, p. 192; knee airbags, p. 56",
+          "reference": "Glove Compartment, p. 192; knee airbags, p. 56; Instrument Panel, p. 31, callout E",
           "accessedDate": "2026-12-10"
         },
         {
@@ -241,7 +241,7 @@
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "f150l-center-console",

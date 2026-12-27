@@ -70,11 +70,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull the lever. Locked? Use the built-in key.",
@@ -116,11 +117,11 @@
           "title": "2024 Honda Ridgeline Owner's Manual",
           "publisher": "Honda Motor Co., Ltd.",
           "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AT6Z2424OMEN/enu/AT6Z2424OMEN.pdf",
-          "reference": "Types of Airbags, p. 47; Trunk Main Switch, p. 128; Storage Items: Glove Box, p. 170",
+          "reference": "Types of Airbags, p. 47; Trunk Main Switch, p. 128; Storage Items: Glove Box, p. 170; Visual Index, p. 8",
           "accessedDate": "2026-12-08"
         }
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "rl-center-console",

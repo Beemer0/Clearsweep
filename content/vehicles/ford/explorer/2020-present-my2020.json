@@ -388,11 +388,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove compartment"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove compartment"
       },
       "brief": "Pull the latch toward the driver side. Locked? Use the key.",
@@ -420,7 +421,7 @@
         "title": "2027 Explorer Owner's Manual",
         "publisher": "Ford Motor Company",
         "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Explorer-OM-enUSA-V1.pdf",
-        "reference": "Glove compartment, p. 162; knee airbag warning, p. 49; cabin air filter, p. 136",
+        "reference": "Glove compartment, p. 162; knee airbag warning, p. 49; cabin air filter, p. 136; Interior Overview, p. 24, callout G",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -429,12 +430,12 @@
           "title": "2020 Explorer Owner's Manual (Printing 3)",
           "publisher": "Ford Motor Company",
           "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Explorer-Gas-Hev-Owners-Manual-version-3_om_EN-US_03_2020.pdf",
-          "reference": "Knee airbags, p. 51; cabin air filter, p. 143",
+          "reference": "Knee airbags, p. 51; cabin air filter, p. 143; Instrument Panel drawing, p. 21",
           "accessedDate": "2026-12-09"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     }
   ],
   "lastReviewed": "2026-12-09"

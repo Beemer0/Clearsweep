@@ -178,11 +178,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove compartment"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove compartment"
       },
       "brief": "Pull the latch to the left. Locked? Use the key.",
@@ -213,7 +214,7 @@
         "title": "2021 Bronco Owner's Manual",
         "publisher": "Ford Motor Company",
         "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Owners-Manual-version-1B_om_EN-US_03_2021.pdf",
-        "reference": "Storage: Glove Compartment, p. 149; Airbags, p. 59",
+        "reference": "Storage: Glove Compartment, p. 149; Airbags, p. 59; Instrument Panel, p. 29, callout F",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -222,12 +223,12 @@
           "title": "2027 Bronco Owner's Manual",
           "publisher": "Ford Motor Company",
           "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_U725_Bronco_TG1_OM_EN-US_v1.pdf",
-          "reference": "Storage: Glove Compartment, p. 145; Airbags, p. 50; Fully Opening the Soft Top, p. 385",
+          "reference": "Glove Compartment, p. 145; Airbags, p. 50; Fully Opening the Soft Top, p. 385; Interior Overview, p. 25, callout E",
           "accessedDate": "2026-12-09"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "bro-rear-spare-carrier",

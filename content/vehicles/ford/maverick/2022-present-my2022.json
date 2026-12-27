@@ -450,11 +450,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove compartment"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove compartment"
       },
       "brief": "Pull the latch to the left. The air filter is behind it.",
@@ -482,7 +483,7 @@
         "title": "2027 Maverick Owner's Manual",
         "publisher": "Ford Motor Company",
         "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027-Maverick-OM-EN-US-V1.pdf",
-        "reference": "Glove compartment, p. 135; Airbags, pp. 45–47",
+        "reference": "Glove compartment, p. 135; Airbags, pp. 45–47; Interior Overview, p. 24, callout F",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -491,12 +492,12 @@
           "title": "2022 Maverick Owner's Manual (Printing 1)",
           "publisher": "Ford Motor Company",
           "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2022-Ford-Maverick-P758-Owners-Manual-version-1_om_EN-US_07_2021.pdf",
-          "reference": "Visual search: Glove compartment, p. 27; Airbags, pp. 50–51",
+          "reference": "Visual search: Glove compartment, p. 27, callout C; Airbags, pp. 50–51",
           "accessedDate": "2026-12-09"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     }
   ],
   "lastReviewed": "2026-12-09"

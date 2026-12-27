@@ -375,7 +375,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull the lever. Locked? Use the mechanical key.",
@@ -413,7 +413,7 @@
         "title": "Lexus 2022 NX350H Owners Manual (OM78472U)",
         "publisher": "Lexus",
         "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78472U/pdf/OM78472U.pdf",
-        "reference": "Storage features, p. 278; Using the glove box, p. 280; SRS airbags, pp. 505, 511",
+        "reference": "Storage features, p. 278, item A; Using the glove box, p. 280; SRS airbags, pp. 505, 511",
         "accessedDate": "2026-12-10"
       },
       "additionalSources": [
@@ -422,7 +422,7 @@
           "title": "Lexus 2022 NX250, NX350 Owners Manual (OM78457U)",
           "publisher": "Lexus",
           "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78457U/pdf/OM78457U.pdf",
-          "reference": "Using the glove box, p. 284; SRS airbags, pp. 465, 471",
+          "reference": "Using the glove box, p. 284; SRS airbags, pp. 465, 471; Storage features, p. 282, item A",
           "accessedDate": "2026-12-10"
         },
         {
@@ -430,7 +430,7 @@
           "title": "Lexus 2022 NX450H+ Owners Manual (OM78483U)",
           "publisher": "Lexus",
           "url": "https://assets.sia.toyota.com/publications/en/om-s/OM78483U/pdf/OM78483U.pdf",
-          "reference": "Using the glove box, p. 302; SRS airbags, pp. 535, 541",
+          "reference": "Using the glove box, p. 302; SRS airbags, pp. 535, 541; Storage features, p. 300, item A",
           "accessedDate": "2026-12-10"
         },
         {
@@ -438,11 +438,11 @@
           "title": "Lexus 2025 NX350h (Canada Prod.) from Dec. 2024 Prod. Owners Manual USA and Canada Only (OMF6066U)",
           "publisher": "Lexus",
           "url": "https://assets.sia.toyota.com/publications/en/om-s/OMF6066U/pdf/OMF6066U.pdf",
-          "reference": "Using the glove box, p. 272; SRS airbags, pp. 511, 517",
+          "reference": "Using the glove box, p. 272; SRS airbags, pp. 511, 517; Storage features, p. 270, item A",
           "accessedDate": "2026-12-10"
         }
       ],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "nx2-srs-doors-pillars",

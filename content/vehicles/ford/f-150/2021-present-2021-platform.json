@@ -71,11 +71,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Upper and lower glove compartments"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove compartments"
       },
       "brief": "Standard upper: press the button. Lower: pull the latch left (it locks with the key).",
@@ -109,7 +110,7 @@
         "title": "2026 F-150 Owner's Manual (online edition)",
         "publisher": "Ford Motor Company",
         "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?variantid=10802&languageCode=en&countryCode=USA&userMarket=usa&div=f&vFilteringEnabled=False&buildtype=web",
-        "reference": "Online, no page numbers: Glove Compartment (Opening; Locking); How Do the Knee Airbags Work",
+        "reference": "Online, no page numbers: Glove Compartment (Opening; Locking); Knee Airbags; Interior Overview, callout F",
         "accessedDate": "2026-12-08"
       },
       "additionalSources": [
@@ -118,7 +119,7 @@
           "title": "2021 F-150 Owner's Manual (online edition)",
           "publisher": "Ford Motor Company",
           "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?variantid=7320&languageCode=en&countryCode=USA&userMarket=usa&div=f&vFilteringEnabled=False&buildtype=web",
-          "reference": "Online, no page numbers: Glove Compartment (Opening; Locking)",
+          "reference": "Online, no page numbers: Glove Compartment (Opening; Locking); Visual Search: Instrument Panel, callout H",
           "accessedDate": "2026-12-08"
         },
         {
@@ -130,7 +131,7 @@
           "accessedDate": "2026-12-08"
         }
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "f150-front-center-seat-storage",

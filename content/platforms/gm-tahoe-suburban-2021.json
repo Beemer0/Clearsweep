@@ -14,11 +14,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Lift the handle. Locked? Use the mechanical key from the remote key.",
@@ -51,7 +52,7 @@
         "title": "2021 Chevrolet Tahoe and 2021 Chevrolet Suburban Owner Manual",
         "publisher": "General Motors LLC",
         "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Tahoe_Suburban_OM_en_US_U_84266975C_2025MAY12_3P.pdf",
-        "reference": "Glove Box, p. 89; Keys, p. 7; Where Are the Airbags?, p. 61; Airbag System Check, p. 69",
+        "reference": "Glove Box, p. 89; Keys, p. 7; Where Are the Airbags?, p. 61; Airbag System Check, p. 69; Instrument Panel drawing, p. 4",
         "accessedDate": "2026-12-08"
       },
       "additionalSources": [
@@ -60,11 +61,11 @@
           "title": "2027 Chevrolet Tahoe and 2027 Chevrolet Suburban Owner Manual",
           "publisher": "General Motors LLC",
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/tahoe-suburban/27_CHEV_Tahoe_Suburban_OM_en_US_U_85836475A_2026JUL15.pdf",
-          "reference": "Instrument Panel Overview, pp. 5–6; Glove Box, p. 92; Where Are the Airbags?, p. 64; Airbag System Check, p. 72",
+          "reference": "Instrument Panel, pp. 5–6, callout 13; Glove Box, p. 92; Where Are the Airbags?, p. 64; Airbag System Check, p. 72",
           "accessedDate": "2026-12-08"
         }
       ],
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "gmsuv-instrument-panel-storage",

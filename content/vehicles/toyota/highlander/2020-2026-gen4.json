@@ -492,11 +492,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull the lever. Locked? Use the mechanical key.",
@@ -527,7 +528,7 @@
         "title": "Toyota 2020 Highlander Owner's Manual (OM0E036U)",
         "publisher": "Toyota",
         "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E036U/pdf/OM0E036U.pdf",
-        "reference": "Glove box, p. 359; SRS airbags, pp. 32, 39",
+        "reference": "Glove box, p. 359; SRS airbags, pp. 32, 39; List of storage features, p. 358, item C",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -536,7 +537,7 @@
           "title": "Toyota 2020 Highlander HV Owner's Manual (OM0E037U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E037U/pdf/OM0E037U.pdf",
-          "reference": "Glove box, p. 360; SRS airbags, pp. 34, 41",
+          "reference": "Glove box, p. 360; SRS airbags, pp. 34, 41; List of storage features, p. 359, item C",
           "accessedDate": "2026-12-09"
         },
         {
@@ -544,7 +545,7 @@
           "title": "Toyota 2026 Highlander Owner's Manual USA and Canada Only (OM0E310U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E310U/pdf/OM0E310U.pdf",
-          "reference": "Glove box, p. 337; SRS airbags, pp. 34, 39",
+          "reference": "Glove box, p. 337; SRS airbags, pp. 34, 39; List of storage features, p. 336, item C",
           "accessedDate": "2026-12-09"
         },
         {
@@ -552,12 +553,12 @@
           "title": "Toyota 2026 Highlander HV Owner's Manual USA and Canada Only (OM0E311U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E311U/pdf/OM0E311U.pdf",
-          "reference": "Glove box, p. 349; SRS airbags, pp. 36, 41",
+          "reference": "Glove box, p. 349; SRS airbags, pp. 36, 41; List of storage features, p. 348, item C",
           "accessedDate": "2026-12-09"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "hl-spare-tire-hoist",

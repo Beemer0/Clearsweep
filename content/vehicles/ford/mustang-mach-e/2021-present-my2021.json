@@ -314,11 +314,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove compartment"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove compartment"
       },
       "brief": "Pull the latch to the left. The cabin air filter sits behind it.",
@@ -346,7 +347,7 @@
         "title": "2021 Mustang Mach-E Owner's Manual",
         "publisher": "Ford Motor Company",
         "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Mustang-Mach-E-Owners-Manual-Job-2_version-1_om_EN-US_05_2021.pdf",
-        "reference": "Glove compartment, p. 154; knee airbag, p. 55",
+        "reference": "Glove compartment, p. 154; knee airbag, p. 55; Instrument Panel, pp. 26–27, callout D",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -355,7 +356,7 @@
           "title": "2027 Mustang Mach-E Owner's Manual",
           "publisher": "Ford Motor Company",
           "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_CX727_Mach-E_OM_EN-US_v1.pdf",
-          "reference": "Glove compartment, p. 143; knee airbag, p. 44",
+          "reference": "Glove compartment, p. 143; knee airbag, p. 44; Interior Overview, p. 22, callout G",
           "accessedDate": "2026-12-09"
         },
         {
@@ -368,7 +369,7 @@
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "mme-hv-battery-underbody",

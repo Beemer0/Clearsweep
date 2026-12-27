@@ -176,11 +176,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "In the instrument panel. Locked? Use the key or the emergency key.",
@@ -211,7 +212,7 @@
         "title": "2020 Outback Owner's Manual (Subaru Canada online edition, MSA5M2004A)",
         "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
         "url": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617",
-        "reference": "Storage Compartment: Glove Box, p. 299; SRS Airbag Components, p. 83; airbag tag, p. 85",
+        "reference": "Storage Compartment: Glove Box, p. 299; SRS Airbag Components, p. 83; airbag tag, p. 85; Interior, p. 17, item 4",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -220,12 +221,12 @@
           "title": "2025 Outback Owner's Manual (Subaru Canada online edition, MSA5M2504A)",
           "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
           "url": "https://viewer.joomag.com/subaru-outback-manuals-2025-outback-owners-manual/0008821001718224549",
-          "reference": "Storage Compartment: Glove Box, p. 333; SRS Airbag Components, p. 89; airbag tag, p. 91",
+          "reference": "Storage Compartment: Glove Box, p. 333; SRS Airbag Components, p. 89; airbag tag, p. 91; Interior, p. 17, item 5",
           "accessedDate": "2026-12-09"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     }
   ],
   "lastReviewed": "2026-12-09"

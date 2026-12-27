@@ -317,11 +317,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull up the lever. Locked? Use the mechanical key. The tray lifts and slides out.",
@@ -352,7 +353,7 @@
         "title": "Toyota 2023 Sequoia HV Owner's Manual (OM0C043U)",
         "publisher": "Toyota",
         "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C043U/pdf/OM0C043U.pdf",
-        "reference": "Glove box, p. 422; Wheel lock nut, p. 524; SRS airbags, pp. 37, 44",
+        "reference": "Glove box, p. 422; Wheel lock nut, p. 524; SRS airbags, pp. 37, 44; List of storage features, p. 421, item B",
         "accessedDate": "2026-12-10"
       },
       "additionalSources": [
@@ -361,12 +362,12 @@
           "title": "Toyota 2026 Sequoia Owner's Manual (OM0C087U)",
           "publisher": "Toyota",
           "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C087U/pdf/OM0C087U.pdf",
-          "reference": "Glove box, pp. 519–520; Wheel lock nut, p. 662; SRS airbags, pp. 42, 51",
+          "reference": "Glove box, pp. 519–520; Wheel lock nut, p. 662; SRS airbags, pp. 42, 51; List of storage features, p. 519, item B",
           "accessedDate": "2026-12-10"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "seq-underbody-spare",

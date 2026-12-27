@@ -308,11 +308,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull the lever up. Locked? Use the key.",
@@ -343,7 +344,7 @@
         "title": "Toyota 2016 Tacoma Owners Manual (OM04005U)",
         "publisher": "Toyota",
         "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04005U/pdf/OM04005U.pdf",
-        "reference": "Glove box, p. 389; Key information, p. 105; SRS airbags, pp. 35–44",
+        "reference": "Glove box, p. 389; Key information, p. 105; SRS airbags, pp. 35–44; List of storage features, p. 388, item 4",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -352,12 +353,12 @@
           "title": "Toyota 2023 Tacoma Owner's Manual (OM04047U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04047U/pdf/OM04047U.pdf",
-          "reference": "Glove box, p. 357; Key information, p. 115; SRS airbags, pp. 37–46",
+          "reference": "Glove box, p. 357; Key information, p. 115; SRS airbags, pp. 37–46; List of storage features, p. 356, item 4",
           "accessedDate": "2026-12-09"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "tac-underbody-spare",

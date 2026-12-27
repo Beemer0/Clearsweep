@@ -214,11 +214,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull the lever. Some can lock: use the key or mechanical key.",
@@ -250,7 +251,7 @@
         "title": "Toyota 2018 Camry Owner's Manual (OM06122U)",
         "publisher": "Toyota",
         "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
-        "reference": "Glove box, p. 374; SRS airbags, pp. 32, 38; Front passenger occupant classification system, p. 45",
+        "reference": "Glove box, p. 374; SRS airbags, pp. 32, 38; occupant classification, p. 45; List of storage features, p. 373, item 2",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -259,7 +260,7 @@
           "title": "Toyota 2018 Camry HV Owner's Manual (OM06123U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06123U/pdf/OM06123U.pdf",
-          "reference": "Glove box, p. 358; SRS airbags, pp. 34, 40; Front passenger occupant classification system, p. 47",
+          "reference": "Glove box, p. 358; SRS airbags, pp. 34, 40; occupant classification, p. 47; List of storage features, p. 357, item 2",
           "accessedDate": "2026-12-09"
         },
         {
@@ -267,7 +268,7 @@
           "title": "Toyota 2024 Camry Owner's Manual (OM06291U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
-          "reference": "Glove box, p. 410 (PDF p. 411); SRS airbags, pp. 36, 42; Front passenger occupant classification system, p. 49",
+          "reference": "Glove box, p. 410 (PDF p. 411); SRS airbags, pp. 36, 42; occupant classification, p. 49; Storage list, p. 409, item 2",
           "accessedDate": "2026-12-09"
         },
         {
@@ -275,11 +276,11 @@
           "title": "Toyota 2024 Camry HV Owner's Manual (OM06293U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06293U/pdf/OM06293U.pdf",
-          "reference": "Glove box, p. 382; SRS airbags, pp. 34, 40; Front passenger occupant classification system, p. 47",
+          "reference": "Glove box, p. 382; SRS airbags, pp. 34, 40; occupant classification, p. 47; List of storage features, p. 381, item 2",
           "accessedDate": "2026-12-09"
         }
       ],
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "camry8-console-box",

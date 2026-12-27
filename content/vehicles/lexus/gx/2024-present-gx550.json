@@ -215,7 +215,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Press the button. Locked? Use the mechanical key. The partition pulls out.",
@@ -248,10 +248,10 @@
         "title": "Lexus 2024 GX550 Owner's Manual USA and Canada Only (OM60U77U)",
         "publisher": "Lexus",
         "url": "https://assets.sia.toyota.com/publications/en/om-s/OM60U77U/pdf/OM60U77U.pdf",
-        "reference": "Storage features, p. 429; Glove box, p. 431; SRS airbags, pp. 33, 38",
+        "reference": "Storage features, p. 429, item B; Glove box, p. 431; SRS airbags, pp. 33, 38",
         "accessedDate": "2026-12-10"
       },
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "gx550-srs-doors-pillars",

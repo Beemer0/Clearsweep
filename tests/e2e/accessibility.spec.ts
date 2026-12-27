@@ -46,8 +46,22 @@ async function linkTabKey(page: Page, browserName: string): Promise<string | nul
   return null;
 }
 
+/** Waits for every color fade to end: halfway through one, axe measures colors nobody is meant to read. */
+async function fadesFinished(page: Page): Promise<void> {
+  // The page's script applies the make or spot in the address, and its fade starts only then.
+  const { hash } = new URL(page.url());
+  if (hash !== "") await expect(page.locator(`a[href="${hash}"][aria-current="true"]`)).toHaveCount(1);
+  // Only fades that can be seen: Firefox never runs one inside a closed <details>, and axe skips what is closed.
+  const running = () =>
+    page.evaluate(
+      () => document.getAnimations().filter(({ playState, effect }) => playState === "running" && effect instanceof KeyframeEffect && effect.target?.checkVisibility()).length,
+    );
+  await expect.poll(running, { message: "color fades still running" }).toBe(0);
+}
+
 /** Moderate, serious and critical WCAG A/AA violations, one readable line each. */
 async function wcagViolations(page: Page): Promise<string[]> {
+  await fadesFinished(page);
   const { violations } = await new AxeBuilder({ page }).withTags(WCAG_TAGS).analyze();
   return violations
     .filter((violation) => BLOCKING_IMPACTS.has(violation.impact ?? ""))

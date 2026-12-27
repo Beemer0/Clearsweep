@@ -360,11 +360,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull up the lever to open it.",
@@ -392,7 +393,7 @@
         "title": "Toyota 2023 Prius Owner's Manual (OM47E41U)",
         "publisher": "Toyota",
         "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47E41U/pdf/OM47E41U.pdf",
-        "reference": "Glove box, p. 372; SRS airbags, pp. 35–36, 39, 41",
+        "reference": "Glove box, p. 372; SRS airbags, pp. 35–36, 39, 41; List of storage features, p. 371, item B",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -401,7 +402,7 @@
           "title": "Toyota 2027 Prius Owner's Manual USA and Canada Only (OM47F87U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47F87U/pdf/OM47F87U.pdf",
-          "reference": "Glove box, p. 368; SRS airbags, pp. 35, 38, 40",
+          "reference": "Glove box, p. 368; SRS airbags, pp. 35, 38, 40; List of storage features, p. 367, item B",
           "accessedDate": "2026-12-09"
         },
         {
@@ -409,7 +410,7 @@
           "title": "Toyota 2023 Prius Prime Owner's Manual (OM47E73U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47E73U/pdf/OM47E73U.pdf",
-          "reference": "Glove box, p. 451; SRS airbags, pp. 35–36, 39, 41",
+          "reference": "Glove box, p. 451; SRS airbags, pp. 35–36, 39, 41; List of storage features, p. 450, item B",
           "accessedDate": "2026-12-09"
         },
         {
@@ -417,12 +418,12 @@
           "title": "Toyota 2027 Prius PHV Owner's Manual USA and Canada Only (OM47F91U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM47F91U/pdf/OM47F91U.pdf",
-          "reference": "Glove box, p. 435; SRS airbags, pp. 35, 38, 40",
+          "reference": "Glove box, p. 435; SRS airbags, pp. 35, 38, 40; List of storage features, p. 434, item B",
           "accessedDate": "2026-12-09"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     }
   ],
   "lastReviewed": "2026-12-09"

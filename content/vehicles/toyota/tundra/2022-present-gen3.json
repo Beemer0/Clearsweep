@@ -369,11 +369,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull up the lever. Locked? Use the mechanical key. The tray lifts and slides out.",
@@ -404,7 +405,7 @@
         "title": "Toyota 2022 Tundra Owner's Manual (OM0C029U)",
         "publisher": "Toyota",
         "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C029U/pdf/OM0C029U.pdf",
-        "reference": "Glove box, p. 423; SRS airbags, pp. 36, 43",
+        "reference": "Glove box, p. 423; SRS airbags, pp. 36, 43; List of storage features, p. 422, item B",
         "accessedDate": "2026-12-10"
       },
       "additionalSources": [
@@ -413,7 +414,7 @@
           "title": "Toyota 2022 Tundra HV Owner's Manual (OM0C031U)",
           "publisher": "Toyota",
           "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C031U/pdf/OM0C031U.pdf",
-          "reference": "Glove box, pp. 413–414; Wheel lock key, pp. 515–516",
+          "reference": "Glove box, pp. 413–414; Wheel lock key, pp. 515–516; List of storage features, p. 413, item B",
           "accessedDate": "2026-12-10"
         },
         {
@@ -421,7 +422,7 @@
           "title": "Toyota 2025 Tundra Owner's Manual USA and Canada Only (OM0C066U)",
           "publisher": "Toyota",
           "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C066U/pdf/OM0C066U.pdf",
-          "reference": "Glove box, p. 429; Wheel lock nut, p. 534",
+          "reference": "Glove box, p. 429; Wheel lock nut, p. 534; List of storage features, p. 428, item B",
           "accessedDate": "2026-12-10"
         },
         {
@@ -429,12 +430,12 @@
           "title": "Toyota 2025 Tundra HV Owner's Manual USA and Canada Only (OM0C067U)",
           "publisher": "Toyota",
           "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0C067U/pdf/OM0C067U.pdf",
-          "reference": "Glove box, p. 418; Wheel lock nut, p. 525; SRS airbags, pp. 35, 42",
+          "reference": "Glove box, p. 418; Wheel lock nut, p. 525; SRS airbags, pp. 35, 42; List of storage features, p. 417, item B",
           "accessedDate": "2026-12-10"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "tun-underbody-spare",

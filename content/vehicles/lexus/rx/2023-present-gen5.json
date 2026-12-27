@@ -356,7 +356,7 @@
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull the lever. Locked? Use the mechanical key.",
@@ -388,7 +388,7 @@
         "title": "Lexus 2023 RX350h, RX500h Owner's Manual (OM0E095U)",
         "publisher": "Lexus",
         "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E095U/pdf/OM0E095U.pdf",
-        "reference": "Glove box, p. 428; SRS airbags, pp. 32, 37",
+        "reference": "Glove box, p. 428; SRS airbags, pp. 32, 37; List of storage features, p. 427, item A",
         "accessedDate": "2026-12-10"
       },
       "additionalSources": [
@@ -397,7 +397,7 @@
           "title": "Lexus 2023 RX350 Owner's Manual (OM0E093U)",
           "publisher": "Lexus",
           "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E093U/pdf/OM0E093U.pdf",
-          "reference": "Glove box, p. 398; SRS airbags, pp. 30, 35",
+          "reference": "Glove box, p. 398; SRS airbags, pp. 30, 35; List of storage features, p. 397, item A",
           "accessedDate": "2026-12-10"
         },
         {
@@ -405,11 +405,11 @@
           "title": "Lexus 2025 RX350 Owner's Manual USA and Canada Only (OM0E114U)",
           "publisher": "Lexus",
           "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E114U/pdf/OM0E114U.pdf",
-          "reference": "Glove box, p. 405; SRS airbags, pp. 32, 37",
+          "reference": "Glove box, p. 405; SRS airbags, pp. 32, 37; List of storage features, p. 404, item A",
           "accessedDate": "2026-12-10"
         }
       ],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "rx5-srs-doors-pillars",

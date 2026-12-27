@@ -64,7 +64,12 @@ test("pressing a spot on the drawing does the same", async ({ page }) => {
   await isLive(page);
   const before = await cards(page).getAttribute("id");
 
-  await page.locator("svg.spot-drawing g.spot:not([data-current]) .spot-shape").first().click();
+  // A real press on its middle, where the dot of its own line may lie on top.
+  const mark = page.locator("svg.spot-drawing g.spot:not([data-current]) .spot-shape").first();
+  await mark.scrollIntoViewIfNeeded();
+  const box = await mark.boundingBox();
+  if (box === null) throw new Error("the drawing has no other spot to press");
+  await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
 
   await expect(cards(page)).not.toHaveAttribute("id", before ?? "");
   await expect(cards(page)).toHaveCount(1);

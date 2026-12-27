@@ -307,11 +307,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull up the lever to open it.",
@@ -342,7 +343,7 @@
         "title": "Toyota 2020 Corolla Owner's Manual (OM02580U)",
         "publisher": "Toyota",
         "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02580U/pdf/OM02580U.pdf",
-        "reference": "Glove box, p. 401; SRS airbags, pp. 29, 36",
+        "reference": "Glove box, p. 401; SRS airbags, pp. 29, 36; List of storage features, p. 400, item C",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -351,7 +352,7 @@
           "title": "Toyota 2020 Corolla HV Owners Manual (OM12K81U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12K81U/pdf/OM12K81U.pdf",
-          "reference": "Glove box, p. 370; SRS airbags, pp. 31, 38",
+          "reference": "Glove box, p. 370; SRS airbags, pp. 31, 38; List of storage features, p. 369, item C",
           "accessedDate": "2026-12-09"
         },
         {
@@ -359,7 +360,7 @@
           "title": "Toyota 2027 Corolla Owner's Manual USA and Canada Only (OM02735U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02735U/pdf/OM02735U.pdf",
-          "reference": "Glove box, p. 270; SRS airbags, pp. 31, 38",
+          "reference": "Glove box, p. 270; SRS airbags, pp. 31, 38; List of storage features, p. 269, item C",
           "accessedDate": "2026-12-09"
         },
         {
@@ -367,12 +368,12 @@
           "title": "Toyota 2027 Corolla HV Owner's Manual USA and Canada Only (OM12V22U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12V22U/pdf/OM12V22U.pdf",
-          "reference": "Glove box, p. 287; SRS airbags, pp. 33, 40",
+          "reference": "Glove box, p. 287; SRS airbags, pp. 33, 40; List of storage features, p. 286, item C",
           "accessedDate": "2026-12-09"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     }
   ],
   "lastReviewed": "2026-12-09"

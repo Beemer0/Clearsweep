@@ -456,11 +456,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull the lever. Locked? Use the mechanical key.",
@@ -491,7 +492,7 @@
         "title": "Toyota 2024 Grand Highlander Owner's Manual (OM0E126U)",
         "publisher": "Toyota",
         "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E126U/pdf/OM0E126U.pdf",
-        "reference": "Glove box, p. 388; SRS airbags, pp. 37, 42",
+        "reference": "Glove box, p. 388; SRS airbags, pp. 37, 42; List of storage features, p. 387, item F",
         "accessedDate": "2026-12-10"
       },
       "additionalSources": [
@@ -500,12 +501,12 @@
           "title": "Toyota 2024 Grand Highlander HV Owner's Manual (OM0E127U)",
           "publisher": "Toyota",
           "url": "https://assets.sia.toyota.com/publications/en/om-s/OM0E127U/pdf/OM0E127U.pdf",
-          "reference": "Glove box, p. 416; SRS airbags, pp. 37, 42",
+          "reference": "Glove box, p. 416; SRS airbags, pp. 37, 42; List of storage features, p. 415, item F",
           "accessedDate": "2026-12-10"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     }
   ],
   "lastReviewed": "2026-12-10"

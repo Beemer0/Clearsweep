@@ -310,11 +310,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Press the lock release button. Locked? Use the master or mechanical key.",
@@ -345,7 +346,7 @@
         "title": "Toyota 2010 4Runner Owners Manual (OM35A36U)",
         "publisher": "Toyota",
         "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35A36U/pdf/OM35A36U.pdf",
-        "reference": "Glove box, p. 417; Keys, p. 31; SRS airbags, pp. 114, 120, 124; occupant classification, p. 130",
+        "reference": "Glove box, pp. 416 (item 2), 417; Keys, p. 31; SRS airbags, pp. 114, 120, 124; occupant classification, p. 130",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -354,12 +355,12 @@
           "title": "Toyota 2024 4Runner Owner's Manual USA and Canada Only (OM35C03U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C03U/pdf/OM35C03U.pdf",
-          "reference": "Glove box, p. 364; Using the mechanical key, p. 103; SRS airbags, p. 37",
+          "reference": "Glove box, p. 364; Using the mechanical key, p. 103; SRS airbags, p. 37; List of storage features, p. 363, item 2",
           "accessedDate": "2026-12-09"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "4r-underbody-spare",

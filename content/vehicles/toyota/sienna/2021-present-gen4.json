@@ -322,11 +322,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove box"
       },
       "brief": "Pull up the lever. Locked? Use the mechanical key.",
@@ -357,7 +358,7 @@
         "title": "Toyota 2021 Sienna HV Owner's Manual (OM08031U)",
         "publisher": "Toyota",
         "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08031U/pdf/OM08031U.pdf",
-        "reference": "Glove box, p. 367; Location of the SRS airbags, p. 41; SRS airbags, pp. 46, 48",
+        "reference": "Glove box, p. 367; Location of the SRS airbags, p. 41; SRS airbags, pp. 46, 48; List of storage features, p. 366, item C",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -366,12 +367,12 @@
           "title": "Toyota 2026 Sienna Owner's Manual (OM08082U)",
           "publisher": "Toyota",
           "url": "https://assets.sia.toyota.com/publications/en/om-s/OM08082U/pdf/OM08082U.pdf",
-          "reference": "Glove box, p. 473; Location of the SRS airbags, p. 45; SRS airbags, pp. 51, 54",
+          "reference": "Glove box, p. 473; Location of the SRS airbags, p. 45; SRS airbags, pp. 51, 54; List of storage features, p. 472, item C",
           "accessedDate": "2026-12-09"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-26"
     },
     {
       "id": "sienna-12v-battery-luggage",

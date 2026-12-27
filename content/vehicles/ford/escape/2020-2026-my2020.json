@@ -416,11 +416,12 @@
       "category": "oem_storage",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove compartment"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Glove compartment"
       },
       "brief": "In the instrument panel, with the cabin air filter behind it.",
@@ -457,7 +458,7 @@
           "title": "2020 Escape Owner's Manual (Third Printing)",
           "publisher": "Ford Motor Company",
           "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Escape-Gas-HEV-PHEV-Owners-Manual-version-3_om_EN_08_2020.pdf",
-          "reference": "Instrument panel overview (glove compartment), p. 20; Driver Knee Airbag, p. 49",
+          "reference": "Instrument panel overview (glove compartment), p. 20, callout K; Driver Knee Airbag, p. 49",
           "accessedDate": "2026-12-10"
         },
         {
@@ -470,7 +471,7 @@
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-26"
     }
   ],
   "lastReviewed": "2026-12-10"
