@@ -415,7 +415,7 @@ Caution copy, for the printed banner (needs maintainer review):
 
 Zone, category, access, tool, verification, origin and body-type labels live in `src/lib/labels.ts`.
 
-**Drawing contract** (`src/lib/vehicle-bodies.ts`, `src/lib/spots.ts`, `src/components/CarDrawing.tsx`, `src/components/SpotStage.tsx`, on vehicle and guide pages): one vehicle per body type, seen from above with the front at the top, not to scale. `ev_hybrid` uses the sedan in its own color.
+**Drawing contract** (`src/lib/vehicle-bodies.ts`, `src/lib/spots.ts`, `src/components/CarDrawing.tsx`, `src/components/SpotStage.tsx`, on vehicle and guide pages): one vehicle per body type, seen from above with the front at the top, not to scale. `ev_hybrid` uses the sedan in its own color; its icon on the home page adds a lightning bolt.
 
 - `layOutSpots(voids, bodyType)` gives each void its boxes from `pin.area`, `pin.otherArea` and `pin.side`, a side of the drawing for its name, and a row. Voids that would be drawn in the same place divide it, whichever of their two areas it is. A box for a `not_stated` side is centered, or on both doors, and on a vehicle dashed. The build fails when a side has more than 10 names or a place too many spots to press.
 - Names stand on `LABEL_ROWS` rows as tall as the drawing, at least `LABEL_STEP` units apart: 44 px on a 320 px screen. A name goes to the side its spot is on; the rest go to the side with fewer. The view grows when a side has more names than the vehicle is long. That makes room for `MAX_SPOTS` (20).

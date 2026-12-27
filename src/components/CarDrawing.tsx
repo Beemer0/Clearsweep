@@ -166,9 +166,9 @@ export function CarSymbols() {
   );
 }
 
-/** One vehicle from <CarSymbols>, which the page must hold. `ev_hybrid` is an SUV with a bolt. */
+/** One vehicle from <CarSymbols>, which the page must hold. `ev_hybrid` is a sedan, as on its guide page, with a bolt. */
 export function CarIcon({ type, className }: { readonly type: BaselineId; readonly className: string }) {
-  const bodyType = type === "ev_hybrid" ? "suv" : type;
+  const bodyType = type === "ev_hybrid" ? "sedan" : type;
   const { width, height } = symbolBox(bodyType);
   return (
     <svg viewBox={`${CENTER_X - width / 2} 0 ${width} ${height}`} aria-hidden="true" className={`paint-${type} ${className}`}>
