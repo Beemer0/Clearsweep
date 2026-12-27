@@ -57,6 +57,8 @@ async function fadesFinished(page: Page): Promise<void> {
       () => document.getAnimations().filter(({ playState, effect }) => playState === "running" && effect instanceof KeyframeEffect && effect.target?.checkVisibility()).length,
     );
   await expect.poll(running, { message: "color fades still running" }).toBe(0);
+  // WebKit calls a fade finished a frame before it shows the final color, which a slow machine makes a long time.
+  await page.evaluate(() => new Promise<void>((resolve) => requestAnimationFrame(() => requestAnimationFrame(() => resolve()))));
 }
 
 /** Moderate, serious and critical WCAG A/AA violations, one readable line each. */
