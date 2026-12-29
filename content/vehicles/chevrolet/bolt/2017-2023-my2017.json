@@ -349,12 +349,13 @@
       "category": "oem_cavity",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box lowered",
         "Air filter cover"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Air filter, glove box"
       },
       "brief": "Open the glove box, pull the damper, push the side wall and lower the box.",

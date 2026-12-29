@@ -328,12 +328,13 @@
       "category": "oem_cavity",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box bin removed",
         "Passenger compartment air filter door"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Air filter, glove box"
       },
       "brief": "Open the glove box, press the bin's sides in and rotate it down.",
@@ -367,7 +368,7 @@
         "title": "2021 Cadillac Escalade Owner Manual",
         "publisher": "General Motors LLC",
         "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CAD_Escalade_OM_en_US_U_84266974D_2025MAY09_4P.pdf",
-        "reference": "Passenger Compartment Air Filter, pp. 209–210; Where Are the Airbags?, p. 63",
+        "reference": "Passenger Compartment Air Filter, pp. 209–210; Where Are the Airbags?, p. 63; Instrument Panel drawing, p. 4",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -376,7 +377,7 @@
           "title": "2027 Cadillac Escalade and Escalade ESV Owner Manual",
           "publisher": "General Motors LLC",
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/escalade-escalade-esv/27_CAD_Escalade_OM_en_US_U_85836477A_2026JUL15_20260825141900.pdf",
-          "reference": "Passenger Compartment Air Filter, p. 187; Where Are the Airbags?, p. 73",
+          "reference": "Passenger Compartment Air Filter, p. 187; Where Are the Airbags?, p. 73; Instrument Panel, pp. 5–6, callout 12",
           "accessedDate": "2026-12-09"
         }
       ],

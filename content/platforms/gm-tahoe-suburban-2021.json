@@ -267,12 +267,13 @@
       "category": "oem_cavity",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box bin removed",
         "Passenger compartment air filter door"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Air filter, glove box"
       },
       "brief": "Open the glove box, press the bin's sides in and rotate it down.",
@@ -308,7 +309,7 @@
         "title": "2021 Chevrolet Tahoe and 2021 Chevrolet Suburban Owner Manual",
         "publisher": "General Motors LLC",
         "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Tahoe_Suburban_OM_en_US_U_84266975C_2025MAY12_3P.pdf",
-        "reference": "Passenger Compartment Air Filter, pp. 213–214; Where Are the Airbags?, p. 61",
+        "reference": "Passenger Compartment Air Filter, pp. 213–214; Where Are the Airbags?, p. 61; Instrument Panel drawing, p. 4",
         "accessedDate": "2026-12-08"
       },
       "additionalSources": [
@@ -317,7 +318,7 @@
           "title": "2027 Chevrolet Tahoe and 2027 Chevrolet Suburban Owner Manual",
           "publisher": "General Motors LLC",
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/tahoe-suburban/27_CHEV_Tahoe_Suburban_OM_en_US_U_85836475A_2026JUL15.pdf",
-          "reference": "Passenger Compartment Air Filter, p. 179; Where Are the Airbags?, p. 64",
+          "reference": "Passenger Compartment Air Filter, p. 179; Where Are the Airbags?, p. 64; Instrument Panel, pp. 5–6, callout 13",
           "accessedDate": "2026-12-08"
         }
       ],

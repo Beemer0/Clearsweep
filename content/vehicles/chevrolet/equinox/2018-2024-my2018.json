@@ -121,12 +121,13 @@
       "category": "oem_cavity",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box bin lowered",
         "Air filter service door"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Air filter, glove box"
       },
       "brief": "Open the glove box, free the damper, squeeze the sides and lower the bin.",
@@ -162,7 +163,7 @@
         "title": "2018 Chevrolet Equinox Owner Manual",
         "publisher": "General Motors LLC",
         "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Equinox_OM_U_en_US_23143657D_2017AUG18_4P.pdf",
-        "reference": "Passenger Compartment Air Filter, pp. 196–197; Where Are the Airbags?, p. 80",
+        "reference": "Passenger Compartment Air Filter, pp. 196–197; Where Are the Airbags?, p. 80; Instrument Panel, p. 6",
         "accessedDate": "2026-12-10"
       },
       "additionalSources": [
@@ -171,7 +172,7 @@
           "title": "2024 Chevrolet Equinox Owner Manual",
           "publisher": "General Motors LLC",
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Equinox_OM_en_US_U_85150510B_2023JUL27_2P_INS1.pdf",
-          "reference": "Passenger Compartment Air Filter, pp. 174–175; Where Are the Airbags?, p. 50",
+          "reference": "Passenger Compartment Air Filter, pp. 174–175; Where Are the Airbags?, p. 50; Instrument Panel Overview, p. 5",
           "accessedDate": "2026-12-10"
         }
       ],

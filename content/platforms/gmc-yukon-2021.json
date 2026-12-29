@@ -332,12 +332,13 @@
       "category": "oem_cavity",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box bin removed",
         "Passenger compartment air filter door"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Air filter, glove box"
       },
       "brief": "Open the glove box, press the bin's sides in and rotate it down.",
@@ -374,7 +375,7 @@
         "title": "2021 GMC Yukon/Yukon XL/Denali Owner's Manual",
         "publisher": "General Motors LLC",
         "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_84266976D_2025MAY13_4P.pdf",
-        "reference": "Passenger Compartment Air Filter, pp. 214–215; Where Are the Airbags?, p. 63",
+        "reference": "Passenger Compartment Air Filter, pp. 214–215; Where Are the Airbags?, p. 63; Instrument Panel drawing, p. 4",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -383,7 +384,7 @@
           "title": "2027 GMC Yukon/Yukon XL/Denali Owner's Manual",
           "publisher": "General Motors LLC",
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/yukon-yukon-xl/27_GMC_Yukon_Yukon_XL_Denali_OM_en_US_U_85836476A_2026JUL15.pdf",
-          "reference": "Passenger Compartment Air Filter, pp. 183–184; Where Are the Airbags?, p. 68",
+          "reference": "Passenger Compartment Air Filter, pp. 183–184; Where Are the Airbags?, p. 68; Instrument Panel Overview callout 13, pp. 5–6",
           "accessedDate": "2026-12-09"
         }
       ]
