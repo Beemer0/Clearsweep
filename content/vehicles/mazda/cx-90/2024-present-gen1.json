@@ -1,0 +1,998 @@
+{
+  "schemaVersion": 3,
+  "make": "mazda",
+  "id": "mazda/cx-90/2024-present-gen1",
+  "model": "cx-90",
+  "generation": {
+    "label": "First-ever CX-90, 2024–present (inline-6 mild hybrid, listed as gas; Plug-in Hybrid)",
+    "yearStart": 2024,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Mazda Debuts First-Ever 2024 Mazda CX-90",
+      "publisher": "Mazda North American Operations",
+      "url": "https://news.mazdausa.com/2023-01-31-Mazda-Debuts-First-Ever-2024-Mazda-CX-90",
+      "reference": "Jan. 31, 2023: the first-ever 2024 CX-90, with an inline-6 turbo (M-Hybrid Boost, a mild-hybrid system) and a plug-in hybrid",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Mazda CX-90: Pricing and Packaging",
+      "publisher": "Mazda North American Operations",
+      "url": "https://news.mazdausa.com/2026-10-27-2027-Mazda-CX-90-Pricing-and-Packaging",
+      "reference": "Oct. 27, 2026: 2027 CX-90, 3.3 Turbo with M-Hybrid Boost and PHEV; two-row variant added",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "cx90-cargo-underfloor",
+      "title": "Under the luggage board: sub-compartment, spare tire and jack",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Under the luggage board",
+        "Cargo sub-compartment, then temporary spare tire and jack"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the luggage board"
+      },
+      "brief": "Open the luggage board: small-items space, with the spare tire and jack below.",
+      "summary": "Opening the luggage board reaches a cargo sub-compartment for small items. The manuals remove the luggage board and the sub-compartment to reach the jack and the temporary spare tire. A hold-down bolt secures the spare tire; on vehicles with a subwoofer, the subwoofer comes out with it. The 2024 PHEV manual marks the sub-compartment as fitted to some models.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the luggage board and look into the cargo sub-compartment.",
+        "Remove the luggage board and the sub-compartment.",
+        "Light the space and look before reaching in.",
+        "Check that the spare tire, and the subwoofer if fitted, sit under the hold-down bolt.",
+        "Refit the sub-compartment and the board and check that they sit flat."
+      ],
+      "normalIndicators": [
+        "Spare tire held by its hold-down bolt"
+      ],
+      "anomalyIndicators": [
+        "Spare tire, jack or tools missing with the space filled",
+        "Non-factory fasteners, tape or adhesive under the floor"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Subwoofer on some vehicles"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Mazda CX-90 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90/2024-cx-90-vehicle-owners-manual.pdf",
+        "reference": "Luggage Compartment, p. 7-37; Spare Tire and Tool Storage, pp. 7-75, 7-76, 7-77",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90/2025-cx-90-owners-manual.pdf",
+          "reference": "Luggage Compartment, p. 7-33; Spare Tire and Tool Storage, pp. 7-71, 7-72, 7-73",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90/2026-cx-90-owners-manual.pdf",
+          "reference": "Luggage Compartment, p. 7-38; Spare Tire and Tool Storage, pp. 7-76, 7-77, 7-78",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90-phev/2024-cx-90-phev-owners-manual.pdf",
+          "reference": "Luggage Compartment, p. 7-38; Spare Tire and Tool Storage, pp. 7-76, 7-77, 7-78",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90-phev/2025-cx-90-phev-owners-manual.pdf",
+          "reference": "Luggage Compartment, p. 7-32; Spare Tire and Tool Storage, pp. 7-72, 7-73, 7-74",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90-phev/2026-cx-90-phev-owners-manual.pdf",
+          "reference": "Luggage Compartment, pp. 7-33, 7-34; Spare Tire and Tool Storage, pp. 7-71, 7-72, 7-74",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx90-center-console",
+      "title": "Center console (front; rear on some models)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Center console",
+        "Storage compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Front console; some models also have a rear one.",
+      "summary": "The manuals show opening and closing the front center console in drawings. The gas manuals and the 2026 PHEV manual also show a rear console on some models.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the front console, and the rear console if fitted.",
+        "Light the compartment and look before reaching in.",
+        "Close the lid and check that it latches."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Mazda CX-90 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90/2024-cx-90-vehicle-owners-manual.pdf",
+        "reference": "Center Console, p. 7-33",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90/2025-cx-90-owners-manual.pdf",
+          "reference": "Center Console, p. 7-28",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90/2026-cx-90-owners-manual.pdf",
+          "reference": "Center Console, p. 7-33",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90-phev/2024-cx-90-phev-owners-manual.pdf",
+          "reference": "Center Console, p. 7-34",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90-phev/2025-cx-90-phev-owners-manual.pdf",
+          "reference": "Center Console, p. 7-28",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90-phev/2026-cx-90-phev-owners-manual.pdf",
+          "reference": "Center Console, pp. 7-29, 7-30",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx90-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Dashboard",
+        "Glove compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove compartment"
+      },
+      "brief": "The manual says to keep the owner's manual here.",
+      "summary": "The manuals show how to use the glove compartment in a drawing and say to keep the owner's manual in it. The front passenger airbag is stored in the dashboard.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the front passenger airbag is stored in the dashboard. Do not pry the dashboard or probe behind the compartment.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove compartment.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Close the lid and check that it latches."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Mazda CX-90 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90/2024-cx-90-vehicle-owners-manual.pdf",
+        "reference": "Glove Compartment, p. 7-32; SRS Air Bags, p. 3-5; A Word to Mazda Owners",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90/2025-cx-90-owners-manual.pdf",
+          "reference": "Glove Compartment, p. 7-27; SRS Air Bags, p. 3-5; A Word to Mazda Owners",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90/2026-cx-90-owners-manual.pdf",
+          "reference": "Glove Compartment, p. 7-32; SRS Air Bags, p. 3-5; A Word to Mazda Owners",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90-phev/2024-cx-90-phev-owners-manual.pdf",
+          "reference": "Glove Compartment, p. 7-33; SRS Air Bags, p. 3-5; A Word to Mazda Owners",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90-phev/2025-cx-90-phev-owners-manual.pdf",
+          "reference": "Glove Compartment, p. 7-27; SRS Air Bags, p. 3-5; A Word to Mazda Owners",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90-phev/2026-cx-90-phev-owners-manual.pdf",
+          "reference": "Glove Compartment, p. 7-29; SRS Air Bags, p. 3-5; A Word to Mazda Owners",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx90-overhead-console",
+      "title": "Overhead console: sunglasses holder",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead console",
+        "Sunglasses holder"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console"
+      },
+      "brief": "Press the sunglasses holder to open it. Some models.",
+      "summary": "On some models the overhead console has a sunglasses holder that opens with a press. The 2024 manuals show the overhead console in a drawing only.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the sunglasses holder to open it.",
+        "Light the box and look before reaching in.",
+        "Close it and check that it latches."
+      ],
+      "anomalyIndicators": [
+        "Box lining cut, loose or re-glued",
+        "Tool marks around the overhead console"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Some models"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Mazda CX-90 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90/2024-cx-90-vehicle-owners-manual.pdf",
+        "reference": "Overhead Console, p. 7-35",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90/2025-cx-90-owners-manual.pdf",
+          "reference": "Overhead Console, p. 7-30",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90/2026-cx-90-owners-manual.pdf",
+          "reference": "Overhead Console, p. 7-35",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90-phev/2024-cx-90-phev-owners-manual.pdf",
+          "reference": "Overhead Console, p. 7-36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90-phev/2025-cx-90-phev-owners-manual.pdf",
+          "reference": "Overhead Console, p. 7-29",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90-phev/2026-cx-90-phev-owners-manual.pdf",
+          "reference": "Overhead Console, p. 7-31",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx90-knee-airbags",
+      "title": "Driver and front passenger knee airbags under the dashboard (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Underside",
+        "Driver and front passenger knee airbags"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "both",
+        "label": "Knee airbags"
+      },
+      "brief": "Under the dashboard, for the driver and front passenger.",
+      "summary": "The knee airbags are stored under the dashboard and serve the driver and front passenger. The gas manuals mark them as fitted to some models; the PHEV manuals list them without that note.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry, strike or remove the lower dashboard panels. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the underside of the dashboard from each front footwell.",
+        "Use a mirror to look under the panel; do not touch, pry or unplug anything.",
+        "Note loose, cut or re-fastened trim."
+      ],
+      "anomalyIndicators": [
+        "Lower dashboard panel loose, cut or held with non-factory fasteners",
+        "Non-factory wiring under the dashboard"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Some gas models; PHEV"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Mazda CX-90 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90/2024-cx-90-vehicle-owners-manual.pdf",
+        "reference": "SRS Air Bags, p. 3-5",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90/2025-cx-90-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90/2026-cx-90-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90-phev/2024-cx-90-phev-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90-phev/2025-cx-90-phev-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90-phev/2026-cx-90-phev-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-5",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx90-seat-side-airbags",
+      "title": "Front and rear seats: side airbags, and restraint parts underneath (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats and rear seats",
+        "Outboard sides of the seatbacks, and the area under the seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "rear_seat",
+        "side": "both",
+        "label": "Seat side airbags"
+      },
+      "brief": "Side airbags in the outboard sides of the front and rear seatbacks. Look only.",
+      "summary": "The front seat side airbags are in the outboard sides of the driver and front passenger seatbacks, and the rear seat side airbags are in the outboard sides of the rear seatbacks (some gas models; PHEV). The manuals say not to place luggage or other objects under the front seats, or under rear seats with in-seat side airbags, because components essential to the restraint system could be damaged.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals warn that objects under the seats could damage essential restraint system components. Do not cut, pry or probe the seats, or touch wiring under them. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the outboard side of each seatback with a light; do not press, cut or probe the cover.",
+        "Look under each front seat from the footwell and from behind; do not reach in or move wiring.",
+        "Note any loose object under a front seat."
+      ],
+      "anomalyIndicators": [
+        "Seat cover seams opened, re-stitched or glued",
+        "Non-factory wiring or objects under a front seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Mazda CX-90 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90/2024-cx-90-vehicle-owners-manual.pdf",
+        "reference": "SRS Air Bags, pp. 3-5, 3-9",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90/2025-cx-90-owners-manual.pdf",
+          "reference": "SRS Air Bags, pp. 3-5, 3-6, 3-9",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90/2026-cx-90-owners-manual.pdf",
+          "reference": "SRS Air Bags, pp. 3-5, 3-6, 3-9",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90-phev/2024-cx-90-phev-owners-manual.pdf",
+          "reference": "SRS Air Bags, pp. 3-5, 3-9",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90-phev/2025-cx-90-phev-owners-manual.pdf",
+          "reference": "SRS Air Bags, pp. 3-5, 3-9",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90-phev/2026-cx-90-phev-owners-manual.pdf",
+          "reference": "SRS Air Bags, pp. 3-6, 3-11",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx90-curtain-airbags",
+      "title": "Pillars and roof edges: curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin sides",
+        "Front and rear pillars",
+        "Roof edge along both sides"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "Curtain airbags, pillars"
+      },
+      "brief": "In the front and rear pillars and along the roof edge, on both sides.",
+      "summary": "The curtain airbags are stored in the front pillars, the side edges of the roof and the rear pillars, on both sides. The one on the side that is hit inflates in a side impact.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry the pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillar trim and the headliner edge on both sides with a light.",
+        "Compare the left and right sides for gaps.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Pillar trim and headliner edge seated evenly on both sides"
+      ],
+      "anomalyIndicators": [
+        "Pried, gapped or re-glued trim seams",
+        "Objects attached to the pillars or the roof edge"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Mazda CX-90 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90/2024-cx-90-vehicle-owners-manual.pdf",
+        "reference": "SRS Air Bags, pp. 3-5, 3-6",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90/2025-cx-90-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90/2026-cx-90-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90-phev/2024-cx-90-phev-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90-phev/2025-cx-90-phev-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90-phev/2026-cx-90-phev-owners-manual.pdf",
+          "reference": "SRS Air Bags, pp. 3-6, 3-7",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx90-12v-battery",
+      "title": "12-volt battery under a cover in the cowl grille (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Cowl grille",
+        "Under the hole cover and battery cover"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12V battery, cowl grille"
+      },
+      "brief": "In the engine compartment, under a hole cover in the cowl grille.",
+      "summary": "The manuals label the lead-acid battery in the engine compartment. It sits under a hole cover that fits into the cowl grille, and a battery cover.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals warn that battery fluid contains sulfuric acid and that hydrogen gas from the battery could ignite, and that engine compartment parts can become very hot. On the PHEV, treat orange cables as live. Look only.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the hood open, find the hole cover in the cowl grille.",
+        "Look only: leave the hole cover, the battery cover and the cables alone.",
+        "Note any wiring or objects around the cowl grille that look non-factory."
+      ],
+      "anomalyIndicators": [
+        "Hole cover missing or not seated in the cowl grille",
+        "Non-factory wiring at the cowl grille"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Mazda CX-90 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90/2024-cx-90-vehicle-owners-manual.pdf",
+        "reference": "Engine Compartment Inspection, pp. 9-14, 9-20, 9-24, 9-25; Specifications, p. 10-63",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90/2025-cx-90-owners-manual.pdf",
+          "reference": "Engine Compartment Inspection, pp. 9-14, 9-20, 9-24, 9-25; Specifications, p. 10-63",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90/2026-cx-90-owners-manual.pdf",
+          "reference": "Engine Compartment Inspection, pp. 9-17, 9-23, 9-27, 9-28; Specifications, p. 10-63",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90-phev/2024-cx-90-phev-owners-manual.pdf",
+          "reference": "Engine Compartment Inspection, pp. 9-9, 9-14, 9-18, 9-19, 9-20",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90-phev/2025-cx-90-phev-owners-manual.pdf",
+          "reference": "Engine Compartment Inspection, pp. 9-9, 9-14, 9-18, 9-19, 9-20",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90-phev/2026-cx-90-phev-owners-manual.pdf",
+          "reference": "Engine Compartment Inspection, pp. 9-8, 9-12, 9-19, 9-20, 9-21",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2024 to present CX-90 PHEV Quick Reference Guide (RSEN-KKUPW-A)",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://s3.amazonaws.com/tsd.mazdausa.com/MazdaServiceInfo/Rescue_Manuals/2024_CX90PHEV_Quick_Ref_Guide.pdf",
+          "reference": "Stored energy / liquids / gases / solids, p. 3",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx90-phev-hv-battery-underbody",
+      "title": "PHEV high-voltage battery under the floor (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the vehicle floor, outside the cabin",
+        "High-voltage battery"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Under the vehicle floor, outside the cabin. Look only.",
+      "summary": "Mazda's rescue manual places the high-voltage battery underneath the vehicle floor, outside the cabin. Its service alerts for the 2024–2025 CX-90 agree and add that the undercover reaches well down. The CX-90 PHEV rescue sheet lists a 355-volt lithium-ion battery. The manuals place a service plug in the battery and say not to touch it.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Mazda's rescue sheet says the battery cover must never be breached or removed, and its rescue manual says to avoid touching, cutting or breaching orange high-voltage cables and components. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the underbody of every CX-90 PHEV as high voltage.",
+        "Look at the underside from a distance with a light; do not touch, pry or probe the undercover, the battery or orange cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Undercover cut, dented or held with non-factory fasteners",
+        "Orange cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "CX-90 PHEV"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Mazda Rescue Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://s3.amazonaws.com/tsd.mazdausa.com/MazdaServiceInfo/Rescue_Manuals/Mazda_EV_PHEV_Rescue_Manual.pdf",
+        "reference": "High voltage battery, p. 45; High voltage precautions, p. 44",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2024 to present CX-90 PHEV Quick Reference Guide (RSEN-KKUPW-A)",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://s3.amazonaws.com/tsd.mazdausa.com/MazdaServiceInfo/Rescue_Manuals/2024_CX90PHEV_Quick_Ref_Guide.pdf",
+          "reference": "Stored energy / liquids / gases / solids, p. 3",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Mazda service alert on battery maintenance, incl. 2024-2025 CX-90 (NHTSA MC-11020036-0001)",
+          "publisher": "Mazda",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11020036-0001.pdf",
+          "reference": "Additional information for MX-30 EV and CX-90 PHEV, p. 2",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Mazda service alert on 2025 CX-70 and 2024-2025 CX-90 features (NHTSA MC-11019162-0001)",
+          "publisher": "Mazda",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11019162-0001.pdf",
+          "reference": "PHEV interfere with flat lift, p. 12",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2024/cx-90-phev/2024-cx-90-phev-owners-manual.pdf",
+          "reference": "e-SKYACTIV PHEV, p. 5-20",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-90-phev/2025-cx-90-phev-owners-manual.pdf",
+          "reference": "e-SKYACTIV PHEV, p. 5-20",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-90 PHEV Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-90-phev/2026-cx-90-phev-owners-manual.pdf",
+          "reference": "e-SKYACTIV PHEV, p. 5-19",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx90-m-hybrid-48v-battery",
+      "title": "Inline-6 M Hybrid Boost 48-volt battery under the vehicle (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Driver's side of the underbody",
+        "M Hybrid Boost battery"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "driver",
+        "label": "48V M Hybrid battery"
+      },
+      "brief": "Under the vehicle, on the driver's side. Look only.",
+      "summary": "Mazda's 2025 service alert places the lithium-ion M Hybrid Boost battery of the inline-6 CX-90 under the vehicle on the driver's side. Another alert lists it as a 48-volt lithium-ion pack and allows no inner service on it. Mazda's rescue manual places M Hybrid batteries underneath the vehicle floor, outside the cabin.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Mazda lists this 48-volt pack under its high-voltage battery service cautions. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the driver's side of the underbody from a distance with a light.",
+        "Do not touch, pry or probe the battery, its covers or its cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Covers with tool marks or non-factory fasteners",
+        "Cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2024,
+          "end": 2025
+        },
+        "trimNote": "Inline-6 with M Hybrid Boost"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Mazda service alert on battery maintenance, incl. 2024-2025 CX-90 (NHTSA MC-11020036-0001)",
+        "publisher": "Mazda",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11020036-0001.pdf",
+        "reference": "Applicable models, p. 1; Additional information for CX-90/CX-70 inline6 with M Hybrid, p. 4",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Mazda service alert on 2025 CX-70 and 2024-2025 CX-90 features (NHTSA MC-11019162-0001)",
+          "publisher": "Mazda",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11019162-0001.pdf",
+          "reference": "Mazda M Hybrid Boost, p. 8; High Voltage Battery Service Cautions, p. 9",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Mazda Rescue Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://s3.amazonaws.com/tsd.mazdausa.com/MazdaServiceInfo/Rescue_Manuals/Mazda_EV_PHEV_Rescue_Manual.pdf",
+          "reference": "Mazda M Hybrid battery, p. 56",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx90-phev-backup-battery",
+      "title": "PHEV backup 12-volt battery under the passenger-side foot support (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Passenger-side foot support",
+        "Backup Power Supply battery"
+      ],
+      "pin": {
+        "area": "front_footwell",
+        "side": "passenger",
+        "label": "Backup 12V battery"
+      },
+      "brief": "Under the passenger-side foot support. Look only.",
+      "summary": "PHEV models have a 12-volt sub battery that backs up several systems when the main battery stops supplying them. Mazda's 2025 service alert places this Backup Power Supply battery under the passenger-side foot support.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the passenger-side foot support and its edges.",
+        "Look only: leave the foot support and the battery in place.",
+        "Note carpet or trim that has been lifted, cut or re-fastened."
+      ],
+      "anomalyIndicators": [
+        "Foot support loose or held with non-factory fasteners",
+        "Non-factory wiring running under the foot support"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2024,
+          "end": 2025
+        },
+        "trimNote": "CX-90 PHEV"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Mazda service alert on 2025 CX-70 and 2024-2025 CX-90 features (NHTSA MC-11019162-0001)",
+        "publisher": "Mazda",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11019162-0001.pdf",
+        "reference": "Applicable models, p. 1; Back Up Sub Battery for e-SKYACTIV PHEV, p. 11",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Mazda service alert on battery maintenance, incl. 2024-2025 CX-90 (NHTSA MC-11020036-0001)",
+          "publisher": "Mazda",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11020036-0001.pdf",
+          "reference": "Additional information for MX-30 EV and CX-90 PHEV, p. 2",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
