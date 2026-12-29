@@ -477,7 +477,7 @@ search: {
 }                              // fallback for a multi-word query with no match: "OR", make and baseline entries only
 ```
 
-Scores are weighted by kind (`vehicle` 1.4, ×1.5 when the year matches; `model` 1; `make` 0.9; `baseline` 0.8). An entry found by several of the searches keeps its best score. A model entry is dropped when one of its profiles is already listed. At most 8 results are returned.
+Scores are weighted by kind (`vehicle` 1.4, ×1.5 when the year matches; `model` 1; `make` 0.9; `baseline` 0.8). An entry found by several of the searches keeps its best score. Generations of one model share the model's best score, and the newest is listed first. A model entry is dropped when one of its profiles is already listed. At most 8 results are returned.
 
 ### 8.4 Delivery
 

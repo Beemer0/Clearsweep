@@ -147,6 +147,18 @@ describe("browseData", () => {
     expect(unlisted).toEqual([]);
   });
 
+  it("lists the newest generation of a model first", () => {
+    const next = makeVehicle({
+      id: "example-make/example-model/2025-present-gen4",
+      generation: { label: "4th generation", yearStart: 2025, yearEnd: null },
+    });
+    const tree = withFile(makeValidTree(), "vehicles/example-make/example-model/2025-present-gen4.json", next);
+    const { content, errors } = validateContent(tree);
+    if (content === null) throw new Error(`fixture invalid: ${JSON.stringify(errors)}`);
+
+    expect(browseData(buildCatalog(content)).vehicles.map(({ years }) => years)).toEqual(["2025–now", "2019–2024"]);
+  });
+
   it("accounts for every committed registry model once: a page, or no page yet", () => {
     const catalog = getCatalog();
     const { vehicles, unlisted } = browseData(catalog);

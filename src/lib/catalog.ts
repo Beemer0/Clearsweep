@@ -95,6 +95,10 @@ function registryModels(content: ContentSet): CatalogModel[] {
   );
 }
 
+const byNameThenNewest = (a: ProfileEntry, b: ProfileEntry) =>
+  `${a.makeName} ${a.modelName}`.localeCompare(`${b.makeName} ${b.modelName}`) ||
+  b.profile.generation.yearStart - a.profile.generation.yearStart;
+
 export function buildCatalog(content: ContentSet): Catalog {
   const byId = new Map(content.baselines.map((file) => [file.data.id, file.data]));
   const baselines = BASELINE_IDS.flatMap((id) => {
@@ -104,7 +108,7 @@ export function buildCatalog(content: ContentSet): Catalog {
   return {
     profiles: content.vehicles
       .map((file) => profileEntry(content, file.data))
-      .sort((a, b) => `${a.makeName} ${a.modelName}`.localeCompare(`${b.makeName} ${b.modelName}`)),
+      .sort(byNameThenNewest),
     baselines,
     models: registryModels(content),
     search: buildSearchDataset(content),

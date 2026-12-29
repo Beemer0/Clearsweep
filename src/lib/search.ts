@@ -96,6 +96,17 @@ function dropCoveredModels(hits: readonly SearchHit[]): SearchHit[] {
   return hits.filter((hit) => hit.doc.kind !== "model" || hit.yearNote !== null || !vehicleKeys.has(hit.doc.keys));
 }
 
+/**
+ * Best match first. Generations of one model that match the same words differ in score only by the
+ * length of their labels, so they share the model's best score and the newest comes first.
+ */
+function bestFirst(hits: readonly SearchHit[]): SearchHit[] {
+  const vehicles = hits.filter((hit) => hit.doc.kind === "vehicle");
+  const bestOfModel = mergeBest(vehicles.map((hit) => new Map([[hit.doc.keys, hit.score]])));
+  const scoreOf = (hit: SearchHit) => (hit.doc.kind === "vehicle" ? (bestOfModel.get(hit.doc.keys) ?? hit.score) : hit.score);
+  return [...hits].sort((a, b) => scoreOf(b) - scoreOf(a) || (b.doc.yearStart ?? 0) - (a.doc.yearStart ?? 0));
+}
+
 /** Every word the catalog indexes, normalized as the index normalizes them. */
 function vocabularyOf(docs: readonly SearchDoc[]): readonly string[] {
   const tokenize = MiniSearch.getDefault("tokenize") as (text: string) => string[];
@@ -230,7 +241,7 @@ export function createCatalogSearch(dataset: SearchDataset): CatalogSearch {
         const score = doc === undefined ? null : rank(doc, matchScore, query.year);
         return doc === undefined || score === null ? [] : [{ doc, score, yearNote: yearNoteFor(doc, query.year) }];
       });
-      const ordered = dropCoveredModels(hits).sort((a, b) => b.score - a.score).slice(0, limit);
+      const ordered = bestFirst(dropCoveredModels(hits)).slice(0, limit);
       return { query, hits: ordered, hasProfileMatch: ordered.some((hit) => hit.doc.kind === "vehicle") };
     },
   };

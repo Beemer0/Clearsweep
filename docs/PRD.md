@@ -114,6 +114,7 @@ Each requirement lists its acceptance criteria (AC).
 - AC: A 4-digit model year in the query (`2019 crv`) narrows results to the generation covering that year, or says there is no page for that year.
 - AC: Tolerates one typo in words of 5+ characters (`silverdo` finds Silverado).
 - AC: Results update within 50 ms of a keystroke on a mid-range phone once the index is loaded. The search data ships inside the home page (built at build time), so it works offline with the page.
+- AC: Generations of one model are listed newest first, in the results and in the home page lists.
 - AC: Each result is one line: a vehicle with its years, a model with "No page yet." and the typical layout, a make with its number of models, or a body-type guide.
 - AC: With text in the box, a Clear button (at least 44 px) empties it and returns focus to it. Down and Up move a visible highlight through the results that can be chosen (wrapping at both ends, announced through the box's `aria-activedescendant` and the status line); Enter chooses the highlighted result, or the first one when none is highlighted. Typing and Escape drop the highlight.
 - AC: Text typed before the page's script has loaded is kept and searched.
