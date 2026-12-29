@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "gmc/savana/2003-present-gmt610",
+  "make": "gmc",
+  "model": "savana",
+  "generation": {
+    "label": "2003–present (GMT 610)",
+    "code": "GMT610",
+    "yearStart": 2003,
+    "yearEnd": null
+  },
+  "bodyType": "cargo_van",
+  "powertrains": [
+    "ICE"
+  ],
+  "platformId": "gm-express-savana-2003",
+  "identitySources": [
+    {
+      "type": "oem_service_manual",
+      "title": "G Van (GMT 600) 2002 body builder manual",
+      "publisher": "General Motors (GM Upfitter)",
+      "url": "https://www.gmupfitter.com/wp-content/uploads/2021/05/2002_LD_GVan.pdf",
+      "reference": "p. 1: G Van (GMT 600) 2002, the code before GMT 610",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "G/H Van (GMT 610) 2003 body builder manual",
+      "publisher": "General Motors (GM Upfitter)",
+      "url": "https://www.gmupfitter.com/wp-content/uploads/2021/05/2003_LD_GHVan.pdf",
+      "reference": "p. 1: G/H Van (GMT 610) 2003",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "G/H Van 2013 body builder manual",
+      "publisher": "General Motors (GM Upfitter)",
+      "url": "https://www.gmupfitter.com/wp-content/uploads/2021/07/2013_GH_Van_060116b.pdf",
+      "reference": "Battery box drawings, pp. 65–66: GMT610",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "2027 GMT610 body builder manual (revised August 2026)",
+      "publisher": "General Motors (GM Upfitter)",
+      "url": "https://www.gmupfitter.com/wp-content/uploads/2026/09/MY2027-GMT610-BBM-Converted_1-9.16.26.pdf",
+      "reference": "p. 1: 2027 GMT610, revised August 2026",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2003 GMC Savana Owner Manual",
+      "publisher": "General Motors Corporation",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03Svan.pdf",
+      "reference": "Cover: 2003 model year",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Savana Owner's Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/savana/27_GMC_Savana_OM_en_US_U_86403341B_2026NOV19_2P.pdf",
+      "reference": "Cover: 2027 model year; Engine Specifications, p. 233: 4.3L V6 (LV1), 6.6L V8 (L8T)",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [],
+  "lastReviewed": "2026-12-29"
+}

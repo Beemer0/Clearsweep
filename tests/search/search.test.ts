@@ -152,7 +152,7 @@ describe("alias search", () => {
     ["f-350", SUPER_DUTY_2023],
     ["transit van", TRANSIT_NA],
     ["transit connect", "vehicle:ford/transit-connect/2014-2023-chc"],
-    ["savana van", "model:gmc/savana"],
+    ["savana van", "vehicle:gmc/savana/2003-present-gmt610"],
     ["sierra", SIERRA_2019],
     ["sierra 2500", SIERRA_HD_2020],
     ["hrv", "vehicle:honda/hr-v/2023-present-gen2"],
