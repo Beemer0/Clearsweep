@@ -1,0 +1,1146 @@
+{
+  "schemaVersion": 3,
+  "id": "hyundai/sonata/2020-present-gen8",
+  "make": "hyundai",
+  "model": "sonata",
+  "generation": {
+    "label": "8th generation, 2020–present (gas and Hybrid; refreshed for 2024)",
+    "yearStart": 2020,
+    "yearEnd": null
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "New 2020 Hyundai Sonata Makes Its North American Debut at the New York International Auto Show (via PR Newswire)",
+      "publisher": "Hyundai Motor America",
+      "url": "https://www.prnewswire.com/news-releases/new-2020-hyundai-sonata-makes-its-north-american-debut-at-the-new-york-international-auto-show-300832095.html",
+      "reference": "Apr. 17, 2019: eighth-generation 2020 Sonata; 2.5 GDI and 1.6 T-GDI gasoline engines",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "New 2020 Segment-Busting Hyundai Sonata Hybrid Makes North American Debut at Chicago Auto Show (via PR Newswire)",
+      "publisher": "Hyundai Motor America",
+      "url": "https://www.prnewswire.com/news-releases/new-2020-segment-busting-hyundai-sonata-hybrid-makes-north-american-debut-at-chicago-auto-show-301000119.html",
+      "reference": "Feb. 6, 2020: new 2020 Sonata Hybrid, first shown in North America",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Hyundai Motor America Announces Pricing for 2024 Sonata (via PR Newswire)",
+      "publisher": "Hyundai Motor America",
+      "url": "https://www.prnewswire.com/news-releases/hyundai-motor-america-announces-pricing-for-2024-sonata-including-new-htrac-all-wheel-drive-model-302007266.html",
+      "reference": "Dec. 6, 2023: 2024 Sonata with refreshed exterior and interior; 2024 Sonata Hybrid",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Hyundai Announces 2027 Model Year Changes (via PR Newswire)",
+      "publisher": "Hyundai Motor America",
+      "url": "https://www.prnewswire.com/news-releases/hyundai-announces-2027-model-year-changes-302935909.html",
+      "reference": "2027 Sonata (ICE, HEV, N Line): carryover model, no changes",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "son-trunk-underfloor",
+      "title": "Trunk compartment under the luggage box cover (jack, tools and spare)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the luggage box cover",
+        "Jack, tools and spare tire compartment"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
+      "brief": "Lift the luggage box cover. Some have a tire mobility kit instead of a spare.",
+      "summary": "The gas manuals and the 2020 Hybrid manual store the jack, jack handle and wheel lug nut wrench in the trunk under the luggage box cover, with the spare tire held by a winged hold-down bolt (if equipped, from 2024 and on the Hybrid). The 2024 and 2027 Hybrid manuals describe a tire mobility kit instead and do not say where it is stored.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the luggage box cover.",
+        "Light the compartment and look before reaching in; check under and around the spare or the kit.",
+        "Lower the cover and check that it sits flat."
+      ],
+      "normalIndicators": [
+        "Jack, jack handle, lug nut wrench and spare (or mobility kit) in place"
+      ],
+      "anomalyIndicators": [
+        "Compartment shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Sonata Owner's Manual (DN8)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2021/en_US",
+        "reference": "If you have a flat tire (with spare tire): Jack and tools, p. 7-12",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2020/en_US",
+          "reference": "If you have a flat tire (with spare tire): Jack and tools, p. 7-14",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2024/en_US",
+          "reference": "If you have a flat tire (with spare tire): Jack and tools, p. 8-13",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2027/en_US",
+          "reference": "If you have a flat tire (with spare tire): Jack and tools, p. 8-13",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2024/en_US",
+          "reference": "If you have a flat tire (with Tire Mobility Kit), p. 8-15",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2027/en_US",
+          "reference": "If you have a flat tire (with Tire Mobility Kit), p. 8-15",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "son-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Center console storage"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Older manuals: hold the latch and lift the lid. From 2024: press the button.",
+      "summary": "To open the center console storage, grab and hold the latch on the armrest, then lift the lid (2021 gas and 2020 Hybrid manuals), or press the button (2024 and 2027 manuals).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Hold the latch on the armrest and lift the lid, or press the button (2024 and later).",
+        "Light the storage and look at its floor and walls before reaching in."
+      ],
+      "normalIndicators": [],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Sonata Owner's Manual (DN8)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2021/en_US",
+        "reference": "Center console storage, p. 5-148",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2020/en_US",
+          "reference": "Center console storage, p. 5-118",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2024/en_US",
+          "reference": "Center console storage, p. 5-92",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2024/en_US",
+          "reference": "Center console storage, p. 5-96",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2027/en_US",
+          "reference": "Center console storage, p. 5-103",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2027/en_US",
+          "reference": "Center console storage, p. 5-97",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "son-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the lever.",
+      "summary": "To open the glove box, pull the lever. The manuals describe no lock. The passenger's front airbag is in the front panel pad above the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger's airbag is in the passenger's side front panel pad, above the glove box. Do not pry or probe that panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever to open.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the panel above the glove box."
+      ],
+      "normalIndicators": [],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Sonata Owner's Manual (DN8)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2021/en_US",
+        "reference": "Glove box, p. 5-148; Where are the airbags?, p. 3-39",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2020/en_US",
+          "reference": "Glove box, p. 5-118; Where are the airbags?, p. 3-39",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2024/en_US",
+          "reference": "Glove box, p. 5-92; Where are the airbags?, p. 3-38",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2024/en_US",
+          "reference": "Glove box, p. 5-96; Where are the airbags?, p. 3-40",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2027/en_US",
+          "reference": "Glove box, p. 5-103; Where are the airbags?, p. 3-40",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2027/en_US",
+          "reference": "Glove box, p. 5-97; Where are the airbags?, p. 3-41",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "son-cabin-air-filter",
+      "title": "Cabin air filter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box, released at both sides",
+        "Cabin air filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Cabin filter, glove box"
+      },
+      "brief": "Open the glove box and press in both sides to reach the cover behind it.",
+      "summary": "The manuals place the cabin air filter behind the glove box. With the support rod removed, pressing in both sides of the glove box releases it. The filter cover behind it has a lock on its right side. The passenger's front airbag is in the front panel pad above the glove box, on the passenger's side.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger's airbag is in the passenger's side front panel pad, above the glove box. Do not probe, pull or unplug anything behind the lowered glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box and remove the support rod.",
+        "Press in both sides of the glove box so that it releases.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "To see the filter, press the lock on the right side of the cover and take the cover off.",
+        "Reverse the steps, then check that the glove box closes normally."
+      ],
+      "normalIndicators": [
+        "Filter cover closed and locked"
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing, broken or held with non-factory fasteners",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Sonata Owner's Manual (DN8)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2021/en_US",
+        "reference": "Climate control: system maintenance, p. 5-129; Cabin air filter replacement, p. 8-36; Where are the airbags?, p. 3-39",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2020/en_US",
+          "reference": "Climate control: system maintenance, p. 5-111; Cabin air filter replacement, p. 8-23; Where are the airbags?, p. 3-39",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2024/en_US",
+          "reference": "Climate control: system maintenance, p. 5-84; Cabin air filter replacement, pp. 9-28 to 9-29; Where are the airbags?, p. 3-38",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2024/en_US",
+          "reference": "Climate control: system maintenance, p. 5-88; Cabin air filter replacement, p. 9-25; Where are the airbags?, p. 3-40",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2027/en_US",
+          "reference": "Climate control: system maintenance, p. 5-84; Cabin air filter replacement, pp. 9-28 to 9-29; Where are the airbags?, p. 3-40",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2027/en_US",
+          "reference": "Climate control: system maintenance, p. 5-89; Cabin air filter replacement, p. 9-25; Where are the airbags?, p. 3-41",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "son-driver-side-fuse-panel",
+      "title": "Fuse panel in the driver's side panel bolster",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Driver's side",
+        "Fuse panel cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse panel"
+      },
+      "brief": "In the driver's side panel bolster, behind a cover.",
+      "summary": "The manuals place one of the vehicle's fuse panels in the driver's side panel bolster, behind a fuse panel cover that carries the fuse label on its inside. The driver's side lower crash pad, below the steering wheel, holds an airbag.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "An airbag is in the driver's side lower crash pad, below the steering wheel. Do not pry or probe the lower crash pad, and leave the fuses in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the driver's side of the instrument panel and find the fuse panel cover.",
+        "Open the cover and look at the fuses and wiring without moving them.",
+        "Close the cover and check that it sits flush."
+      ],
+      "normalIndicators": [
+        "Fuse label on the inside of the cover"
+      ],
+      "anomalyIndicators": [
+        "Added or spliced wiring near the fuses",
+        "Cover missing, broken or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Sonata Owner's Manual (DN8)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2021/en_US",
+        "reference": "Fuses, p. 8-56; Instrument panel fuse replacement, p. 8-57; Where are the airbags?, p. 3-39",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2020/en_US",
+          "reference": "Fuses, p. 8-38; Instrument panel fuse replacement, p. 8-39; Where are the airbags?, p. 3-39",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2024/en_US",
+          "reference": "Fuses, p. 9-47; Instrument panel fuse replacement, p. 9-48; Where are the airbags?, p. 3-38",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2024/en_US",
+          "reference": "Fuses, p. 9-43; Instrument panel fuse replacement, p. 9-44; Where are the airbags?, p. 3-40",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2027/en_US",
+          "reference": "Fuses, p. 9-47; Instrument panel fuse replacement, p. 9-48; Where are the airbags?, p. 3-40",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2027/en_US",
+          "reference": "Fuses, p. 9-43; Instrument panel fuse replacement, p. 9-44; Where are the airbags?, p. 3-41",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "son-rear-seat-trunk-opening",
+      "title": "Fold-down rear seatbacks and the opening to the trunk",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear seat",
+        "Folding seatbacks",
+        "Opening to the trunk"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Fold-down rear seat"
+      },
+      "brief": "Pull the seatback folding lever inside the trunk, then fold the seatback forward.",
+      "summary": "The rear seatbacks fold forward to carry long items or enlarge the luggage space. The manuals have you open the trunk and pull a seatback folding lever there. Side airbags are in the outboard rear seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals place side airbags in the outboard rear seats. Do not probe the seatbacks.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk, pull the seatback folding lever and fold the seatback forward.",
+        "Light the opening and the back of each seatback, and look before reaching in.",
+        "Raise the seatback until it locks in place."
+      ],
+      "normalIndicators": [
+        "Seatback locks firmly in place"
+      ],
+      "anomalyIndicators": [
+        "Seatback that will not lock",
+        "Seatback panel loose, cut or re-glued"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Sonata Owner's Manual (DN8)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2021/en_US",
+        "reference": "Folding the rear seat, p. 3-10; Side airbags, p. 3-40",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2020/en_US",
+          "reference": "Folding the rear seat, p. 3-10; Side airbags, p. 3-40",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2024/en_US",
+          "reference": "Folding the rear seat, p. 3-11; Side airbags, p. 3-39",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2024/en_US",
+          "reference": "Folding the rear seat, p. 3-11; Side airbags, p. 3-41",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2027/en_US",
+          "reference": "Folding the rear seat, p. 3-11; Side airbags, p. 3-41",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2027/en_US",
+          "reference": "Folding the rear seat, p. 3-11; Side airbags, p. 3-42",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "son-hybrid-hv-battery",
+      "title": "Hybrid high-voltage battery under the rear seats (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Under the rear seats",
+        "High-voltage battery and cooling duct"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Under the rear seats, with its cooling duct there too.",
+      "summary": "Hyundai's Sonata Hybrid manuals place the high-voltage battery under the rear seats. Its cooling duct is on the left side of the rear seats in the 2020 manual and below the center of the rear seat in the 2024 and 2027 manuals. The 12-volt battery is integrated into the high-voltage battery. The 2020 manual's duct warning calls it the battery located in the luggage compartment. Hyundai's emergency response guides say the battery is under the chassis.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Hyundai's 2024 guide tells responders to assume that any Sonata is a Hybrid. The manuals say never to touch orange or high-voltage-labeled components, wires, cables or connections, not to cover the cooling duct, and never to place liquids on or near it. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the rear seat area and the front of the trunk of a Sonata Hybrid as high voltage.",
+        "Light the rear seat base, the cooling duct and the trunk and look only; do not lift the seat cushion, probe the duct or touch orange cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [],
+      "anomalyIndicators": [
+        "Duct cover or seat-base trim with tool marks",
+        "Orange cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2020/en_US",
+        "reference": "Hybrid vehicle components, p. 1-23; Hybrid battery cooling duct, pp. 1-25 to 1-26; 12-volt battery, p. 7-4",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2024/en_US",
+          "reference": "Hybrid vehicle components, pp. 1-29 to 1-30; Hybrid battery cooling duct, p. 1-33; 12-volt battery, p. 8-4",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2027/en_US",
+          "reference": "Hybrid vehicle components, pp. 1-29 to 1-30; Hybrid battery cooling duct, p. 1-33; 12-volt battery, p. 8-4",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Sonata Hybrid Emergency Response Guide (NHTSA listing: 2020)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/erg/HYUNDAI/EmergencyResponseGuide_Hyundai-Sonata_Hybrid-2020.pdf",
+          "reference": "5.1 High voltage system, p. 16",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Sonata Hybrid Emergency Response Guide (NHTSA listing: 2024)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/erg/HYUNDAI/EmergencyResponseGuide-Hyundai-Sonata_Hybrid-2024.pdf",
+          "reference": "5.1 High voltage system, p. 13; 1. Identification / recognition, p. 2",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Sonata Hybrid 2020+ Emergency Response Quick Reference Guide (KMH-DN8 HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/erg/HYUNDAI/RescueSheet-Hyundai-Sonata_Hybrid-2020.pdf",
+          "reference": "Component drawing, p. 1",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Sonata Hybrid 2024+ Emergency Response Quick Reference Guide (KMH-DN8PE HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/erg/HYUNDAI-MOTOR-COMPANY/RescueSheet-Hyundai-SonataHybrid-MY2024-2027.pdf",
+          "reference": "Component drawing, p. 1",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "son-hybrid-engine-compartment-hv",
+      "title": "Hybrid engine compartment: high-voltage parts and orange cables (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Engine compartment"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "The power control unit, drive motor and orange cables are in the engine compartment.",
+      "summary": "The Hybrid manuals place the HPCU (Hybrid Power Control Unit) and the drive motor in the engine compartment; the 2024 and 2027 manuals also place the high-voltage cut-off switch there. Hyundai's emergency response guides say orange high-voltage cables are in the motor compartment, under a plastic cover marked \"HEV\" (2020 guide) or \"Hybrid\" (2024 guide).",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say never to touch orange or high-voltage-labeled components or the HPCU, and warn of a hot engine and radiator. The 2024 and 2027 manuals say never to touch the high-voltage cut-off switch. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the engine compartment of a Sonata Hybrid as high voltage.",
+        "With the hood open, look with a light only; do not touch orange cables, connectors, the HPCU or the cut-off switch.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Plastic cover marked \"HEV\" or \"Hybrid\" in place"
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Non-factory wiring, tape or containers in the engine compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2020/en_US",
+        "reference": "Hybrid vehicle components, p. 1-23; Engine coolant, p. 8-17",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2024/en_US",
+          "reference": "Hybrid vehicle components, pp. 1-29 to 1-30, 1-32; High voltage cut-off switch, p. 1-32; Engine coolant, p. 9-19",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2027/en_US",
+          "reference": "Hybrid vehicle components, pp. 1-29 to 1-30, 1-32; High voltage cut-off switch, p. 1-32; Engine coolant, p. 9-19",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Sonata Hybrid Emergency Response Guide (NHTSA listing: 2020)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/erg/HYUNDAI/EmergencyResponseGuide_Hyundai-Sonata_Hybrid-2020.pdf",
+          "reference": "1.1 Identifying a Sonata HEV, p. 4",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Sonata Hybrid Emergency Response Guide (NHTSA listing: 2024)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/erg/HYUNDAI/EmergencyResponseGuide-Hyundai-Sonata_Hybrid-2024.pdf",
+          "reference": "1.1 Identifying a Sonata Hybrid, p. 3",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "son-hybrid-underfloor-hv-cables",
+      "title": "Hybrid orange high-voltage cables under the floor (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the floor of the vehicle",
+        "Orange high-voltage cables"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage cables"
+      },
+      "brief": "Under the floor, from the high-voltage battery toward the front of the vehicle.",
+      "summary": "Hyundai's Sonata Hybrid emergency response guides say the high-voltage cabling is orange and runs under the floor of the vehicle. It connects the high-voltage battery to the HPCU, motor, LDC, inverter, A/C compressor and other high-voltage components toward the front.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The guides say never to touch the metal chassis, wires, cables, connectors or any electric components, and that exposed cables or wires may be visible inside or outside the vehicle. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the underbody of a Sonata Hybrid as high voltage.",
+        "Look at the underside from a distance with a light; do not touch orange cables, connectors or covers.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Underbody covers with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Sonata Hybrid Emergency Response Guide (NHTSA listing: 2020)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://static.nhtsa.gov/erg/HYUNDAI/EmergencyResponseGuide_Hyundai-Sonata_Hybrid-2020.pdf",
+        "reference": "5.2 High voltage orange cabling, p. 17; 1.1 Identifying a Sonata HEV, p. 4",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Sonata Hybrid Emergency Response Guide (NHTSA listing: 2024)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/erg/HYUNDAI/EmergencyResponseGuide-Hyundai-Sonata_Hybrid-2024.pdf",
+          "reference": "5.2 High voltage orange cabling, p. 14",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Sonata Hybrid 2020+ Emergency Response Quick Reference Guide (KMH-DN8 HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/erg/HYUNDAI/RescueSheet-Hyundai-Sonata_Hybrid-2020.pdf",
+          "reference": "Component drawing, p. 1",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Sonata Hybrid 2024+ Emergency Response Quick Reference Guide (KMH-DN8PE HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/erg/HYUNDAI-MOTOR-COMPANY/RescueSheet-Hyundai-SonataHybrid-MY2024-2027.pdf",
+          "reference": "Component drawing, p. 1",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "son-roof-rail-curtain-airbags",
+      "title": "Roof rails above the doors: curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin sides",
+        "Roof rails above the front and rear doors"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags"
+      },
+      "brief": "In the roof rails, above the front and rear doors.",
+      "summary": "The gas and Hybrid manuals place curtain airbags along both sides of the roof rails, above the front and rear doors. They say not to attach objects around the area where the airbag inflates, such as the door, side door glass, front and rear pillars and roof side rail.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry the headliner edge, pillar trim or door trim. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner edge, pillars and door trim on both sides with a light.",
+        "Check for anything attached to these areas.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Headliner edge and pillar trim seated evenly on both sides"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or door glass",
+        "Pried, gapped or re-glued trim seams"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Sonata Owner's Manual (DN8)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2021/en_US",
+        "reference": "Curtain airbags, p. 3-41; Curtain airbags: warning, p. 3-42",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2020/en_US",
+          "reference": "Curtain airbags, p. 3-41; Curtain airbags: warning, p. 3-42",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2024/en_US",
+          "reference": "Curtain airbags, p. 3-40; Curtain airbags: warning, p. 3-41",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2024/en_US",
+          "reference": "Curtain airbags, p. 3-42; Curtain airbags: warning, p. 3-43",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2027/en_US",
+          "reference": "Curtain airbags, p. 3-42; Curtain airbags: warning, p. 3-43",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2027/en_US",
+          "reference": "Curtain airbags, p. 3-43; Curtain airbags: warning, p. 3-44",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Sonata Hybrid Emergency Response Guide (NHTSA listing: 2020)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/erg/HYUNDAI/EmergencyResponseGuide_Hyundai-Sonata_Hybrid-2020.pdf",
+          "reference": "9.2 Airbag system, p. 29",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Sonata Hybrid Emergency Response Guide (NHTSA listing: 2024)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/erg/HYUNDAI/EmergencyResponseGuide-Hyundai-Sonata_Hybrid-2024.pdf",
+          "reference": "9.2 Airbag system, p. 24",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "son-seat-side-airbags",
+      "title": "Front and outboard rear seats: side airbags, and wiring under the front seats (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats and outboard rear seats",
+        "Seats, and the area under the front seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "rear_seat",
+        "side": "both",
+        "label": "Seat side airbags"
+      },
+      "brief": "A side airbag is in each front seat and in the outboard rear seats.",
+      "summary": "The manuals put a side airbag in each front seat and in the outboard rear seats. They say not to place items under the front seats, because that could interfere with the airbag system's sensing components and wiring harnesses.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to modify the front seats. Do not cut, pry or probe the seats, and do not pull or unplug wiring under them. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the sides of each seat with a light; do not press, cut or probe the cover.",
+        "Look under each front seat from the footwell and from behind; do not reach in or move wiring.",
+        "Note any loose object under a front seat."
+      ],
+      "normalIndicators": [
+        "Nothing stowed under the front seats"
+      ],
+      "anomalyIndicators": [
+        "Seat cover seams opened, re-stitched or glued",
+        "Non-factory wiring or objects under a front seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Sonata Owner's Manual (DN8)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2021/en_US",
+        "reference": "Side airbags, p. 3-40; Additional safety precautions, p. 3-57",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2020/en_US",
+          "reference": "Side airbags, p. 3-40; Additional safety precautions, p. 3-58",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2024/en_US",
+          "reference": "Side airbags, p. 3-39; Additional safety precautions, p. 3-55",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2024/en_US",
+          "reference": "Side airbags, p. 3-41; Additional safety precautions, p. 3-58",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2027/en_US",
+          "reference": "Side airbags, p. 3-41; Additional safety precautions, p. 3-58",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2027/en_US",
+          "reference": "Side airbags, p. 3-42; Additional safety precautions, p. 3-59",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "son-gas-engine-compartment-battery",
+      "title": "Battery and fuse panel in the engine compartment (gas; look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Engine compartment"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse panel"
+      },
+      "brief": "Under the hood on gas models. One of the fuse panels is there too.",
+      "summary": "The gas manuals show the battery and a fuse box in the engine compartment, and say one of the vehicle's fuse panels is there. On the Hybrid, the 12-volt battery is integrated into the high-voltage battery instead.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say the cooling fan's electric motor may continue to operate or start up when the engine is not running, and warn of a hot engine and radiator.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Let the engine cool, then open the hood as the owner's manual describes.",
+        "Light the battery, the fuse box and the space around them; keep hands and clothing away from the fan and do not touch the battery terminals.",
+        "Note any wiring, tape or container that is not factory."
+      ],
+      "normalIndicators": [],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery or fuse box",
+        "Tape or containers near the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Sonata Owner's Manual (DN8)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2021/en_US",
+        "reference": "Engine compartment, pp. 8-3 to 8-4; Fuses, p. 8-56; Engine coolant, pp. 8-30 to 8-31",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2024/en_US",
+          "reference": "Engine compartment, pp. 9-4 to 9-5; Fuses, p. 9-47; Engine coolant, p. 9-23",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Owner's Manual (DN8)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8/2027/en_US",
+          "reference": "Engine compartment, pp. 9-4 to 9-5; Fuses, p. 9-47; Engine coolant, p. 9-23",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2020/en_US",
+          "reference": "12-volt battery, p. 7-4",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Sonata Hybrid Owner's Manual (DN8HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/DN8HEV/2027/en_US",
+          "reference": "12-volt battery, p. 8-4",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
