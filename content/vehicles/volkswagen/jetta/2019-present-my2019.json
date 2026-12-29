@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 3,
+  "id": "volkswagen/jetta/2019-present-my2019",
+  "make": "volkswagen",
+  "model": "jetta",
+  "generation": {
+    "label": "2019–present (all-new for 2019; gas)",
+    "yearStart": 2019,
+    "yearEnd": null
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "The All-New 2019 Volkswagen Jetta (release)",
+      "publisher": "Volkswagen of America, Inc.",
+      "url": "https://media.vw.com/assets/documents/original/9302-2019JettaLongRelease.pdf",
+      "reference": "Apr. 9, 2018: the all-new 2019 Jetta, PDF p. 1; based on the MQB platform for the 2019 model year, PDF p. 2",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Jetta and Jetta GLI: Volkswagen's entry models continue to maximize value (release)",
+      "publisher": "Volkswagen of America, Inc.",
+      "url": "https://media.vw.com/assets/applications/original/20455-2027-jetta-gli-release-final-v2-1.pdf",
+      "reference": "Aug. 24, 2026: 2027 model, p. 1; turbocharged four-cylinder engine, p. 5",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "jet-fuse-box-compartment",
+      "title": "Pull-out compartment and fuse box left of the steering wheel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Left of and below the steering wheel",
+        "Pull-out compartment and fuse box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse box compartment"
+      },
+      "brief": "Press the detent lever and pull the small compartment door out. Fuse box behind it.",
+      "summary": "A Volkswagen technical tip places a pull-out compartment door to the left of and below the steering wheel. Pressing a detent lever releases it, and the fuse box is behind it. Volkswagen's 2019 Jetta training guide puts a relay and fuse panel in the same area, under the left side of the instrument cluster behind the storage compartment. The technical tip covers 2020 to 2022 vehicles with Car-Net 2.0.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the driver door and find the small compartment door to the left of and below the steering wheel.",
+        "Press the detent lever and pull the compartment door out.",
+        "Light the fuse box and the space around it and look before reaching in. Leave the fuses and wiring in place.",
+        "Put the compartment door back."
+      ],
+      "anomalyIndicators": [
+        "Added wiring, tape or devices around the fuse box",
+        "Compartment door loose, broken or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2022
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Self Study Program 890183: The 2019 Jetta Introduction",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10159425-0001.pdf",
+        "reference": "Onboard Network Locations (left side), p. 28",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Technical Tip 91-20-09TT, Transaction No. 2060342/5: Emergency Call Module J949",
+          "publisher": "Volkswagen Group of America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10207829-0001.pdf",
+          "reference": "Applicable Vehicles, p. 1; Service, Part 2 (driver side), p. 3",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jet-front-console-compartment",
+      "title": "Front center console storage compartment (USB connection)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Front storage compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Front console compartment"
+      },
+      "brief": "Storage compartment in the front center console, with a USB connection inside.",
+      "summary": "A Volkswagen infotainment service action places a USB connection in the storage compartment of the front center console. It covers 2021 and 2022 Jetta models and the 2021 Jetta GLI.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look into the front storage compartment of the center console with a light before reaching in.",
+        "Note anything plugged into the USB connection and leave it in place."
+      ],
+      "anomalyIndicators": [
+        "Added wiring at the USB connection",
+        "Compartment liner loose or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2022
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Service Action 91DC/91CZ/91Di: Infotainment System Software Update",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10208914-0001.pdf",
+        "reference": "Affected vehicles, p. 1; repair instruction, p. 9",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jet-armrest-storage",
+      "title": "Center armrest storage compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Front center armrest"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center armrest storage"
+      },
+      "brief": "Storage compartment in the front center armrest.",
+      "summary": "Volkswagen's 2019 Jetta training guide describes a front center armrest with a storage compartment and a center console capacity of 5.5 liters (1.4 gallons). Volkswagen Canada's 2019 buyer's guide lists a front center armrest with a storage tray.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the armrest compartment, light it and look before reaching in.",
+        "Look under the storage tray if one is fitted."
+      ],
+      "anomalyIndicators": [
+        "Floor of the compartment higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2019
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Self Study Program 890183: The 2019 Jetta Introduction",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10159425-0001.pdf",
+        "reference": "Outstanding Features, p. 2; Instrument Panel and Center Console, p. 7",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2019 Jetta Buyer's Guide",
+          "publisher": "Volkswagen Canada",
+          "url": "https://www.vw.ca/idhub/content/dam/onehub_pkw/importers/ca/2020/showroom/jetta/BuyersGuide_2019_Jetta.pdf",
+          "reference": "Trims and options, PDF p. 3",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jet-storage-console",
+      "title": "Storage console (charging port)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Storage console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Storage console"
+      },
+      "brief": "Storage console with a USB-C charging port.",
+      "summary": "Volkswagen's 2022, 2023 and 2024 releases list a charge-only USB-C port in the storage console, apart from the ports in the center stack.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look into the storage console with a light before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Floor of the console higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2024
+        },
+        "trimNote": "SEL and GLI, as the releases name them"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "2022 Volkswagen Jetta and Jetta GLI: Mid-cycle refresh adds style and content across the board (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/15530-2022JettaGLIrelease.pdf",
+        "reference": "USB-C ports, p. 6",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2023 Jetta and Jetta GLI: entry models continue to maximize value after mid-cycle refresh (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/16350-2023JettaGLIReleaseFinalv5RemoveDCC.pdf",
+          "reference": "USB-C ports, p. 5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2024 Jetta and Jetta GLI: Volkswagen's entry models continue to maximize value (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/17310-2024JettaGLIRelease91123FINAL.pdf",
+          "reference": "USB-C ports, p. 5",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jet-glove-compartment",
+      "title": "Glove compartment (electronics module inside)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove compartment"
+      },
+      "brief": "An infotainment control module is mounted in the glove compartment.",
+      "summary": "Volkswagen's 2019 Jetta training guide says the information electronics control module (J794), part of the infotainment system, is mounted in the glove compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove compartment, light it and look before reaching in.",
+        "Leave the control module and its wiring in place."
+      ],
+      "normalIndicators": [
+        "Electronics module mounted in the compartment"
+      ],
+      "anomalyIndicators": [
+        "Compartment walls cut or re-glued",
+        "Added wiring that does not lead to the module"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2019
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Self Study Program 890183: The 2019 Jetta Introduction",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10159425-0001.pdf",
+        "reference": "Modular Infotainment System (MIB), p. 46",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jet-overhead-compartment",
+      "title": "Overhead storage compartment (Canada, by trim)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead",
+        "Storage compartment"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead compartment"
+      },
+      "brief": "Overhead storage compartment, on the trims Volkswagen Canada names.",
+      "summary": "Volkswagen Canada's 2019, 2020, 2022 and 2023 buyer's guides list an overhead storage compartment on some trims. The 2021 guide does not list it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the overhead compartment and look in with a light."
+      ],
+      "anomalyIndicators": [
+        "Headliner or trim around the compartment loose or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2023
+        },
+        "trimNote": "Canada: Highline (2019, 2020); Comfortline and Highline (2022, 2023)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "2019 Jetta Buyer's Guide",
+        "publisher": "Volkswagen Canada",
+        "url": "https://www.vw.ca/idhub/content/dam/onehub_pkw/importers/ca/2020/showroom/jetta/BuyersGuide_2019_Jetta.pdf",
+        "reference": "Trims and options, PDF p. 3",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2020 Jetta Buyer's Guide",
+          "publisher": "Volkswagen Canada",
+          "url": "https://www.vw.ca/idhub/content/dam/onehub_pkw/importers/ca/2020/showroom/jetta/MY20jettabuyersguideEN.pdf",
+          "reference": "Trims and options, PDF p. 4",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Jetta Buyer's Guide",
+          "publisher": "Volkswagen Canada",
+          "url": "https://www.vw.ca/idhub/content/dam/onehub_pkw/importers/ca/2021/en/showroom/taos/VWC_Digital_BuyersGuide_2022_Jetta_PDF_EN%20(3).pdf",
+          "reference": "Trims and options, PDF p. 3",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Jetta Buyer's Guide",
+          "publisher": "Volkswagen Canada",
+          "url": "https://www.vw.ca/idhub/content/dam/onehub_pkw/importers/ca/2022/en/showroom/jetta-2023/buyers-guide/VWC_Digital_BuyersGuide_Jetta_Buyers%20Guide_PDF_EN.pdf",
+          "reference": "Trims and options, PDF p. 4",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jet-front-passenger-seat-sensor",
+      "title": "Front passenger seat: occupant detection sensor (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Occupant detection sensor"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Passenger seat, airbag parts"
+      },
+      "brief": "Look only: this seat has the sensor that sets the passenger airbag.",
+      "summary": "Volkswagen's 2019 Jetta training guide says all front passenger seat types have an occupant detection sensor, which changes the passenger airbag to active mode.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The training guide lists the seat sensor with the airbags as part of the occupant protection system. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the seat and under it with a light and mirror.",
+        "Do not press, probe or pull on the seat cushion, its cover or any wiring."
+      ],
+      "anomalyIndicators": [
+        "Seat cover cut, re-sewn or loose",
+        "Wiring at the seat loose, taped or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2019
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Self Study Program 890183: The 2019 Jetta Introduction",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10159425-0001.pdf",
+        "reference": "Passenger Side Front Seat, p. 9; Occupant Protection, p. 11",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jet-split-rear-seat",
+      "title": "Split-folding rear seats",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Rear seats",
+        "Folding seatbacks"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Split-folding rear seats"
+      },
+      "brief": "The rear seats fold down in two parts, split 60/40.",
+      "summary": "Volkswagen's 2019, 2023 and 2027 releases say 60/40 split-folding rear seats are standard.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Fold each part of the rear seat as the owner's manual describes.",
+        "Light the space behind it and look before reaching in.",
+        "Return the seat to its upright position."
+      ],
+      "anomalyIndicators": [
+        "Seatback that will not fold or sits out of line",
+        "Seatback panel loose or with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "The All-New 2019 Volkswagen Jetta (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/9302-2019JettaLongRelease.pdf",
+        "reference": "Interior, PDF p. 3",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2023 Jetta and Jetta GLI: entry models continue to maximize value after mid-cycle refresh (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/16350-2023JettaGLIReleaseFinalv5RemoveDCC.pdf",
+          "reference": "Interior, p. 3",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Jetta and Jetta GLI: Volkswagen's entry models continue to maximize value (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/20455-2027-jetta-gli-release-final-v2-1.pdf",
+          "reference": "Interior, p. 5",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jet-trunk-side-carpet",
+      "title": "Trunk sides behind the carpet (lid springs)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Trunk",
+        "Left and right sides",
+        "Behind the side carpet"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "both",
+        "label": "Behind the trunk carpet"
+      },
+      "brief": "Pull back the carpet at the side of the trunk. The lid springs are behind it.",
+      "summary": "A Volkswagen service action for certain 2019 models pulls back the carpet on the side of the luggage compartment to reach the trunk lid spring. It shows the left side and says the right side is similar.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The service action warns of injury: a trunk lid that is not supported or held open will fall on its own. Leave the trunk springs in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk lid and support it so it cannot fall.",
+        "Pull back the carpet at the side of the trunk.",
+        "Light the space and look before reaching in. Keep hands off the trunk spring.",
+        "Refit the carpet so it sits behind the trunk seal."
+      ],
+      "normalIndicators": [
+        "Carpet seated behind the trunk seal"
+      ],
+      "anomalyIndicators": [
+        "Carpet cut, re-glued or not seated behind the seal",
+        "Packed material behind the carpet"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2019
+        },
+        "trimNote": "Vehicles covered by service action 55K4"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Service Action 55K4: Trunk Springs",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10161713-0001.pdf",
+        "reference": "Certain 2019 Jetta, p. 1; Section B: left and right trunk springs, side carpet, p. 8",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
