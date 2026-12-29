@@ -1,0 +1,799 @@
+{
+  "schemaVersion": 3,
+  "id": "honda/passport/2026-present-gen4",
+  "make": "honda",
+  "model": "passport",
+  "generation": {
+    "label": "4th generation, 2026–present (refreshed for 2027)",
+    "yearStart": 2026,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2026 Honda Passport Sports True Rugged Design, Improved Off-Road Capability and V6 Power",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-a0290fb377b9a07ba1686b659103b2ce-all-new-2026-honda-passport-sports-true-rugged-design-improved-off-road-capability-and-v6-power-to-create-the-ultimate-honda-adventure-suv",
+      "reference": "Nov. 13, 2024: the all-new 2026 Passport; the fourth-generation Passport",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Honda Passport Press Kit",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-0f1944cc2145562a1a78d502be01164a-2026-honda-passport-press-kit",
+      "reference": "April 1, 2025: every 2026 Passport has a DOHC 3.5-liter V6 engine",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Refreshed 2027 Honda Passport TrailSport Starting to Arrive at Dealerships Now",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-5acd4d89f745189a21ef2396a50294b8-refreshed-2027-honda-passport-trailsport-starting-to-arrive-at-dealerships-now",
+      "reference": "Sept. 29, 2026: the refreshed 2027 Passport; the fourth-generation Passport, introduced in early 2025",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Honda Passport Owner's Manual",
+      "publisher": "Honda Motor Co., Ltd.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2626OM/enu/A3BM2626OM.PDF",
+      "reference": "Cover: Owner's Manual 2026 PASSPORT; Fuel Information, p. 141: unleaded gasoline; Specifications, p. 417: 3,471 cm3 engine",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Honda Passport Owner's Manual",
+      "publisher": "Honda Motor Co., Ltd.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2727OM/enu/A3BM2727OMEN.PDF",
+      "reference": "Cover: Owner's Manual 2027 PASSPORT; Fuel Information, p. 139: unleaded gasoline; Specifications, p. 409: 3,471 cm3 engine",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "psp-underfloor-storage",
+      "title": "Under-floor storage area beneath the cargo floor lid",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area, behind the second row",
+        "Under the cargo floor lid",
+        "Under-floor storage area"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under-floor storage"
+      },
+      "brief": "Pull up the cargo floor lid.",
+      "summary": "Storage area under the cargo floor, behind the second row; pull up the cargo floor lid to open it. Honda's 2026 press kit gives up to 0.6 cu. ft.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the cargo floor lid.",
+        "Light the storage area and look before reaching in.",
+        "Close the lid and check that it sits flat."
+      ],
+      "anomalyIndicators": [
+        "Floor of the area higher than expected",
+        "Non-factory fasteners, tape or adhesive on the lid or in the area"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Passport Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2626OM/enu/A3BM2626OM.PDF",
+        "reference": "Under-Floor Storage Area, p. 182",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Passport Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2727OM/enu/A3BM2727OMEN.PDF",
+          "reference": "Under-Floor Storage Area, p. 181",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Honda Passport Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-0f1944cc2145562a1a78d502be01164a-2026-honda-passport-press-kit",
+          "reference": "April 1, 2025, Expansive Storage: underfloor storage behind the second row, up to 0.6 cu. ft.",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "psp-spare-tire-tools",
+      "title": "Compact spare tire and tool case under the cargo floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the floor lid",
+        "Compact spare tire"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Compact spare and tools"
+      },
+      "brief": "Remove the floor lid. The spare is held by a wing bolt.",
+      "summary": "With the floor lid removed, the compact spare tire is held by a wing bolt and spacer cone. The tools are stored in the cargo area, in a tool case that holds the jack, wheel nut wrench, jack handle bar and tire strap with a tire storage bag. Honda's 2026 press kit says every Passport has a compact spare under its cargo floor.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that loose items can fly around the interior in a crash: the wheel, jack and tools must be stored securely before driving.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the floor lid.",
+        "Light the area and look before reaching in.",
+        "Unscrew the wing bolt, remove the spacer cone and lift out the compact spare to see the space under it.",
+        "Take out the tool case and check its contents.",
+        "Put the spare and the tool case back securely before driving."
+      ],
+      "normalIndicators": [
+        "Compact spare held by its wing bolt and spacer cone",
+        "Jack, wheel tools and tire storage bag in the tool case"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Floor lid that does not sit flat; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Passport Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2626OM/enu/A3BM2626OM.PDF",
+        "reference": "Types of Tools, p. 385; Getting Ready to Replace the Flat Tire, pp. 390–391; Storing the Flat Tire, p. 394",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Passport Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2727OM/enu/A3BM2727OMEN.PDF",
+          "reference": "Types of Tools, p. 377; Getting Ready to Replace the Flat Tire, pp. 382–383; Storing the Flat Tire, p. 386",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Honda Passport Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-0f1944cc2145562a1a78d502be01164a-2026-honda-passport-press-kit",
+          "reference": "April 1, 2025: every Passport comes with a compact spare mounted under its cargo floor",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Honda Passport Specifications & Features",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/releases/release-5acd4d89f745189a21ef2396a502dc29-2027-honda-passport-specifications-features",
+          "reference": "Sept. 29, 2026: compact spare tire",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "psp-cargo-side-compartments",
+      "title": "Side compartments in the cargo area",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Either side of the cargo area",
+        "Side compartments"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "both",
+        "label": "Cargo side compartments"
+      },
+      "brief": "On either side of the cargo area.",
+      "summary": "Honda describes compartments on either side of the cargo area for items that might otherwise roll around, and says they are designed to handle large items like gallon jugs of water. The 2027 specifications list cargo bins with a hidden storage well.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the compartments on both sides of the cargo area and look before reaching in.",
+        "Compare the two sides: floor, walls and trim fit.",
+        "Do not pry the side trim."
+      ],
+      "anomalyIndicators": [
+        "Trim around a compartment loose, cut or held by non-factory fasteners",
+        "Compartment floor or wall that does not match the rest of the trim"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "Adaptable Cargo and Storage Solutions - 2026 Honda Passport",
+        "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+        "url": "https://www.hondainfocenter.com/2026/Passport/Feature-Guide/Interior-Features/Adaptable-Cargo-and-Storage-Solutions/",
+        "reference": "The Feature: compartments on either side of the cargo area",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Adaptable Cargo and Storage Solutions (2027 Passport page)",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2027/Passport/Feature-Guide/Interior-Features/Adaptable-Cargo-and-Storage-Solutions/",
+          "reference": "The Feature: compartments on either side of the cargo area",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Honda Passport Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-0f1944cc2145562a1a78d502be01164a-2026-honda-passport-press-kit",
+          "reference": "April 1, 2025, Expansive Storage: multiple side compartments for large items like gallon jugs of water",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Honda Passport Specifications & Features",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/releases/release-5acd4d89f745189a21ef2396a502dc29-2027-honda-passport-specifications-features",
+          "reference": "Sept. 29, 2026: cargo bins with hidden storage well",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "psp-fuel-door-release-cover",
+      "title": "Access cover for the fuel door release cord",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area, tailgate open",
+        "Cover",
+        "Release cord behind the cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Fuel door release cover"
+      },
+      "brief": "Reached with the tailgate open. Use a wrapped flat-tip screwdriver.",
+      "summary": "A cover, reached with the tailgate open, hides a release cord for use when the fuel fill door cannot be unlocked. The manuals say to open the cover with a flat-tip screwdriver wrapped in a cloth to prevent scratches. They do not say in words which side it is on.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Open the tailgate and find the cover.",
+        "Wrap a flat-tip screwdriver in a cloth and open the cover, as the manual describes.",
+        "Light the opening and look before reaching in.",
+        "Leave the release cord alone: it is for unlocking the fuel fill door.",
+        "Refit the cover."
+      ],
+      "normalIndicators": [
+        "Release cord behind the cover"
+      ],
+      "anomalyIndicators": [
+        "Cover missing, damaged or held by non-factory fasteners",
+        "Anything other than the release cord packed behind the cover"
+      ],
+      "tools": [
+        "flashlight",
+        "screwdriver_set"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Passport Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2626OM/enu/A3BM2626OM.PDF",
+        "reference": "What to Do If Unable to Unlock the Fuel Fill Door, p. 411",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Passport Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2727OM/enu/A3BM2727OMEN.PDF",
+          "reference": "What to Do If Unable to Unlock the Fuel Fill Door, p. 403",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "psp-center-console",
+      "title": "Center console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Center console box"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Press the button. The bin can hold a full-size tablet.",
+      "summary": "Storage box in the center console; press the button to open it. Honda's 2026 press kit describes a massive console bin that can fit a full-size tablet.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button to open the console compartment.",
+        "Light the bin and look at its floor and walls before reaching in.",
+        "Close the lid."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Passport Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2626OM/enu/A3BM2626OM.PDF",
+        "reference": "Center Console Box, p. 176",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Passport Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2727OM/enu/A3BM2727OMEN.PDF",
+          "reference": "Center Console Box, p. 173",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Honda Passport Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-0f1944cc2145562a1a78d502be01164a-2026-honda-passport-press-kit",
+          "reference": "April 1, 2025, Expanded Cabin Storage: massive console bin that can fit a full-size tablet",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "psp-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle. It locks with the built-in key.",
+      "summary": "Pull the handle to open the glove box; it locks with the built-in key. The front passenger's knee airbag is stored under it. On models with a 7-pin trailer connector, the trailer hitch harness and the trailer brake fuse are stored in the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the front passenger's knee airbag is stored under the glove box and the front passenger's airbag in the dashboard, both marked SRS AIRBAG. Do not attach or place objects on the airbag covers, and keep the glove box closed while driving.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle; if it is locked, use the built-in key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the panel under the glove box.",
+        "Close the glove box."
+      ],
+      "normalIndicators": [
+        "Door opens on its handle and closes fully",
+        "Trailer hitch harness and brake fuse inside (7-pin connector models)"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Passport Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2626OM/enu/A3BM2626OM.PDF",
+        "reference": "Airbag System Components (front passenger's knee airbag under the glove box), pp. 33–34; Knee Airbags, p. 38; Trailer hitch harness, p. 99; Glove Box, p. 176",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Passport Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2727OM/enu/A3BM2727OMEN.PDF",
+          "reference": "Airbag System Components (front passenger's knee airbag under the glove box), pp. 36–37; Knee Airbags, p. 41; Trailer hitch harness, p. 101; Glove Box, p. 173",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "psp-driver-knee-airbag",
+      "title": "Driver's knee airbag under the steering column (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side",
+        "Under the steering column"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver's knee airbag"
+      },
+      "brief": "Under the steering column, marked SRS AIRBAG.",
+      "summary": "The manuals say the driver's knee airbag is stored under the steering column. It is marked SRS AIRBAG.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach accessories on or near a knee airbag, and not to attach or place objects on its cover. Do not pry or probe the panel under the steering column. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the panel under the steering column and look only.",
+        "Check that the panel is seated and carries its SRS AIRBAG mark.",
+        "Do not press, pry or probe the panel."
+      ],
+      "normalIndicators": [
+        "SRS AIRBAG mark on the panel"
+      ],
+      "anomalyIndicators": [
+        "Panel loose, cut, glued or out of line",
+        "Accessories or objects attached to the panel"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Passport Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2626OM/enu/A3BM2626OM.PDF",
+        "reference": "Airbag System Components, pp. 33–34; Knee Airbags (driver: under the steering column), p. 38",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Passport Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2727OM/enu/A3BM2727OMEN.PDF",
+          "reference": "Airbag System Components, pp. 36–37; Knee Airbags (driver: under the steering column), pp. 40–41",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "psp-driver-fuse-box",
+      "title": "Driver's side interior fuse box under the dashboard",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side",
+        "Under the dashboard"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver's fuse box"
+      },
+      "brief": "Under the dashboard on the driver's side. Look only; it has SRS fuses.",
+      "summary": "The driver's side interior fuse box, with a sub fuse box, is under the dashboard. Its fuse chart includes SRS circuits.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The fuse chart lists SRS fuses, and the driver's knee airbag is stored under the steering column. Do not pull fuses or disturb the wiring.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the dashboard on the driver's side and find the fuse box.",
+        "Look at the box and the trim around it without removing anything."
+      ],
+      "anomalyIndicators": [
+        "Spliced or added wiring near the box",
+        "Tool marks on the surrounding trim"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Passport Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2626OM/enu/A3BM2626OM.PDF",
+        "reference": "Airbag System Components, p. 33; Driver's Side Interior Fuse Box, p. 405; fuse chart, p. 406",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Passport Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2727OM/enu/A3BM2727OMEN.PDF",
+          "reference": "Airbag System Components, p. 36; Driver's Side Interior Fuse Box, p. 397; fuse chart, p. 398",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "psp-passenger-fuse-box",
+      "title": "Passenger's side interior fuse box in the lower side panel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Lower side panel, behind a cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Passenger's fuse box"
+      },
+      "brief": "On the lower side panel, passenger's side. Take off the cover.",
+      "summary": "The passenger's side interior fuse box is on the lower side panel, behind a cover that comes off.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the front passenger's knee airbag is stored under the glove box: keep clear of that panel. Do not pull fuses or disturb the wiring.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find the cover on the lower side panel, passenger's side.",
+        "Take off the cover, light the fuse box and look before reaching in.",
+        "Do not pull fuses or disturb the wiring.",
+        "Refit the cover."
+      ],
+      "anomalyIndicators": [
+        "Spliced or added wiring at the box",
+        "Cover missing, damaged or held by non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Passport Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2626OM/enu/A3BM2626OM.PDF",
+        "reference": "Airbag System Components, p. 33; Passenger's Side Interior Fuse Box, p. 407",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Passport Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2727OM/enu/A3BM2727OMEN.PDF",
+          "reference": "Airbag System Components, p. 36; Passenger's Side Interior Fuse Box, p. 399",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "psp-front-seatback-airbags",
+      "title": "Front seatbacks: side airbags in the outside edges (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Outside edge of each seatback"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Front side airbags"
+      },
+      "brief": "In the outside edge of each front seatback.",
+      "summary": "The manuals say the driver's and front passenger's side airbags are housed in the outside edge of the seatbacks, each marked SIDE AIRBAG.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach accessories on or near the side airbags, and not to cover or replace the front seat-back covers without consulting a dealer. Do not pry, cut or probe the seatback edges. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the outside edge and the back of each front seatback and look only.",
+        "Compare the covers and seams of the two seats.",
+        "Do not press, probe or cut the outside edges."
+      ],
+      "normalIndicators": [
+        "SIDE AIRBAG mark on each front seatback"
+      ],
+      "anomalyIndicators": [
+        "Seatback cover replaced, cut, re-sewn or glued",
+        "Accessories attached on or near the outside edge"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Passport Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2626OM/enu/A3BM2626OM.PDF",
+        "reference": "Airbag System Components, p. 33; Side Airbags (driver's and passenger's seatbacks), p. 40",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Passport Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2727OM/enu/A3BM2727OMEN.PDF",
+          "reference": "Airbag System Components, p. 36; Side Airbags (driver's and passenger's seatbacks), pp. 42–43",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "psp-side-curtain-airbags",
+      "title": "Roof edge and pillars: side curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front and rear pillars",
+        "Ceiling above the side windows"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "Side curtain airbags"
+      },
+      "brief": "In the ceiling above the side windows, on both sides.",
+      "summary": "The manuals say the side curtain airbags are stored in the ceiling, above the side windows on both sides of the vehicle. The front and rear pillars are marked SIDE CURTAIN AIRBAG.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach any objects to the side windows or roof pillars, because they can interfere with the side curtain airbags. Do not pry or pull the pillar trim or the edge of the headliner. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the front and rear pillars and the ceiling above the side windows and look only.",
+        "Compare the fit of the trim on the two sides.",
+        "Do not pry or pull the trim."
+      ],
+      "normalIndicators": [
+        "Front and rear pillars marked SIDE CURTAIN AIRBAG"
+      ],
+      "anomalyIndicators": [
+        "Pillar trim or headliner edge loose, cut or glued",
+        "Objects attached to a pillar or side window"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Passport Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2626OM/enu/A3BM2626OM.PDF",
+        "reference": "Airbag System Components (marked pillars), p. 33; Side Curtain Airbags, pp. 41–42",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Passport Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2727OM/enu/A3BM2727OMEN.PDF",
+          "reference": "Airbag System Components (marked pillars), p. 36; Side Curtain Airbags, p. 44",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "psp-engine-bay-12v-battery",
+      "title": "12-volt battery under the hood",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "12-volt battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12V battery, under hood"
+      },
+      "brief": "Under the hood. Do not touch the terminals.",
+      "summary": "The manuals list the 12-volt battery among the maintenance items under the hood.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say hot parts can burn you, and to let the engine and exhaust system cool thoroughly before touching vehicle parts. They also say the battery gives off explosive hydrogen gas.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Let the engine and exhaust system cool, then open the hood as the owner's manual describes.",
+        "Light the battery and the space around it and look before reaching in.",
+        "Do not touch the battery terminals."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring, tape or devices near the battery",
+        "Containers or packed material around the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Passport Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2626OM/enu/A3BM2626OM.PDF",
+        "reference": "Safety When Performing Maintenance, p. 347; Maintenance Items Under the Hood, p. 354; 12-Volt Battery, p. 377",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda Passport Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3BM2727OM/enu/A3BM2727OMEN.PDF",
+          "reference": "Safety When Performing Maintenance, p. 340; Maintenance Items Under the Hood, p. 347; 12-Volt Battery, p. 369",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
