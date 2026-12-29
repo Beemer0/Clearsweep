@@ -1,0 +1,723 @@
+{
+  "schemaVersion": 3,
+  "id": "rivian/r1s/2025-present-my2025",
+  "make": "rivian",
+  "model": "r1s",
+  "generation": {
+    "label": "Model Year 2025 and later R1S",
+    "yearStart": 2025,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "EV"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_owners_manual",
+      "title": "R1S Owner's Guide (Rivian Support, United States)",
+      "publisher": "Rivian Automotive",
+      "url": "https://rivian.com/en-US/support/article/r1s-owners-guide",
+      "reference": "Lists the R1S Owner's Guide for 'Model Year 2025-2027'",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "R1S Owner's Guide (Rivian Support, Canada)",
+      "publisher": "Rivian Automotive",
+      "url": "https://rivian.com/en-CA/support/article/r1s-owners-guide",
+      "reference": "Lists the R1S Owner's Guide for 'Model Year 2025-2027'",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "R1S Owner's Guide, Model Year 2025-2026 (October 2025)",
+      "publisher": "Rivian Automotive",
+      "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/f39186c68bb452e03ba687f99d507cfb/r1s-my25-26-og-en-us-2025380.pdf",
+      "reference": "Cover: 'Model Year 2025-2026' (p. 1)",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "R1S Owner's Guide, Model Year 2025 (September 16, 2024)",
+      "publisher": "Rivian Automotive",
+      "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/c10a8e0885a146dbb88726db873e31e1/r1s-og-my25-en-us-20240916.pdf",
+      "reference": "Cover: 'Model Year 2025' (p. 1)",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Rivian R1S Emergency Response Guide, version 02",
+      "publisher": "Rivian Automotive",
+      "url": "https://assets.ctfassets.net/2md5qhoeajym/1Tqjfv3IPZktBw34rRMwaZ/34cf27a4d1a0c1fc83645ec804738e9d/erg-r1s-en-us-20260508.pdf",
+      "reference": "Cover: 'Rivian R1S', 'From 2022 - Present' (p. 1); lithium-ion high-voltage battery (p. 10)",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Rivian R1S model page (Canada)",
+      "publisher": "Rivian Automotive",
+      "url": "https://rivian.com/en-CA/r1s",
+      "reference": "Overview: 'All-electric SUV built for making memories'",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "r1s25-front-trunk",
+      "title": "Front trunk",
+      "zone": "engine_bay_firewall",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Front trunk",
+        "Tow eye storage under the bottom panel"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Front trunk"
+      },
+      "brief": "Under the hood. The bottom panel lifts; the tow eye is stored below it.",
+      "summary": "Storage compartment under the hood. The guide's drawing names the Portable Charger, an accessory kit bag (optional), the tow eye, the first aid kit, a glow-in-the-dark entrapment button and the washer fluid. The bottom panel lifts to reach the tow eye storage area. The hood opens with the button on the front fascia, the center display or the entrapment button inside.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Rivian's emergency response guide puts high-voltage cable next to the axles. Do not probe or tamper with any orange cable, and always assume the vehicle is energized.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the vehicle in Park and no one near the hood, unlock it and press the front fascia button once.",
+        "Light the whole compartment and look before reaching in.",
+        "Lift the bottom panel and look into the tow eye storage area.",
+        "Leave every other panel, cable and connector in place.",
+        "Close the hood until it is flush with the vehicle."
+      ],
+      "normalIndicators": [
+        "Tow eye below the bottom panel",
+        "Portable Charger and first aid kit"
+      ],
+      "anomalyIndicators": [
+        "Panel loose or not seated",
+        "Non-factory fasteners, tape or wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "R1S Owner's Guide, Model Year 2025-2026 (October 2025)",
+        "publisher": "Rivian Automotive",
+        "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/f39186c68bb452e03ba687f99d507cfb/r1s-my25-26-og-en-us-2025380.pdf",
+        "reference": "Front Trunk pp. 324-326; Connect to the Tow Eye p. 424; high-voltage danger p. 13",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "R1S Owner's Guide, Model Year 2025 (September 16, 2024)",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/c10a8e0885a146dbb88726db873e31e1/r1s-og-my25-en-us-20240916.pdf",
+          "reference": "Front Trunk pp. 305-306; Connect to the Tow Eye p. 447; high-voltage danger p. 13",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rivian R1S Emergency Response Guide, version 02",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/1Tqjfv3IPZktBw34rRMwaZ/34cf27a4d1a0c1fc83645ec804738e9d/erg-r1s-en-us-20260508.pdf",
+          "reference": "5 Stored energy p. 10",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r1s25-air-intake-cover",
+      "title": "Air intake cover (emergency loop below)",
+      "zone": "engine_bay_firewall",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Under the hood",
+        "Near the front windshield",
+        "Under the air intake cover"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Air intake cover"
+      },
+      "brief": "Under the hood, near the front windshield. It looks like vents.",
+      "summary": "The air intake cover looks like vents and sits under the hood near the front windshield. The emergency response guide places the yellow-tagged loop for emergency crews under it, and warns of 12 V batteries in the hood area without giving their exact place.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "A loop meant for emergency crews is under this cover. Do not probe, tamper with or cut it or any wiring; always assume the vehicle is energized and follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the front trunk (see the front trunk card).",
+        "Find the vented air intake cover near the windshield and check that it is seated.",
+        "Look around its edges with a light. Leave the cover, loop and wiring alone."
+      ],
+      "normalIndicators": [
+        "Air intake cover clipped in place"
+      ],
+      "anomalyIndicators": [
+        "Cover loose or not seated",
+        "Cut, spliced or re-routed wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "R1S Owner's Guide, Model Year 2025-2026 (October 2025)",
+        "publisher": "Rivian Automotive",
+        "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/f39186c68bb452e03ba687f99d507cfb/r1s-my25-26-og-en-us-2025380.pdf",
+        "reference": "Air intake cover p. 370; high-voltage danger p. 13",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "R1S Owner's Guide, Model Year 2025 (September 16, 2024)",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/c10a8e0885a146dbb88726db873e31e1/r1s-og-my25-en-us-20240916.pdf",
+          "reference": "Air intake cover p. 395; high-voltage danger p. 13",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rivian R1S Emergency Response Guide, version 02",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/1Tqjfv3IPZktBw34rRMwaZ/34cf27a4d1a0c1fc83645ec804738e9d/erg-r1s-en-us-20260508.pdf",
+          "reference": "3 Disable direct hazards: air intake cover p. 7; 12 V batteries p. 8",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r1s25-charge-release-panel",
+      "title": "Charge plug release panel",
+      "zone": "engine_bay_firewall",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Under the hood",
+        "Driver side",
+        "Clipped trim panel"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "driver",
+        "label": "Charge release panel"
+      },
+      "brief": "Under the hood, driver side: a clipped trim panel over a release cable.",
+      "summary": "With the hood open, a clipped trim panel on the driver side covers the cable that releases a stuck charge plug by hand.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The cable belongs to the charging system. Do not probe or tamper with any orange cable, and always assume the vehicle is energized.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the front trunk (see the front trunk card).",
+        "Light the trim panel on the driver side and check that its clips are seated.",
+        "Do not pull the release cable, and leave the panel closed."
+      ],
+      "anomalyIndicators": [
+        "Panel loose or with missing clips",
+        "Non-factory fasteners, tape or wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "R1S Owner's Guide, Model Year 2025-2026 (October 2025)",
+        "publisher": "Rivian Automotive",
+        "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/f39186c68bb452e03ba687f99d507cfb/r1s-my25-26-og-en-us-2025380.pdf",
+        "reference": "Manually Release the Charge Plug p. 419; high-voltage danger p. 13",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "R1S Owner's Guide, Model Year 2025 (September 16, 2024)",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/c10a8e0885a146dbb88726db873e31e1/r1s-og-my25-en-us-20240916.pdf",
+          "reference": "Manually Release the Charge Plug p. 442; high-voltage danger p. 13",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r1s25-center-console",
+      "title": "Center console bin and Accessory Dock",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the driver and passenger seats",
+        "Center console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Press a button at the front of the console to open the storage bin.",
+      "summary": "The center console, between the driver and passenger seats, holds a storage bin under folding doors. Either button at the front and center of the console opens it. Some vehicles also have a spring-loaded storage drawer in the console's Accessory Dock; a Camp Speaker can take the drawer's place. The guide says to store items only in the drawer, not in the cavity of the dock. The console design varies with trim.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Rivian's emergency response guide puts the high-voltage battery pack below the cabin floor. Leave the console's base and the floor around it alone.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press either button at the front and center of the console and let the bin doors open.",
+        "Light the bin and look before reaching in; use a mirror for the back walls.",
+        "If a storage drawer is fitted, open it and look into the drawer and the dock around it.",
+        "Fold the bin doors back and push down to close."
+      ],
+      "normalIndicators": [
+        "Storage drawer or Camp Speaker in the dock (if equipped)"
+      ],
+      "anomalyIndicators": [
+        "Items in the dock cavity behind the drawer",
+        "Bin floor higher than expected",
+        "Non-factory screws, tape or wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Console design varies with trim; drawer or Camp Speaker only if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "R1S Owner's Guide, Model Year 2025-2026 (October 2025)",
+        "publisher": "Rivian Automotive",
+        "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/f39186c68bb452e03ba687f99d507cfb/r1s-my25-26-og-en-us-2025380.pdf",
+        "reference": "Center Console, Storage Bin p. 314; Storage Drawer p. 315",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "R1S Owner's Guide, Model Year 2025 (September 16, 2024)",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/c10a8e0885a146dbb88726db873e31e1/r1s-og-my25-en-us-20240916.pdf",
+          "reference": "Center Console, Storage Bin p. 296; Storage Drawer p. 297",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rivian R1S Emergency Response Guide, version 02",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/1Tqjfv3IPZktBw34rRMwaZ/34cf27a4d1a0c1fc83645ec804738e9d/erg-r1s-en-us-20260508.pdf",
+          "reference": "4 Access to the occupants: battery pack below the floor p. 9",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r1s25-front-seat-drawers",
+      "title": "Drawers under the front seats",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Driver and front passenger seats",
+        "Drawer under the seat"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Under-seat drawers"
+      },
+      "brief": "Under the driver seat, and on some the front passenger seat. Pull the latch.",
+      "summary": "A small storage drawer sits under the driver seat. Vehicles that have one for the front passenger carry it under the front passenger seat. A latch opens it; pushing it back in closes it.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Rivian says the side airbags inflate from the sides of the driver and front passenger seats. Its emergency response guide puts the high-voltage battery pack below the floor. Leave seat wiring and trim alone.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look under the seat with a light and mirror before reaching in.",
+        "Pull the drawer's latch, slide the drawer out and check it.",
+        "Look into the space the drawer leaves, without touching wiring.",
+        "Push the drawer back in until it closes."
+      ],
+      "anomalyIndicators": [
+        "Drawer missing, shallow or not closing",
+        "Non-factory fasteners, tape or wiring under the seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Front passenger drawer only on some vehicles"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "R1S Owner's Guide, Model Year 2025-2026 (October 2025)",
+        "publisher": "Rivian Automotive",
+        "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/f39186c68bb452e03ba687f99d507cfb/r1s-my25-26-og-en-us-2025380.pdf",
+        "reference": "Under-Seat Storage p. 319; Airbag Functions p. 83",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "R1S Owner's Guide, Model Year 2025 (September 16, 2024)",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/c10a8e0885a146dbb88726db873e31e1/r1s-og-my25-en-us-20240916.pdf",
+          "reference": "Under-Seat Storage p. 301; Airbag Functions p. 69",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rivian R1S Emergency Response Guide, version 02",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/1Tqjfv3IPZktBw34rRMwaZ/34cf27a4d1a0c1fc83645ec804738e9d/erg-r1s-en-us-20260508.pdf",
+          "reference": "4 Access to the occupants: battery pack below the floor p. 9",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r1s25-cargo-underfloor",
+      "title": "Compartment under the cargo floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Floor panel door",
+        "Spare tire compartment"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Open the liftgate and tailgate, then lift the floor panel by its handle.",
+      "summary": "A floor panel door in the rear cargo area lifts by a handle to open the spare tire compartment, usable for additional storage. The guide's drawing names a cargo storage tray, a tire service kit and a compact spare tire, each if equipped. A button on the tailgate also gives access under the floor panel.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Rivian's emergency response guide puts high-voltage cable next to the axles. Leave the compartment's walls and floor in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Park the vehicle, open the liftgate and tailgate, and clear the cargo area.",
+        "Lift the floor panel door by its handle.",
+        "Look in the cargo tray (if equipped), then lift it out.",
+        "Light the spare tire compartment and look before reaching in, around and under any spare tire.",
+        "Put everything back and close the floor panel."
+      ],
+      "normalIndicators": [
+        "Cargo tray, tire service kit and compact spare tire (each if equipped)"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Cargo tray, tire service kit and compact spare tire only if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "R1S Owner's Guide, Model Year 2025-2026 (October 2025)",
+        "publisher": "Rivian Automotive",
+        "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/f39186c68bb452e03ba687f99d507cfb/r1s-my25-26-og-en-us-2025380.pdf",
+        "reference": "Spare Tire Compartment p. 323; Liftgate p. 327; Change a Tire: item list p. 393",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "R1S Owner's Guide, Model Year 2025 (September 16, 2024)",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/c10a8e0885a146dbb88726db873e31e1/r1s-og-my25-en-us-20240916.pdf",
+          "reference": "Spare Tire Compartment p. 304; Liftgate p. 307; Change a Tire: item list p. 418",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rivian R1S Emergency Response Guide, version 02",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/1Tqjfv3IPZktBw34rRMwaZ/34cf27a4d1a0c1fc83645ec804738e9d/erg-r1s-en-us-20260508.pdf",
+          "reference": "5 Stored energy p. 10",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r1s25-front-tow-eye-cover",
+      "title": "Front tow eye cover",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Front bumper",
+        "Passenger side",
+        "Tow eye cover"
+      ],
+      "pin": {
+        "area": "under_front",
+        "side": "passenger",
+        "label": "Front tow eye cover"
+      },
+      "brief": "Front bumper, passenger side: a small cover over the tow eye point.",
+      "summary": "The tow eye connection point is behind a cover on the passenger side of the front bumper, on vehicles without front tow hooks. The tow eye itself is stored in the front trunk, below its bottom panel.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find the cover on the passenger side of the front bumper and check that it is seated.",
+        "Remove the cover and look into the opening with a light; do not reach in.",
+        "Check that the tow eye is in the front trunk, below the bottom panel.",
+        "Refit the cover."
+      ],
+      "anomalyIndicators": [
+        "Cover missing, loose or not seating",
+        "Non-factory items or tape in the opening"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Vehicles without front tow hooks"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "R1S Owner's Guide, Model Year 2025-2026 (October 2025)",
+        "publisher": "Rivian Automotive",
+        "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/f39186c68bb452e03ba687f99d507cfb/r1s-my25-26-og-en-us-2025380.pdf",
+        "reference": "Connect to the Tow Eye p. 424",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "R1S Owner's Guide, Model Year 2025 (September 16, 2024)",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/c10a8e0885a146dbb88726db873e31e1/r1s-og-my25-en-us-20240916.pdf",
+          "reference": "Connect to the Tow Eye p. 447",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r1s25-hitch-cover",
+      "title": "Trailer hitch cover and jump-start port",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Under the rear bumper",
+        "Trailer hitch cover",
+        "Round cover to the right of the hitch"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Hitch cover"
+      },
+      "brief": "Under the rear bumper: the hitch cover, with a round jump-start port beside it.",
+      "summary": "The trailer hitch cover is under the rear bumper and is held by quarter-turn screws. Behind it, to the right of the trailer hitch, a round jump port cover hides the wire harness for jump-starting the 12 V system.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The harness feeds the 12 V system. Do not pull it out or connect anything to it.",
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Look at the hitch cover from the ground with a light and mirror.",
+        "Loosen its screws a quarter-turn and take the cover off.",
+        "Look behind it and check that the round cover is seated.",
+        "Refit the hitch cover vertically and tighten its screws."
+      ],
+      "anomalyIndicators": [
+        "Missing or non-factory screws",
+        "Harness pulled out, cut or spliced",
+        "Non-factory items behind the cover"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "screwdriver_set"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "R1S Owner's Guide, Model Year 2025-2026 (October 2025)",
+        "publisher": "Rivian Automotive",
+        "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/f39186c68bb452e03ba687f99d507cfb/r1s-my25-26-og-en-us-2025380.pdf",
+        "reference": "Trailer hitch cover p. 226; Jump-start p. 415",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "R1S Owner's Guide, Model Year 2025 (September 16, 2024)",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/c10a8e0885a146dbb88726db873e31e1/r1s-og-my25-en-us-20240916.pdf",
+          "reference": "Trailer hitch cover p. 200; Jump-start p. 438",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r1s25-roof-rail-airbags",
+      "title": "Roof rails and headliner edges (airbags)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Above the side windows",
+        "Roof rail and headliner edge"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Roof rail airbags"
+      },
+      "brief": "Above the side windows. Airbags inflate here: look, do not touch.",
+      "summary": "There is a roof rail airbag on both the driver side and the passenger side. They inflate from the roof rail between the front and rear seats and along the side windows. The guide says not to mount equipment or place objects along the headliner or on the pillars near the seat belts.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Roof rail airbags are in this area. Do not lift the headliner, open pillar trim or put anything along them; follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along both roof rails and the headliner edges with a light.",
+        "Compare the driver and passenger sides for gaps or loose trim.",
+        "Leave the headliner and pillar trim closed."
+      ],
+      "anomalyIndicators": [
+        "Headliner edge loose, sagging or re-glued",
+        "Equipment or objects mounted along the headliner or pillars"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "R1S Owner's Guide, Model Year 2025-2026 (October 2025)",
+        "publisher": "Rivian Automotive",
+        "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/f39186c68bb452e03ba687f99d507cfb/r1s-my25-26-og-en-us-2025380.pdf",
+        "reference": "Airbag Locations p. 82; Airbag Functions p. 83; Objects Can Interfere with Airbags p. 84; roof rail airbag on both sides p. 89",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "R1S Owner's Guide, Model Year 2025 (September 16, 2024)",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/c10a8e0885a146dbb88726db873e31e1/r1s-og-my25-en-us-20240916.pdf",
+          "reference": "Airbag Locations p. 68; Airbag Functions p. 69; Objects Can Interfere with Airbags p. 70; roof rail airbag on both sides p. 76",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r1s25-underbody-hv-battery",
+      "title": "Underbody panels and high-voltage battery",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Below the cabin floor",
+        "Underbody panels and battery pack"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Below the cabin floor. Underbody panels cover the frame rails.",
+      "summary": "A lithium-ion high-voltage battery pack is below the cabin floor, with high-voltage cable next to the axles. Underbody panels cover the frame rails, the only lift points. Rivian warns never to open or tamper with the battery and not to place a jack on it or on the underbody panels.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Rivian: treat orange parts as energized; do not probe, tamper with or cut high-voltage wiring; do not jack or lift under the battery pack or remove its cover. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from the ground with a light and mirror.",
+        "Look along the underbody panels and the battery's edges for damage, leaks or attached items, without touching them.",
+        "Leave the panels, the battery and all orange cables alone.",
+        "If you see damage, a leak or smoke, stop and keep clear."
+      ],
+      "normalIndicators": [
+        "Underbody panels fully attached"
+      ],
+      "anomalyIndicators": [
+        "Missing, loose or non-factory panels and fasteners",
+        "Brackets, straps or items attached to the underside",
+        "Leak, damage or exposed orange cable: keep clear"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "R1S Owner's Guide, Model Year 2025-2026 (October 2025)",
+        "publisher": "Rivian Automotive",
+        "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/f39186c68bb452e03ba687f99d507cfb/r1s-my25-26-og-en-us-2025380.pdf",
+        "reference": "High-voltage danger p. 13; battery p. 312; jack and underbody panels pp. 403-404",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "R1S Owner's Guide, Model Year 2025 (September 16, 2024)",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/3xiG98SxhRuMWDKZe9dJCj/c10a8e0885a146dbb88726db873e31e1/r1s-og-my25-en-us-20240916.pdf",
+          "reference": "High-voltage danger p. 13; battery p. 275; jack and underbody panels pp. 426-427",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rivian R1S Emergency Response Guide, version 02",
+          "publisher": "Rivian Automotive",
+          "url": "https://assets.ctfassets.net/2md5qhoeajym/1Tqjfv3IPZktBw34rRMwaZ/34cf27a4d1a0c1fc83645ec804738e9d/erg-r1s-en-us-20260508.pdf",
+          "reference": "Safe Lift Points p. 5; Access to the occupants p. 9; Stored energy p. 10",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
