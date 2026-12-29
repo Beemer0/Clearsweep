@@ -1,0 +1,530 @@
+{
+  "schemaVersion": 3,
+  "id": "buick/encore-gx/2020-present-my2020",
+  "make": "buick",
+  "model": "encore-gx",
+  "generation": {
+    "label": "2020–present (new for 2020; updated for 2024)",
+    "yearStart": 2020,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_service_manual",
+      "title": "Service Bulletin 20-NA-032: 2020 Buick Encore GX New Model Features",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10172788-9999.pdf",
+      "reference": "Introduces the 2020 Encore GX, p. 1; newest addition to Buick's SUV portfolio, p. 20; 1.2L and 1.3L turbocharged engines, pp. 3 and 6",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Buick reveals the 2024 Encore GX",
+      "publisher": "General Motors",
+      "url": "https://news.buick.com/newsroom.detail.html/Pages/news/us/en/2023/feb/0216-encoregx.html",
+      "reference": "Feb. 16, 2023: updated 2024 Encore GX with a new front end and interior",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Buick Encore GX Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/encore/26_BUI_Encore_GX_OM_en_US_U_86539130B_2025JUN03_2P.pdf",
+      "reference": "U.S. and Canada edition (Introduction); 2026 model",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Buick Encore GX Limited",
+      "publisher": "General Motors",
+      "url": "https://www.buick.com/suvs/encore-gx-limited",
+      "reference": "Model page read on the access date: 2027 Encore GX Limited, sold alongside the 2026 model",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "egx-cargo-management",
+      "title": "Storage under the rear load floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the load floor",
+        "Cargo management system"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Lift the load floor.",
+      "summary": "Lifting the load floor gives access to the cargo management system, which has a height adjustment. The 2023 and 2026 manuals add holders for the load floor and slots that hold it up.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and lift the load floor.",
+        "Light the space and look before reaching in.",
+        "Check the underside of the load floor.",
+        "Put the load floor back and make sure it is secure."
+      ],
+      "normalIndicators": [
+        "Load floor sits level at its set height"
+      ],
+      "anomalyIndicators": [
+        "Load floor sitting higher than its holders",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Buick Encore GX Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_BUI_Encore_GX_OM_en_US_U_84394118C_2020MAY05_3P.pdf",
+        "reference": "Cargo Management System, p. 95",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_BUI_Encore_GX_OM_en_US_U_84883538C_2023MAR06_3P.pdf",
+          "reference": "Cargo Management System, pp. 81–82",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/encore/26_BUI_Encore_GX_OM_en_US_U_86539130B_2025JUN03_2P.pdf",
+          "reference": "Cargo Management System, p. 88",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "egx-quarter-lower-panel",
+      "title": "Storage behind the quarter lower panel",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Passenger side",
+        "Quarter lower storage panel"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "Quarter lower panel"
+      },
+      "brief": "Passenger side. Lift the load floor, then pull the panel off.",
+      "summary": "The quarter lower storage panel can be removed on the passenger side of the cargo area. Lift the load floor to reach it, then pull the panel to remove it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the load floor.",
+        "On the passenger side, pull the quarter lower storage panel to remove it.",
+        "Light the space and look before reaching in.",
+        "Press the panel back into place."
+      ],
+      "normalIndicators": [
+        "Panel pulls off and fits back flush"
+      ],
+      "anomalyIndicators": [
+        "Broken clips or tool marks on the panel",
+        "Items or non-factory wiring behind it"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Buick Encore GX Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_BUI_Encore_GX_OM_en_US_U_84394118C_2020MAY05_3P.pdf",
+        "reference": "Quarter Lower Storage Panel, p. 93",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_BUI_Encore_GX_OM_en_US_U_84883538C_2023MAR06_3P.pdf",
+          "reference": "Quarter Lower Storage Panel, p. 80",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/encore/26_BUI_Encore_GX_OM_en_US_U_86539130B_2025JUN03_2P.pdf",
+          "reference": "Quarter Lower Storage Panel, p. 86",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "egx-spare-tire-tools",
+      "title": "Spare tire, jack and tools under the load floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the load floor",
+        "Spare tire and tools"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire and tools"
+      },
+      "brief": "Under the load floor. The jack may be beneath the spare tire.",
+      "summary": "The spare tire and tools are under the load floor in the rear of the vehicle. The layout depends on the subwoofer: GM's recall bulletin puts the jack on the left, toward the front of the compartment, with a subwoofer, and beneath the spare tire without one. Some vehicles have a tire sealant and compressor kit in a bag there.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Recall 21V-758 (certain 2020-2022): the original jack may break and let the vehicle fall. GM says not to use it until the recall repair is done.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the load floor.",
+        "Light the compartment and look before reaching in.",
+        "Check the jack, the tools and how the spare tire or the kit bag sits.",
+        "Put everything back and secure the load floor."
+      ],
+      "normalIndicators": [
+        "Spare tire held by its wing nut, or a sealant and compressor kit in its bag"
+      ],
+      "anomalyIndicators": [
+        "Tools missing with the space filled",
+        "Packages, tape or non-factory fasteners around the spare"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Buick Encore GX Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_BUI_Encore_GX_OM_en_US_U_84394118C_2020MAY05_3P.pdf",
+        "reference": "Removing the Spare Tire and Tools, pp. 366–367",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_BUI_Encore_GX_OM_en_US_U_84883538C_2023MAR06_3P.pdf",
+          "reference": "Removing the Spare Tire and Tools, pp. 304–305",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/encore/26_BUI_Encore_GX_OM_en_US_U_86539130B_2025JUN03_2P.pdf",
+          "reference": "If a Tire Goes Flat, p. 261; Tire Sealant and Compressor Kit and Removing the Spare Tire and Tools, pp. 267–268",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Product Safety Recall A212335470: Mispositioned Emergency Jack May Not Support Vehicle",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/odi/rcl/2021/RCSB-21V758-4511.pdf",
+          "reference": "Model years 2020–2022, p. 1; jack position, p. 3; owner letter, p. 5",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "egx-rear-fuse-block",
+      "title": "Rear compartment fuse block behind a cover",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear cargo area",
+        "Driver side",
+        "Behind the cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Rear fuse block cover"
+      },
+      "brief": "Driver side of the cargo area. Remove the cover to look.",
+      "summary": "The rear compartment fuse block is behind a cover on the driver side of the rear compartment. Removing the cover gives access to the fuses.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find the cover on the driver side of the rear compartment.",
+        "Check its edges for marks, then remove it.",
+        "Light the space and look. Do not reach in among the fuses and wires.",
+        "Put the cover back."
+      ],
+      "normalIndicators": [
+        "Cover fits flush over the fuse block"
+      ],
+      "anomalyIndicators": [
+        "Tool marks or a loose cover",
+        "Items or non-factory wiring around the fuse block"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Buick Encore GX Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_BUI_Encore_GX_OM_en_US_U_84394118C_2020MAY05_3P.pdf",
+        "reference": "Rear Compartment Fuse Block, p. 343",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_BUI_Encore_GX_OM_en_US_U_84883538C_2023MAR06_3P.pdf",
+          "reference": "Rear Compartment Fuse Block, p. 286",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/encore/26_BUI_Encore_GX_OM_en_US_U_86539130B_2025JUN03_2P.pdf",
+          "reference": "Rear Compartment Fuse Block, p. 242",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "egx-center-console",
+      "title": "Center console bin under the armrest",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Push the latch and lift. Take out the small bin to see below it.",
+      "summary": "The center console has storage under the armrest: push the latch and lift. There may be a small storage bin inside that comes out to reach more storage. The 2023 and 2026 manuals also list storage in front of the shift lever and in front of the armrest.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the latch and lift the armrest.",
+        "If there is a small bin inside, lift it out.",
+        "Light the space below and look before reaching in.",
+        "Check the open storage by the shift lever and the armrest the same way."
+      ],
+      "normalIndicators": [
+        "Small bin lifts out and drops back in place"
+      ],
+      "anomalyIndicators": [
+        "Floor under the small bin higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Buick Encore GX Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_BUI_Encore_GX_OM_en_US_U_84394118C_2020MAY05_3P.pdf",
+        "reference": "Center Console Storage, p. 93",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_BUI_Encore_GX_OM_en_US_U_84883538C_2023MAR06_3P.pdf",
+          "reference": "Center Console Storage, pp. 79–80",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/encore/26_BUI_Encore_GX_OM_en_US_U_86539130B_2025JUN03_2P.pdf",
+          "reference": "Center Console Storage, pp. 85–86",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "egx-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Passenger side. Lift up on the lever.",
+      "summary": "The glove box opens by lifting up on its lever. The manuals place a knee airbag for the front outboard passenger below it and a frontal airbag in the passenger side instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "A knee airbag is below the glove box and the frontal airbag is in the passenger side instrument panel. Do not pry the panel or probe around or below the glove box. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift up on the glove box lever to open it.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the instrument panel or probe around or below the glove box."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Buick Encore GX Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/encore/26_BUI_Encore_GX_OM_en_US_U_86539130B_2025JUN03_2P.pdf",
+        "reference": "Instrument Panel Overview, pp. 4–5 (item 9, drawn on the passenger side); Glove Box, p. 85; Where Are the Airbags?, pp. 57–58",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_BUI_Encore_GX_OM_en_US_U_84394118C_2020MAY05_3P.pdf",
+          "reference": "Glove Box, p. 92; Where Are the Airbags?, pp. 62–63",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_BUI_Encore_GX_OM_en_US_U_84883538C_2023MAR06_3P.pdf",
+          "reference": "Glove Box, p. 79; Where Are the Airbags?, pp. 53–54",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "egx-dash-fuse-block",
+      "title": "Fuse block under the driver side of the dash",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side",
+        "Underside, behind the fuse cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse cover under dash"
+      },
+      "brief": "Underside of the driver side dash. Pull the cover out.",
+      "summary": "The instrument panel fuse block is on the underside of the driver side instrument panel. The fuse cover opens by pulling out. The manuals place the driver knee airbag below the steering column.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The driver knee airbag is below the steering column. Do not pry or probe the panel around it. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find the fuse cover on the underside of the driver side instrument panel.",
+        "Open the cover by pulling it out.",
+        "Light the space and look. Do not reach in among the fuses and wires.",
+        "Close the cover."
+      ],
+      "normalIndicators": [
+        "Cover pulls open and closes flush"
+      ],
+      "anomalyIndicators": [
+        "Tool marks or a loose cover",
+        "Items or non-factory wiring around the fuse block"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Buick Encore GX Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_BUI_Encore_GX_OM_en_US_U_84394118C_2020MAY05_3P.pdf",
+        "reference": "Instrument Panel Fuse Block, p. 341; Where Are the Airbags?, pp. 62–63",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_BUI_Encore_GX_OM_en_US_U_84883538C_2023MAR06_3P.pdf",
+          "reference": "Instrument Panel Fuse Block, p. 284; Where Are the Airbags?, pp. 53–54",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Buick Encore GX Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/encore/26_BUI_Encore_GX_OM_en_US_U_86539130B_2025JUN03_2P.pdf",
+          "reference": "Instrument Panel Fuse Block, p. 240; Where Are the Airbags?, pp. 57–58",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
