@@ -8,7 +8,7 @@ A free, open-source, read-only technical training reference of factory vehicle v
 
 **Live site:** https://beemer0.github.io/Clearsweep/
 
-**Status:** v1.0, live on GitHub Pages. `.github/workflows/pages.yml` builds and deploys it on every push to `main`. Content: 78 verified vehicle generation profiles across all five body types, 7 shared platforms, and 6 universal guides (five body types plus the EV/Hybrid guide). Also in place: search, browsing by body type and make, the About page, the print field sheet, offline use after one visit, and the Playwright end-to-end suite with an axe WCAG 2.2 A/AA audit in dark and light mode. M1–M6 are complete, including the M5 accessibility pass.
+**Status:** v1.0, live on GitHub Pages. `.github/workflows/pages.yml` builds and deploys it on every push to `main`. Content: 118 verified vehicle generation profiles across all five body types, 7 shared platforms, and 6 universal guides (five body types plus the EV/Hybrid guide). Also in place: search, browsing by body type and make, the About page, the print field sheet, offline use after one visit, and the Playwright end-to-end suite with an axe WCAG 2.2 A/AA audit in dark and light mode. M1–M6 are complete, including the M5 accessibility pass.
 
 ## Docs
 
