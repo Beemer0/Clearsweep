@@ -276,6 +276,14 @@
       ]
     },
     {
+      "id": "rivian",
+      "name": "Rivian",
+      "models": [
+        { "id": "r1s", "name": "R1S", "bodyType": "suv" },
+        { "id": "r1t", "name": "R1T", "bodyType": "pickup" }
+      ]
+    },
+    {
       "id": "subaru",
       "name": "Subaru",
       "models": [
