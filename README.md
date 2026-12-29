@@ -1,6 +1,6 @@
 # ClearSweep
 
-A free, open-source, read-only technical training reference of factory vehicle voids, OEM storage compartments, and safety-aware inspection guides. US & Canada market vehicles.
+A free, open-source, read-only technical training reference of factory vehicle voids, OEM storage compartments, and safety-aware inspection guides. US & Canada market vehicles, in English.
 
 - 100% static site: no server, no accounts, no tracking. Search runs on your device.
 - Easy to read: a drawing with every spot named, and one short card at a time. A card starts with a one-line warning where there is an airbag, high voltage, fuel or something hot; the printed sheet has every hazard in full.

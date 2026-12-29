@@ -37,6 +37,7 @@ It is a 100% static site with no server, no accounts and no tracking. Users find
 - Analytics, telemetry, or tracking of any kind.
 - Content on building, installing or activating aftermarket compartments ("traps"), concealment techniques, or defeating locks and security systems.
 - Vehicles outside the US & Canada market (v1).
+- Languages other than English (v1). Canadian French (`fr-CA`) is deferred to a milestone after v1 (§10).
 - Record-keeping or report writing for real inspections.
 
 ## 5. Users and context
@@ -200,7 +201,7 @@ Each requirement lists its acceptance criteria (AC).
 | Security | CSP via `<meta>`, written into every exported page after the build: `default-src 'self'`, inline scripts allowed only by per-page SHA-256 hash, `object-src 'none'`, `frame-src 'none'`, `base-uri 'self'`, `form-action 'none'`. Hosts that can send headers should add `frame-ancestors 'none'`. No `dangerouslySetInnerHTML`; all content renders as text |
 | Browsers | Chrome and Edge (last 2 versions), Safari and iOS Safari 16+, Firefox ESR |
 | Reliability | The build fails on any invalid content, so invalid content can never reach the site |
-| Localization | US English and US terminology. Imperial units, with metric alongside when the OEM source gives it |
+| Localization | v1 is English only: US English terminology, for US and Canada market vehicles. Canadian French (`fr-CA`) is deferred to a milestone after v1. Imperial units, with metric alongside when the OEM source gives it |
 | Licensing | Code: MIT. `/content` data: CC BY-SA 4.0. Citations reference OEM documents; they never copy them |
 
 ## 11. Content operations
