@@ -574,7 +574,7 @@
         "ev_high_voltage",
         "blind_reach_sharps"
       ],
-      "safetyNote": "The manual says never to try to open the service plug access hole in the luggage compartment: the service plug carries high voltage (system up to about 650 V). Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "The manuals say never to try to open the service plug access hole, which the 2021 manual places in the luggage compartment and the 2025 manual under the floor: the service plug carries high voltage (system up to about 650 V). Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "Pull the tab and open the deck board.",
@@ -638,6 +638,14 @@
           "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM42K58U/topics/chapter6/ch06se030402.html",
           "reference": "Interior features: Luggage compartment features, Deck under tray (digital ed., no printed page)",
           "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Plug-in Hybrid Owner's Manual USA and Canada Only (OM42K58U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM42K58U/pdf/OM42K58U.pdf",
+          "reference": "Plug-in hybrid system precautions: High voltage precautions, p. 87: service plug access hole under the floor",
+          "accessedDate": "2026-12-29"
         }
       ],
       "lastVerified": "2026-12-08"
@@ -663,7 +671,7 @@
         "ev_high_voltage",
         "blind_reach_sharps"
       ],
-      "safetyNote": "The 12-volt battery contains corrosive sulfuric acid and can give off flammable, explosive hydrogen gas; the manual says not to cause sparks by touching the terminals with tools. On the Plug-in Hybrid the manual places the high-voltage service plug access hole in the luggage compartment: never open it. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "The 12-volt battery contains corrosive sulfuric acid and can give off flammable, explosive hydrogen gas; the manual says not to cause sparks by touching the terminals with tools. On the Plug-in Hybrid the 2021 manual places the high-voltage service plug access hole in the luggage compartment: never open it. Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "Open the deck board.",
@@ -722,6 +730,38 @@
           "url": "https://assets.sipb.toyota.com/publications/en/om-x/OM42C07U/topics/chapter2/ch02se010402.html",
           "reference": "Plug-in hybrid system precautions: service plug access hole in the luggage compartment",
           "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2019 - 2024 RAV4 HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-064-D/pdf/T-ERG-064-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (RAV4 Hybrid, MY 2019-2024): 12V Battery in the cargo area; p. 2, Access to 12V Battery",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference_2025 Toyota RAV4 HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-118-D/pdf/T-ERG-118-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (RAV4 Hybrid, MY 2025 - present): 12V Battery in the cargo area; p. 2, Access to 12V Battery",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Guide: 2021 - 2024 RAV4 Prime",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-075-D/pdf/T-ERG-075-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (RAV4 Prime, 2021 - 2024): low voltage battery in the cargo area; p. 3, Access to 12 V Battery",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference_2025- Toyota RAV4 Plug-In Hybrid",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-121-D/pdf/T-ERG-121-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (RAV4 Plug-in Hybrid, MY 2025): low voltage battery in the cargo area; p. 3, Access to 12 V Battery",
+          "accessedDate": "2026-12-29"
         }
       ],
       "lastVerified": "2026-12-08"
@@ -742,7 +782,7 @@
         "label": "High-voltage parts"
       },
       "brief": "Under the rear seat. There is no storage here.",
-      "summary": "No OEM storage here. On the RAV4 Hybrid the manual places a service plug access hole underneath the rear seats and the battery cooling air intake vent under the right side of the rear seat. On the Plug-in Hybrid the traction battery is in the under-floor area and a DC/DC converter air intake vent is under the rear seat; its service plug access hole is in the luggage compartment.",
+      "summary": "No OEM storage here. On the RAV4 Hybrid the manual places a service plug access hole underneath the rear seats and the battery cooling air intake vent under the right side of the rear seat. On the Plug-in Hybrid the traction battery is in the under-floor area and a DC/DC converter air intake vent is under the rear seat; its service plug access hole is in the luggage compartment (2021 manual) or under the floor (2025 manual). Toyota's quick references mark the RAV4 Hybrid's high-voltage battery here, joined to the engine compartment by a high-voltage line.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
@@ -794,10 +834,569 @@
           "url": "https://pressroom.toyota.com/new-name-same-great-powertrain-for-the-2025-toyota-rav4-plug-in-hybrid/",
           "reference": "Lithium-ion battery mounted under the floor",
           "accessedDate": "2026-12-08"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2019 - 2024 RAV4 HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-064-D/pdf/T-ERG-064-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (RAV4 Hybrid, MY 2019-2024): High Voltage Battery at the rear seat, joined by a high-voltage line to the engine compartment",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference_2025 Toyota RAV4 HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-118-D/pdf/T-ERG-118-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (RAV4 Hybrid, MY 2025 - present): High Voltage Battery at the rear seat, joined by a high-voltage line to the engine compartment",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Guide: 2021 - 2024 RAV4 Prime",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-075-D/pdf/T-ERG-075-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (RAV4 Prime, 2021 - 2024): high voltage components and power cables at the rear seat",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference_2025- Toyota RAV4 Plug-In Hybrid",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-121-D/pdf/T-ERG-121-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (RAV4 Plug-in Hybrid, MY 2025): high voltage components and power cables at the rear seat",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Plug-in Hybrid Owner's Manual USA and Canada Only (OM42K58U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM42K58U/pdf/OM42K58U.pdf",
+          "reference": "Plug-in hybrid system precautions: High voltage precautions, p. 87: service plug access hole under the floor",
+          "accessedDate": "2026-12-29"
         }
       ],
       "lastVerified": "2026-12-08"
+    },
+    {
+      "id": "rav4-hybrid-engine-compartment",
+      "title": "Engine compartment: high-voltage parts and orange cables (Hybrid, Plug-in Hybrid; look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Power control unit and orange high-voltage cables"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "Power control unit and orange high-voltage cables.",
+      "summary": "The Hybrid and Plug-in Hybrid manuals list the power control unit's coolant reservoir in the engine compartment, and their system drawing shows the power control unit there with orange high-voltage cables. Toyota's quick references mark high-voltage components in the same place.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manuals give the system as about 650 V at maximum, with parts that become extremely hot when it is operating, and say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from above with a light. Do not touch orange cables, their connectors or labeled high-voltage parts.",
+        "Keep hands clear of parts that may be hot.",
+        "Note anything attached to, or packed against, the orange cables or labeled covers.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "High-voltage warning labels in place",
+        "Orange cables undisturbed"
+      ],
+      "anomalyIndicators": [
+        "Missing or disturbed high-voltage warning labels",
+        "Objects or added wiring attached to orange cables"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "RAV4 Hybrid and RAV4 Prime / Plug-in Hybrid"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2019 RAV4 HV Owner's Manual (OM0R010U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R010U/pdf/OM0R010U.pdf",
+        "reference": "Hybrid system precautions: components, p. 75; High voltage precautions, p. 76; engine compartment, pp. 566, 570",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 HV Owner's Manual USA and Canada Only (OM0R193U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R193U/pdf/OM0R193U.pdf",
+          "reference": "Hybrid system precautions: components, p. 75; High voltage precautions, p. 76; engine compartment, pp. 396, 400",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42C07U/pdf/OM42C07U.pdf",
+          "reference": "Plug-in hybrid system precautions: components, p. 87; High voltage precautions, p. 89; engine compartment, p. 460",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Plug-in Hybrid Owner's Manual USA and Canada Only (OM42K58U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM42K58U/pdf/OM42K58U.pdf",
+          "reference": "Plug-in hybrid system precautions: components, p. 85; High voltage precautions, p. 87; engine compartment, p. 489",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2019 - 2024 RAV4 HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-064-D/pdf/T-ERG-064-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2019-2024): High Voltage Components in the engine compartment",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference_2025 Toyota RAV4 HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-118-D/pdf/T-ERG-118-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2025 - present): High Voltage Components in the engine compartment",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Guide: 2021 - 2024 RAV4 Prime",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-075-D/pdf/T-ERG-075-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (2021 - 2024): high voltage components and power cable in the engine compartment",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference_2025- Toyota RAV4 Plug-In Hybrid",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-121-D/pdf/T-ERG-121-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2025): high voltage components and power cable in the engine compartment",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "rav4-phev-battery-under-floor",
+      "title": "Under the floor: high-voltage battery (Plug-in Hybrid; look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under-floor area",
+        "Hybrid battery (traction battery)"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "HV battery (Plug-in)"
+      },
+      "brief": "The high-voltage battery is in the under-floor area.",
+      "summary": "On the RAV4 Prime / Plug-in Hybrid the hybrid battery (traction battery) is in the vehicle's under-floor area; the manuals warn that it meets the ground more easily if the vehicle is lowered. The 2025 manual also places the service plug access hole under the floor. The onboard traction battery charger is under the rear seats.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "fuel_lines"
+      ],
+      "safetyNote": "Toyota's guides say never to breach or remove the battery assembly cover, and not to place cribbing or air lifting bags under the exhaust system, fuel system or high-voltage power cables: fuel leaks, fire or electric shock may result. If the battery is damaged or leaking, the manuals say not to touch the vehicle. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "View the underside from beside the vehicle with a light and an inspection mirror.",
+        "If there is damage or a leak, do not touch the vehicle.",
+        "Note anything attached to the battery cover or the orange cables, without touching them.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Battery cover undamaged and dry"
+      ],
+      "anomalyIndicators": [
+        "Damage or liquid at the battery cover",
+        "Objects attached under the floor"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2021,
+          "end": 2025
+        },
+        "trimNote": "RAV4 Prime (2021–2024) / RAV4 Plug-in Hybrid (2025) only"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42C07U/pdf/OM42C07U.pdf",
+        "reference": "Plug-in hybrid system precautions: components, p. 87; High voltage precautions, p. 89; under floor area, p. 90; onboard charger, p. 127",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 RAV4 Prime Owner's Manual (OM42E79U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42E79U/pdf/OM42E79U.pdf",
+          "reference": "Plug-in hybrid system precautions: components, p. 85; High voltage precautions, p. 87; under floor area, p. 88; onboard charger, p. 125",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Plug-in Hybrid Owner's Manual USA and Canada Only (OM42K58U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM42K58U/pdf/OM42K58U.pdf",
+          "reference": "Plug-in hybrid system precautions: components, p. 85; service plug under the floor, p. 87; under floor area, p. 88; onboard charger, p. 124",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Guide: 2021 - 2024 RAV4 Prime",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-075-D/pdf/T-ERG-075-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (2021 - 2024): High voltage battery pack under the cabin floor; p. 2, cribbing; p. 4, never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference_2025- Toyota RAV4 Plug-In Hybrid",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-121-D/pdf/T-ERG-121-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2025): High voltage battery pack under the cabin floor; p. 2, cribbing; p. 4, never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "rav4-hybrid-rear-motor",
+      "title": "Rear electric motor at the rear differential (Hybrid, Plug-in Hybrid; look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Rear differential",
+        "Rear electric motor (traction motor)"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Rear electric motor"
+      },
+      "brief": "At the rear differential. It is part of the high-voltage system.",
+      "summary": "The manuals list a rear electric motor (traction motor) among the hybrid system components and name it with the rear differential in the specifications. Toyota's quick references mark a high-voltage component between the rear wheels, joined to the rest of the system by high-voltage lines.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals give the system as about 650 V at maximum and say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "View the rear underside from beside the vehicle with a light and an inspection mirror.",
+        "Do not touch the motor, orange cables or connectors.",
+        "Note anything attached near the motor or its cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Objects or added wiring near the motor or its cables",
+        "Damaged or disturbed orange cable covering"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "RAV4 Hybrid and RAV4 Prime / Plug-in Hybrid"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2019 RAV4 HV Owner's Manual (OM0R010U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R010U/pdf/OM0R010U.pdf",
+        "reference": "Hybrid system precautions: components, p. 75; High voltage precautions, p. 76; Specifications: rear differential, p. 674",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 HV Owner's Manual USA and Canada Only (OM0R193U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R193U/pdf/OM0R193U.pdf",
+          "reference": "Hybrid system precautions: components, p. 75; High voltage precautions, p. 76; Specifications: rear differential, p. 501",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42C07U/pdf/OM42C07U.pdf",
+          "reference": "Plug-in hybrid system precautions: components, p. 87; High voltage precautions, p. 89; Specifications: rear differential, p. 554",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Plug-in Hybrid Owner's Manual USA and Canada Only (OM42K58U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM42K58U/pdf/OM42K58U.pdf",
+          "reference": "Plug-in hybrid system precautions: components, p. 85; High voltage precautions, p. 87; Specifications: rear differential, p. 587",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2019 - 2024 RAV4 HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-064-D/pdf/T-ERG-064-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2019-2024): High Voltage Components mark at the rear axle",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference_2025 Toyota RAV4 HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-118-D/pdf/T-ERG-118-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2025 - present): High Voltage Components mark at the rear axle",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Guide: 2021 - 2024 RAV4 Prime",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-075-D/pdf/T-ERG-075-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (2021 - 2024): high voltage component at the rear axle",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference_2025- Toyota RAV4 Plug-In Hybrid",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-121-D/pdf/T-ERG-121-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2025): high voltage component at the rear axle",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "rav4-srs-doors-pillars",
+      "title": "Doors, pillars and roof side rails: curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags, pillars"
+      },
+      "brief": "Look along the pillars, roof side rails and door trim.",
+      "summary": "The manuals list SRS curtain shield airbags and place them inside the garnishes (padding) of the front pillars, rear pillars or roof side rails. They say not to attach anything to areas such as a door, the windshield, a pillar, a roof side rail or an assist grip, and not to strike or apply significant force to the SRS airbag components or the front doors.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry door trim, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side rails and door trim with a light.",
+        "Check for anything attached to these areas or the assist grips.",
+        "Note any scratched, cracked or damaged garnish: the manuals call for a dealer inspection.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Garnishes even, undamaged and fully clipped"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or grips",
+        "Scratched, cracked, gapped or re-glued garnishes"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2019 RAV4 Owner's Manual (OM0R009U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R009U/pdf/OM0R009U.pdf",
+        "reference": "SRS curtain shield airbags, p. 34; precautions: front and rear pillars, front doors, pp. 40–41; damaged garnish, p. 38",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 RAV4 HV Owner's Manual (OM0R010U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R010U/pdf/OM0R010U.pdf",
+          "reference": "SRS curtain shield airbags, p. 36; precautions: front and rear pillars, front doors, pp. 42–43; damaged garnish, p. 40",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2022 RAV4 HV Owner's Manual (OM0R058U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R058U/pdf/OM0R058U.pdf",
+          "reference": "SRS curtain shield airbags, p. 36; precautions: front and rear pillars, front doors, pp. 42–43; damaged garnish, p. 40",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Owner's Manual USA and Canada Only (OM0R063U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R063U/pdf/OM0R063U.pdf",
+          "reference": "SRS curtain shield airbags, p. 34; precautions: front and rear pillars, front doors, pp. 40–41; damaged garnish, p. 38",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 HV Owner's Manual USA and Canada Only (OM0R193U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R193U/pdf/OM0R193U.pdf",
+          "reference": "SRS curtain shield airbags, p. 34; precautions: front and rear pillars, front doors, pp. 40–41; damaged garnish, p. 38",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42C07U/pdf/OM42C07U.pdf",
+          "reference": "SRS curtain shield airbags, p. 35; precautions: front and rear pillars, front doors, pp. 41–42; damaged garnish, p. 39",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Plug-in Hybrid Owner's Manual USA and Canada Only (OM42K58U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM42K58U/pdf/OM42K58U.pdf",
+          "reference": "SRS curtain shield airbags, p. 34; precautions: front and rear pillars, front doors, p. 41; damaged garnish, p. 38",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "rav4-front-seats-airbags",
+      "title": "Front seats: side airbags and passenger seat cushion airbag (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Seat airbags"
+      },
+      "brief": "Side airbags for the front seats, plus a cushion airbag for the front passenger.",
+      "summary": "The manuals list SRS side airbags for the front seat occupants and an SRS seat cushion airbag that helps restrain the front passenger, and refer to the surface of the seats with the side airbag. They also say not to place anything under the front seats, where objects may become jammed in the seat tracks.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to use seat accessories that cover the parts where the side airbags and the seat cushion airbag inflate, and not to strike or apply significant force to the SRS airbag components. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the surfaces of the front seats with a light.",
+        "Look under the front seats from the footwell before reaching in: the manuals say to place nothing there.",
+        "Note any scratched, cracked or damaged seat surface: the manuals call for a dealer inspection.",
+        "Do not strike, probe or open the seat covers."
+      ],
+      "normalIndicators": [
+        "Seat surfaces undamaged, with no accessory over an airbag area",
+        "Nothing under the front seats"
+      ],
+      "anomalyIndicators": [
+        "Scratched, cracked or re-stitched seat surface",
+        "Objects placed under the front seats"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2019 RAV4 Owner's Manual (OM0R009U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R009U/pdf/OM0R009U.pdf",
+        "reference": "SRS side and seat cushion airbags, p. 33; seat accessories, p. 41; damaged seat surface, p. 38; nothing under the front seats, p. 28",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 RAV4 HV Owner's Manual (OM0R010U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R010U/pdf/OM0R010U.pdf",
+          "reference": "SRS side and seat cushion airbags, p. 35; seat accessories, p. 43; damaged seat surface, p. 40; nothing under the front seats, p. 30",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2022 RAV4 HV Owner's Manual (OM0R058U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R058U/pdf/OM0R058U.pdf",
+          "reference": "SRS side and seat cushion airbags, p. 35; seat accessories, p. 43; damaged seat surface, p. 40; nothing under the front seats, p. 30",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Owner's Manual USA and Canada Only (OM0R063U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R063U/pdf/OM0R063U.pdf",
+          "reference": "SRS side and seat cushion airbags, p. 33; seat accessories, p. 41; damaged seat surface, p. 38; nothing under the front seats, p. 28",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 HV Owner's Manual USA and Canada Only (OM0R193U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R193U/pdf/OM0R193U.pdf",
+          "reference": "SRS side and seat cushion airbags, p. 33; seat accessories, p. 41; damaged seat surface, p. 38; nothing under the front seats, p. 28",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 RAV4 Prime Owner's Manual (OM42C07U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42C07U/pdf/OM42C07U.pdf",
+          "reference": "SRS side and seat cushion airbags, pp. 34, 38; seat accessories, p. 42; damaged seat surface, p. 39; nothing under the front seats, p. 28",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 RAV4 Plug-in Hybrid Owner's Manual USA and Canada Only (OM42K58U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM42K58U/pdf/OM42K58U.pdf",
+          "reference": "SRS side and seat cushion airbags, pp. 33, 37; seat accessories, p. 41; damaged seat surface, p. 38; nothing under the front seats, p. 28",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-08"
+  "lastReviewed": "2026-12-29"
 }
