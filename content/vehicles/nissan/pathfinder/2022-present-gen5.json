@@ -1,0 +1,863 @@
+{
+  "schemaVersion": 3,
+  "id": "nissan/pathfinder/2022-present-gen5",
+  "make": "nissan",
+  "model": "pathfinder",
+  "generation": {
+    "label": "5th generation, 2022–present",
+    "yearStart": 2022,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2022 Nissan Pathfinder Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/2022-nissan-pathfinder-press-kit",
+      "reference": "Feb. 4, 2021: all-new 2022 Pathfinder, on sale in early summer 2021; 3.5-liter V6",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Nissan Pathfinder at 40: Special Edition marks four decades of the adventurous family SUV",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/nissan-pathfinder-at-40-special-edition-marks-four-decades-of-the-adventurous-family-suv",
+      "reference": "Oct. 22, 2026: fifth and current generation debuted for the 2022 model year; 3.5-liter V6 powers the full lineup",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Nissan Pathfinder Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/2027-nissan-pathfinder-press-kit",
+      "reference": "2027 Pathfinder press kit, Oct. 19, 2026: 3.5-liter V6",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "pth-cargo-underfloor",
+      "title": "Cargo floor storage, jack and tool kit under the luggage board",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Luggage board",
+        "Floor storage, and the jack and tool kit cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the luggage board"
+      },
+      "brief": "Pull up on the strap to lift the luggage board.",
+      "summary": "Pulling up on the strap lifts the luggage board and opens the floor storage area. The jack and tool kit are under a cover there that lifts up by its handles; Velcro straps hold the tool kit and a fastener secures the jack.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and lift the luggage board using the strap.",
+        "Light the floor storage area before reaching in.",
+        "Lift the jack and tool kit cover by its handles and check that the tool kit is strapped and the jack secured.",
+        "Look around and beneath the tool kit, then refit the cover and lower the board."
+      ],
+      "normalIndicators": [
+        "Tool kit held by its Velcro straps",
+        "Jack secured by its fastener"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing with the space filled",
+        "Luggage board or cover that does not sit flat",
+        "Non-factory fasteners, tape or adhesive under the board"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Pathfinder Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2022/2022-nissan-pathfinder-owner-manual.pdf",
+        "reference": "Cargo area storage bin, p. 2-111; Changing a flat tire: Getting the spare tire and tools, pp. 6-5 to 6-6",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2024/2024-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Cargo area storage bin, p. 2-118; Changing a flat tire: Getting the spare tire and tools, pp. 6-5 to 6-6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2026/2026-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Cargo area storage bin, p. 175; Changing a flat tire: Getting the spare tire and tools, pp. 442–443",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2027/2027-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Cargo area storage bin, p. 175; Changing a flat tire: Getting the spare tire and tools, pp. 440–441",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pth-underbody-spare",
+      "title": "Spare tire under the vehicle, and its lowering mechanism in the cargo area",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underside of the vehicle",
+        "Spare tire on a lowering cable"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "Under the vehicle, on a cable. Its lowering mechanism is in the cargo area.",
+      "summary": "The spare tire is under the vehicle on a lowering cable and winch. The lowering mechanism is on the passenger side of the cargo area, behind a cover. The 2024, 2026 and 2027 manuals say to stow the spare with the tire stem facing down toward the ground.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its cable from behind and below the vehicle with a light; do not go under a vehicle held by a jack.",
+        "In the cargo area, check that the cover over the lowering mechanism is in place.",
+        "Lowering the spare follows the owner's manual flat-tire procedure."
+      ],
+      "normalIndicators": [
+        "Spare held up against the underside by its cable"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the winch",
+        "Cover over the lowering mechanism missing"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Pathfinder Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2022/2022-nissan-pathfinder-owner-manual.pdf",
+        "reference": "Changing a flat tire: Getting the spare tire and tools, p. 6-6; Maintenance precautions, p. 8-2",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2024/2024-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Changing a flat tire: Getting the spare tire and tools, p. 6-6; Stowing the spare tire, p. 6-7; Maintenance precautions, p. 8-2",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2026/2026-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Changing a flat tire: Getting the spare tire and tools, p. 443; Stowing the spare tire, p. 444; Maintenance precautions, p. 464",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2027/2027-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Changing a flat tire: Getting the spare tire and tools, p. 441; Stowing the spare tire, p. 442; Maintenance precautions, p. 462",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pth-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle. Locked? Use the mechanical key.",
+      "summary": "Open the glove box by pulling the handle; the mechanical key locks and unlocks it. The manuals say to keep the lid closed while driving. The front passenger front-impact air bag is mounted in the dashboard above the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger front-impact air bag is in the dashboard above the glove box, and knee air bags are in the knee bolster on the driver's and front passenger's side. Do not pry or probe either.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box; if it is locked, use the mechanical key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard above the glove box or the knee bolster."
+      ],
+      "normalIndicators": [
+        "Lid opens on its handle and closes fully"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Pathfinder Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2022/2022-nissan-pathfinder-owner-manual.pdf",
+        "reference": "Glove box, p. 2-106; Front air bags, p. 1-71; Knee air bags, p. 1-79",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2024/2024-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Glove box, p. 2-113; Front air bags, p. 1-69; Knee air bags, p. 1-77",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2026/2026-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Glove box, p. 171; Front air bags, p. 62; Knee air bags, p. 69",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2027/2027-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Glove box, p. 171; Front air bags, p. 63; Knee air bags, p. 71",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pth-console-box",
+      "title": "Front console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console box"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
+      "brief": "Pull the lever up and raise the lid.",
+      "summary": "To open the console box, pull the lever up and raise the lid; to close, push the lid down until the lock latches.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever up and raise the lid.",
+        "Light the console box and look at its floor and walls before reaching in.",
+        "Push the lid down until the lock latches."
+      ],
+      "normalIndicators": [
+        "Lid opens on the lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Pathfinder Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2022/2022-nissan-pathfinder-owner-manual.pdf",
+        "reference": "Console box, p. 2-107",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2024/2024-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Console box, p. 2-113",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2026/2026-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Console box, p. 171",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2027/2027-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Console box, p. 172",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pth-overhead-sunglasses",
+      "title": "Overhead sunglasses storage",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead",
+        "Sunglasses holder"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Sunglasses holder"
+      },
+      "brief": "Push and release to open it.",
+      "summary": "The overhead sunglasses holder opens by pushing and releasing it. The manuals say to store only one pair of sunglasses in it and to keep it closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push and release the holder to open it.",
+        "Light it and look before reaching in.",
+        "Close it again."
+      ],
+      "normalIndicators": [
+        "Empty, or one pair of sunglasses"
+      ],
+      "anomalyIndicators": [
+        "Holder loose in the headliner or cut through behind"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Pathfinder Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2022/2022-nissan-pathfinder-owner-manual.pdf",
+        "reference": "Overhead sunglasses storage, p. 2-108",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2024/2024-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Overhead sunglasses storage, p. 2-115",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2026/2026-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Overhead sunglasses storage, p. 172",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2027/2027-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Overhead sunglasses storage, p. 173",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pth-cabin-microfilter",
+      "title": "In-cabin microfilter in the instrument panel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Behind the glove box (2022 manual)",
+        "In-cabin microfilter"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Cabin filter"
+      },
+      "brief": "In the instrument panel. The 2022 manual says behind the glove box.",
+      "summary": "The in-cabin microfilter is behind the glove box in the 2022 manual; the 2024, 2026 and 2027 manuals say it is within the instrument panel, if the vehicle has one. The manuals give no removal steps and recommend a Nissan dealer for replacement.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Knee air bags are in the knee bolster on the driver's and front passenger's side. Do not pry the instrument panel or the knee bolster.",
+      "accessLevel": "specialist",
+      "inspectionSteps": [
+        "Open the glove box and light its walls and edges.",
+        "Check that the glove box and the trim around it are complete and sit evenly.",
+        "Leave the filter to a dealer: the manuals give no removal steps."
+      ],
+      "normalIndicators": [],
+      "anomalyIndicators": [
+        "Glove box or surrounding trim loose, cut or re-glued",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Pathfinder Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2022/2022-nissan-pathfinder-owner-manual.pdf",
+        "reference": "In-cabin microfilter, p. 8-18; Knee air bags, p. 1-79",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2024/2024-nissan-pathfinder-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 8-18; Knee air bags, p. 1-77",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2026/2026-nissan-pathfinder-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 480; Knee air bags, p. 69",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2027/2027-nissan-pathfinder-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 474; Knee air bags, p. 71",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pth-extended-storage-switch",
+      "title": "Under the instrument panel above the brake pedal: extended storage switch (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Underneath, above the brake pedal",
+        "Extended storage switch"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Extended storage switch"
+      },
+      "brief": "Underneath the instrument panel, above the brake pedal.",
+      "summary": "The extended storage switch is above the brake pedal, underneath the instrument panel. The manuals say it is used while the vehicle is in transit from the factory and should be pushed fully in place.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "A knee air bag is in the knee bolster on the driver's side. Do not pry or probe the knee bolster, and leave the switch as it is.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area above the brake pedal from the footwell.",
+        "Look at the switch and the wiring around it without moving them.",
+        "Do not pry the knee bolster or the panel edge."
+      ],
+      "normalIndicators": [
+        "Switch pushed fully in place"
+      ],
+      "anomalyIndicators": [
+        "Added or spliced wiring under the instrument panel",
+        "Objects tucked above the pedals"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Pathfinder Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2022/2022-nissan-pathfinder-owner-manual.pdf",
+        "reference": "Extended storage switch, p. 2-103; Knee air bags, p. 1-79",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2024/2024-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Extended storage switch, p. 2-109; Knee air bags, p. 1-77",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2026/2026-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Extended storage switch, p. 169; Knee air bags, p. 69",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2027/2027-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Extended storage switch, p. 169; Knee air bags, p. 71",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pth-front-passenger-seat-underside",
+      "title": "Under the front passenger seat (nothing should be placed here)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Under the seat"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Under passenger seat"
+      },
+      "brief": "Under the front passenger seat. The manuals say to place nothing here.",
+      "summary": "The manuals say to make sure that no object is placed under the front passenger seat, so that the occupant classification sensor can classify the passenger. A side air bag is in the outside of the front seatback.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. The manuals say the air bag wiring harness connectors are yellow and orange and that the harnesses should not be modified. Follow the OEM emergency response guide; if unknown, treat air bag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the front passenger seat from the footwells and look without reaching in.",
+        "Check for any object under the seat; the manuals say none should be there.",
+        "Do not touch any wiring or connector."
+      ],
+      "normalIndicators": [
+        "Nothing under the seat"
+      ],
+      "anomalyIndicators": [
+        "Objects under the seat",
+        "Yellow or orange connectors taped, spliced or re-routed"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Pathfinder Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2022/2022-nissan-pathfinder-owner-manual.pdf",
+        "reference": "Front passenger air bag: precautions, p. 1-74; SRS wiring, p. 1-77; Side and curtain air bag systems, p. 1-77",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2024/2024-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Front passenger air bag: precautions, p. 1-72; SRS wiring, p. 1-75; Side and curtain air bag systems, p. 1-75",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2026/2026-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Front passenger air bag: precautions, p. 65; SRS wiring, p. 67; Side and curtain air bag systems, p. 67",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2027/2027-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Front passenger air bag: precautions, p. 66; SRS wiring, p. 69; Side and curtain air bag systems, p. 69",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pth-side-curtain-airbags",
+      "title": "Seatbacks and side roof rails: side and curtain air bags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and roof edge",
+        "Outside of the seatbacks, and side roof rails in all three rows"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "not_stated",
+        "label": "Side and curtain air bags"
+      },
+      "brief": "In the outside of the seatbacks and in the side roof rails, all three rows.",
+      "summary": "Side air bags are in the outside of the seatback of the front and rear seats (2027 manual: front seats only). Curtain air bags are in the side roof rails in all three rows. A front central air bag, if so equipped, is in the inside of the driver's seatback.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to place any objects near the front seatbacks or between the front door finisher and the front seat. Do not pry or probe the seatbacks, door finishers or roof edge trim. Follow the OEM emergency response guide; if unknown, treat air bag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the side roof rails, door finishers and seatbacks with a light.",
+        "Check for objects between the front doors and the seats; the manuals say none should be there.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Nothing between the front door finishers and the seats"
+      ],
+      "anomalyIndicators": [
+        "Seatback seams opened, re-stitched or glued",
+        "Pried, gapped or re-glued trim along the roof rail"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Pathfinder Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2022/2022-nissan-pathfinder-owner-manual.pdf",
+        "reference": "Side and curtain air bag systems, pp. 1-77 to 1-78",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2024/2024-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Side and curtain air bag systems, pp. 1-75 to 1-76",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2026/2026-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Side and curtain air bag systems, pp. 67–68",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2027/2027-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Side and curtain air bag systems, pp. 69–70",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pth-third-row-seatbacks",
+      "title": "Folding 3rd row seatbacks",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "3rd row seats",
+        "Folding seatbacks"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "3rd row seatbacks"
+      },
+      "brief": "The latch is in the upper corner of each seatback; it folds over the seat base.",
+      "summary": "The 3rd row seats fold flat for maximum cargo capacity. A latch in the upper corner of each seatback releases it, and the seatback lowers forward over the seat base. Curtain air bags are in the side roof rails in all three rows.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Curtain air bags are in the side roof rails beside the 3rd row. Do not pry the roof edge trim.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the seat base and the gap behind the seatback before folding.",
+        "Follow the manual's steps for the head restraint and belts, then pull up on the latch and lower the seatback.",
+        "Look at the back of each seatback and the space around it before reaching in.",
+        "Raise the seatback until it latches into position."
+      ],
+      "normalIndicators": [
+        "Seatback latched in position"
+      ],
+      "anomalyIndicators": [
+        "Seatback that will not fold flat or latch",
+        "Seatback panel loose, cut or re-glued"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Pathfinder Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2022/2022-nissan-pathfinder-owner-manual.pdf",
+        "reference": "Folding the 3rd row seats, p. 1-12; Side and curtain air bag systems, p. 1-77",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2024/2024-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Folding the 3rd row seats, pp. 1-12 to 1-13; Side and curtain air bag systems, p. 1-75",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2026/2026-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Folding the 3rd row seats, pp. 20–21; Side and curtain air bag systems, p. 67",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2027/2027-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Folding the 3rd row seats, pp. 20–21; Side and curtain air bag systems, p. 69",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pth-engine-bay-battery",
+      "title": "Battery and fuse/fusible link box in the engine compartment",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Engine compartment",
+        "Battery and fuse/fusible link box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse box"
+      },
+      "brief": "In the engine compartment. The manuals' drawings label both.",
+      "summary": "The engine compartment drawings label the battery and the fuse/fusible link box.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say the engine cooling fan may come on at any time without warning, even with the ignition off, and not to work under the hood while the engine is hot.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Let the engine cool, then open the hood as the manual describes.",
+        "Light the battery and the fuse/fusible link box; keep hands and clothing away from the fan.",
+        "Look for added wiring or devices around them without touching the terminals."
+      ],
+      "normalIndicators": [],
+      "anomalyIndicators": [
+        "Non-factory wiring or devices near the battery",
+        "Objects or containers fixed in the engine compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Pathfinder Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2022/2022-nissan-pathfinder-owner-manual.pdf",
+        "reference": "Engine compartment check locations, p. 8-4; Maintenance precautions, p. 8-2",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2024/2024-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Engine compartment check locations, p. 8-4; Maintenance precautions, p. 8-2",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2026/2026-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Engine compartment check locations, p. 465; Maintenance precautions, p. 464",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Pathfinder Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/pathfinder/2027/2027-nissan-pathfinder-owner-manual.pdf",
+          "reference": "Engine compartment check locations, p. 463; Maintenance precautions, p. 462",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
