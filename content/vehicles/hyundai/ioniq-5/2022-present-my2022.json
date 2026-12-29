@@ -237,12 +237,12 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
-      "brief": "Under the chassis. Orange cables run under the floor to the motor compartment.",
+      "brief": "Fire recalls on some 2023-2025: until fixed, park outside, away from buildings.",
       "summary": "Hyundai's emergency response guides say the high-voltage battery is located under the IONIQ 5 chassis, with orange cables running under the floor of the vehicle to the motor compartment. The 2026 manual refers to the lower part of the vehicle where the high-voltage battery is located.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "The guides say never to touch the chassis wires, cables, connectors or any electric components, and the manuals say not to touch the orange high-voltage wire. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "Fire risk (recalls 26V-432, certain 2023-2024; 25V-482, certain 2025). Until repaired, Hyundai says to park outdoors and away from structures and, for 26V-432, to limit charging to 80%. The guides say never to touch the chassis wires, cables, connectors or any electric components, and the manuals say not to touch the orange high-voltage wire. Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Treat the whole underbody as high voltage.",
@@ -290,10 +290,26 @@
           "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2026/en_US",
           "reference": "High voltage battery location, p. 79",
           "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 26V432",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V432-6535.pdf",
+          "reference": "2023-2024 IONIQ 5 and fire risk, p. 1; 80% charging limit and outdoor parking advice, p. 3",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 25V482",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V482-0632.pdf",
+          "reference": "2025 IONIQ 5 and fire risk, p. 1; outdoor parking advice, p. 3",
+          "accessedDate": "2026-12-29"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-09"
+      "lastVerified": "2026-12-29"
     },
     {
       "id": "io5-fuse-panel",
