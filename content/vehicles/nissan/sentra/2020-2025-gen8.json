@@ -1,0 +1,711 @@
+{
+  "schemaVersion": 3,
+  "id": "nissan/sentra/2020-2025-gen8",
+  "make": "nissan",
+  "model": "sentra",
+  "generation": {
+    "label": "8th generation, 2020–2025 (before the all-new 2026 Sentra)",
+    "yearStart": 2020,
+    "yearEnd": 2025
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2020 Nissan Sentra Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/2020-nissan-sentra-press-kit",
+      "reference": "Nov. 20, 2019: eighth generation, 2020 Sentra; 2.0-liter 4-cylinder engine",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2025 Nissan Sentra Owner's Manual and Maintenance Information",
+      "publisher": "Nissan North America, Inc.",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2025/2025-nissan-sentra-owner-manual.pdf",
+      "reference": "Cover: 2025 SENTRA; 2.0L 4 cylinder (MR20DD), p. 451",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Nissan Sentra Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/2026-nissan-sentra-press-kit",
+      "reference": "Sept. 23, 2025: all-new 2026 Sentra, so the prior car ends with 2025",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "sen-trunk-spare-tools",
+      "title": "Spare tire, jack and tools under the trunk floor carpeting",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the trunk floor carpeting",
+        "Spare tire, jack and tools"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
+      "brief": "Lift the trunk floor carpeting. The jack is beside the spare tire.",
+      "summary": "Lifting the trunk floor carpeting gives access to the spare tire, held by a clamp that turns counterclockwise, with the jack beside it under a rubber strap. The 2025 manual puts the jack rod and nut wrench in a tool bag between the spare tire and the metal, and also describes a tire puncture repair kit in the cargo area.",
+      "safetyHazards": [
+        "blind_reach_sharps",
+        "sharp_sheet_metal"
+      ],
+      "safetyNote": "The 2023 and 2025 manuals say to avoid touching the sheet metal area around the spare tire, because doing so could result in personal injury.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk and lift the trunk floor carpeting.",
+        "Light the spare tire area before reaching in, and keep bare hands off the sheet metal around it.",
+        "Check that the jack is held by its rubber strap and the spare by its clamp.",
+        "Turn the clamp counterclockwise to release the spare, look under it, then refit everything flat."
+      ],
+      "normalIndicators": [
+        "Jack held by its rubber strap",
+        "Spare held down by its clamp"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Carpeting that does not sit flat",
+        "Non-factory fasteners, tape or adhesive under the floor"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Nissan Sentra Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2020/2020-nissan-sentra-owner-manual.pdf",
+        "reference": "Changing a flat tire: Getting the spare tire and tools, p. 6-5",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2023/2023-nissan-sentra-owner-manual.pdf",
+          "reference": "Changing a flat tire: Getting the spare tire and tools, pp. 6-4 to 6-5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2025/2025-nissan-sentra-owner-manual.pdf",
+          "reference": "Changing a flat tire: Getting the spare tire and tools, p. 423; Tire puncture repair kit, p. 428",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "sen-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Open it by pulling the handle.",
+      "summary": "Open the glove box by pulling the handle. The front passenger front-impact air bag is mounted in the dashboard above the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger front-impact air bag is in the dashboard above the glove box, and knee air bags are in the knee bolster on the driver's and front passenger's side. Do not pry or probe either.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard above the glove box or the knee bolster."
+      ],
+      "normalIndicators": [
+        "Lid opens on its handle and closes fully"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Nissan Sentra Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2020/2020-nissan-sentra-owner-manual.pdf",
+        "reference": "Glove box, p. 2-69; Front air bags, p. 1-53; Knee air bags, p. 1-62",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2023/2023-nissan-sentra-owner-manual.pdf",
+          "reference": "Glove box, p. 2-67; Front air bags, p. 1-52; Knee air bags, p. 1-61",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2025/2025-nissan-sentra-owner-manual.pdf",
+          "reference": "Glove box, p. 151; Front air bags, p. 60; Knee air bags, p. 70",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "sen-console-box",
+      "title": "Center console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console box"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
+      "brief": "Press in on the lever and raise the lid.",
+      "summary": "To open the console box, press in on the lever and raise the lid.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press in on the lever and raise the lid.",
+        "Light the console box and look at its floor and walls before reaching in.",
+        "Close the lid and check that it latches."
+      ],
+      "normalIndicators": [
+        "Lid opens on the lever"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Nissan Sentra Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2020/2020-nissan-sentra-owner-manual.pdf",
+        "reference": "Console box, p. 2-69",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2023/2023-nissan-sentra-owner-manual.pdf",
+          "reference": "Console box, p. 2-67",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2025/2025-nissan-sentra-owner-manual.pdf",
+          "reference": "Console box, p. 151",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "sen-overhead-sunglasses",
+      "title": "Overhead sunglasses storage",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead",
+        "Sunglasses holder"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Sunglasses holder"
+      },
+      "brief": "Push and release to open it.",
+      "summary": "The overhead sunglasses holder opens by pushing and releasing it. The manuals say to store only one pair of sunglasses in it and to keep it closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push and release the holder to open it.",
+        "Light it and look before reaching in.",
+        "Close it again."
+      ],
+      "normalIndicators": [
+        "Empty, or one pair of sunglasses"
+      ],
+      "anomalyIndicators": [
+        "Holder loose in the headliner or cut through behind"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Nissan Sentra Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2020/2020-nissan-sentra-owner-manual.pdf",
+        "reference": "Overhead sunglasses storage, p. 2-69",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2023/2023-nissan-sentra-owner-manual.pdf",
+          "reference": "Overhead sunglasses storage, p. 2-68",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2025/2025-nissan-sentra-owner-manual.pdf",
+          "reference": "Overhead sunglasses storage, p. 151",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "sen-cabin-microfilter",
+      "title": "In-cabin microfilter in the instrument panel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Behind the glove box (2020 and 2023 manuals)",
+        "In-cabin microfilter"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Cabin filter"
+      },
+      "brief": "In the instrument panel. The 2020 and 2023 manuals say behind the glove box.",
+      "summary": "The in-cabin microfilter is behind the glove box in the 2020 and 2023 manuals. The 2025 manual says it is within the instrument panel, if the car has one. The manuals give no removal steps and recommend a Nissan dealer for replacement.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Knee air bags are in the knee bolster on the driver's and front passenger's side. Do not pry the instrument panel or the knee bolster.",
+      "accessLevel": "specialist",
+      "inspectionSteps": [
+        "Open the glove box and light its walls and edges.",
+        "Check that the glove box and the trim around it are complete and sit evenly.",
+        "Leave the filter to a dealer: the manuals give no removal steps."
+      ],
+      "normalIndicators": [],
+      "anomalyIndicators": [
+        "Glove box or surrounding trim loose, cut or re-glued",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Nissan Sentra Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2020/2020-nissan-sentra-owner-manual.pdf",
+        "reference": "In-cabin microfilter, p. 8-17; Knee air bags, p. 1-62",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2023/2023-nissan-sentra-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 8-16; Knee air bags, p. 1-61",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2025/2025-nissan-sentra-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 465; Knee air bags, p. 70",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "sen-instrument-fuse-panel",
+      "title": "Passenger compartment fuse panel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Left of the steering wheel",
+        "Fuse panel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse panel"
+      },
+      "brief": "Behind a cover on the instrument panel, left of the steering wheel.",
+      "summary": "The fuse box is on the driver's side of the instrument panel, to the left of the steering wheel, behind a cover. It also holds the extended storage switch, and the fuse puller is in the center of the cover.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "A knee air bag is in the knee bolster on the driver's side. Do not pry or probe the knee bolster, and leave the fuses and the switch as they are.",
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Light the instrument panel to the left of the steering wheel and find the fuse box cover.",
+        "Take the cover off with a suitable tool and a cloth against the trim, as the manuals describe.",
+        "Look at the fuses, puller and wiring without moving them, then push the cover back on."
+      ],
+      "normalIndicators": [
+        "Fuse puller in the center of the fuse box cover"
+      ],
+      "anomalyIndicators": [
+        "Added or spliced wiring near the fuses",
+        "Tool marks on the cover or surrounding trim"
+      ],
+      "tools": [
+        "flashlight",
+        "trim_panel_tool"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Nissan Sentra Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2020/2020-nissan-sentra-owner-manual.pdf",
+        "reference": "Extended storage switch, p. 2-66; Fuses, p. 8-22; Knee air bags, p. 1-62",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2023/2023-nissan-sentra-owner-manual.pdf",
+          "reference": "Extended storage switch, p. 2-65; Fuses, p. 8-21; Knee air bags, p. 1-61",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2025/2025-nissan-sentra-owner-manual.pdf",
+          "reference": "Extended storage switch, p. 148; Fuses, p. 470; Knee air bags, p. 70",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "sen-rear-seat-trunk-access",
+      "title": "Fold-down rear seat and trunk access",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear seat",
+        "Driver's or passenger side",
+        "Opening to the trunk"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "both",
+        "label": "Fold-down rear seat"
+      },
+      "brief": "Pull up on the knob on the rear seatback and fold it down, either side.",
+      "summary": "The trunk can be reached from the driver's side or the passenger side of the rear seat: pull up on the knob on the rear seatback and fold that seatback down.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals place side air bags in the outside of the seatback of the rear outboard seats and say not to place any objects near the rear seatbacks. Do not probe the seatbacks.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Move the front seat to the most forward position.",
+        "Pull up on the knob on the rear seatback and fold that seatback down.",
+        "Light the opening and the space behind the seatback and look before reaching in.",
+        "Raise the seatback and check that it is latched."
+      ],
+      "normalIndicators": [
+        "Seatbacks latched upright"
+      ],
+      "anomalyIndicators": [
+        "Seatback that will not latch",
+        "Seatback panel loose, cut or re-glued"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Nissan Sentra Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2020/2020-nissan-sentra-owner-manual.pdf",
+        "reference": "Interior trunk access, p. 3-25; Side and curtain air bag systems, pp. 1-60 to 1-61",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2023/2023-nissan-sentra-owner-manual.pdf",
+          "reference": "Interior trunk access, p. 3-23; Side and curtain air bag systems, pp. 1-59 to 1-60",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2025/2025-nissan-sentra-owner-manual.pdf",
+          "reference": "Interior trunk access, p. 183; Side and curtain air bag systems, pp. 68–69",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "sen-front-passenger-seat-underside",
+      "title": "Under the front passenger seat (nothing should be placed here)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Under the seat"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Under passenger seat"
+      },
+      "brief": "Under the front passenger seat. The manuals say to place nothing here.",
+      "summary": "The manuals say to make sure that no object is placed under the front passenger seat, so that the occupant classification sensor can classify the passenger. A side air bag is in the outside of the front seatback.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. The manuals say the air bag wiring harness connectors are yellow and orange and that the harnesses should not be modified. Follow the OEM emergency response guide; if unknown, treat air bag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the front passenger seat from the footwells and look without reaching in.",
+        "Check for any object under the seat; the manuals say none should be there.",
+        "Do not touch any wiring or connector."
+      ],
+      "normalIndicators": [
+        "Nothing under the seat"
+      ],
+      "anomalyIndicators": [
+        "Objects under the seat",
+        "Yellow or orange connectors taped, spliced or re-routed"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Nissan Sentra Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2020/2020-nissan-sentra-owner-manual.pdf",
+        "reference": "Front passenger air bag: precautions, p. 1-57; SRS wiring, p. 1-60; Side and curtain air bag systems, p. 1-60",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2023/2023-nissan-sentra-owner-manual.pdf",
+          "reference": "Front passenger air bag: precautions, p. 1-56; SRS wiring, p. 1-59; Side and curtain air bag systems, p. 1-59",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2025/2025-nissan-sentra-owner-manual.pdf",
+          "reference": "Front passenger air bag: precautions, p. 64; SRS wiring, p. 67; Side and curtain air bag systems, p. 68",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "sen-side-curtain-airbags",
+      "title": "Outboard seatbacks and side roof rails: side and curtain air bags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and roof edge",
+        "Outboard seatbacks and side roof rails"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "not_stated",
+        "label": "Side and curtain air bags"
+      },
+      "brief": "In the outer part of the outboard seatbacks and in the side roof rails.",
+      "summary": "Side air bags are in the outside of the seatback of the front and rear outboard seats. Curtain air bags are in the side roof rails. The manuals say not to place any objects near the front and rear seatbacks, or between the door finishers and the seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. Do not pry or probe the seatbacks, door finishers or roof edge trim. Follow the OEM emergency response guide; if unknown, treat air bag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the side roof rails, door finishers and outer seatbacks with a light.",
+        "Check for objects between the doors and the seats; the manuals say none should be there.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Nothing between the door finishers and the seats"
+      ],
+      "anomalyIndicators": [
+        "Seatback seams opened, re-stitched or glued",
+        "Pried, gapped or re-glued trim along the roof rail"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Nissan Sentra Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2020/2020-nissan-sentra-owner-manual.pdf",
+        "reference": "Side and curtain air bag systems, pp. 1-60 to 1-61",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2023/2023-nissan-sentra-owner-manual.pdf",
+          "reference": "Side and curtain air bag systems, pp. 1-59 to 1-60",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2025/2025-nissan-sentra-owner-manual.pdf",
+          "reference": "Side and curtain air bag systems, pp. 68–69",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "sen-engine-bay-battery",
+      "title": "Battery and fuse and relay box in the engine compartment",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Engine compartment",
+        "Battery, fuse and relay box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse box"
+      },
+      "brief": "In the engine compartment. The manuals' drawings label both.",
+      "summary": "The engine compartment drawings label the battery and the fuse and relay box.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say the engine cooling fan may come on at any time without warning, even with the ignition off, and not to work under the hood while the engine is hot.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Let the engine cool, then open the hood as the manual describes.",
+        "Light the battery and the fuse and relay box; keep hands and clothing away from the fan.",
+        "Look for added wiring or devices around them without touching the terminals."
+      ],
+      "normalIndicators": [],
+      "anomalyIndicators": [
+        "Non-factory wiring or devices near the battery",
+        "Objects or containers fixed in the engine compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Nissan Sentra Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2020/2020-nissan-sentra-owner-manual.pdf",
+        "reference": "Engine compartment check locations, p. 8-4; Maintenance precautions, p. 8-2",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2023/2023-nissan-sentra-owner-manual.pdf",
+          "reference": "Engine compartment check locations, p. 8-3; Maintenance precautions, p. 8-2",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Nissan Sentra Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/sentra/2025/2025-nissan-sentra-owner-manual.pdf",
+          "reference": "Engine compartment check locations, pp. 451–452; Maintenance precautions, p. 450",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}

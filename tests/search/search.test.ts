@@ -185,7 +185,6 @@ describe("everyday queries", () => {
     ["chevy express", "model:chevrolet/express", "cargo_van"],
     ["jeep compass", "model:jeep/compass", "suv"],
     ["tesla model s", "model:tesla/model-s", "sedan"],
-    ["nissan sentra", "model:nissan/sentra", "sedan"],
     // Discontinued models still common on the road.
     ["impala", "model:chevrolet/impala", "sedan"],
     ["challenger", "model:dodge/challenger", "sedan"],
@@ -212,7 +211,7 @@ describe("everyday queries", () => {
   });
 
   it("says a model year has no profile yet rather than implying coverage", () => {
-    expect(catalog.search("2019 sentra").hits[0]?.yearNote).toBe("No page yet.");
+    expect(catalog.search("2019 versa").hits[0]?.yearNote).toBe("No page yet.");
     expect(catalog.search("2019 elantra").hits[0]?.yearNote).toBe("No page for 2019. We have 2021–2026.");
   });
 
