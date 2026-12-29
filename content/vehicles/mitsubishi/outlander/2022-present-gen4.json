@@ -1,0 +1,982 @@
+{
+  "schemaVersion": 3,
+  "id": "mitsubishi/outlander/2022-present-gen4",
+  "make": "mitsubishi",
+  "model": "outlander",
+  "generation": {
+    "label": "4th generation, 2022–present (Plug-in Hybrid from 2023; refreshed for 2025)",
+    "yearStart": 2022,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Mitsubishi Motors introduces all-new 2022 Outlander in world's first Amazon Live reveal event",
+      "publisher": "Mitsubishi Motors North America, Inc.",
+      "url": "https://media.mitsubishicars.com/en-US/releases/release-43924f5fddf4e005c4c829156102c017-mitsubishi-motors-introduces-all-new-2022-outlander-in-worlds-first-amazon-live-reveal-event",
+      "reference": "Feb. 16, 2021: all-new 2022 Outlander, the fourth generation sold in North America; new platform; 2.5L engine",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Mitsubishi Motors Announces Full Trim-by-Trim Pricing for All-New 2023 Outlander PHEV",
+      "publisher": "Mitsubishi Motors North America, Inc.",
+      "url": "https://media.mitsubishicars.com/en-US/releases/release-045b0bbdf790adfa670e7f287600ff86",
+      "reference": "Oct. 12, 2022: all-new 2023 Outlander PHEV, a plug-in hybrid SUV",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Mitsubishi Motors: What's new for 2026",
+      "publisher": "Mitsubishi Motors North America, Inc.",
+      "url": "https://media.mitsubishicars.com/en-US/releases/release-03e39884410f8eb575ffdf89d80a7e88-mitsubishi-motors-whats-new-for-2026",
+      "reference": "Jul. 16, 2025: new-generation model launched in 2022; mid-cycle refresh for 2025; mild hybrid replaces the 2.5-liter engine for 2026",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Mitsubishi Motors lineup for 2027 expands to include new vehicle, new powertrain and new special editions",
+      "publisher": "Mitsubishi Motor Sales of Canada",
+      "url": "https://www.mitsubishi-motors.ca/en/company/news/mitsubishi-motors-lineup-for-2027-expands",
+      "reference": "Dec. 9, 2026: 2027 Outlander on sale in Canada; carries over the 2025 facelift and the 2026 mild-hybrid powertrain",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Outlander Owner's Manual",
+      "publisher": "Mitsubishi Motors Corporation",
+      "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/27_Outlander-EN.pdf",
+      "reference": "2027 model year manual; 48V MILD HYBRID system, p. 6-140",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Outlander PHEV Owner's Manual",
+      "publisher": "Mitsubishi Motors Corporation",
+      "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
+      "reference": "2026 model year PHEV manual; high-voltage components, p. 2-9",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "outl-luggage-under-space",
+      "title": "Luggage under space (below the luggage floor board)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Below the luggage floor board",
+        "Luggage under space"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Luggage under space"
+      },
+      "brief": "Pull up the luggage floor board.",
+      "summary": "A storage space sits below the luggage floor board; pull up the board to use it. The 2022 to 2025 gas manuals store the tonneau cover and the third-row head restraints there.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the luggage floor board.",
+        "Light the space and look at its floor and walls before reaching in.",
+        "Set the board back flat."
+      ],
+      "normalIndicators": [
+        "Tonneau cover or third-row head restraints stored in the space"
+      ],
+      "anomalyIndicators": [
+        "Space shallower than expected",
+        "Non-factory fasteners, adhesive or cut lining"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Outlander Owner's Manual",
+        "publisher": "Mitsubishi Motors Corporation",
+        "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/22_Outlander_English.pdf",
+        "reference": "Luggage under space, p. 2-70; third row seats, folding, p. 1-11; storing tonneau cover, p. 2-74",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023-2024 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/23_Outlander_English.pdf",
+          "reference": "Luggage under space, p. 2-72; third row seats, folding, p. 1-11; storing tonneau cover, p. 2-77",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/25_Outlander_English.pdf",
+          "reference": "Luggage under space, p. 3-80; storing tonneau cover, p. 3-83",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/26_Outlander_Owner_Manual.pdf",
+          "reference": "Luggage under space, p. 3-81",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/27_Outlander-EN.pdf",
+          "reference": "Luggage under space, p. 3-85",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023-2025 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/23_Outlander_PHEV_English.pdf",
+          "reference": "Luggage under space, p. 4-91",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
+          "reference": "Luggage under space, p. 5-95",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "outl-tire-repair-kit",
+      "title": "Tire repair kit and fuel funnel, below the cargo floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "At the third-row seats",
+        "Tire repair kit"
+      ],
+      "pin": {
+        "area": "cargo_front",
+        "side": "not_stated",
+        "label": "Tire repair kit"
+      },
+      "brief": "Flip up the third-row seats to reach the kit.",
+      "summary": "The manuals reach the tire repair kit by flipping up the third-row seats. The 2025 to 2027 manuals say it is under the luggage floor board; the 2022 manual says its position may vary by vehicle. The gas manuals also store a fuel filler funnel under the cargo area floor. The 2026 and 2027 manuals say not to store luggage in the recessed space of the folded third-row seats.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Fold the third-row seats, then flip them up with the strap.",
+        "Light the storage area and look before reaching in.",
+        "Check that the kit, tools and funnel are in place, then secure them again."
+      ],
+      "normalIndicators": [
+        "Tire compressor and sealant bottle stored with the kit"
+      ],
+      "anomalyIndicators": [
+        "Items packed in the recessed space of the third-row seats",
+        "Kit or tools missing, with other items in their place"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Outlander Owner's Manual",
+        "publisher": "Mitsubishi Motors Corporation",
+        "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/22_Outlander_English.pdf",
+        "reference": "Flat tire, p. 6-3; tire repair kit storage, p. 6-4; fuel filler funnel, p. 3-31",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023-2024 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/23_Outlander_English.pdf",
+          "reference": "Flat tire, p. 6-3; tire repair kit storage, p. 6-4; fuel filler funnel, p. 3-36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/25_Outlander_English.pdf",
+          "reference": "Tire repair kit, p. 7-3; fuel filler funnel, p. 4-29",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/26_Outlander_Owner_Manual.pdf",
+          "reference": "Tire repair kit and tools, pp. 7-3 to 7-4; fuel filler funnel, p. 4-32; luggage compartment caution, p. 3-82",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/27_Outlander-EN.pdf",
+          "reference": "Tire repair kit and tools, pp. 7-3 to 7-4; fuel filler funnel, p. 4-33; luggage compartment caution, p. 3-86",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023-2025 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/23_Outlander_PHEV_English.pdf",
+          "reference": "Tire repair kit storage, p. 8-5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
+          "reference": "Tire repair kit and tools storage, p. 9-4; luggage compartment caution, p. 5-96",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "outl-spare-tire-jack",
+      "title": "Spare tire, jack and tools under the cover (if equipped)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "At the third-row seats",
+        "Spare tire storage area, under the cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire and jack"
+      },
+      "brief": "Under a cover. Fold the third-row seats and flip them up first.",
+      "summary": "The 2025 manual covers a spare tire on vehicles so equipped. The spare, jack and tools are in a storage area under the cover, reached after the third-row seats are folded and flipped up. On models with a subwoofer, the bolted subwoofer comes out before the spare. The other gas manuals checked (2022, 2023-2024 and 2027) say no spare tire is provided.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Fold the third-row seats and flip them up with the strap.",
+        "Raise the cover and light the storage area before reaching in.",
+        "Look around the spare, jack and tools. Leave a subwoofer bolted in place."
+      ],
+      "normalIndicators": [
+        "Spare tire, jack and tools together under the cover"
+      ],
+      "anomalyIndicators": [
+        "Items packed around or inside the spare wheel",
+        "Non-factory brackets or fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2025,
+          "end": 2025
+        },
+        "trimNote": "If equipped with a spare tire"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 Outlander Owner's Manual",
+        "publisher": "Mitsubishi Motors Corporation",
+        "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/25_Outlander_English.pdf",
+        "reference": "Spare tire (if so equipped), p. 7-7; getting the spare tire and tools, p. 7-8",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/22_Outlander_English.pdf",
+          "reference": "Flat tire: no spare tire provided, p. 6-3",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023-2024 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/23_Outlander_English.pdf",
+          "reference": "Flat tire: no spare tire provided, p. 6-3",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/27_Outlander-EN.pdf",
+          "reference": "Flat tire: no spare tire provided, p. 7-3",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "outl-console-box",
+      "title": "Center console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console box"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
+      "brief": "Push up the knob and pull up the lid.",
+      "summary": "To open the console box, push up the knob and pull up the lid; to close, push the lid down until the lock latches.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "A front center airbag (if equipped, in the 2022 manual) is in the right side of the driver's seatback. The 2027 manual says an open console lid may prevent it from inflating.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push up the knob and pull up the lid.",
+        "Light the box and look at its floor and walls before reaching in.",
+        "Push the lid down until it latches."
+      ],
+      "normalIndicators": [
+        "Lid opens on its knob and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Outlander Owner's Manual",
+        "publisher": "Mitsubishi Motors Corporation",
+        "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/22_Outlander_English.pdf",
+        "reference": "Console box, p. 2-70; center console box, p. 2-62; center airbag, p. 1-63",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023-2024 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/23_Outlander_English.pdf",
+          "reference": "Console box, p. 2-73",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/25_Outlander_English.pdf",
+          "reference": "Console box, p. 3-81",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/26_Outlander_Owner_Manual.pdf",
+          "reference": "Console box, p. 3-82",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/27_Outlander-EN.pdf",
+          "reference": "Console box, p. 3-86; center console box, p. 3-64; center airbag, p. 2-54",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023-2025 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/23_Outlander_PHEV_English.pdf",
+          "reference": "Console box, p. 4-92; center airbag, p. 3-64",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
+          "reference": "Console box, p. 5-96; center console box, p. 5-72; center airbag, p. 4-52",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "outl-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle to open it.",
+      "summary": "To open the glove box, pull the handle; to close, push the lid in until the lock latches. Its light comes on when the headlight switch is on. The 2027 manual says the emergency key also locks and unlocks it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger airbag is mounted in the instrument panel above the glove box, and knee airbags are in the knee bolster on the driver's and passenger's sides. The 2022 manual says not to place objects between the knee bolster and the seat.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the instrument panel or the knee bolster."
+      ],
+      "normalIndicators": [
+        "Lid opens on its handle and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Outlander Owner's Manual",
+        "publisher": "Mitsubishi Motors Corporation",
+        "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/22_Outlander_English.pdf",
+        "reference": "Glove box, p. 2-70; front airbags, p. 1-54; knee airbags, pp. 1-62 to 1-63",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023-2024 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/23_Outlander_English.pdf",
+          "reference": "Glove box, p. 2-73",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/25_Outlander_English.pdf",
+          "reference": "Glove box, p. 3-81",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/26_Outlander_Owner_Manual.pdf",
+          "reference": "Glove box, p. 3-82",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/27_Outlander-EN.pdf",
+          "reference": "Glove box, p. 3-86; emergency key, p. 4-3; front airbags, p. 2-45; knee airbags, p. 2-52",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023-2025 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/23_Outlander_PHEV_English.pdf",
+          "reference": "Glove box, p. 4-91; front airbags, p. 3-56; knee airbags, p. 3-63",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
+          "reference": "Glove box, p. 5-96",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "outl-sunglasses-holder",
+      "title": "Overhead sunglasses holder",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the left and right sun visors",
+        "Sunglasses holder"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Sunglasses holder"
+      },
+      "brief": "Between the sun visors. Push and release to open it.",
+      "summary": "The sunglasses holder is between the left and right sun visors. Push and release to open it. The manuals say to keep it closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push and release the holder to open it.",
+        "Light the holder and look before reaching in.",
+        "Close it again."
+      ],
+      "normalIndicators": [
+        "Holder opens on a push and closes flush"
+      ],
+      "anomalyIndicators": [
+        "Holder loose, or with tool marks around it"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Outlander Owner's Manual",
+        "publisher": "Mitsubishi Motors Corporation",
+        "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/22_Outlander_English.pdf",
+        "reference": "Sunglasses holder, p. 2-71",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023-2024 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/23_Outlander_English.pdf",
+          "reference": "Sunglasses holder, p. 2-74",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/25_Outlander_English.pdf",
+          "reference": "Sunglasses holder, p. 3-81",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/26_Outlander_Owner_Manual.pdf",
+          "reference": "Sunglasses holder, p. 3-82",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/27_Outlander-EN.pdf",
+          "reference": "Sunglasses holder, p. 3-86",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023-2025 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/23_Outlander_PHEV_English.pdf",
+          "reference": "Sunglasses holder, pp. 4-92 to 4-93",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
+          "reference": "Sunglasses holder, p. 5-96",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "outl-48v-battery",
+      "title": "48-volt mild-hybrid battery (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Luggage compartment",
+        "Under the third-row seats",
+        "48-volt lithium-ion battery"
+      ],
+      "pin": {
+        "area": "cargo_front",
+        "side": "not_stated",
+        "label": "48-volt battery"
+      },
+      "brief": "Under the third-row seats. Two-row 2026: under the luggage compartment.",
+      "summary": "The mild hybrid's 48-volt lithium-ion battery is under the third-row seats. The 2026 manual puts it under the luggage compartment on vehicles with two seat rows. The 2027 manual calls the 48-volt components high voltage.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The 2027 manual says not to remove, disassemble or strike the battery, and not to remove its terminal or connect anything to it. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the third-row seats as high voltage on mild-hybrid models.",
+        "Look with a light only; do not touch the battery, its terminal or its cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Battery and cables undisturbed"
+      ],
+      "anomalyIndicators": [
+        "Wiring or accessories added at the battery",
+        "Covers with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2026,
+          "end": 2027
+        },
+        "trimNote": "48-volt mild-hybrid models"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2027 Outlander Owner's Manual",
+        "publisher": "Mitsubishi Motors Corporation",
+        "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/27_Outlander-EN.pdf",
+        "reference": "48-volt battery, p. 9-10; 48V MILD HYBRID system, p. 6-140",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander/26_Outlander_Owner_Manual.pdf",
+          "reference": "48-volt battery, p. 9-10",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "outl-phev-service-plug",
+      "title": "PHEV service plug and orange cables under the floor (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the floor",
+        "High-voltage service plug and cables"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage service plug"
+      },
+      "brief": "Under the floor. High-voltage cables are orange.",
+      "summary": "The PHEV manuals place the high-voltage service plug under the floor and say never to touch it. High-voltage cables are orange. The component list includes a drive battery and a rear motor, but only a drawing shows where they are.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say to always assume the high-voltage battery and its components are energized and fully charged, and never to touch high-voltage parts, cables or connectors. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the underbody of every Outlander PHEV as high voltage.",
+        "Look from the side with a light; do not touch the service plug, covers or orange cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Orange cables and covers undamaged"
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Underbody covers with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2023,
+          "end": 2026
+        },
+        "trimNote": "Outlander PHEV"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023-2025 Outlander PHEV Owner's Manual",
+        "publisher": "Mitsubishi Motors Corporation",
+        "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/23_Outlander_PHEV_English.pdf",
+        "reference": "Inspection and maintenance, p. 1-9; high-voltage components, p. 1-10",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
+          "reference": "Inspection and maintenance, p. 2-8; high-voltage components, p. 2-9",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "outl-phev-cargo-cover",
+      "title": "PHEV cover inside the luggage compartment: electric shock risk (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Luggage compartment",
+        "Cover inside the compartment",
+        "High-voltage parts behind it"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "High-voltage cover"
+      },
+      "brief": "Vehicle parts behind this cover carry a risk of electric shock.",
+      "summary": "The PHEV manuals say not to remove the cover inside the luggage compartment or touch the vehicle parts behind it, because of the risk of electric shock. They do not say where in the compartment the cover is.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say high-voltage parts may be operating even when the vehicle is not driving or charging. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the covers in the luggage compartment with a light; leave every fixed cover in place.",
+        "Note any cover that is loose or has tool marks.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Covers seated and undamaged"
+      ],
+      "anomalyIndicators": [
+        "Cover loose, cut or with tool marks",
+        "Non-factory fasteners or wiring at a cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2023,
+          "end": 2026
+        },
+        "trimNote": "Outlander PHEV"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023-2025 Outlander PHEV Owner's Manual",
+        "publisher": "Mitsubishi Motors Corporation",
+        "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/23_Outlander_PHEV_English.pdf",
+        "reference": "High-voltage components, p. 1-10",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
+          "reference": "High-voltage components, p. 2-9",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "outl-phev-engine-bay",
+      "title": "PHEV engine compartment: high-voltage parts (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "PHEV models"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "A buzzer with the hood open means high-voltage parts are running.",
+      "summary": "On the PHEV, a buzzer when the hood is opened means a high-voltage component is running and it is dangerous to put a hand in the engine compartment. High-voltage cables are orange.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manuals warn of injury or burns from electric shock or contact with operating parts, and say the system can be hot during and after starting and when the vehicle is shut off. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "If a buzzer sounds when the hood is opened, close the hood and touch nothing inside.",
+        "Look only, with a light. Keep hands away from orange cables, connectors and components.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Orange cables and connectors undamaged"
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Objects or non-factory wiring among the components"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2023,
+          "end": 2026
+        },
+        "trimNote": "Outlander PHEV"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023-2025 Outlander PHEV Owner's Manual",
+        "publisher": "Mitsubishi Motors Corporation",
+        "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/23_Outlander_PHEV_English.pdf",
+        "reference": "Inspection and maintenance, p. 1-9; high-voltage components, p. 1-10",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
+          "reference": "Inspection and maintenance, p. 2-8; high-voltage components, p. 2-9",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "outl-phev-charging-cable-bag",
+      "title": "PHEV charging cable bag",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Luggage hook",
+        "Charging cable bag"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Charging cable bag"
+      },
+      "brief": "In the cargo area, clipped to the luggage hook.",
+      "summary": "The PHEV's normal charging cable is kept in a bag in the cargo area. The manuals say to put the cable back in the bag and connect the bag to the luggage hook with a carabiner.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find the bag at the luggage hook.",
+        "Look into the bag with a light before reaching in.",
+        "Put the cable back and clip the bag to the hook."
+      ],
+      "normalIndicators": [
+        "Charging cable and its control box in the bag"
+      ],
+      "anomalyIndicators": [
+        "Items other than the charging cable in the bag"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2023,
+          "end": 2026
+        },
+        "trimNote": "Outlander PHEV"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023-2025 Outlander PHEV Owner's Manual",
+        "publisher": "Mitsubishi Motors Corporation",
+        "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/23_Outlander_PHEV_English.pdf",
+        "reference": "Normal charging cable, p. 2-6",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
+          "reference": "Normal charging cable, pp. 3-5 to 3-6",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
