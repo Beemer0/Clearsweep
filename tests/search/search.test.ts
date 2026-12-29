@@ -307,6 +307,37 @@ describe("multi-word queries match every word", () => {
     expect(ids(query).filter((hit) => GRAND_CARAVAN_IDS.includes(hit))).toEqual([]);
   });
 
+  it.each([
+    ["civic lx 10th", CIVIC_GEN10],
+    ["honda civic lx 10th", CIVIC_GEN10],
+    ["accord touring 10th", ACCORD_GEN10],
+    ["camry se 8th", CAMRY_GEN8],
+  ])("%j: an unknown word never cancels the one that picks a generation", (query, id) => {
+    expect(ids(query)).toEqual([id]);
+  });
+
+  it.each([
+    ["2019 tacoma hybrid", [TACOMA_GEN3]],
+    ["accord ex", [ACCORD_GEN11, ACCORD_GEN10]],
+    ["civic lx", [CIVIC_GEN11, CIVIC_GEN10]],
+  ])("%j lists the named model only, not others that share a word with the query", (query, expected) => {
+    expect(ids(query)).toEqual(expected);
+  });
+
+  it.each([
+    ["2013 jeep wrangler sport", "2013 jeep wrangler"],
+    ["2020 ram 1500 blue", "2020 ram 1500"],
+    ["highlander blue", "highlander"],
+    ["cx-5 hybrid", "cx-5"],
+  ])("%j lists what %j does, the models that share its name included", (query, name) => {
+    expect(ids(query)).toEqual(ids(name));
+  });
+
+  it("keeps to the make in the query when a model of another make has the same number", () => {
+    expect(topId("chevy 1500 lt")).toBe(SILVERADO_2019);
+    expect(topId("ram 1500 lt")).toBe(RAM_1500_DT);
+  });
+
   it("reports no profile match when only the make word is known", () => {
     expect(catalog.search("dodge blue").hasProfileMatch).toBe(false);
   });

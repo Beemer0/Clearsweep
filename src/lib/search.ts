@@ -197,15 +197,62 @@ function strictMatches(catalog: Catalog, words: readonly string[], year: number 
 const namesOnlyAMake = (catalog: Catalog, run: readonly string[]) =>
   catalog.makeKeys.has(run.join("")) || run.every((word) => catalog.makeKeys.has(word));
 
+/** Where each run of `length` neighboring words starts. */
+const runStarts = (words: readonly string[], length: number) =>
+  Array.from({ length: words.length - length + 1 }, (_, start) => start);
+
+const hasKey = (keys: string, key: string) => keys.split(" ").includes(key);
+
+/** Compact names of the makes that some of these words name: "chevy", "mercedesbenz". */
+function makesNamed(catalog: Catalog, words: readonly string[]): readonly string[] {
+  return Array.from({ length: Math.min(MAX_MAKE_WORDS, words.length) }, (_, index) => index + 1)
+    .flatMap((length) => runStarts(words, length).map((start) => words.slice(start, start + length).join("")))
+    .filter((key) => catalog.makeKeys.has(key));
+}
+
+/** Of each model's entries, those that match the most of the other words: "10th" picks one Civic. */
+function matchingMost(catalog: Catalog, entries: Scores, others: readonly string[], year: number | null): Scores {
+  const found = others.map((word) => strictMatches(catalog, [word], year));
+  const countOf = (id: string) => found.filter((scores) => scores.has(id)).length;
+  const modelOf = (id: string) => catalog.docsById.get(id)?.keys ?? id;
+  const mostOfModel = mergeBest([...entries.keys()].map((id) => new Map([[modelOf(id), countOf(id)]])));
+  return new Map([...entries].filter(([id]) => countOf(id) === mostOfModel.get(modelOf(id))));
+}
+
 /**
- * When the whole query matches nothing: the longest runs of neighboring words that do, so words
- * the catalog does not know (trims, colors) never hide the model the rest names ("grand caravan
- * sxt", "dodge ram 1500"). A run naming only a make never counts, so "dodge dart" cannot reach
- * another Dodge's profile.
+ * When the whole query matches nothing but some of its words are a model's full name or alias
+ * ("civic lx 10th"): what that name alone finds, within the makes the query names. The other words
+ * only choose among a model's own entries; one that none of them has is passed over, so it never
+ * brings in another model or hides the one named.
+ */
+function namedModelMatches(catalog: Catalog, words: readonly string[], year: number | null): Scores {
+  const makes = makesNamed(catalog, words);
+  const isOfMake = (doc: SearchDoc) => makes.length === 0 || makes.some((make) => hasKey(doc.makeKeys, make));
+  const models = [...catalog.docsById.values()].filter((doc) => doc.kind === "model" && isOfMake(doc));
+  const isOfMakeById = (id: string) => {
+    const doc = catalog.docsById.get(id);
+    return doc !== undefined && isOfMake(doc);
+  };
+  for (let length = words.length; length >= 1; length -= 1) {
+    const matched = runStarts(words, length).flatMap((start): Scores[] => {
+      const run = words.slice(start, start + length);
+      if (!models.some((doc) => hasKey(doc.keys, run.join("")))) return [];
+      const entries = new Map([...strictMatches(catalog, run, year)].filter(([id]) => isOfMakeById(id)));
+      return [matchingMost(catalog, entries, words.filter((_, index) => index < start || index >= start + length), year)];
+    });
+    if (matched.length > 0) return mergeBest(matched);
+  }
+  return new Map();
+}
+
+/**
+ * When no words name a model in full: the longest runs of neighboring words that match something,
+ * so words the catalog does not know (trims, colors) never hide the rest. A run naming only a make
+ * never counts, so "dodge dart" cannot reach another Dodge's profile.
  */
 function partialMatches(catalog: Catalog, words: readonly string[], year: number | null): Scores {
   for (let length = words.length - 1; length >= 1; length -= 1) {
-    const runs = Array.from({ length: words.length - length + 1 }, (_, start) => words.slice(start, start + length));
+    const runs = runStarts(words, length).map((start) => words.slice(start, start + length));
     const found = runs.filter((run) => !namesOnlyAMake(catalog, run)).map((run) => strictMatches(catalog, run, year));
     const matched = found.filter((scores) => scores.size > 0);
     if (matched.length > 0) return mergeBest(matched);
@@ -213,10 +260,12 @@ function partialMatches(catalog: Catalog, words: readonly string[], year: number
   return new Map();
 }
 
-/** Every word; failing that, the longest matching runs; failing that, the make or guide only. */
+/** Every word; failing that, the model named; then the longest matching runs; then the make or guide only. */
 function findMatches(catalog: Catalog, words: readonly string[], year: number | null): Scores {
   const strict = strictMatches(catalog, words, year);
   if (strict.size > 0 || words.length === 1) return strict;
+  const named = namedModelMatches(catalog, words, year);
+  if (named.size > 0) return named;
   const partial = partialMatches(catalog, words, year);
   return partial.size > 0 ? partial : fallbackMatches(catalog, words);
 }
