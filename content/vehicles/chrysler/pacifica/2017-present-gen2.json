@@ -501,12 +501,12 @@
         "side": "not_stated",
         "label": "High-voltage floor panel"
       },
-      "brief": "Carpeted panel over the battery disconnect. Leave it closed.",
+      "brief": "Fire recalls on some: until fixed, don't charge it, park away from buildings and cars.",
       "summary": "On Hybrid models the lithium-ion high-voltage battery is under the middle of the vehicle, below and in front of the 2nd-row seats, and the 2nd-row seats do not fold into the floor. The battery's service disconnect is under a carpeted access panel in the floor between the 1st and 2nd rows, in front of the 2nd-row passenger seating.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "High voltage. The manuals say only a qualified technician may access the service disconnect, never to remove it, and never to open, penetrate or tamper with the battery, its case, cables or connectors: doing so risks electric shock, fire and toxic emissions.",
+      "safetyNote": "Fire risk (recalls 26V-362, certain 2020-2022; 24V-538, certain 2019-2021; 24V-536, certain 2017-2018, even after the earlier 22V-077 repair). Until repaired, the maker says not to charge it, and to park away from structures and other vehicles. High voltage. The manuals say only a qualified technician may access the service disconnect, never to remove it, and never to open, penetrate or tamper with the battery, its case, cables or connectors: doing so risks electric shock, fire and toxic emissions.",
       "accessLevel": "specialist",
       "inspectionSteps": [
         "Do not lift the access panel, unbolt the cover beneath it or remove the service disconnect.",
@@ -560,23 +560,39 @@
           "accessedDate": "2026-12-08"
         },
         {
-          "type": "oem_press_material",
-          "title": "Century of Innovation Celebration: Chrysler Brand Reveals Chrysler Pacifica 100th Anniversary Edition…",
-          "publisher": "Stellantis Media",
-          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=26829&mid=1",
-          "reference": "2026 Pacifica Select: second- and third-row Stow 'n Go on gas models",
-          "accessedDate": "2026-12-08"
-        },
-        {
           "type": "oem_owners_manual",
           "title": "2026 Chrysler Pacifica Owner's Manual",
           "publisher": "FCA US LLC",
           "url": "https://vehicleinfo.mopar.com/assets/publications/en-us-ca/2026/Chrysler/Pacifica/103420_26_RUP_OM_EN_USC_DIGITAL_E1.pdf",
           "reference": "High Voltage Battery, p. 176",
           "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 26V362",
+          "publisher": "FCA US LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V362-0804.pdf",
+          "reference": "2020-2022 Pacifica plug-in hybrids and fire risk, p. 1; owner advice, p. 3",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 24V-538",
+          "publisher": "FCA US LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V538-8092.PDF",
+          "reference": "Jan. 23, 2025 version: 2019-2021 Pacifica plug-in hybrids and fire risk, p. 1; owner advice, p. 3",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 24V-536",
+          "publisher": "FCA US LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V536-9635.PDF",
+          "reference": "Nov. 21, 2024 version: 2017-2018 Pacifica plug-in hybrids and fires after the 22V-077 repair, p. 1; that repair not effective, p. 2; owner advice, p. 3",
+          "accessedDate": "2026-12-29"
         }
       ],
-      "lastVerified": "2026-12-22"
+      "lastVerified": "2026-12-29"
     },
     {
       "id": "pac-umbrella-holder",
