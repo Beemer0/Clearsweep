@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 3,
+  "id": "volkswagen/taos/2022-present-my2022",
+  "make": "volkswagen",
+  "model": "taos",
+  "generation": {
+    "label": "2022–present (all-new for 2022; gas)",
+    "yearStart": 2022,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "The 2022 Volkswagen Taos: Style, performance and value for the compact SUV space (release)",
+      "publisher": "Volkswagen of America, Inc.",
+      "url": "https://media.vw.com/assets/documents/original/15533-2022TaosRelease.pdf",
+      "reference": "June 1, 2022, p. 2: newest member of the Volkswagen SUV lineup; the all-new 2022 Taos",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Taos: Style, performance and value for the compact SUV space (release)",
+      "publisher": "Volkswagen of America, Inc.",
+      "url": "https://media.vw.com/assets/applications/original/20052-2027-taos-release-final.pdf",
+      "reference": "Aug. 24, 2026: 2027 model, p. 1; turbocharged four-cylinder engine, p. 5",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "taos-underhood-fuel-line",
+      "title": "Underhood fuel line connection (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Right side of the engine compartment",
+        "Fuel supply line connection"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "passenger",
+        "label": "Fuel line, under hood"
+      },
+      "brief": "Look only: a fuel line connection on the right side of the engine compartment.",
+      "summary": "Volkswagen's recall instructions place an underhood fuel supply line connection on the right side of the engine compartment.",
+      "safetyHazards": [
+        "fuel_lines"
+      ],
+      "safetyNote": "The instructions warn that the fuel system is under pressure, with a risk of injury from fuel spraying out. Recall 21V-651 (certain 2022): the connector could detach and leak fuel into the engine compartment. A fuel odor is a warning sign.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Before looking under the hood, note any fuel odor. If there is one, stop and keep ignition sources away.",
+        "Look at the right side of the engine compartment with a light. Leave the fuel line and its connector in place."
+      ],
+      "anomalyIndicators": [
+        "Fuel odor or wet areas near the line",
+        "Fuel line re-routed, taped or with non-factory clamps"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2022
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Safety Recall 20DB: Underhood Fuel Line & Connector (repair instructions)",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/rcl/2021/RCRIT-21V651-7616.pdf",
+        "reference": "2022 Taos, problem description and precautions, p. 1; Section B: fuel line connection location, p. 11",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 21V-651",
+          "publisher": "Volkswagen Group of America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V651-4104.PDF",
+          "reference": "2022 Taos and description of the defect, p. 1",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "taos-fuse-box-compartment",
+      "title": "Pull-out compartment and fuse box left of the steering wheel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Left of and below the steering wheel",
+        "Pull-out compartment and fuse box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse box compartment"
+      },
+      "brief": "Press the detent lever and pull the small compartment door out. Fuse box behind it.",
+      "summary": "A Volkswagen technical tip places a pull-out compartment door to the left of and below the steering wheel. Pressing a detent lever releases it, and the fuse box is behind it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the driver door and find the small compartment door to the left of and below the steering wheel.",
+        "Press the detent lever and pull the compartment door out.",
+        "Light the fuse box and the space around it and look before reaching in. Leave the fuses and wiring in place.",
+        "Put the compartment door back."
+      ],
+      "anomalyIndicators": [
+        "Added wiring, tape or devices around the fuse box",
+        "Compartment door loose, broken or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2022
+        },
+        "trimNote": "Vehicles with Car-Net 2.0, which the technical tip covers"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Technical Tip 91-20-09TT, Transaction No. 2060342/5: Emergency Call Module J949",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10207829-0001.pdf",
+        "reference": "Applicable Vehicles, p. 1; Service, Part 2 (driver side), p. 3",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "taos-front-console-compartment",
+      "title": "Front center console storage compartment (USB connection)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Front storage compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Front console compartment"
+      },
+      "brief": "Storage compartment in the front center console, with a USB connection inside.",
+      "summary": "A Volkswagen infotainment service action places a USB connection in the storage compartment of the front center console. It covers 2022 Taos models.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look into the front storage compartment of the center console with a light before reaching in.",
+        "Note anything plugged into the USB connection and leave it in place."
+      ],
+      "anomalyIndicators": [
+        "Added wiring at the USB connection",
+        "Compartment liner loose or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2022
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Service Action 91DC/91CZ/91Di: Infotainment System Software Update",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10208914-0001.pdf",
+        "reference": "Affected vehicles, p. 1; repair instruction, p. 9",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "taos-storage-console",
+      "title": "Storage console (charging port)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Storage console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Storage console"
+      },
+      "brief": "Storage console with a USB-C charging port.",
+      "summary": "Volkswagen's 2024 and 2025 releases list a charge-only USB-C port in the storage console, apart from the two ports in the center stack.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look into the storage console with a light before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Floor of the console higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2024,
+          "end": 2025
+        },
+        "trimNote": "SE and SEL, as the releases name them"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "The 2024 Volkswagen Taos: Style, performance and value for the compact SUV space (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/17554-2024TaosRelease91123FINAL13PricingUpdateSEBlackUpdate.pdf",
+        "reference": "USB-C ports, p. 4",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2025 Taos: A bold look, new technology, and updated powertrain (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19456-2025-taos-release-final-v3-july-14-increase.pdf",
+          "reference": "USB-C ports, p. 4",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "taos-under-rear-seat-fuel-cover",
+      "title": "Under the rear bench seat: cover over the fuel tank opening (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Under the rear bench seat",
+        "Cover under the carpet"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat, fuel"
+      },
+      "brief": "Look only: a cover to the fuel tank parts is under the rear bench seat and carpet.",
+      "summary": "Volkswagen's recall instructions reach the fuel delivery unit in the fuel tank from inside the cabin: under the rear bench seat and the carpet is a cover over the installation opening.",
+      "safetyHazards": [
+        "fuel_lines"
+      ],
+      "safetyNote": "The instructions warn that the fuel system is under pressure and that leaking fuel may ignite and start a fire. They are written for skilled technicians.",
+      "accessLevel": "specialist",
+      "inspectionSteps": [
+        "Treat the space under the rear bench seat as part of the fuel system.",
+        "Look along the bottom of the bench and at the carpet with a light. Leave the bench, the carpet and the cover in place.",
+        "If there is a fuel odor, stop and keep ignition sources away. Leave any further access to a technician."
+      ],
+      "anomalyIndicators": [
+        "Fuel odor near the rear seat",
+        "Rear bench loose or carpet under it cut or disturbed"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2022
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Safety Recall 20DV: Fuel Delivery Module (repair instructions)",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/rcl/2023/RCRIT-23V214-7543.pdf",
+        "reference": "2022 Taos, p. 1; Section C: rear bench seat, p. 12; carpet and opening cover, pp. 13, 15; fuel system cautions, p. 16",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "taos-split-rear-seat",
+      "title": "Folding second row and pass-through",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Second row",
+        "Folding seatbacks"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Folding rear seats"
+      },
+      "brief": "The second row folds down to open up the cargo space.",
+      "summary": "Volkswagen's 2022, 2024 and 2027 releases give cargo figures with the second row folded down. Volkswagen Canada's 2022 and 2027 buyer's guides list 60/40 split-folding rear seats with a center armrest and pass-through.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Fold the rear seats as the owner's manual describes.",
+        "Light the space behind them, and the pass-through if fitted, and look before reaching in.",
+        "Return the seats to their upright position."
+      ],
+      "anomalyIndicators": [
+        "Seatback that will not fold or sits out of line",
+        "Seatback panel loose or with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "The 2022 Volkswagen Taos: Style, performance and value for the compact SUV space (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/15533-2022TaosRelease.pdf",
+        "reference": "Interior, p. 3",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "The 2024 Volkswagen Taos: Style, performance and value for the compact SUV space (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/17554-2024TaosRelease91123FINAL13PricingUpdateSEBlackUpdate.pdf",
+          "reference": "Interior, p. 3",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Taos: Style, performance and value for the compact SUV space (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/20052-2027-taos-release-final.pdf",
+          "reference": "Interior, p. 5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Taos Buyer's Guide",
+          "publisher": "Volkswagen Canada",
+          "url": "https://www.vw.ca/idhub/content/dam/onehub_pkw/importers/ca/2021/en/showroom/taos/Taos_buyersguide_2022.pdf",
+          "reference": "Trim and options, PDF p. 4",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Taos Buyer's Guide",
+          "publisher": "Volkswagen Canada",
+          "url": "https://www.vw.ca/idhub/content/dam/onehub_pkw/importers/ca/2026/en/showroom/2027-buyers-guides/2027_Taos_BG_EN.pdf",
+          "reference": "Trims and options, PDF p. 4",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
