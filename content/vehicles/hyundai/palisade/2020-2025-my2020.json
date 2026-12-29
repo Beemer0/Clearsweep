@@ -295,7 +295,439 @@
       ],
       "verificationLevel": "oem_documented",
       "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "pal-cabin-air-filter-access",
+      "title": "Cabin air filter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Dash",
+        "Passenger side",
+        "Behind the glove box",
+        "Cabin air filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Air filter, glove box"
+      },
+      "brief": "Open the glove box, free the support rod and stoppers, and let it hang down.",
+      "summary": "The cabin air filter is installed behind the glove box. With the support rod and the stoppers on both sides removed, the glove box hangs on its hinges and the filter cover shows. A lock on the cover holds it: on its right side in the 2021 manual, on its left side in the 2023 and 2025 manuals.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals put the passenger's front airbag in the panel above the glove box. Do not probe upward or move wiring behind the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open and empty the glove box, then free the support rod.",
+        "Remove the stoppers on both sides and let the glove box hang on its hinges.",
+        "Light the space behind it and look before reaching in. Do not touch wiring.",
+        "Press and hold the lock on the filter cover and pull the cover out to see the filter.",
+        "Refit the cover, stoppers and support rod in reverse order."
+      ],
+      "normalIndicators": [
+        "Filter cover seated and locked"
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing, loose or tool-marked",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2025
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Palisade Owner's Manual (LX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2021/en_US",
+        "reference": "Climate control air filter, pp. 3-176, 3-191, 7-24 to 7-25; air bag locations, p. 2-59",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2023/en_US",
+          "reference": "Cabin air filter, pp. 5-118, 5-134, 9-24 to 9-25; air bag locations, p. 3-59",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2025/en_US",
+          "reference": "Cabin air filter, pp. 5-114, 5-130, 9-24; air bag locations, p. 3-58",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pal-fuse-panel",
+      "title": "Fuse panel in the driver's side panel bolster",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Dash",
+        "Driver side",
+        "Side panel bolster",
+        "Fuse panel cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse panel, driver's side"
+      },
+      "brief": "In the driver's side panel bolster. A label inside its cover locates the fuses.",
+      "summary": "The manuals say the vehicle has two or three fuse panels, one of them in the driver's side panel bolster. Its cover opens, and a label on the inside of the cover locates the fuses. The driver's knee airbag is also on this side of the dash, in the lower crash pad.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that a screwdriver or other metal object in the fuse panel can cause a short circuit. The driver's knee airbag is in the lower crash pad on this side: do not probe the trim around the panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look at the fuse panel cover and the trim around it with a light.",
+        "Open the fuse panel cover and compare the fuses you can see with the label on its inside.",
+        "Look only: leave fuses and wiring in place, and put nothing metal into the panel.",
+        "Close the fuse panel cover."
+      ],
+      "anomalyIndicators": [
+        "Cover missing, loose or with tool marks",
+        "Added or spliced wiring behind the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2025
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Palisade Owner's Manual (LX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2021/en_US",
+        "reference": "Fuses, p. 7-48; Instrument Panel Fuse Replacement, p. 7-49; air bag list, p. 2-57",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2023/en_US",
+          "reference": "Fuses, p. 9-45; Instrument Panel Fuse Replacement, p. 9-46; air bag locations, p. 3-59",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2025/en_US",
+          "reference": "Fuses, p. 9-44; Instrument Panel Fuse Replacement, p. 9-45; air bag locations, p. 3-58",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pal-driver-knee-airbag",
+      "title": "Driver's knee airbag below the steering wheel (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Dash",
+        "Driver side",
+        "Lower crash pad below the steering wheel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver knee airbag"
+      },
+      "brief": "In the lower crash pad on the driver's side, below the steering wheel.",
+      "summary": "The 2021 manual lists a driver's knee airbag. The 2023 and 2025 manuals place it in the driver's side lower crash pad, below the steering wheel.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to place objects over or near the airbag modules in the instrument panel. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the lower dash panel from the footwell with a light.",
+        "Use a mirror to look at the panel edges. Do not touch, probe or loosen the panel.",
+        "Note loose, cut or re-fastened lower trim."
+      ],
+      "anomalyIndicators": [
+        "Lower dash panel loose, cut or held with non-factory fasteners",
+        "Tool marks along the panel edges"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2025
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Palisade Owner's Manual (LX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2021/en_US",
+        "reference": "Air bag list, p. 2-57; SRS Care, p. 2-78",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2023/en_US",
+          "reference": "Where are the air bags?, p. 3-59; SRS Care, p. 3-77",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2025/en_US",
+          "reference": "Air bag list, p. 3-56; Where are the air bags?, p. 3-58; SRS Care, p. 3-76",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pal-seat-airbags",
+      "title": "Front seats: side airbags and the space underneath (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Seat sides and underneath"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "rear_seat",
+        "side": "both",
+        "label": "Side airbags, seats"
+      },
+      "brief": "A side airbag in each front seat. Airbag sensing parts and wiring underneath.",
+      "summary": "The manuals put a side airbag in each front seat; the 2025 manual says in each seat and also lists a rear side airbag. They say not to place items under the front seats because that could interfere with airbag sensing parts and wiring harnesses, and that the seat mechanism has sharp edges.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "sharp_sheet_metal",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that the sharp edges of the seat mechanism can cut your hands. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look under each front seat from the front and the rear footwell with a light and mirror.",
+        "Keep hands out of the seat tracks and off the wiring.",
+        "Look at the sides of the seats for cut, re-sewn or loose covers. Do not press or probe them.",
+        "Note any object lodged under a seat."
+      ],
+      "anomalyIndicators": [
+        "Seat cover cut, re-sewn or loose near a side airbag label",
+        "Wiring under the seat loose, taped or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2025
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Palisade Owner's Manual (LX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2021/en_US",
+        "reference": "Side air bags, p. 2-60; Additional Safety Precautions, p. 2-79; front seat warnings, p. 2-6",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2023/en_US",
+          "reference": "Side air bags, p. 3-60; Additional Safety Precautions, p. 3-77; front seat warnings, p. 3-8",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2025/en_US",
+          "reference": "Air bag list, p. 3-56; Side air bags, p. 3-59; Additional Safety Precautions, p. 3-76; front seat warnings, p. 3-7",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pal-roof-rail-airbags",
+      "title": "Curtain airbags along the roof rails (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Roof rails on both sides",
+        "Above the front and rear doors"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Curtain airbags"
+      },
+      "brief": "Along both roof rails, above the front and rear doors.",
+      "summary": "The manuals place curtain airbags along both sides of the roof rails, above the front and rear doors.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say to leave work on the roof rails to an authorized dealer. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner edge above the doors on both sides with a light.",
+        "Compare the fit of the trim from side to side. Do not pull or probe it.",
+        "If trim is loose or damaged, treat the airbags as live and follow the OEM emergency response guide."
+      ],
+      "anomalyIndicators": [
+        "Headliner edge or pillar trim loose, bowed or tool-marked",
+        "Trim fit differs from one side to the other"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2025
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Palisade Owner's Manual (LX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2021/en_US",
+        "reference": "Curtain air bags, p. 2-62; SRS Care, p. 2-78",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2023/en_US",
+          "reference": "Curtain air bags, p. 3-61; SRS Care, p. 3-77",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2025/en_US",
+          "reference": "Curtain air bags, p. 3-60; SRS Care, p. 3-76",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "pal-engine-battery-fuse-box",
+      "title": "Battery and fuse box in the engine compartment (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Engine compartment",
+        "Battery and fuse box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse box"
+      },
+      "brief": "Under the hood. The 2021 manual puts this fuse panel near the battery.",
+      "summary": "The manuals' engine compartment overview labels the fuse box and the battery (the battery terminals in 2021). The 2021 manual says this fuse panel is in the engine compartment near the battery.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The 2023 and 2025 manuals say not to touch metal parts while the engine is operating or hot.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the hood with the engine off and cool.",
+        "Find the battery and the fuse box with a light and look at the gaps around them.",
+        "Look only: leave the fuse box cover, the battery and its cables in place."
+      ],
+      "anomalyIndicators": [
+        "Fuse box cover loose or not latched",
+        "Added cables at the battery that do not match the factory wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2025
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Hyundai Palisade Owner's Manual (LX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2021/en_US",
+        "reference": "Engine Compartment, p. 7-3; Fuses, p. 7-48",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2023/en_US",
+          "reference": "Engine Compartment Overview, p. 9-4; Owner Maintenance, p. 9-6; Fuses, p. 9-45",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai Palisade Owner's Manual (LX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/LX2/2025/en_US",
+          "reference": "Engine Compartment Overview, p. 9-4; Owner Maintenance, p. 9-6; Fuses, p. 9-44",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-09"
+  "lastReviewed": "2026-12-29"
 }
