@@ -84,10 +84,16 @@ function yearNoteFor(doc: SearchDoc, year: number | null): string | null {
   return `No page for ${year}. We have ${ranges}.`;
 }
 
-function rank(doc: SearchDoc, score: number, year: number | null): number | null {
-  if (doc.kind !== "vehicle" || year === null) return score * KIND_WEIGHT[doc.kind];
-  const inRange = doc.yearStart !== null && covers([doc.yearStart, doc.yearEnd], year);
-  return inRange ? score * KIND_WEIGHT.vehicle * YEAR_MATCH_WEIGHT : null;
+/** A year asked for rules out the profiles that do not cover it; other entries have no years. */
+function isForYear(doc: SearchDoc, year: number | null): boolean {
+  if (doc.kind !== "vehicle" || year === null) return true;
+  return doc.yearStart !== null && covers([doc.yearStart, doc.yearEnd], year);
+}
+
+/** Every vehicle left covers the year asked for, if any (`strictMatches`). */
+function rank(doc: SearchDoc, score: number, year: number | null): number {
+  const isYearMatch = doc.kind === "vehicle" && year !== null;
+  return score * KIND_WEIGHT[doc.kind] * (isYearMatch ? YEAR_MATCH_WEIGHT : 1);
 }
 
 /** A model hit adds nothing when one of its profiles is already listed. */
@@ -171,13 +177,21 @@ function afterMake(catalog: Catalog, words: readonly string[]): SearchResult[] {
   });
 }
 
-/** Entries that match every word, the whole query joined up, or a make then the rest. */
-function strictMatches(catalog: Catalog, words: readonly string[]): Scores {
-  return bestScores([
+/**
+ * Entries that match every word, the whole query joined up, or a make then the rest. The year
+ * counts here, not afterwards: when only another year's profile matches ("2019 tacoma hybrid"),
+ * nothing does, and fewer words are tried.
+ */
+function strictMatches(catalog: Catalog, words: readonly string[], year: number | null): Scores {
+  const results = [
     ...catalog.index.search(words.join(" "), { ...MATCH_OPTIONS, combineWith: "AND" }),
     ...catalog.index.search(words.join(""), JOINED_OPTIONS),
     ...afterMake(catalog, words),
-  ]);
+  ];
+  return bestScores(results.filter((result) => {
+    const doc = catalog.docsById.get(String(result.id));
+    return doc !== undefined && isForYear(doc, year);
+  }));
 }
 
 const namesOnlyAMake = (catalog: Catalog, run: readonly string[]) =>
@@ -189,10 +203,10 @@ const namesOnlyAMake = (catalog: Catalog, run: readonly string[]) =>
  * sxt", "dodge ram 1500"). A run naming only a make never counts, so "dodge dart" cannot reach
  * another Dodge's profile.
  */
-function partialMatches(catalog: Catalog, words: readonly string[]): Scores {
+function partialMatches(catalog: Catalog, words: readonly string[], year: number | null): Scores {
   for (let length = words.length - 1; length >= 1; length -= 1) {
     const runs = Array.from({ length: words.length - length + 1 }, (_, start) => words.slice(start, start + length));
-    const found = runs.filter((run) => !namesOnlyAMake(catalog, run)).map((run) => strictMatches(catalog, run));
+    const found = runs.filter((run) => !namesOnlyAMake(catalog, run)).map((run) => strictMatches(catalog, run, year));
     const matched = found.filter((scores) => scores.size > 0);
     if (matched.length > 0) return mergeBest(matched);
   }
@@ -200,10 +214,10 @@ function partialMatches(catalog: Catalog, words: readonly string[]): Scores {
 }
 
 /** Every word; failing that, the longest matching runs; failing that, the make or guide only. */
-function findMatches(catalog: Catalog, words: readonly string[]): Scores {
-  const strict = strictMatches(catalog, words);
+function findMatches(catalog: Catalog, words: readonly string[], year: number | null): Scores {
+  const strict = strictMatches(catalog, words, year);
   if (strict.size > 0 || words.length === 1) return strict;
-  const partial = partialMatches(catalog, words);
+  const partial = partialMatches(catalog, words, year);
   return partial.size > 0 ? partial : fallbackMatches(catalog, words);
 }
 
@@ -236,10 +250,9 @@ export function createCatalogSearch(dataset: SearchDataset): CatalogSearch {
       const query = parseQuery(raw);
       if (query.tokens.length === 0) return { query, hits: [], hasProfileMatch: false };
       const words = query.tokens.map((word) => correctSwap(word, vocabulary));
-      const hits = [...findMatches(catalog, words)].flatMap(([id, matchScore]): SearchHit[] => {
+      const hits = [...findMatches(catalog, words, query.year)].flatMap(([id, matchScore]): SearchHit[] => {
         const doc = catalog.docsById.get(id);
-        const score = doc === undefined ? null : rank(doc, matchScore, query.year);
-        return doc === undefined || score === null ? [] : [{ doc, score, yearNote: yearNoteFor(doc, query.year) }];
+        return doc === undefined ? [] : [{ doc, score: rank(doc, matchScore, query.year), yearNote: yearNoteFor(doc, query.year) }];
       });
       const ordered = bestFirst(dropCoveredModels(hits)).slice(0, limit);
       return { query, hits: ordered, hasProfileMatch: ordered.some((hit) => hit.doc.kind === "vehicle") };

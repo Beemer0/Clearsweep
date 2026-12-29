@@ -485,6 +485,9 @@ describe("vehicle profiles", () => {
     expect(topId("toyota tacoma")).toBe(TACOMA_GEN4);
     expect(topId("2024 tacoma")).toBe(TACOMA_GEN4);
     expect(topId("2019 tacoma double cab")).toBe(TACOMA_GEN3);
+    // Only the newer generation's label says "hybrid": the year must not leave the search empty.
+    expect(topId("2019 tacoma hybrid")).toBe(TACOMA_GEN3);
+    expect(topId("2019 toyota tacoma hybrid sr5")).toBe(TACOMA_GEN3);
     const earlier = catalog.search("2015 tacoma");
     expect(earlier.hits[0]?.doc.id).toBe("model:toyota/tacoma");
     expect(earlier.hits[0]?.yearNote).toBe("No page for 2015. We have 2016–2023, 2024–now.");
