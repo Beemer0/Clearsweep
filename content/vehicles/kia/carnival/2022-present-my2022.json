@@ -201,7 +201,7 @@
         "label": "High-voltage battery"
       },
       "brief": "Under the console floor. Its air ports are on the bottom of the front seats.",
-      "summary": "Kia's 2025, 2026 and 2027 Carnival Hybrid manuals place the high-voltage battery under the console floor, with the 12-volt auxiliary battery integrated within it. The battery's air intake port is on the bottom of the front passenger seat and its exhaust port on the bottom of the driver's seat. The duct warning, in contrast, refers to the battery as in the luggage compartment.",
+      "summary": "Kia's 2025, 2026 and 2027 Carnival Hybrid manuals place the high-voltage battery under the console floor, with the 12-volt auxiliary battery integrated within it. The battery's air intake port is on the bottom of the front passenger seat and its exhaust port on the bottom of the driver's seat. The duct warning, in contrast, refers to the battery as in the luggage compartment. Kia's 2025–2027 Hybrid emergency response guide refers to an under-floor battery compartment, and says the 12-volt battery is built into the floor console.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
@@ -276,10 +276,26 @@
           "url": "https://ownersmanual.kia.com/full_pdf/KA4KH/2027/en_US",
           "reference": "Orange parts warning, p. 292; Hybrid battery cooling duct, p. 294; Battery: Hybrid vehicle, p. 658",
           "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Kia Carnival HEV Emergency Response Guide (2025-2027)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://kiatechinfo.snapon.com/Forms/KA4%20(Carnival)%20HEV_ERG.pdf",
+          "reference": "3. Disable direct hazards (12 V battery location only), p. 9; 5.1 High-voltage System, p. 18; 5.2 High-voltage Orange Cabling, p. 19: under-floor battery compartment, never touch",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Kia Carnival Hybrid Rescue Sheet, From 2025 (KNH-ES-RS-202508)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://kiatechinfo.snapon.com/Forms/KA4%20(Carnival)%20HEV_RS.pdf",
+          "reference": "Drawing labels Battery pack, high-voltage and High voltage power cable, p. 1; 7. In case of submersion, do-not-touch warning, p. 4",
+          "accessedDate": "2026-12-29"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-22"
+      "lastVerified": "2026-12-29"
     },
     {
       "id": "car-center-console",
@@ -406,7 +422,394 @@
       ],
       "verificationLevel": "oem_documented",
       "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "car-hybrid-engine-compartment-hv",
+      "title": "Hybrid engine compartment: high-voltage parts and orange cables (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Engine compartment"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "Orange cables and the service interlock connector are under the hood.",
+      "summary": "Kia's emergency response guide for the 2025–2027 Carnival Hybrid says orange cables are present under the hood. The 2027 manual places the service interlock connector in the motor compartment. The 2025 through 2027 manuals warn never to touch the HPCU (Hybrid Power Control Unit), which carries high voltage, while replacing fuses in the engine compartment.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch orange or high-voltage-labeled components, and the 2027 manual says to avoid contacting the service interlock connector. Kia's rescue sheet, for a submerged vehicle, says not to touch any high-voltage component or cable, or the high-voltage cut-off switch. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the engine compartment of a Carnival Hybrid as high voltage.",
+        "With the hood open, look with a light only; do not touch orange cables, the HPCU, the fuse box or the service interlock connector.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Non-factory wiring, tape or containers in the engine compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2025,
+          "end": 2027
+        }
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Kia Carnival HEV Emergency Response Guide (2025-2027)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://kiatechinfo.snapon.com/Forms/KA4%20(Carnival)%20HEV_ERG.pdf",
+        "reference": "5.2 High-voltage Orange Cabling, p. 19",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Kia Carnival Hybrid Rescue Sheet, From 2025 (KNH-ES-RS-202508)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://kiatechinfo.snapon.com/Forms/KA4%20(Carnival)%20HEV_RS.pdf",
+          "reference": "7. In case of submersion, do-not-touch warning, p. 4",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Carnival Hybrid Owner's Manual (web edition, KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4KH/2025/en_US/topics/chapter1_3_1.html",
+          "reference": "Hybrid vehicle components (web topic, no printed page)",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Kia Carnival Hybrid Owner's Manual (web edition, KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4KH/2026/en_US/topics/chapter1_3_1.html",
+          "reference": "Hybrid vehicle components (web topic, no printed page)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia Carnival Hybrid Owner's Manual (KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/KA4KH/2027/en_US",
+          "reference": "Hybrid vehicle components, p. 292; Service interlock connector, p. 295",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "car-hybrid-underfloor-hv-cables",
+      "title": "Hybrid orange high-voltage cables under the floor (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the floor of the vehicle",
+        "Orange high-voltage cables"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage cables"
+      },
+      "brief": "Under the floor, from the high-voltage battery toward the front of the vehicle.",
+      "summary": "Kia's emergency response guide for the 2025–2027 Carnival Hybrid says the high-voltage cabling is orange and runs under the floor of the vehicle. It connects the high-voltage battery pack to the HPCU, motor, LDC, inverter, A/C compressor and other high-voltage components toward the front.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The guide says never to touch the metal chassis wires, cables, connectors or any electric components, and that exposed cables or wires may be visible inside or outside the vehicle. Kia's rescue sheet, for a submerged vehicle, says not to touch any high-voltage component or cable. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the underbody of a Carnival Hybrid as high voltage.",
+        "Look at the underside from a distance with a light; do not touch orange cables, connectors or covers.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Underbody covers with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2025,
+          "end": 2027
+        }
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Kia Carnival HEV Emergency Response Guide (2025-2027)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://kiatechinfo.snapon.com/Forms/KA4%20(Carnival)%20HEV_ERG.pdf",
+        "reference": "5.2 High-voltage Orange Cabling, p. 19",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Kia Carnival Hybrid Rescue Sheet, From 2025 (KNH-ES-RS-202508)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://kiatechinfo.snapon.com/Forms/KA4%20(Carnival)%20HEV_RS.pdf",
+          "reference": "Drawing label High voltage power cable, p. 1; 7. In case of submersion, do-not-touch warning, p. 4",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "car-driver-knee-airbag",
+      "title": "Driver knee airbag below the steering wheel (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side",
+        "Knee bolster below the steering wheel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver knee airbag"
+      },
+      "brief": "In the driver's side knee bolster, below the steering wheel.",
+      "summary": "The 2022, 2025 and 2027 manuals place an airbag in the driver's side knee bolster, below the steering wheel column, with the letters AIR BAG on its cover. Kia's emergency response guide for the 2025–2027 Hybrid also lists a driver's knee airbag.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to tamper with airbag system wiring or components. Do not pry, strike or remove the knee bolster. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the panel below the steering wheel with a light from the footwell.",
+        "Use a mirror to look under the panel; do not touch, pry or unplug anything.",
+        "Note loose, cut or re-fastened trim."
+      ],
+      "anomalyIndicators": [
+        "Knee bolster loose, cut or held with non-factory fasteners",
+        "Tool marks on the lower dash panel"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Carnival Owner's Manual (web edition, KA4)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2022/en_US/topics/chapter3_5_5.html",
+        "reference": "Driver's and passenger's front air bag (web topic, no printed page)",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Carnival Owner's Manual (web edition, KA4)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2025/en_US/topics/chapter3_5_5.html",
+          "reference": "Driver's and passenger's front air bag (web topic, no printed page)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia Carnival Hybrid Owner's Manual (KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/KA4KH/2027/en_US",
+          "reference": "Driver's and passenger's front air bag, p. 265; SRS wiring warning, p. 267",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Kia Carnival HEV Emergency Response Guide (2025-2027)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://kiatechinfo.snapon.com/Forms/KA4%20(Carnival)%20HEV_ERG.pdf",
+          "reference": "9.2 Airbag system, p. 29: driver's knee air bag",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "car-front-seat-side-airbags",
+      "title": "Front seats: side airbags, and airbag wiring underneath (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Seats and the area underneath"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Front seat airbags"
+      },
+      "brief": "A side airbag is in each front seat. Look under the seats without reaching in.",
+      "summary": "The manuals put a side airbag in each front seat; the 2025 and 2027 manuals add a front center side airbag in the driver's seat. They say not to place items under the front seats, because that could interfere with the airbag system's sensing components and wiring harnesses. Kia's emergency response guide for the 2025–2027 Hybrid lists the same side airbags.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to install accessories on or near the side airbags. Do not cut, pry or probe the seats, and do not pull or unplug wiring under them. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at both sides of each front seat with a light; do not press, cut or probe the cover.",
+        "Look under each front seat from the footwell and from behind; do not reach in or move wiring.",
+        "Note any loose object under a front seat."
+      ],
+      "anomalyIndicators": [
+        "Seat cover seams opened, re-stitched or glued",
+        "Non-factory wiring or objects under a front seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Carnival Owner's Manual (web edition, KA4)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2022/en_US/topics/chapter3_5_6.html",
+        "reference": "Side air bag (web topic, no printed page)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Carnival Owner's Manual (web edition, KA4)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2022/en_US/topics/chapter3_5_11.html",
+          "reference": "Additional safety precautions (web topic, no printed page)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Carnival Owner's Manual (web edition, KA4)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2025/en_US/topics/chapter3_5_6.html",
+          "reference": "Side air bags and front center side air bag (web topic, no printed page)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Carnival Hybrid Owner's Manual (web edition, KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4KH/2025/en_US/topics/chapter4_5_6.html",
+          "reference": "Side air bags and front center side air bag (web topic, no printed page)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia Carnival Hybrid Owner's Manual (KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/KA4KH/2027/en_US",
+          "reference": "Side air bags and front center side air bag, p. 267; accessories warning, p. 269; Recap of important safety precautions, p. 276",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Kia Carnival HEV Emergency Response Guide (2025-2027)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://kiatechinfo.snapon.com/Forms/KA4%20(Carnival)%20HEV_ERG.pdf",
+          "reference": "9.2 Airbag system, p. 29: side air bags, front center side air bag",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "car-roof-rail-curtain-airbags",
+      "title": "Roof rails above the doors: curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin sides",
+        "Roof rails above the front and rear doors"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags"
+      },
+      "brief": "In the roof rails, above the front and rear doors.",
+      "summary": "The manuals place curtain airbags along both sides of the roof rails, above the front and rear doors. They say not to attach objects around the area where the airbag inflates, such as the door, side door glass, front and rear pillars and roof side rail. Kia's emergency response guide for the 2025–2027 Hybrid also lists curtain airbags.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry the headliner edge, pillar trim or door trim. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner edge, pillars and door trim on both sides with a light.",
+        "Check for anything attached to these areas.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Headliner edge and pillar trim seated evenly on both sides"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or door glass",
+        "Pried, gapped or re-glued trim seams"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Carnival Owner's Manual (web edition, KA4)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2022/en_US/topics/chapter3_5_7.html",
+        "reference": "Curtain air bag (web topic, no printed page)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Carnival Owner's Manual (web edition, KA4)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/KA4/2025/en_US/topics/chapter3_5_7.html",
+          "reference": "Curtain air bag (web topic, no printed page)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia Carnival Hybrid Owner's Manual (KA4KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/KA4KH/2027/en_US",
+          "reference": "Curtain air bag, p. 269",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Kia Carnival HEV Emergency Response Guide (2025-2027)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://kiatechinfo.snapon.com/Forms/KA4%20(Carnival)%20HEV_ERG.pdf",
+          "reference": "9.2 Airbag system, p. 29: curtain air bags",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-10"
+  "lastReviewed": "2026-12-29"
 }
