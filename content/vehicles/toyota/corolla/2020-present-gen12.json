@@ -188,7 +188,7 @@
           "title": "Emergency Response Quick Reference: 2020-2021 Corolla HV",
           "publisher": "Toyota Motor Sales, U.S.A., Inc.",
           "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-068-D/pdf/T-ERG-068-D.pdf?sisuffix=ff&locale=en",
-          "reference": "MY: 2020 - 2021; never breach or remove the battery assembly cover",
+          "reference": "p. 1 drawing (MY 2020 - 2021): high-voltage line from the engine compartment to the High Voltage Battery",
           "accessedDate": "2026-12-09"
         },
         {
@@ -222,6 +222,14 @@
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12S84U/pdf/OM12S84U.pdf",
           "reference": "Hybrid system: features, p. 67; precautions, p. 71; air intake vent (left side), p. 73",
           "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Corolla Hybrid 2026- Rescue Sheet (COROLLAHV210)",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-CorollaHV-2026.pdf",
+          "reference": "p. 1 drawing (2026 -): High voltage battery pack at the rear seat; p. 4, never breach or remove the battery assembly cover",
+          "accessedDate": "2026-12-29"
         }
       ],
       "verificationLevel": "oem_documented",
@@ -374,7 +382,628 @@
       ],
       "verificationLevel": "oem_documented",
       "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "cor-hybrid-engine-compartment",
+      "title": "Engine compartment: high-voltage parts and 12-volt battery (Hybrid; look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Power control unit, orange cables, 12-volt battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "Power control unit, orange high-voltage cables and the 12-volt battery.",
+      "summary": "The Corolla Hybrid manuals list the 12-volt battery and the power control unit's coolant reservoir in the engine compartment, and name the power control unit among the parts there that may be hot. Toyota's quick guides mark the 12-volt battery and high-voltage components in the same place, with a high-voltage cable running back to the battery.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manuals give the system as about 600 V at maximum and say never to touch high-voltage parts, cables or connectors. The engine, power control unit, radiator and exhaust manifold may be hot right after driving, and the 12-volt battery contains poisonous and corrosive sulfuric acid. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from above with a light. Do not touch orange cables, their connectors or labeled high-voltage parts.",
+        "Keep hands clear of parts that may be hot.",
+        "Note anything attached to, or packed against, the orange cables or labeled covers.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "High-voltage warning labels in place",
+        "Orange cables undisturbed"
+      ],
+      "anomalyIndicators": [
+        "Missing or disturbed high-voltage warning labels",
+        "Objects or added wiring attached to orange cables"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Corolla HV Owners Manual (OM12K81U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12K81U/pdf/OM12K81U.pdf",
+        "reference": "Hybrid system precautions: components, p. 71; High voltage precautions, p. 72; engine compartment, pp. 403, 406",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2022 Corolla HV Owner's Manual (OM12R27U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12R27U/pdf/OM12R27U.pdf",
+          "reference": "Hybrid system precautions: components, p. 83; High voltage precautions, p. 84; engine compartment, pp. 417, 420",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla HV Owner's Manual (OM12S84U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12S84U/pdf/OM12S84U.pdf",
+          "reference": "Hybrid system precautions: components, p. 70; High voltage precautions, p. 71; engine compartment, pp. 307, 310",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla HV Owner's Manual USA and Canada Only (OM12V22U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12V22U/pdf/OM12V22U.pdf",
+          "reference": "Hybrid system precautions: components, p. 72; High voltage precautions, p. 73; engine compartment, pp. 313, 316",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2020-2021 Corolla HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-068-D/pdf/T-ERG-068-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2020 - 2021): 12V Battery and High Voltage Components in the engine compartment; p. 2, Access to 12V Battery",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Guide: 2022 - 2024 Corolla HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-080-D/pdf/T-ERG-080-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (2022 - 2024): low voltage battery and high voltage components in the engine compartment; p. 3, Access to 12 V Battery",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Corolla Hybrid MY: 2025 Rescue Sheet (COROLLAHV210)",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-CorollaHV-2025.pdf",
+          "reference": "p. 1 drawing (MY 2025): low voltage battery and high voltage components in the engine compartment; p. 3, Access to 12 V Battery",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Corolla Hybrid 2026- Rescue Sheet (COROLLAHV210)",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-CorollaHV-2026.pdf",
+          "reference": "p. 1 drawing (2026 -): low voltage battery and high voltage components in the engine compartment; p. 3, Access to 12 V Battery",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cor-gas-battery-engine-compartment",
+      "title": "Battery in the engine compartment (gas models; look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery, engine bay"
+      },
+      "brief": "In the engine compartment on gas models.",
+      "summary": "On gas models the manuals list the battery among the engine compartment components, with the fuse boxes and the fluid reservoirs.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say not to touch the engine, radiator or exhaust manifold right after driving, as they may be hot. The battery contains poisonous and corrosive sulfuric acid, and its fumes are flammable.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from above with a light, clear of parts that may be hot.",
+        "Look around the battery for items packed against it or added wiring.",
+        "Do not touch the battery terminals."
+      ],
+      "normalIndicators": [
+        "Battery held in place, with nothing packed around it"
+      ],
+      "anomalyIndicators": [
+        "Items packed around the battery",
+        "Non-factory wiring at the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Corolla Owner's Manual (OM02580U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02580U/pdf/OM02580U.pdf",
+        "reference": "Engine compartment: components, pp. 436–437; warnings, p. 433",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 Corolla Owner's Manual (OM02582U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02582U/pdf/OM02582U.pdf",
+          "reference": "Engine compartment: components, pp. 466–467; warnings, p. 463",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Corolla Owner's Manual USA and Canada Only (OM02684U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02684U/pdf/OM02684U.pdf",
+          "reference": "Engine compartment: components, p. 298; warnings, p. 295",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla Owner's Manual USA and Canada Only (OM02735U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02735U/pdf/OM02735U.pdf",
+          "reference": "Engine compartment: components, p. 300; warnings, p. 297",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cor-hybrid-underbody-cables",
+      "title": "Underbody: orange high-voltage cables (Hybrid; look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Between the engine compartment and the rear seat",
+        "High-voltage power cables"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "otherArea": "under_rear",
+        "side": "not_stated",
+        "label": "High-voltage cables"
+      },
+      "brief": "Orange cables run from the engine compartment to the battery at the rear seat.",
+      "summary": "Toyota's quick guides draw a high-voltage cable running low along the cabin from the engine compartment to the battery at the rear seat; the manuals give the cables as orange. The manuals cited from 2023 on also list a rear electric motor on AWD models.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "fuel_lines"
+      ],
+      "safetyNote": "Toyota's guides (2022 and later) say not to place cribbing or air lifting bags under the exhaust system, fuel system or high-voltage power cables: fuel leaks, fire or electric shock may result. The manuals say never to touch high-voltage parts, cables or connectors. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "View the underside from beside the vehicle with a light and an inspection mirror.",
+        "Do not touch orange cables or connectors.",
+        "Note anything attached to, or packed against, the cables or their covers.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Objects or added wiring attached along the cables",
+        "Damaged or disturbed cable covers"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Quick Guide: 2022 - 2024 Corolla HV",
+        "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+        "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-080-D/pdf/T-ERG-080-D.pdf?sisuffix=ff&locale=en",
+        "reference": "p. 1 drawing (2022 - 2024): high voltage power cable; p. 2, Immobilisation / Stabilisation / Lifting",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2020-2021 Corolla HV",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-068-D/pdf/T-ERG-068-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2020 - 2021): high-voltage line from the engine compartment to the High Voltage Battery",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Corolla Hybrid MY: 2025 Rescue Sheet (COROLLAHV210)",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-CorollaHV-2025.pdf",
+          "reference": "p. 1 drawing (MY 2025): high voltage power cable; p. 2, Immobilisation / Stabilisation / Lifting",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Corolla Hybrid 2026- Rescue Sheet (COROLLAHV210)",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-CorollaHV-2026.pdf",
+          "reference": "p. 1 drawing (2026 -): High voltage power cable; p. 2, Immobilisation / Stabilisation / Lifting",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Corolla HV Owners Manual (OM12K81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12K81U/pdf/OM12K81U.pdf",
+          "reference": "Hybrid system precautions: High voltage cables (orange), p. 71; High voltage precautions, p. 72",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Corolla HV Owner's Manual (OM12M41U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12M41U/pdf/OM12M41U.pdf",
+          "reference": "Hybrid system precautions: High voltage cables (orange), rear electric motor (AWD models only), p. 82",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla HV Owner's Manual (OM12S84U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12S84U/pdf/OM12S84U.pdf",
+          "reference": "Hybrid system precautions: High voltage cables (orange), rear electric motor (AWD models only), p. 70; p. 71",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla HV Owner's Manual USA and Canada Only (OM12V22U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12V22U/pdf/OM12V22U.pdf",
+          "reference": "Hybrid system precautions: High voltage cables (orange), rear electric motor (AWD models only), p. 72; p. 73",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cor-air-conditioning-filter",
+      "title": "Air conditioning filter, reached through the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box, pulled out",
+        "Air conditioning filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Air conditioning filter"
+      },
+      "brief": "Open the glove box, push in its outer side and pull it out to reach the cover.",
+      "summary": "The manuals reach the air conditioning filter through the glove box: open it, slide off the damper (if equipped), push the box in on the vehicle's outer side to free its claws and pull it out. The filter sits in a case behind a latched filter cover.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel. Do not pry the dashboard or reach past the filter cover.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box and slide off the damper (if equipped).",
+        "Push the glove box in on the vehicle's outer side to free the claws, then pull it out and free the lower claws.",
+        "Light the opening and look before reaching in.",
+        "Unlock the filter cover and pull it out of its claws without applying excessive force.",
+        "Leave the filter installed: the manuals say one must always be fitted."
+      ],
+      "normalIndicators": [
+        "Filter cover latched, with its claws intact",
+        "Filter case and one filter inside"
+      ],
+      "anomalyIndicators": [
+        "Broken claws or a cover that does not latch",
+        "Anything other than the filter behind the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Corolla Owner's Manual (OM02580U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02580U/pdf/OM02580U.pdf",
+        "reference": "Air conditioning filter, pp. 457–458; SRS airbags, pp. 29, 36",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Corolla HV Owners Manual (OM12K81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12K81U/pdf/OM12K81U.pdf",
+          "reference": "Air conditioning filter, pp. 426–427; SRS airbags, pp. 31, 38",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 Corolla Owner's Manual (OM02582U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02582U/pdf/OM02582U.pdf",
+          "reference": "Air conditioning filter, pp. 487–488; SRS airbags, pp. 31, 38",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Corolla Owner's Manual USA and Canada Only (OM02684U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02684U/pdf/OM02684U.pdf",
+          "reference": "Air conditioning filter, pp. 326–327; SRS airbags, pp. 31, 38",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla HV Owner's Manual (OM12S84U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12S84U/pdf/OM12S84U.pdf",
+          "reference": "Air conditioning filter, pp. 339–340; SRS airbags, pp. 31, 38",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla Owner's Manual USA and Canada Only (OM02735U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02735U/pdf/OM02735U.pdf",
+          "reference": "Air conditioning filter, pp. 323–324; SRS airbags, pp. 31, 38",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla HV Owner's Manual USA and Canada Only (OM12V22U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12V22U/pdf/OM12V22U.pdf",
+          "reference": "Air conditioning filter, pp. 340–341; SRS airbags, pp. 33, 40",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cor-srs-doors-pillars",
+      "title": "Doors, pillars and roof side rails: curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags, pillars"
+      },
+      "brief": "Look along the pillars, roof side rails and door trim.",
+      "summary": "The manuals list SRS curtain shield airbags and place them inside the garnishes (padding) of the front pillars, rear pillars or roof side rails. They say not to attach anything to areas such as a door, the windshield, a pillar, a roof side rail or an assist grip, and not to strike or apply significant force to the SRS airbag components or the front doors.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry door trim, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side rails and door trim with a light.",
+        "Check for anything attached to these areas or the assist grips.",
+        "Note any scratched, cracked or damaged garnish: the manuals call for a dealer inspection.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Garnishes even, undamaged and fully clipped"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or grips",
+        "Scratched, cracked, gapped or re-glued garnishes"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Corolla Owner's Manual (OM02580U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02580U/pdf/OM02580U.pdf",
+        "reference": "SRS curtain shield airbags, p. 30; precautions: front and rear pillars, front doors, pp. 36–37; damaged garnish, p. 34",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Corolla HV Owners Manual (OM12K81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12K81U/pdf/OM12K81U.pdf",
+          "reference": "SRS curtain shield airbags, p. 32; precautions: front and rear pillars, front doors, p. 38; damaged garnish, p. 36",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 Corolla Owner's Manual (OM02582U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02582U/pdf/OM02582U.pdf",
+          "reference": "SRS curtain shield airbags, p. 32; precautions: front and rear pillars, front doors, p. 39; damaged garnish, p. 36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 Corolla HV Owner's Manual (OM12N83U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12N83U/pdf/OM12N83U.pdf",
+          "reference": "SRS curtain shield airbags, p. 32; precautions: front and rear pillars, front doors, p. 39; damaged garnish, p. 36",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Corolla Owner's Manual USA and Canada Only (OM02684U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02684U/pdf/OM02684U.pdf",
+          "reference": "SRS curtain shield airbags, p. 32; precautions: front and rear pillars, front doors, pp. 38–39; damaged garnish, p. 36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla HV Owner's Manual (OM12S84U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12S84U/pdf/OM12S84U.pdf",
+          "reference": "SRS curtain shield airbags, p. 32; precautions: front and rear pillars, front doors, p. 39; damaged garnish, p. 36",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla Owner's Manual USA and Canada Only (OM02735U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02735U/pdf/OM02735U.pdf",
+          "reference": "SRS curtain shield airbags, p. 32; precautions: front and rear pillars, front doors, pp. 38–39; damaged garnish, p. 36",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla HV Owner's Manual USA and Canada Only (OM12V22U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12V22U/pdf/OM12V22U.pdf",
+          "reference": "SRS curtain shield airbags, p. 34; precautions: front and rear pillars, front doors, p. 41; damaged garnish, p. 38",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cor-seats-airbags",
+      "title": "Seats: side airbags and passenger seat cushion airbag (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats and rear outer seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "rear_seat",
+        "side": "both",
+        "label": "Seat airbags"
+      },
+      "brief": "Front side airbags and a passenger cushion airbag; from 2021, rear side airbags too.",
+      "summary": "The manuals list SRS front side airbags for the front seat occupants and an SRS seat cushion airbag that helps restrain the front passenger. The manuals cited from 2021 on also list SRS rear side airbags for the rear outer seats; the 2020 manuals do not. The manuals also say not to place anything under the front seats, where objects may become jammed in the seat tracks.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to use seat accessories that cover the parts where the side airbags and the seat cushion airbag inflate, and not to strike or apply significant force to the SRS airbag components. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the surfaces of the front seats and the rear outer seats with a light.",
+        "Look under the front seats from the footwell before reaching in: the manuals say to place nothing there.",
+        "Note any scratched, cracked or damaged seat surface: the manuals call for a dealer inspection.",
+        "Do not strike, probe or open the seat covers."
+      ],
+      "normalIndicators": [
+        "Seat surfaces undamaged, with no accessory over an airbag area",
+        "Nothing under the front seats"
+      ],
+      "anomalyIndicators": [
+        "Scratched, cracked or re-stitched seat surface",
+        "Objects placed under the front seats"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2020 Corolla Owner's Manual (OM02580U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02580U/pdf/OM02580U.pdf",
+        "reference": "SRS front side and seat cushion airbags, p. 29; seat accessories, p. 37; damaged seat surface, p. 34; nothing under the front seats, p. 24",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Corolla HV Owners Manual (OM12K81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12K81U/pdf/OM12K81U.pdf",
+          "reference": "SRS front side and seat cushion airbags, p. 31; seat accessories, p. 38; damaged seat surface, p. 36; nothing under the front seats, p. 26",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 Corolla Owner's Manual (OM02582U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02582U/pdf/OM02582U.pdf",
+          "reference": "SRS front side and seat cushion airbags, p. 31; SRS rear side airbags, p. 32; seat accessories, p. 39; damaged seat surface, p. 36; nothing under the front seats, p. 26",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 Corolla HV Owner's Manual (OM12N83U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12N83U/pdf/OM12N83U.pdf",
+          "reference": "SRS front side and seat cushion airbags, p. 31; SRS rear side airbags, p. 32; seat accessories, p. 39; damaged seat surface, p. 36; nothing under the front seats, p. 26",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Corolla Owner's Manual USA and Canada Only (OM02684U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02684U/pdf/OM02684U.pdf",
+          "reference": "SRS front side and seat cushion airbags, p. 31; SRS rear side airbags, p. 32; seat accessories, p. 39; damaged seat surface, p. 36; nothing under the front seats, p. 26",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla HV Owner's Manual (OM12S84U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12S84U/pdf/OM12S84U.pdf",
+          "reference": "SRS front side and seat cushion airbags, p. 31; SRS rear side airbags, p. 32; seat accessories, p. 39; damaged seat surface, p. 36; nothing under the front seats, p. 26",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla Owner's Manual USA and Canada Only (OM02735U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02735U/pdf/OM02735U.pdf",
+          "reference": "SRS front side and seat cushion airbags, p. 31; SRS rear side airbags, p. 32; seat accessories, p. 39; damaged seat surface, p. 36; nothing under the front seats, p. 26",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Corolla HV Owner's Manual USA and Canada Only (OM12V22U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12V22U/pdf/OM12V22U.pdf",
+          "reference": "SRS front side and seat cushion airbags, p. 33; SRS rear side airbags, p. 34; seat accessories, p. 41; damaged seat surface, p. 38; nothing under the front seats, p. 28",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-09"
+  "lastReviewed": "2026-12-29"
 }
