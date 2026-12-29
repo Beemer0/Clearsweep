@@ -1,0 +1,528 @@
+{
+  "schemaVersion": 3,
+  "id": "volkswagen/atlas/2018-2026-my2018",
+  "make": "volkswagen",
+  "model": "atlas",
+  "generation": {
+    "label": "2018–2026 (before the second-generation 2027 Atlas)",
+    "yearStart": 2018,
+    "yearEnd": 2026
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2018 Volkswagen Atlas: The Family-Sized SUV Built in America (release)",
+      "publisher": "Volkswagen of America, Inc.",
+      "url": "https://media.vw.com/assets/documents/original/9416-2018AtlasRelease.pdf",
+      "reference": "Aug. 23, 2017, PDF p. 1: newest member of the Volkswagen lineup; four-cylinder and VR6 engines, PDF p. 5",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Volkswagen Atlas: The family-friendly seven-seat midsize SUV (release)",
+      "publisher": "Volkswagen of America, Inc.",
+      "url": "https://media.vw.com/assets/applications/original/19971-2026-atlas-release-final-v2.pdf",
+      "reference": "Aug. 4, 2025, p. 1: 2026 Atlas",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Volkswagen Atlas: Family-friendly seven-seater reimagined with bolder design and premium interior (release)",
+      "publisher": "Volkswagen of America, Inc.",
+      "url": "https://media.vw.com/assets/applications/original/20492-2027-atlas-release-final-v2-acs-alignment.pdf",
+      "reference": "Oct. 6, 2026: second-generation Atlas, p. 1; all-new for the 2027 model year, p. 2",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "atl-engine-cover",
+      "title": "Engine cover next to hot parts (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Engine",
+        "Engine cover"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine cover"
+      },
+      "brief": "Next to very hot parts. Recall on some 2024-2025: the repair removes the cover.",
+      "summary": "On certain 2024 and 2025 models a recall report says an improperly installed engine cover can touch hot surfaces such as the exhaust turbocharger. The dealer remedy is to remove the cover, so a repaired vehicle has none.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "Recall 25V-100 (certain 2024-2025): a loose engine cover can melt on hot surfaces and could lead to a fire. Volkswagen's quick start guide says to switch off the engine and let it cool down before the hood is opened.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Switch off the engine and let it cool down before the hood is opened.",
+        "Look at whether an engine cover is fitted and whether it sits in its proper position.",
+        "Leave the cover and the parts around it in place."
+      ],
+      "normalIndicators": [
+        "No engine cover on a vehicle repaired under recall 25V-100"
+      ],
+      "anomalyIndicators": [
+        "Engine cover out of position or melted",
+        "Material packed under or around the engine cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2024,
+          "end": 2025
+        },
+        "trimNote": "Vehicles covered by recall 25V-100"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "Part 573 Safety Recall Report 25V-100",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V100-3499.PDF",
+        "reference": "2024-2025 Atlas, p. 1; description of the safety risk, p. 2",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Safety Recall 10X5: Engine Cover (repair instructions)",
+          "publisher": "Volkswagen Group of America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/rcl/2025/RCRIT-25V100-0433.pdf",
+          "reference": "Corrective action, p. 1",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Quick Start Guide: 2025 Atlas",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://www.vw.com/en/owners-and-services/about-my-vehicle/quick-start-guides.html/__app/2025/atlas.app",
+          "reference": "Warning and indicator lights: before opening the engine hood",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "atl-fuse-box-compartment",
+      "title": "Pull-out compartment and fuse box left of the steering wheel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Left of and below the steering wheel",
+        "Pull-out compartment and fuse box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse box compartment"
+      },
+      "brief": "Press the detent lever and pull the small compartment door out. Fuse box behind it.",
+      "summary": "A Volkswagen technical tip places a pull-out compartment door to the left of and below the steering wheel. Pressing a detent lever releases it, and the fuse box is behind it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the driver door and find the small compartment door to the left of and below the steering wheel.",
+        "Press the detent lever and pull the compartment door out.",
+        "Light the fuse box and the space around it and look before reaching in. Leave the fuses and wiring in place.",
+        "Put the compartment door back."
+      ],
+      "anomalyIndicators": [
+        "Added wiring, tape or devices around the fuse box",
+        "Compartment door loose, broken or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2020,
+          "end": 2022
+        },
+        "trimNote": "Vehicles with Car-Net 2.0, which the technical tip covers"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Technical Tip 91-20-09TT, Transaction No. 2060342/5: Emergency Call Module J949",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10207829-0001.pdf",
+        "reference": "Applicable Vehicles, p. 1; Service, Part 2 (driver side), p. 3",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "atl-front-console-compartment",
+      "title": "Front center console storage compartment (USB connection)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Front storage compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Front console compartment"
+      },
+      "brief": "Storage compartment in the front center console, with a USB connection inside.",
+      "summary": "A Volkswagen infotainment service action places a USB connection in the storage compartment of the front center console. It covers 2021 and 2022 Atlas models.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look into the front storage compartment of the center console with a light before reaching in.",
+        "Note anything plugged into the USB connection and leave it in place."
+      ],
+      "anomalyIndicators": [
+        "Added wiring at the USB connection",
+        "Compartment liner loose or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2022
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Service Action 91DC/91CZ/91Di: Infotainment System Software Update",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2022/MC-10208914-0001.pdf",
+        "reference": "Affected vehicles, p. 1; repair instruction, p. 9",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "atl-storage-console",
+      "title": "Storage console (charging port)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Storage console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Storage console"
+      },
+      "brief": "Storage console with a USB-C charging port.",
+      "summary": "Volkswagen's 2022 and 2023 releases list a charge-only USB-C port in the storage console, counted apart from the two ports in the center stack.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look into the storage console with a light before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Floor of the console higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2023
+        },
+        "trimNote": "All trims but SE, as the releases say"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "2022 Volkswagen Atlas: Tech upgrades added for the seven-seat mid-size SUV (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/15515-2022Atlasrelease.pdf",
+        "reference": "USB-C ports, p. 5",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2023 Volkswagen Atlas: The family-friendly seven-seat midsize SUV (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/16072-2023AtlasReleaseFINALv4PriceUpdate.pdf",
+          "reference": "USB-C ports, p. 5",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "atl-console-cubby",
+      "title": "Storage cubby under the center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Storage cubby underneath"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Cubby under the console"
+      },
+      "brief": "Storage cubby underneath the center console.",
+      "summary": "Volkswagen's 2024, 2025 and 2026 releases describe a center console with a storage cubby underneath. The 2025 quick start guide places the USB-C ports for data and charging in the cubby.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look into the cubby with a light before reaching in.",
+        "Note anything plugged into the USB-C ports and leave it in place."
+      ],
+      "anomalyIndicators": [
+        "Added wiring in the cubby",
+        "Loose trim or tool marks around the cubby"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2024,
+          "end": 2026
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "2024 Volkswagen Atlas: The family-friendly seven-seat midsize SUV (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/17369-2024AtlasReleaseFINALv213PricingUpdate.pdf",
+        "reference": "Interior, p. 4",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2025 Volkswagen Atlas: The family-friendly seven-seat midsize SUV (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/18508-2025AtlasRelease.pdf",
+          "reference": "Interior, p. 5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Volkswagen Atlas: The family-friendly seven-seat midsize SUV (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19971-2026-atlas-release-final-v2.pdf",
+          "reference": "Interior, p. 5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Quick Start Guide: 2025 Atlas",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://www.vw.com/en/owners-and-services/about-my-vehicle/quick-start-guides.html/__app/2025/atlas.app",
+          "reference": "USB Type C ports",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "atl-front-passenger-seat-underside",
+      "title": "Under the front passenger seat: airbag control unit (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Underneath the seat"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Under the passenger seat"
+      },
+      "brief": "Look only: a control unit for the passenger airbag is under this seat.",
+      "summary": "A Volkswagen recall report places the control unit of the passenger occupant detection system (Body Sense) under the front passenger seat. The system controls the activation of the passenger frontal airbag.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Recall 24V-464 (certain 2021-2024): a wire fault may switch off the passenger airbag while the seat is occupied. Until repaired, the maker advises avoiding use of this seat whenever possible. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look under the seat with a light and mirror.",
+        "Do not pull on, unplug or move the control unit or its wiring.",
+        "Note any loose objects lodged under the seat."
+      ],
+      "anomalyIndicators": [
+        "Wiring under the seat loose, taped or spliced",
+        "Seat cover cut, re-sewn or loose"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2024
+        },
+        "trimNote": "Vehicles covered by recall 24V-464"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "Part 573 Safety Recall Report 24V-464",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V464-5539.PDF",
+        "reference": "2021-2024 Atlas, p. 1; description of the defect and safety risk, p. 2",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "atl-front-doors-airbag-sensor",
+      "title": "Front doors: airbag crash sensor and door wiring (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front doors",
+        "Driver side and passenger side",
+        "Behind the door trim panel"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "side": "both",
+        "label": "Front doors, airbag sensor"
+      },
+      "brief": "Look only: an airbag crash sensor and its wiring are inside the front doors.",
+      "summary": "Volkswagen's recall instructions show a thorax airbag crash sensor on the wiring harness inside the front door, behind the trim panel. They describe the driver side and say the passenger side is similar.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Volkswagen's instructions warn that pyrotechnic components can deploy unintentionally. Recall 22V-152 (certain 2019-2023): a door wiring fault may make the front side airbag deploy later than designed. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the front door trim panels and their edges with a light.",
+        "Leave the trim panels, the speakers and the door wiring in place."
+      ],
+      "anomalyIndicators": [
+        "Door trim panel loose, misaligned or with tool marks",
+        "Airbag warning light on"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2023
+        },
+        "trimNote": "Vehicles covered by recall 22V-152"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Safety Recall 97GF: Front Door Wiring Harness (repair instructions)",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/rcl/2022/RCRIT-22V152-4529.pdf",
+        "reference": "Corrective action, both front doors, p. 1; Section C: door trim panel, p. 13; door harness, driver and passenger side, p. 18; crash sensor and caution, p. 19",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 22V-152",
+          "publisher": "Volkswagen Group of America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V152-5438.PDF",
+          "reference": "2021-2023 Atlas, p. 1; 2019-2020 Atlas, defect and involved components, p. 2",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "atl-folding-rear-rows",
+      "title": "Fold-flat second- and third-row seats",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Second and third rows",
+        "Folding seats"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Fold-flat rear seats"
+      },
+      "brief": "The second- and third-row seats fold flat.",
+      "summary": "Volkswagen's 2018, 2022 and 2026 releases say both the second- and third-row seats fold flat. The spaces around the seats can be seen once they are folded.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Clear the seats, then fold them as the owner's manual describes.",
+        "Light the gaps around the folded seats and look before reaching in.",
+        "Return the seats to their upright position."
+      ],
+      "anomalyIndicators": [
+        "Seat that will not fold flat",
+        "Seatback panel loose or with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "2018 Volkswagen Atlas: The Family-Sized SUV Built in America (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/9416-2018AtlasRelease.pdf",
+        "reference": "Interior, PDF p. 3",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2022 Volkswagen Atlas: Tech upgrades added for the seven-seat mid-size SUV (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/15515-2022Atlasrelease.pdf",
+          "reference": "Interior, p. 4",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Volkswagen Atlas: The family-friendly seven-seat midsize SUV (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19971-2026-atlas-release-final-v2.pdf",
+          "reference": "Interior, p. 6",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
