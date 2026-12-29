@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 3,
+  "id": "acura/rdx/2019-2026-gen3",
+  "make": "acura",
+  "model": "rdx",
+  "generation": {
+    "label": "3rd generation, 2019–2026",
+    "yearStart": 2019,
+    "yearEnd": 2026
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2019 Acura RDX Press Kit",
+      "publisher": "American Honda Motor Co., Inc. (Acura News)",
+      "url": "https://acuranews.com/en-US/releases/2019-acura-rdx-press-kit",
+      "reference": "May 29, 2018: the third-generation 2019 RDX; 2.0-liter turbocharged 4-cylinder",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Next-Generation Acura RDX Will Go Hybrid",
+      "publisher": "American Honda Motor Co., Inc. (Acura News)",
+      "url": "https://acuranews.com/en-US/releases/release-c6bc9770aed09765fad31482f4046b5d-next-generation-acura-rdx-will-go-hybrid",
+      "reference": "Jan. 14, 2026: third generation introduced for the 2019 model year; production of the 2026 RDX to be suspended later in the year",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Acura RDX Model Lineup",
+      "publisher": "American Honda Motor Co., Inc. (Acura Information Center)",
+      "url": "https://www.acurainfocenter.com/-/media/Acura-Sales-Tool-Media-Folder/VLP-Images/2026-RDX/8-PDFs/MY26_RDX_AIC_MODEL_LINEUP_v1_1.ashx",
+      "reference": "2026 RDX: 2.0-liter turbocharged 4-cylinder engine",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 Acura RDX Owner's Manual",
+      "publisher": "Honda Motor Co., Ltd.",
+      "url": "https://content.services.honda.com/rjanisis/pubs/OM/AH/BTJB1919OM/enu/BTJB1919OM.PDF",
+      "reference": "Cover: \"2019 Owner's Manual\"; Under-floor Storage Area, p. 226",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Acura RDX Owner's Manual",
+      "publisher": "Honda Motor Co., Ltd.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTJB2323OMEN/enu/BTJB2323OMEN.PDF",
+      "reference": "Cover: \"Owner's Manual 2023 RDX\"",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "rdx-underfloor-storage",
+      "title": "Under-floor storage area with extra bins beneath the cargo floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the cargo floor lid",
+        "Under-floor storage area"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Pull the handle and remove the tabs. A second fold shows two more bins.",
+      "summary": "Storage area under the rear cargo floor. The manuals say to pull the handle and remove the tabs to open the lid. Acura's 2019 press kit gives 1.7 cu. ft.: folding the floor panel up and forward reveals the main area, and flipping the cover up a second time reveals two additional storage bins. Acura also lists under-floor storage for 2026.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle, remove the tabs and open the cargo floor lid.",
+        "Light the main area before reaching in.",
+        "Fold the cover up a second time and look in the two additional bins.",
+        "Close the lid and check that it sits level."
+      ],
+      "anomalyIndicators": [
+        "Floor of a bin higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Acura RDX Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://content.services.honda.com/rjanisis/pubs/OM/AH/BTJB1919OM/enu/BTJB1919OM.PDF",
+        "reference": "Interior Convenience Items: Under-floor Storage Area, p. 226",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Acura RDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://content.services.honda.com/rjanisis/pubs/OM/AH/BTJB2222OM/enu/BTJB2222OM.PDF",
+          "reference": "Storage Items: Under-floor Storage Area, p. 238",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Acura RDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTJB2323OMEN/enu/BTJB2323OMEN.PDF",
+          "reference": "Storage Items: Under-floor Storage Area, p. 238",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2019 Acura RDX Press Kit - Interior",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/releases/2019-acura-rdx-press-kit-interior",
+          "reference": "May 29, 2018, Hidden Storage: 1.7 cu. ft. under the cargo floor; second flip of the cover reveals two additional bins",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Under-Floor Storage and Side Bins (2026 RDX)",
+          "publisher": "American Honda Motor Co., Inc. (Acura Information Center)",
+          "url": "https://www.acurainfocenter.com/2026/RDX/Feature-Guide/Interior-Features/Under-Floor-Storage-and-Side-Bins/",
+          "reference": "2026 RDX: under-floor storage",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "rdx-tool-box",
+      "title": "Tool box under the cargo floor lid (jack and tools, or tire repair kit)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the cargo floor lid",
+        "Tool box"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Tool box"
+      },
+      "brief": "Open the cargo floor lid, then push the tabs to open the tool box lid.",
+      "summary": "With the cargo floor lid open, push the tabs to open the tool box lid. On models with a compact spare it holds the jack, wheel nut wrench, jack handle bar and the storage bag for a flat tire; on models with a tire repair kit it holds the kit. For 2026 Acura says the kit stows beneath the cargo floor.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that loose items can fly around the interior in a crash: the jack and tools must be stored securely before driving.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the rear edge of the handle on the floor lid and open the lid.",
+        "Push the tabs and open the tool box lid.",
+        "Light the box and look before reaching in; check that the contents match the equipment listed here.",
+        "Close the tool box lid so the contents are held securely."
+      ],
+      "normalIndicators": [
+        "Jack, wheel nut wrench, jack handle bar and storage bag on models with a spare",
+        "Tire repair kit on models without one"
+      ],
+      "anomalyIndicators": [
+        "Tools or kit missing with the box filled",
+        "Lid that does not close flush; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Jack and tools, or a tire repair kit, by model"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Acura RDX Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://content.services.honda.com/rjanisis/pubs/OM/AH/BTJB1919OM/enu/BTJB1919OM.PDF",
+        "reference": "Types of Tools, p. 578; Getting Ready to Replace the Flat Tire, p. 580; Storing the Flat Tire, p. 585; Getting Ready to Temporarily Repair the Flat Tire, pp. 588–589",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Acura RDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://content.services.honda.com/rjanisis/pubs/OM/AH/BTJB2222OM/enu/BTJB2222OM.PDF",
+          "reference": "Types of Tools, p. 636; Getting Ready to Replace the Flat Tire, p. 638; Storing the Flat Tire, p. 643; Getting Ready to Temporarily Repair the Flat Tire, p. 647",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Acura RDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTJB2323OMEN/enu/BTJB2323OMEN.PDF",
+          "reference": "Types of Tools, p. 640; Getting Ready to Replace the Flat Tire, p. 642; Storing the Flat Tire, p. 647; Getting Ready to Temporarily Repair the Flat Tire, pp. 650–651",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Tire Sealant and Inflator Kit (2026 RDX)",
+          "publisher": "American Honda Motor Co., Inc. (Acura Information Center)",
+          "url": "https://www.acurainfocenter.com/2026/RDX/Feature-Guide/Safety-and-Driver-Assistance-Features/Tire-Sealant-and-Inflator-Kit/",
+          "reference": "2026 RDX: kit stows beneath the cargo floor",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "rdx-underbody-spare",
+      "title": "Compact spare tire under the vehicle, below the cargo area (cable hoist)",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Below the cargo area",
+        "Spare tire hoist"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "Under the cargo area, on a cable hoist.",
+      "summary": "The compact spare is stored beneath the vehicle, under the cargo area, on a cable hoist. The hoist shaft is reached from the cargo area behind a cover and a rubber plug in the lining; the supplied wheel nut wrench turns it to lower the spare to the ground. After a tire change the flat goes in a storage bag strapped down in the cargo area.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "The manuals say the supplied wheel nut wrench is specially adapted to fit the shaft and no other tool should be used on it.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its hoist from behind and below the vehicle with a light.",
+        "In the cargo area, check that the hoist access cover and rubber plug are in place.",
+        "Lowering the spare follows the owner's manual flat-tire procedure, with only the supplied wheel nut wrench on the shaft."
+      ],
+      "normalIndicators": [
+        "Empty hoist when a flat tire is bagged in the cargo area"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the hoist",
+        "Hoist access cover or rubber plug missing"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2023
+        },
+        "trimNote": "Models with a spare (2019: SH-AWD standard, Technology, Advance; FWD and A-Spec have a kit)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Acura RDX Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://content.services.honda.com/rjanisis/pubs/OM/AH/BTJB1919OM/enu/BTJB1919OM.PDF",
+        "reference": "Flat Tire, p. 24; Getting Ready to Replace the Flat Tire, pp. 580–581; Storing the Flat Tire, p. 585",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Acura RDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://content.services.honda.com/rjanisis/pubs/OM/AH/BTJB2222OM/enu/BTJB2222OM.PDF",
+          "reference": "Flat Tire, p. 27; Getting Ready to Replace the Flat Tire, pp. 638–639; Storing the Flat Tire, p. 643",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Acura RDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTJB2323OMEN/enu/BTJB2323OMEN.PDF",
+          "reference": "Flat Tire, p. 27; Getting Ready to Replace the Flat Tire, pp. 642–643; Storing the Flat Tire, p. 647",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2019 Acura RDX Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Acura News)",
+          "url": "https://acuranews.com/en-US/releases/2019-acura-rdx-press-kit",
+          "reference": "May 29, 2018, Relocated Temporary Spare: stored beneath the vehicle on a cable reel; FWD and A-Spec have a tire-inflator kit",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "rdx-cargo-side-bin",
+      "title": "Open storage bin at the side of the cargo area",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Side, behind the rear seat",
+        "Storage bin"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Side bin, cargo area"
+      },
+      "brief": "An open bin at the side of the cargo area.",
+      "summary": "Acura's 2019 press kit describes an open storage bin at the left side of the cargo area behind the rear seat, large enough for six wine bottles. For 2026 Acura lists side bins together with the under-floor storage, without saying which side.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find the bin at the side of the cargo area, behind the rear seat.",
+        "Light the bin and look at its floor and walls before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "2019 Acura RDX Press Kit - Interior",
+        "publisher": "American Honda Motor Co., Inc. (Honda News)",
+        "url": "https://hondanews.com/en-US/releases/2019-acura-rdx-press-kit-interior",
+        "reference": "May 29, 2018, Hidden Storage: open storage bin at the left side of the cargo area behind the rear seat",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Under-Floor Storage and Side Bins (2026 RDX)",
+          "publisher": "American Honda Motor Co., Inc. (Acura Information Center)",
+          "url": "https://www.acurainfocenter.com/2026/RDX/Feature-Guide/Interior-Features/Under-Floor-Storage-and-Side-Bins/",
+          "reference": "2026 RDX: Under-Floor Storage and Side Bins",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "rdx-subwoofer-enclosure",
+      "title": "Subwoofer enclosure in the right sidewall of the cargo area",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Right sidewall",
+        "Subwoofer enclosure"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "Subwoofer enclosure"
+      },
+      "brief": "In the right sidewall. The manual says to store nothing there.",
+      "summary": "A subwoofer sits in its own enclosure in the right sidewall of the cargo area. The 2019 manual puts it on the rear right side and says not to store anything in this area.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Find the right sidewall of the cargo area.",
+        "Look at the area around the subwoofer with a light; leave the trim in place.",
+        "Note anything stored there."
+      ],
+      "normalIndicators": [
+        "Nothing stored around the subwoofer"
+      ],
+      "anomalyIndicators": [
+        "Items packed around the enclosure",
+        "Loose sidewall trim or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2019
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Acura RDX Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://content.services.honda.com/rjanisis/pubs/OM/AH/BTJB1919OM/enu/BTJB1919OM.PDF",
+        "reference": "Getting Ready to Replace the Flat Tire, p. 580: subwoofer on the rear right side",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2019 Acura RDX Press Kit - Interior",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/releases/2019-acura-rdx-press-kit-interior",
+          "reference": "May 29, 2018: subwoofer enclosure in the right sidewall of the cargo area",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "rdx-console-pass-through",
+      "title": "Pass-through storage in the center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Forward pass-through section"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console pass-through"
+      },
+      "brief": "In the forward section of the center console, with a 12-volt outlet.",
+      "summary": "The floating center console has pass-through storage in its forward section. Acura's 2019 press kit calls it a place to store a phone, with power and USB close by, and puts a 12-volt power outlet in the pass-through. The 2022 lineup lists it too.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the pass-through and look before reaching in.",
+        "Check the 12-volt outlet and the surfaces around it for anything added."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the outlet",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2022
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "2019 Acura RDX Press Kit - Interior",
+        "publisher": "American Honda Motor Co., Inc. (Honda News)",
+        "url": "https://hondanews.com/en-US/releases/2019-acura-rdx-press-kit-interior",
+        "reference": "May 29, 2018: floating center console with pass-through storage; 12-volt outlet in the pass-through; Center Console Connectivity and Storage",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2022 Acura RDX Model Lineup",
+          "publisher": "American Honda Motor Co., Inc. (Acura Information Center)",
+          "url": "https://www.acurainfocenter.com/-/media/Acura-Sales-Tool-Media-Folder/VLP-Images/Archived-PDFs/MY22_RDX_AIC_MODEL_LINEUP_v3_0.ashx",
+          "reference": "RDX features: floating center console with pass-through storage",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "rdx-console-compartment",
+      "title": "Center console compartment under the sliding armrest",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Slide the armrest fully back, then pull the handle.",
+      "summary": "Storage compartment in the center console. Slide the armrest to the rearmost position and pull the handle to open it; the lid also slides with a release knob.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Slide the armrest to the rearmost position.",
+        "Pull the handle to open the console compartment.",
+        "Light the bin and look at its floor and walls before reaching in.",
+        "Close the lid."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2023
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Acura RDX Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://content.services.honda.com/rjanisis/pubs/OM/AH/BTJB1919OM/enu/BTJB1919OM.PDF",
+        "reference": "Interior Convenience Items: Console Compartment, p. 222",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Acura RDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://content.services.honda.com/rjanisis/pubs/OM/AH/BTJB2222OM/enu/BTJB2222OM.PDF",
+          "reference": "Storage Items: Console Compartment, p. 234",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Acura RDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTJB2323OMEN/enu/BTJB2323OMEN.PDF",
+          "reference": "Storage Items: Console Compartment, p. 234",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2019 Acura RDX Press Kit - Interior",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/releases/2019-acura-rdx-press-kit-interior",
+          "reference": "May 29, 2018: center console with a sliding padded armrest",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "rdx-glove-box",
+      "title": "Glove box (lockable, removable shelf)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Dashboard",
+        "Front passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Press the button. The shelf inside comes out.",
+      "summary": "Press the button to open the glove box; it locks with the built-in key. A shelf inside is detachable and can be stored upside down in the glove box. The manuals put the front passenger's knee airbag under it and warn to keep it closed while driving.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals put the front passenger's airbag in the dashboard and a knee airbag under the glove box, both marked SRS AIRBAG. Keep tools and probes off the dashboard and the area below the glove box; follow the OEM emergency response guide, and if the airbag state is unknown, treat it as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button to open the glove box.",
+        "Light the bin and look above and below the shelf before reaching in.",
+        "Look at the panel below for the SRS AIRBAG marking and leave that panel alone.",
+        "Close the glove box."
+      ],
+      "normalIndicators": [
+        "Shelf fitted, or stored upside down in the glove box",
+        "SRS AIRBAG marking on the dashboard and below the glove box"
+      ],
+      "anomalyIndicators": [
+        "Bin floor or back wall that looks added",
+        "Tool marks or loose trim at the airbag covers"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2023
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Acura RDX Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://content.services.honda.com/rjanisis/pubs/OM/AH/BTJB1919OM/enu/BTJB1919OM.PDF",
+        "reference": "Airbag System Components, p. 43; Interior Convenience Items: Glove Box, p. 221",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Acura RDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://content.services.honda.com/rjanisis/pubs/OM/AH/BTJB2222OM/enu/BTJB2222OM.PDF",
+          "reference": "Airbag System Components, p. 47; Storage Items: Glove Box, p. 233",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Acura RDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTJB2323OMEN/enu/BTJB2323OMEN.PDF",
+          "reference": "Airbag System Components, p. 47; Storage Items: Glove Box, p. 233",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
