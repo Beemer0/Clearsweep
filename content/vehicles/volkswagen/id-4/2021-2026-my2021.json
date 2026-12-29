@@ -1,0 +1,861 @@
+{
+  "schemaVersion": 3,
+  "id": "volkswagen/id-4/2021-2026-my2021",
+  "make": "volkswagen",
+  "model": "id-4",
+  "generation": {
+    "label": "2021–2026 (all-electric)",
+    "yearStart": 2021,
+    "yearEnd": 2026
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "EV"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "The 2021 Volkswagen ID.4 electric SUV (release)",
+      "publisher": "Volkswagen of America, Inc.",
+      "url": "https://media.vw.com/assets/documents/original/16235-142872021ID4ReleasewithAWDUpdatesFINAL.pdf",
+      "reference": "Sept. 13, 2021, p. 1: Volkswagen's first all-electric SUV",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Volkswagen ID.4 (release)",
+      "publisher": "Volkswagen of America, Inc.",
+      "url": "https://media.vw.com/assets/applications/original/19968-2026-id4-release-final-v2.pdf",
+      "reference": "Nov. 17, 2026, p. 1: 2026 model, all-electric",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Volkswagen Updates Chattanooga Production Strategy (release)",
+      "publisher": "Volkswagen Group of America, Inc.",
+      "url": "https://media.vw.com/releases/1916",
+      "reference": "Apr. 9, 2026: no more ID.4 assembly in Chattanooga from mid-April 2026; Model Year 2026 sold from inventory; a future version is planned",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "id4-hv-battery-underbody",
+      "title": "High-voltage battery under the vehicle (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Between the axles",
+        "High-voltage battery"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Under the vehicle. Fire recalls on some 2023-2026: until fixed, charge to 80% at most.",
+      "summary": "The high-voltage battery is under the vehicle, between the axles. Volkswagen's releases describe it as a flat block underneath the passenger compartment, with a replaceable aluminum underbody panel that protects it from road damage.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Fire risk (recalls 26V-630, certain 2023-2026; 26V-030, certain 2023-2025; 26V-028, certain 2023-2024). Until repaired, the maker says to limit charging to 80% (26V-630, 26V-028) and, for 26V-028, to avoid Level 3 DC chargers and park outdoors right after charging. Volkswagen's emergency guide says not to touch, cut or open high-voltage components or the battery. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the whole underbody as high voltage.",
+        "Look at the underside from a distance with a light. Do not touch, pry or probe the battery case, the underbody panel, cables or connectors.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Underbody panel or battery case with tool marks or non-factory fasteners",
+        "High-voltage cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Guide for Emergency and Recovery Services (version dated 11/2021)",
+        "publisher": "Volkswagen AG (posted by Volkswagen Canada)",
+        "url": "https://www.volkswagen.de/idhub/content/dam/onehub_pkw/importers/ca/2026/en/general/emergency-responder-guides/id-4/EmergencyResponseGuide_VolkswagenID4.pdf",
+        "reference": "Area of application, p. 8; High voltage, p. 33; Battery concepts: ID.4, p. 36",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Self Study Program 811213: The High-Voltage System in the ID.4",
+          "publisher": "Volkswagen Group of America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10186407-0001.pdf",
+          "reference": "AX2 High-Voltage Battery 1 - Location, p. 30",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "The 2021 Volkswagen ID.4 electric SUV (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/16235-142872021ID4ReleasewithAWDUpdatesFINAL.pdf",
+          "reference": "Battery, pp. 3-4; packaging, p. 8",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2024 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19441-2024-id4-release-final.pdf",
+          "reference": "Battery, pp. 4-5; packaging, p. 9",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19968-2026-id4-release-final-v2.pdf",
+          "reference": "Packaging, p. 7; battery, p. 9",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 26V630",
+          "publisher": "Volkswagen Group of America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V630-1770.pdf",
+          "reference": "2023-2026 ID.4, p. 1; fire risk and 80% charging advice, p. 2; remedy still in development, p. 3",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 26V030",
+          "publisher": "Volkswagen Group of America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V030-0889.pdf",
+          "reference": "2023-2025 ID.4; overheating and fire risk, p. 1",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 26V028",
+          "publisher": "Volkswagen Group of America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V028-5667.pdf",
+          "reference": "2023-2024 ID.4, p. 1; charging and parking advice, p. 4",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "id4-underhood-high-voltage",
+      "title": "Under the hood: 12-volt battery and high-voltage parts (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Under-hood parts"
+      },
+      "brief": "12-volt battery, radiator and high-voltage parts share this space. Look only.",
+      "summary": "Volkswagen's releases put the radiator, 12-volt battery, wiper fluid and large air conditioning components under the hood, plus a second motor on all-wheel-drive models. The high-voltage training guide also places the voltage converter and a high-voltage coolant heater at the front of the vehicle.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Volkswagen's quick start guide calls this a potentially dangerous area that can cause serious injury, and its emergency guide says not to touch, cut or open high-voltage components. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the hood open, look over the space with a light from outside it.",
+        "Leave every cover, cable and connector in place."
+      ],
+      "anomalyIndicators": [
+        "Covers loose, cracked or tool-marked",
+        "Added wiring or containers among the factory parts"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "The 2021 Volkswagen ID.4 electric SUV (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/16235-142872021ID4ReleasewithAWDUpdatesFINAL.pdf",
+        "reference": "Packaging, p. 8",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2024 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19441-2024-id4-release-final.pdf",
+          "reference": "Packaging, p. 9",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19968-2026-id4-release-final-v2.pdf",
+          "reference": "Packaging, p. 7",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Self Study Program 811213: The High-Voltage System in the ID.4",
+          "publisher": "Volkswagen Group of America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10186407-0001.pdf",
+          "reference": "A19 Voltage Converter, p. 27; Z132 Heating Element (PTC) 3, p. 29",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Quick Start Guide: 2025 ID.4",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://www.vw.com/en/owners-and-services/about-my-vehicle/quick-start-guides.html/__app/2025/id-4-pro.app",
+          "reference": "Warning and indicator lights: working in the engine compartment",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Guide for Emergency and Recovery Services (version dated 11/2021)",
+          "publisher": "Volkswagen AG (posted by Volkswagen Canada)",
+          "url": "https://www.volkswagen.de/idhub/content/dam/onehub_pkw/importers/ca/2026/en/general/emergency-responder-guides/id-4/EmergencyResponseGuide_VolkswagenID4.pdf",
+          "reference": "High voltage, p. 33",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "id4-rear-drive-unit",
+      "title": "Rear electric motor, power electronics and charger (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Rear of vehicle",
+        "At the rear axle",
+        "Electric motor and power electronics"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Rear motor and charger"
+      },
+      "brief": "At the rear of the vehicle: electric motor, power electronics and battery charger.",
+      "summary": "Volkswagen's releases place the primary electric motor above the rear axle, just in front of the centerline of the wheels, with the power and control electronics at the rear axle. The high-voltage training guide also puts the high-voltage battery charger in the rear of the vehicle.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Volkswagen's emergency guide says not to touch, cut or open high-voltage components. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area around the rear axle as high voltage.",
+        "Look at the underside from a distance with a light. Do not touch, pry or probe housings, cables or connectors."
+      ],
+      "anomalyIndicators": [
+        "Housings or covers with tool marks or non-factory fasteners",
+        "High-voltage cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "The 2021 Volkswagen ID.4 electric SUV (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/16235-142872021ID4ReleasewithAWDUpdatesFINAL.pdf",
+        "reference": "Powertrain, p. 2; packaging, p. 8",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2024 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19441-2024-id4-release-final.pdf",
+          "reference": "Powertrain, p. 3; packaging, p. 9",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19968-2026-id4-release-final-v2.pdf",
+          "reference": "Packaging and powertrain, p. 7",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Self Study Program 811213: The High-Voltage System in the ID.4",
+          "publisher": "Volkswagen Group of America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10186407-0001.pdf",
+          "reference": "VX54 Three-Phase Current Drive, p. 23; AX4 High-Voltage Battery Charger 1, p. 26",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Guide for Emergency and Recovery Services (version dated 11/2021)",
+          "publisher": "Volkswagen AG (posted by Volkswagen Canada)",
+          "url": "https://www.volkswagen.de/idhub/content/dam/onehub_pkw/importers/ca/2026/en/general/emergency-responder-guides/id-4/EmergencyResponseGuide_VolkswagenID4.pdf",
+          "reference": "High voltage, p. 33",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "id4-below-floor-compartment",
+      "title": "Below-floor storage compartment in the cargo hold",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo hold",
+        "Below the floor",
+        "Storage compartment"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Below-floor compartment"
+      },
+      "brief": "Storage compartment below the cargo floor. The household charging cord may be in it.",
+      "summary": "Volkswagen's 2021 to 2026 releases say all ID.4 models have a below-floor storage compartment in the cargo hold, where the household charging cord and other small items can be stored.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The high-voltage battery charger and the drive unit are in the rear of the vehicle (see their card). Keep to the storage compartment and leave the panels around it in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Clear the cargo floor and open the compartment below it as the owner's manual describes.",
+        "Light the compartment and look before reaching in.",
+        "Leave the panels and liners around the compartment in place."
+      ],
+      "anomalyIndicators": [
+        "Compartment shallower than expected",
+        "Liner cut, re-glued or with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "The 2021 Volkswagen ID.4 electric SUV (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/16235-142872021ID4ReleasewithAWDUpdatesFINAL.pdf",
+        "reference": "Interior, p. 13",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "The 2022 Volkswagen ID.4 electric SUV (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/16234-156042022ID4ReleaseFINAL.pdf",
+          "reference": "Interior, p. 13",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/17382-16233162202023ID4ReleaseFINALv2PriceIncrease.pdf",
+          "reference": "Interior, p. 15",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2024 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19441-2024-id4-release-final.pdf",
+          "reference": "Interior, p. 14",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2025 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19461-2025-id4-release-final.pdf",
+          "reference": "Interior, p. 7",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19968-2026-id4-release-final-v2.pdf",
+          "reference": "Interior, p. 6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Self Study Program 811213: The High-Voltage System in the ID.4",
+          "publisher": "Volkswagen Group of America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10186407-0001.pdf",
+          "reference": "AX4 High-Voltage Battery Charger 1: rear of the vehicle, p. 26",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "id4-adjustable-trunk-floor",
+      "title": "Adjustable trunk floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo hold",
+        "Adjustable floor"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Adjustable trunk floor"
+      },
+      "brief": "The trunk floor can be set a few inches lower. Look at the space under it.",
+      "summary": "Volkswagen's releases describe an adjustable trunk floor that allows a flat load floor with the rear seats down and can be repositioned a few inches down for larger items.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Clear the trunk floor, then lift it as the owner's manual describes.",
+        "Light the space under the floor and look before reaching in.",
+        "Set the floor back in one of its positions and check that it sits flat."
+      ],
+      "anomalyIndicators": [
+        "Floor that will not sit flat in its position",
+        "Packed material under the floor"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "2021-2022: Pro S (2021 also 1st Edition); 2023-2024: all but Standard; 2025-2026: all trims"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "The 2021 Volkswagen ID.4 electric SUV (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/16235-142872021ID4ReleasewithAWDUpdatesFINAL.pdf",
+        "reference": "Interior, p. 13",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "The 2022 Volkswagen ID.4 electric SUV (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/16234-156042022ID4ReleaseFINAL.pdf",
+          "reference": "Interior, p. 13",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/17382-16233162202023ID4ReleaseFINALv2PriceIncrease.pdf",
+          "reference": "Interior, p. 15",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2024 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19441-2024-id4-release-final.pdf",
+          "reference": "Interior, p. 14",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2025 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19461-2025-id4-release-final.pdf",
+          "reference": "Interior, p. 7",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19968-2026-id4-release-final-v2.pdf",
+          "reference": "Interior, p. 7",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "id4-console-shutter-compartment",
+      "title": "Center console rear compartment with roller shutter",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console between the front seats",
+        "Rear compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console, roller shutter"
+      },
+      "brief": "Rear console compartment with a roller shutter and a wireless charging pad inside.",
+      "summary": "Volkswagen's 2021 and 2022 releases describe a long center console between the front seats. Its rear portion has a roller shutter, can be reconfigured with adaptable inserts, and holds a wireless charging pad and two USB-C ports.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the roller shutter and light the compartment before reaching in.",
+        "Look around and under the inserts."
+      ],
+      "anomalyIndicators": [
+        "Inserts that do not seat",
+        "Compartment liner loose or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2022
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "The 2021 Volkswagen ID.4 electric SUV (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/16235-142872021ID4ReleasewithAWDUpdatesFINAL.pdf",
+        "reference": "Interior, p. 9",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "The 2022 Volkswagen ID.4 electric SUV (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/16234-156042022ID4ReleaseFINAL.pdf",
+          "reference": "Interior, p. 9",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "id4-console-storage",
+      "title": "Large storage area beneath the console armrests",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console between the front seats",
+        "Beneath the armrests"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Storage under armrests"
+      },
+      "brief": "Large storage area beneath the armrests of the center console.",
+      "summary": "Volkswagen's 2023 to 2026 releases describe a center console between the front seats with the armrests integrated into it and a large storage area beneath them.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Move the armrests clear of the storage area.",
+        "Light the storage area and look before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Floor of the storage area higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2023,
+          "end": 2026
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "2023 Volkswagen ID.4 (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/17382-16233162202023ID4ReleaseFINALv2PriceIncrease.pdf",
+        "reference": "Interior, p. 10",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2024 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19441-2024-id4-release-final.pdf",
+          "reference": "Interior, p. 10",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2025 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19461-2025-id4-release-final.pdf",
+          "reference": "Interior, p. 4",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19968-2026-id4-release-final-v2.pdf",
+          "reference": "Interior, p. 4",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "id4-seatback-pockets",
+      "title": "Phone pockets in the backs of the front seats",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Backs of the seats"
+      ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "both",
+        "label": "Seatback phone pockets"
+      },
+      "brief": "Cell phone pockets in the backs of the front seats.",
+      "summary": "Volkswagen's releases name cell phone pockets in the backs of the front seats, on some trims through 2024 and on all models for 2025 and 2026.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open each pocket and look in with a light before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Seatback cover loose, cut or re-sewn behind a pocket"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "2021-2022: Pro S (2021 also 1st Edition); 2023-2024: S and Pro S; 2025-2026: all models"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "The 2021 Volkswagen ID.4 electric SUV (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/documents/original/16235-142872021ID4ReleasewithAWDUpdatesFINAL.pdf",
+        "reference": "Interior, p. 13",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "The 2022 Volkswagen ID.4 electric SUV (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/16234-156042022ID4ReleaseFINAL.pdf",
+          "reference": "Interior, p. 13",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/17382-16233162202023ID4ReleaseFINALv2PriceIncrease.pdf",
+          "reference": "Interior, p. 15",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2024 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19441-2024-id4-release-final.pdf",
+          "reference": "Interior, p. 14",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2025 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19461-2025-id4-release-final.pdf",
+          "reference": "Interior, p. 7",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19968-2026-id4-release-final-v2.pdf",
+          "reference": "Interior, p. 6",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "id4-front-seat-side-airbags",
+      "title": "Front seats: side airbags in the backrests (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Driver and front passenger seats",
+        "Backrests"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Side airbags, front seats"
+      },
+      "brief": "Look only: a side airbag in the backrest of each front seat.",
+      "summary": "Volkswagen's emergency guide places the side airbags in the backrests of the driver and front passenger seats. The 2021, 2024 and 2026 ID.4 releases list side airbags for the front passengers as standard.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the backrests of both front seats with a light.",
+        "Do not press, probe, cut or pull on the backrest covers."
+      ],
+      "anomalyIndicators": [
+        "Backrest cover cut, re-sewn or loose",
+        "Airbag warning light on"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Guide for Emergency and Recovery Services (version dated 11/2021)",
+        "publisher": "Volkswagen AG (posted by Volkswagen Canada)",
+        "url": "https://www.volkswagen.de/idhub/content/dam/onehub_pkw/importers/ca/2026/en/general/emergency-responder-guides/id-4/EmergencyResponseGuide_VolkswagenID4.pdf",
+        "reference": "Area of application, p. 8; Side airbag, driver and front passenger seats, p. 51",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Self Study Program 891213: The ID.4 New Model Overview",
+          "publisher": "Volkswagen Group of America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10189712-0001.pdf",
+          "reference": "Occupant Protection, p. 12",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "The 2021 Volkswagen ID.4 electric SUV (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/documents/original/16235-142872021ID4ReleasewithAWDUpdatesFINAL.pdf",
+          "reference": "Safety, p. 13",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2024 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19441-2024-id4-release-final.pdf",
+          "reference": "Safety, p. 15",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Volkswagen ID.4 (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19968-2026-id4-release-final-v2.pdf",
+          "reference": "Safety, p. 12",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "id4-glove-box",
+      "title": "Glove box and the control module behind it",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "Glove box, with an electronics control module behind it.",
+      "summary": "Volkswagen's 2021 ID.4 training guide places the information electronics control module (J794) behind the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Volkswagen's emergency guide places the front passenger airbag unit in the dash panel in front of the passenger seat. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box, light it and look before reaching in.",
+        "Leave the dash panel around it and the module behind it in place."
+      ],
+      "anomalyIndicators": [
+        "Glove box walls cut or re-glued",
+        "Dash panel around the glove box loose or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2021
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Self Study Program 891213: The ID.4 New Model Overview",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10189712-0001.pdf",
+        "reference": "Occupant Protection, p. 12; Discover Pro Navigation System, p. 43",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Safety Recall 97ZZ: HV Battery Management Control Module Software (repair instructions)",
+          "publisher": "Volkswagen Group of America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/rcl/2023/RCRIT-23V040-6158.pdf",
+          "reference": "2021 ID.4, p. 1; Step 13: glove compartment, p. 47",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Guide for Emergency and Recovery Services (version dated 11/2021)",
+          "publisher": "Volkswagen AG (posted by Volkswagen Canada)",
+          "url": "https://www.volkswagen.de/idhub/content/dam/onehub_pkw/importers/ca/2026/en/general/emergency-responder-guides/id-4/EmergencyResponseGuide_VolkswagenID4.pdf",
+          "reference": "Front passenger airbag, p. 50",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
