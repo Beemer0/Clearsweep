@@ -544,12 +544,12 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
-      "brief": "Under the cabin floor, from the front foot well to the back of the rear seat.",
+      "brief": "Fire recalls on some 2020-2022: until fixed, charge to 90% at most, then park outside.",
       "summary": "GM's launch material describes a flat battery pack mounted beneath the interior floor that spans the floor from the front foot well to the back of the rear seat. GM's 2022–2023 guide says the high-voltage lithium-ion pack is mounted under the vehicle, not to cut the orange high-voltage cables, and to always assume the cables and components contain high voltage.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "GM's guide says the high-voltage system can remain energized even when the vehicle is off. Do not contact, pry or cut the pack, its covers or orange cables. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "Fire risk (recall 21V-650, certain 2020-2022; reopened by 24V-481 and 24V-812 where the software fix may not have installed; 2019 and earlier: see 21V-560). Until repaired, GM says that cars without its interim software, which limits charging, should charge to 90% at most, park outside right after and not charge indoors overnight. GM's guide says the high-voltage system can remain energized even when the vehicle is off. Do not contact, pry or cut the pack, its covers or orange cables. Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Treat the underbody beneath the cabin floor, from the front foot wells to behind the rear seat, as high voltage.",
@@ -598,9 +598,33 @@
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17boltev1stPrint.pdf",
           "reference": "High-voltage warning (orange covering), p. 251",
           "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 24V-812",
+          "publisher": "General Motors LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V812-5827.PDF",
+          "reference": "2020-2022 Bolt EV, p. 1; 2022 Bolt EUV and fire risk, p. 2; 21V-650 reopened, p. 3; interim charging and parking advice, p. 4",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 24V-481",
+          "publisher": "General Motors LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V481-4371.PDF",
+          "reference": "2020-2022 Bolt EV and 2022 Bolt EUV, p. 1; fire risk, p. 2; 21V-650 reopened, interim charging and parking advice, p. 3",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 21V-650",
+          "publisher": "General Motors LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V650-8274.PDF",
+          "reference": "Sept. 1, 2023 version: 2020-2022 Bolt EV, 2022 Bolt EUV, and 21V-560 for 2019 and earlier, p. 1; fire risk, p. 2; interim charging and parking advice, p. 4",
+          "accessedDate": "2026-12-29"
         }
       ],
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-29"
     }
   ],
   "lastReviewed": "2026-12-10"
