@@ -110,8 +110,8 @@ The command exits with 1 when any quote is `MISS` or `ERROR`. Fix the page or th
 ## 7. Write the content
 
 - **Own words.** Cards summarize; they never quote OEM documents at length (PRD §11). Every statement on a card must be supported by its `source` or one of its `additionalSources`.
-- **Cite pages, not quotes.** `reference` names the section titles and printed pages, within 120 characters, for example `"Storage, p. 312; Airbags, p. 64"`.
-- **One citation per document (V12).** Within one void, a URL appears once across `source` and `additionalSources`; list every page it supports in that one `reference`. `validate:content` fails on a repeat and names the void and the URL.
+- **Cite pages, not quotes.** `reference` names the section titles and printed pages, within 240 characters, for example `"Storage, p. 312; Airbags, p. 64"`.
+- **One citation per document (V12).** Within one void, a URL appears once across `source` and `additionalSources`; list every page it supports in that one `reference`, and never drop a checked page to shorten it. `validate:content` fails on a repeat and names the void and the URL.
 - `verificationLevel` is `oem_documented`, with `accessedDate` from the sidecar and `lastVerified` set to the day you checked.
 - Profile identity (generation, model years, powertrains, platform) comes from `identitySources`, which must be OEM documents.
 - Every platform and vehicle void has a `pin` (docs/SCHEMA.md §3.10). Take its side only from the cited sources; when they do not state one, or it differs by year or version, use `not_stated`.

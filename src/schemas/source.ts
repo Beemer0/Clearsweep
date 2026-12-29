@@ -1,13 +1,13 @@
 import { z } from "zod";
 import { SourceTypeSchema } from "./enum-schemas";
 import { addRuleIssue, type RefineCtx } from "./issues";
-import { IsoDateSchema, NoteIdSchema, ShortTextSchema, URL_MAX } from "./primitives";
+import { IsoDateSchema, NoteIdSchema, ReferenceTextSchema, ShortTextSchema, URL_MAX } from "./primitives";
 
 const SourceObject = z.strictObject({
   type: SourceTypeSchema,
   title: ShortTextSchema,
   publisher: ShortTextSchema.optional(),
-  reference: ShortTextSchema.optional(),
+  reference: ReferenceTextSchema.optional(),
   url: z.string().max(URL_MAX).optional(),
   noteId: NoteIdSchema.optional(),
   accessedDate: IsoDateSchema,

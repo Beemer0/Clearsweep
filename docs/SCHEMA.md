@@ -190,6 +190,7 @@ export const IsoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/); // refined to a 
 // URLs are plain strings at this level; V5 requires https:// with a hostname.
 export const ModelYear = z.number().int().min(1980).max(2100);
 export const ShortText = z.string().trim().min(1).max(120);
+export const ReferenceText = z.string().trim().min(1).max(240); // a citation's sections and pages
 export const Brief = z.string().trim().min(1).max(90);    // one line on a phone card
 export const BodyText = z.string().trim().min(1).max(600);
 export const NoteId = z.string().regex(/^FN-[0-9A-Z]{6}$/); // opaque; encodes nothing
@@ -202,7 +203,7 @@ export const Source = z.object({
   type: SourceType,
   title: ShortText,                 // document title
   publisher: ShortText.optional(),  // e.g. "Example Motor Co."
-  reference: ShortText.optional(),  // document number, section, page: "Storage, p. 312"
+  reference: ReferenceText.optional(), // document number, section, page: "Storage, p. 312"
   url: z.string().max(2048).optional(), // https:// only (V5)
   noteId: NoteId.optional(),        // field_note only
   accessedDate: IsoDate,            // when the source was last checked
@@ -211,7 +212,7 @@ export const Source = z.object({
 
 - `oem_*` and `general_reference` need `url` or `reference`, and must not have `noteId`.
 - `field_note` needs `noteId` and must not have `url`.
-- A void cites each document once: one citation per URL across `source` and `additionalSources`, with every page it relies on in `reference` (V12).
+- A void cites each document once: one citation per URL across `source` and `additionalSources`, with every page it relies on in `reference` (V12), which holds up to 240 characters.
 
 ### 4.3 `Void`
 
@@ -526,7 +527,7 @@ Besides the rule codes below, reports use:
 | V9 | Platforms and vehicles: every void is `oem_documented` or `community_verified` |
 | V10 | Vehicles: `powertrains` unique; `yearEnd` is `null` or ≥ `yearStart`; `identitySources` are all `oem_*`; `appliesTo.powertrains` ⊆ `powertrains`; `appliesTo.years` inside the generation range; `excludedPlatformVoids` only with `platformId` |
 | V11 | Aliases: each entry targets exactly one of a make, a make + model, or a baseline |
-| V12 | One citation per document: within one void, no two of `source` and `additionalSources` share a URL. URLs are compared after parsing, ignoring the `#fragment` and the case of the host. Merge a repeat into one citation whose `reference` lists every section and page (for example `"Storage, p. 12; Airbags, p. 64"`, within the 120-character limit). The error names the void id and the repeated URL |
+| V12 | One citation per document: within one void, no two of `source` and `additionalSources` share a URL. URLs are compared after parsing, ignoring the `#fragment` and the case of the host. Merge a repeat into one citation whose `reference` lists every section and page (for example `"Storage, p. 12; Airbags, p. 64"`, within the 240-character limit). The error names the void id and the repeated URL |
 | V13 | `pin.area` belongs to the void's `zone` and has that `side` (§3.10); `pin.otherArea`, if any, is another area of the same zone |
 
 ### 10.2 Cross-file
