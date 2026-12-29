@@ -693,12 +693,13 @@
       "category": "oem_cavity",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box, pulled out",
         "Air conditioning filter cover"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Air conditioning filter"
       },
       "brief": "Open the glove box, push in its outer side and pull it out to reach the cover.",
@@ -733,7 +734,7 @@
         "title": "Toyota 2020 Corolla Owner's Manual (OM02580U)",
         "publisher": "Toyota",
         "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02580U/pdf/OM02580U.pdf",
-        "reference": "Air conditioning filter, pp. 457–458; SRS airbags, pp. 29, 36",
+        "reference": "Air conditioning filter, pp. 457–458; SRS airbags, pp. 29, 36; List of storage features, p. 400, item C (glove box)",
         "accessedDate": "2026-12-22"
       },
       "additionalSources": [
@@ -742,7 +743,7 @@
           "title": "Toyota 2020 Corolla HV Owners Manual (OM12K81U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12K81U/pdf/OM12K81U.pdf",
-          "reference": "Air conditioning filter, pp. 426–427; SRS airbags, pp. 31, 38",
+          "reference": "Air conditioning filter, pp. 426–427; SRS airbags, pp. 31, 38; List of storage features, p. 369, item C (glove box)",
           "accessedDate": "2026-12-22"
         },
         {
@@ -774,7 +775,7 @@
           "title": "Toyota 2027 Corolla Owner's Manual USA and Canada Only (OM02735U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM02735U/pdf/OM02735U.pdf",
-          "reference": "Air conditioning filter, pp. 323–324; SRS airbags, pp. 31, 38",
+          "reference": "Air conditioning filter, pp. 323–324; SRS airbags, pp. 31, 38; List of storage features, p. 269, item C (glove box)",
           "accessedDate": "2026-12-22"
         },
         {
@@ -782,7 +783,7 @@
           "title": "Toyota 2027 Corolla HV Owner's Manual USA and Canada Only (OM12V22U)",
           "publisher": "Toyota",
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM12V22U/pdf/OM12V22U.pdf",
-          "reference": "Air conditioning filter, pp. 340–341; SRS airbags, pp. 33, 40",
+          "reference": "Air conditioning filter, pp. 340–341; SRS airbags, pp. 33, 40; List of storage features, p. 286, item C (glove box)",
           "accessedDate": "2026-12-22"
         }
       ],

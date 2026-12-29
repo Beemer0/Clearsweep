@@ -300,12 +300,13 @@
       "category": "oem_cavity",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box removed",
         "Cabin air filter"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Air filter, glove box"
       },
       "brief": "Behind the glove box. Free its stoppers, then pull it down and out.",
@@ -339,7 +340,7 @@
         "title": "2020 Outback Owner's Manual (Subaru Canada online edition, MSA5M2004A)",
         "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
         "url": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617",
-        "reference": "Air Filtration System, pp. 287–289; SRS Airbag Components, p. 83",
+        "reference": "Air Filtration System, pp. 287–289; SRS Airbag Components, p. 83; Interior, p. 17, item 4 (glove box)",
         "accessedDate": "2026-12-09"
       },
       "additionalSources": [
@@ -356,7 +357,7 @@
           "title": "2025 Outback Owner's Manual (Subaru Canada online edition, MSA5M2504A)",
           "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
           "url": "https://viewer.joomag.com/subaru-outback-manuals-2025-outback-owners-manual/0008821001718224549",
-          "reference": "Air Filtration System, pp. 322–324; SRS Airbag Components, p. 89",
+          "reference": "Air Filtration System, pp. 322–324; SRS Airbag Components, p. 89; Interior, p. 17, item 5 (glove box)",
           "accessedDate": "2026-12-09"
         }
       ],

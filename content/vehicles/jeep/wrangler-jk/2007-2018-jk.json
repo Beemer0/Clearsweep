@@ -135,12 +135,13 @@
       "category": "oem_cavity",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove compartment lowered",
         "Air filter access doors"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Air filter, glove box"
       },
       "brief": "Empty the glove compartment, push in on its sides and lower the door.",
@@ -181,7 +182,7 @@
         "title": "2017 Jeep Wrangler Owner's Manual",
         "publisher": "FCA US LLC",
         "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Wrangler/2049.pdf",
-        "reference": "Air Conditioning Filter Replacement (A/C Air Filter), pp. 380–382; Front Air Bags, p. 244",
+        "reference": "Air Conditioning Filter Replacement (A/C Air Filter), pp. 380–382; Front Air Bags, p. 244; Glove Compartment, p. 169",
         "accessedDate": "2026-12-29"
       },
       "additionalSources": [

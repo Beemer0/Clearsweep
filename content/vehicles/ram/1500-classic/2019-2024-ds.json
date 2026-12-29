@@ -131,12 +131,13 @@
       "category": "oem_cavity",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Lower glove compartment door removed",
         "Cabin air filter cover"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Cabin filter, glove box"
       },
       "brief": "Behind the glove compartment door, under a cover with a finger tab at each end.",
@@ -171,7 +172,7 @@
         "title": "2024 Ram 1500 Classic Owner's Manual",
         "publisher": "FCA US LLC",
         "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_Classic/100000_24_DS_OM_EN_USC_DIGITAL.pdf",
-        "reference": "Cabin Air Filter Replacement, pp. 223–224; Front Air Bags, p. 180",
+        "reference": "Cabin Air Filter Replacement, pp. 223–224; Front Air Bags, p. 180; Glove Compartment, p. 49",
         "accessedDate": "2026-12-29"
       },
       "additionalSources": [
@@ -180,7 +181,7 @@
           "title": "2019 Ram 1500 Owner's Manual (DS)",
           "publisher": "FCA US LLC",
           "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/1500/9854.pdf",
-          "reference": "Cabin air filter replacement, pp. 440–441; Front Air Bags, p. 227",
+          "reference": "Cabin air filter replacement, pp. 440–441; Front Air Bags, p. 227; Glove Compartment, p. 115",
           "accessedDate": "2026-12-29"
         },
         {
@@ -188,7 +189,7 @@
           "title": "2021 Ram 1500 Classic Owner's Manual",
           "publisher": "FCA US LLC",
           "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2021/1500_Classic/P135665_21_DS_OM_EN_USC_DIGITAL.pdf",
-          "reference": "Cabin Filter Replacement, p. 258; Front Air Bags, p. 202",
+          "reference": "Cabin Filter Replacement, p. 258; Front Air Bags, p. 202; Glove Compartment, p. 58",
           "accessedDate": "2026-12-29"
         }
       ],

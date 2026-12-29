@@ -738,12 +738,13 @@
       "category": "oem_cavity",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box released from its stopper pins",
         "Cabin air filter cover"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Cabin filter, glove box"
       },
       "brief": "Open the glove box and push in both sides so it hangs open.",

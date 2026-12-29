@@ -375,12 +375,13 @@
       "category": "oem_cavity",
       "locationPath": [
         "Instrument panel",
+        "Passenger side",
         "Glove box removed",
         "Cabin air filter"
       ],
       "pin": {
         "area": "instrument_panel",
-        "side": "not_stated",
+        "side": "passenger",
         "label": "Air filter, glove box"
       },
       "brief": "Behind the glove box. Free its stoppers, then pull it down and out.",
@@ -414,7 +415,7 @@
         "title": "2019 Forester Owner's Manual (Subaru Canada online edition, A8240BE-E)",
         "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
         "url": "https://viewer.joomag.com/subaru-forester-manuals-2019-forester-owners-manual/0589499001532700831",
-        "reference": "Air filtration system, pp. 267–269; SRS airbag: Components, p. 81",
+        "reference": "Air filtration system, pp. 267–269; SRS airbag: Components, p. 81; Interior, p. 15, item 6 (glove box)",
         "accessedDate": "2026-12-29"
       },
       "additionalSources": [
@@ -431,7 +432,7 @@
           "title": "2025 Forester Wilderness Owner's Manual (Subaru Canada online edition)",
           "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
           "url": "https://viewer.joomag.com/subaru-forester-manuals-2025-forester-wilderness-owners-manual/0731312001737483908",
-          "reference": "Air filtration system, pp. 272–273; SRS airbag: Components, p. 84",
+          "reference": "Air filtration system, pp. 272–273; SRS airbag: Components, p. 84; Interior, p. 15, item 6 (glove box)",
           "accessedDate": "2026-12-29"
         }
       ],
