@@ -4,9 +4,11 @@ import { VERIFICATION_LABELS } from "@/lib/labels";
 import type { ResolvedVoid } from "@/lib/resolve";
 import type { Powertrain } from "@/schemas/enums";
 import { CardBadges, CardFacts, Indicators, InspectionSteps, SourceList, type CardPartProps } from "./CardParts";
+import { CopyLinkButton } from "./CopyLinkButton";
 import { HazardBanner } from "./HazardBanner";
 import { HazardStrip } from "./HazardStrip";
 import { Icon, ICON_BUTTON_CLASS } from "./icons";
+import type { CopyOutcome } from "./useLinkCopy";
 
 export type StepDirection = "previous" | "next";
 
@@ -18,6 +20,8 @@ interface SpotCardProps {
   readonly powertrains: readonly Powertrain[];
   /** Absent when there is no other spot to go to. */
   readonly onStep: ((direction: StepDirection) => void) | undefined;
+  readonly copyOutcome: CopyOutcome | null;
+  readonly onCopyLink: (id: string) => void;
 }
 
 interface PrintedCardTopProps {
@@ -78,8 +82,27 @@ function Chips({ chips }: { readonly chips: readonly string[] }) {
   );
 }
 
+/** At the right of "Steps and source": copy a link to this spot, and go to the one before or after it. */
+function CardButtons({ entry, onStep, copyOutcome, onCopyLink }: Pick<SpotCardProps, "entry" | "onStep" | "copyOutcome" | "onCopyLink">) {
+  return (
+    <div className="no-print absolute right-2 top-0.5 flex">
+      <CopyLinkButton outcome={copyOutcome} onCopy={() => onCopyLink(entry.id)} />
+      {onStep !== undefined && (
+        <>
+          <button type="button" aria-label="Previous spot" data-step="previous" onClick={() => onStep("previous")} className={ICON_BUTTON_CLASS}>
+            <Icon name="up" />
+          </button>
+          <button type="button" aria-label="Next spot" data-step="next" onClick={() => onStep("next")} className={ICON_BUTTON_CLASS}>
+            <Icon name="down" />
+          </button>
+        </>
+      )}
+    </div>
+  );
+}
+
 /** One spot. On screen: a warning line if it needs one, its name, how to open it and a few facts. */
-export function SpotCard({ entry, number, selected, powertrains, onStep }: SpotCardProps) {
+export function SpotCard({ entry, number, selected, powertrains, onStep, copyOutcome, onCopyLink }: SpotCardProps) {
   const headingId = `${entry.id}-name`;
   const hazard = hazardLine(entry.safetyHazards, entry.accessLevel);
   return (
@@ -107,16 +130,7 @@ export function SpotCard({ entry, number, selected, powertrains, onStep }: SpotC
           </summary>
           <CardDetails entry={entry} />
         </details>
-        {onStep !== undefined && (
-          <div className="no-print absolute right-2 top-0.5 flex">
-            <button type="button" aria-label="Previous spot" data-step="previous" onClick={() => onStep("previous")} className={ICON_BUTTON_CLASS}>
-              <Icon name="up" />
-            </button>
-            <button type="button" aria-label="Next spot" data-step="next" onClick={() => onStep("next")} className={ICON_BUTTON_CLASS}>
-              <Icon name="down" />
-            </button>
-          </div>
-        )}
+        <CardButtons entry={entry} onStep={onStep} copyOutcome={copyOutcome} onCopyLink={onCopyLink} />
       </div>
     </article>
   );

@@ -8,6 +8,7 @@ import type { BaselineId, BodyType, Powertrain } from "@/schemas/enums";
 import { PrintButton } from "./PrintButton";
 import { SpotCard } from "./SpotCard";
 import { SpotStage } from "./SpotStage";
+import { COPY_MESSAGES, useLinkCopy } from "./useLinkCopy";
 import { useSpotChoice } from "./useSpotChoice";
 
 export interface SpotExplorerProps {
@@ -52,6 +53,7 @@ export function SpotExplorer({ bodyType, paint, voids, powertrains, title, note 
   const layout = useMemo(() => layOutSpots(voids, bodyType), [voids, bodyType]);
   const cards = useRef<HTMLDivElement>(null);
   const { selectedId, powertrain, isLive, announced, shown, choose, step, choosePowertrain } = useSpotChoice(layout.spots, cards);
+  const { copyResult, copyLink } = useLinkCopy(selectedId);
   const shownIds = new Set(shown.map(({ entry }) => entry.id));
   const hiddenIds = new Set(voids.filter(({ id }) => !shownIds.has(id)).map(({ id }) => id));
 
@@ -76,12 +78,18 @@ export function SpotExplorer({ bodyType, paint, voids, powertrains, title, note 
               selected={entry.id === selectedId}
               powertrains={powertrains}
               onStep={shown.length > 1 ? step : undefined}
+              copyOutcome={copyResult?.id === entry.id ? copyResult.outcome : null}
+              onCopyLink={copyLink}
             />
           ))}
         </div>
       </div>
       <p role="status" className="sr-only">
         {announced}
+      </p>
+      {/* Its own region: taking this message away must not say the spot's name again. */}
+      <p aria-live="polite" className="sr-only">
+        {copyResult !== null && <span key={copyResult.press}>{COPY_MESSAGES[copyResult.outcome]}</span>}
       </p>
     </div>
   );

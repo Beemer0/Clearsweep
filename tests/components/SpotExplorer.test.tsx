@@ -1,5 +1,5 @@
 // @vitest-environment jsdom
-import { fireEvent, render, screen, within } from "@testing-library/react";
+import { act, fireEvent, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { PageTitle } from "@/components/PageTitle";
@@ -255,6 +255,145 @@ describe("the arrows on a card", () => {
     renderPage([model({ id: "only-bin" })]);
 
     expect(screen.queryByRole("button", { name: "Next spot" })).toBeNull();
+  });
+});
+
+describe("the Copy link button on a card", () => {
+  const PAGE = "/Clearsweep/vehicles/example-make/example-model/2019-2024-gen1/";
+  const button = (id: string, label = "Copy link") => within(card(id)).getByRole("button", { name: label });
+  const said = () => document.querySelector(".spot-explorer > [aria-live]") as HTMLElement;
+  const stubClipboard = (clipboard: { writeText: (text: string) => Promise<void> } | undefined) =>
+    vi.stubGlobal("navigator", Object.create(window.navigator, { clipboard: { value: clipboard } }));
+  /** jsdom has no execCommand. This one keeps what was selected when it ran, as a browser would copy it. */
+  function stubCopyCommand(works: boolean): string[] {
+    const copied: string[] = [];
+    const run = (command: string) => {
+      const field = document.activeElement;
+      if (works && command === "copy" && field instanceof HTMLTextAreaElement) copied.push(field.value.slice(field.selectionStart, field.selectionEnd));
+      return works;
+    };
+    Object.defineProperty(document, "execCommand", { configurable: true, value: run });
+    return copied;
+  }
+  const press = (id: string) =>
+    act(async () => {
+      button(id).focus();
+      fireEvent.click(button(id));
+    });
+
+  beforeEach(() => {
+    vi.useFakeTimers();
+    window.history.replaceState(null, "", `${PAGE}?from=example#battery`);
+  });
+  afterEach(() => {
+    vi.useRealTimers();
+    Reflect.deleteProperty(document, "execCommand");
+  });
+
+  it("copies this page's address with the card's own id, under any base path", async () => {
+    const writeText = vi.fn(async () => {});
+    stubClipboard({ writeText });
+    renderPage();
+
+    await press("battery");
+
+    expect(writeText.mock.calls).toEqual([[`${window.location.origin}${PAGE}#battery`]]);
+  });
+
+  it("says so on the button and to screen readers, then goes back after two seconds", async () => {
+    stubClipboard({ writeText: async () => {} });
+    renderPage();
+    expect(said()).toHaveAttribute("aria-live", "polite");
+    expect(said()).toBeEmptyDOMElement();
+
+    await press("battery");
+    expect(button("battery", "Link copied")).toHaveFocus();
+    expect(said()).toHaveTextContent("Link copied");
+
+    act(() => vi.advanceTimersByTime(2000));
+    expect(button("battery")).toHaveFocus();
+    expect(said()).toBeEmptyDOMElement();
+  });
+
+  it("goes back at once when another spot is chosen", async () => {
+    stubClipboard({ writeText: async () => {} });
+    renderPage();
+    await press("battery");
+
+    fireEvent.click(name(/Glove box/));
+
+    expect(screen.queryByRole("button", { name: "Link copied" })).toBeNull();
+    expect(said()).toBeEmptyDOMElement();
+
+    fireEvent.click(name(/Battery/));
+    expect(button("battery")).toBeInTheDocument();
+    expect(said()).toBeEmptyDOMElement();
+  });
+
+  it("says nothing on another spot when the copy finishes after the choice", async () => {
+    let finish = () => {};
+    stubClipboard({ writeText: () => new Promise((resolve) => { finish = resolve; }) });
+    renderPage();
+    await press("battery");
+
+    fireEvent.click(name(/Glove box/));
+    await act(async () => finish());
+    fireEvent.click(name(/Battery/));
+
+    expect(button("battery")).toBeInTheDocument();
+    expect(said()).toBeEmptyDOMElement();
+  });
+
+  it("says it again on a second press, and keeps it up for two seconds from then", async () => {
+    stubClipboard({ writeText: async () => {} });
+    renderPage();
+    await press("battery");
+    const first = said().firstElementChild;
+    act(() => vi.advanceTimersByTime(1500));
+
+    await act(async () => fireEvent.click(button("battery", "Link copied")));
+
+    expect(said().firstElementChild).not.toBe(first);
+    act(() => vi.advanceTimersByTime(1500));
+    expect(said()).toHaveTextContent("Link copied");
+    act(() => vi.advanceTimersByTime(500));
+    expect(said()).toBeEmptyDOMElement();
+  });
+
+  it.each([
+    ["the browser has no clipboard", undefined],
+    ["the browser refuses it", { writeText: async () => Promise.reject(new DOMException("denied", "NotAllowedError")) }],
+  ])("copies the older way when %s, and leaves the page as it was", async (_when, clipboard) => {
+    stubClipboard(clipboard);
+    const copied = stubCopyCommand(true);
+    renderPage();
+
+    await press("battery");
+
+    expect(copied).toEqual([`${window.location.origin}${PAGE}#battery`]);
+    expect(button("battery", "Link copied")).toHaveFocus();
+    expect(document.querySelector("textarea")).toBeNull();
+  });
+
+  it.each([
+    ["refuses", () => stubCopyCommand(false)],
+    ["is missing", () => []],
+  ])("says it could not when the older way %s too", async (_how, arrange) => {
+    stubClipboard(undefined);
+    arrange();
+    renderPage();
+
+    await press("battery");
+
+    expect(said()).toHaveTextContent("Couldn’t copy the link");
+    expect(button("battery")).toHaveFocus();
+    expect(document.querySelector("textarea")).toBeNull();
+  });
+
+  it("is on a page with one spot too, and never on paper", () => {
+    renderPage([model({ id: "only-bin" })]);
+
+    expect(button("only-bin").closest(".no-print")).not.toBeNull();
   });
 });
 

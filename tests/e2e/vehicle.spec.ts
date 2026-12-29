@@ -89,6 +89,57 @@ test("Steps and source opens the rest of the card, and another spot starts short
   await expect(cards(page).getByRole("button", { name: "Next spot" })).toBeFocused();
 });
 
+const CLIPBOARDS = ["works", "refuses", "is missing"] as const; // missing: as on a page not served over https
+
+/** Notes what a page copies, with the browser's own clipboard or, when that does not work, the older way. */
+async function noteCopies(page: Page, clipboard: (typeof CLIPBOARDS)[number]) {
+  await page.addInitScript((state) => {
+    const copied: string[] = [];
+    Object.assign(window, { copied });
+    const writeText = async (text: string) => {
+      if (state === "refuses") throw new DOMException("refused", "NotAllowedError");
+      copied.push(text);
+    };
+    Object.defineProperty(navigator, "clipboard", { configurable: true, value: state === "is missing" ? undefined : { writeText } });
+    document.addEventListener("copy", () => {
+      const field = document.activeElement;
+      if (field instanceof HTMLTextAreaElement) copied.push(field.value.slice(field.selectionStart, field.selectionEnd));
+    });
+  }, clipboard);
+  return () => page.evaluate(() => (window as unknown as { copied: readonly string[] }).copied);
+}
+
+for (const clipboard of CLIPBOARDS) {
+  test(`Copy link copies a link that opens this very card when the browser's clipboard ${clipboard}`, async ({ page, baseURL }) => {
+    const copies = await noteCopies(page, clipboard);
+    await page.goto(VEHICLE_PATH);
+    await isLive(page);
+    await cards(page).getByRole("button", { name: "Next spot" }).click();
+    const id = await cards(page).getAttribute("id");
+    const button = cards(page).getByRole("button", { name: "Copy link" });
+    const box = await button.boundingBox();
+    expect(Math.min(box?.width ?? 0, box?.height ?? 0)).toBeGreaterThanOrEqual(MIN_TARGET_PX);
+    const done = cards(page).getByRole("button", { name: "Link copied" });
+
+    await button.click();
+
+    await expect(done).toBeVisible();
+    await expect(page.locator(".spot-explorer > [aria-live]")).toHaveText("Link copied");
+    const link = `${baseURL}${VEHICLE_PATH}#${id}`;
+    expect(await copies()).toEqual([link]);
+    await expect(button).toBeVisible();
+
+    // With a key the focus stays on the button. (A click gives a button no focus in Safari.)
+    await button.press("Enter");
+    await expect(done).toBeFocused();
+    expect(await copies()).toEqual([link, link]);
+
+    await page.goto("about:blank");
+    await page.goto(link);
+    await expect(cards(page)).toHaveAttribute("id", id ?? "");
+  });
+}
+
 test("a card with a danger starts with its one line; the drawing marks it in words too", async ({ page }) => {
   await page.goto(`${VEHICLE_PATH}#${HYBRID_SPOT}`);
 
