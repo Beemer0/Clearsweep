@@ -15,6 +15,7 @@ const CHARGER_GEN7 = "vehicle:dodge/charger/2011-2023-gen7";
 const RAV4_GEN5 = "vehicle:toyota/rav4/2019-2025-gen5";
 const F150_2021 = "vehicle:ford/f-150/2021-present-2021-platform";
 const F150_2015 = "vehicle:ford/f-150/2015-2020-tfc";
+const WRANGLER_JK = "vehicle:jeep/wrangler-jk/2007-2018-jk";
 const CIVIC_GEN11 = "vehicle:honda/civic/2022-present-gen11";
 const TRANSIT_NA = "vehicle:ford/transit/2015-present-north-america";
 const SPRINTER_GEN3 = "vehicle:mercedes-benz/sprinter/2019-2025-gen3";
@@ -338,7 +339,7 @@ describe("vehicle profiles", () => {
   it("resolves a Wrangler model year to the JL profile and keeps the Wrangler JK apart", () => {
     expect(topId("2020 jeep wrangler")).toBe(WRANGLER_JL);
     const jk = catalog.search("wrangler jk");
-    expect(jk.hits[0]?.doc.id).toBe("model:jeep/wrangler-jk");
+    expect(jk.hits[0]?.doc.id).toBe(WRANGLER_JK);
     expect(jk.hits.map((hit) => hit.doc.id)).not.toContain(WRANGLER_JL);
   });
 

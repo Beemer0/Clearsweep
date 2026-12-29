@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 3,
+  "id": "jeep/wrangler-jk/2007-2018-jk",
+  "make": "jeep",
+  "model": "wrangler-jk",
+  "generation": {
+    "label": "JK, 2007–2018",
+    "code": "JK",
+    "yearStart": 2007,
+    "yearEnd": 2018
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Jeep® Drops Floor on Pricing for All-new 2007 Wrangler",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=5742",
+      "reference": "Aug. 31, 2006: all-new 2007 Jeep Wrangler and Wrangler Unlimited; 3.8-liter V-6",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "FCA US Toledo Supplier Park Builds Last Jeep® Wrangler JK",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=19534",
+      "reference": "April 27, 2018: last Wrangler JK built is a 2018 model; JK production began in 2006; the next generation is the JL",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2018 Jeep® Wrangler JK Fact Sheet",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=18352",
+      "reference": "Aug. 31, 2017: 2018 Jeep Wrangler JK; 3.6-liter Pentastar V-6",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Jeep® Unveils First-ever Four-door Wrangler, the All-new 2007 Jeep Wrangler Unlimited",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=4997",
+      "reference": "April 11, 2006: all-new 2007 Wrangler Unlimited, the first four-door Wrangler",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2018 Jeep Wrangler JK User Guide",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JK/9515.pdf",
+      "reference": "Cover: 2018 Jeep Wrangler JK User Guide; back cover 18JK-926-AA",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "jk-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
+      "brief": "Pull the handle outward to open. It can be locked.",
+      "summary": "Lockable glove compartment on the passenger side of the instrument panel, opened by pulling its handle. The 2007 manual says the ignition key also locks and unlocks the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front airbag is mounted in the instrument panel above the glove compartment. The manuals say not to put anything on or around the airbag covers or try to open them.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the compartment. If it is locked, the ignition key unlocks it (2007 manual).",
+        "Light the compartment and look at its walls, floor and door before reaching in.",
+        "Do not pry or probe the instrument panel above the compartment: the passenger airbag is there."
+      ],
+      "anomalyIndicators": [
+        "Non-factory screws, tool marks or re-glued seams",
+        "Compartment shallower than the door opening suggests"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Jeep Wrangler Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Wrangler/2049.pdf",
+        "reference": "Glove Compartment, p. 169; Front Air Bags, p. 244; air bag cover warning, p. 246",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2007 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2007/Wrangler/837.pdf",
+          "reference": "Door Locks, p. 29; Driver And Front Passenger Supplemental Restraint Systems, pp. 48–49",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2013/Wrangler/310.pdf",
+          "reference": "Glovebox Storage, p. 191; Supplemental Restraint System – Air Bags, pp. 64, 66",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Jeep Wrangler JK User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JK/9515.pdf",
+          "reference": "Front Air Bags, pp. 96–97",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jk-glove-box-air-filter-space",
+      "title": "A/C air filter space behind the glove compartment",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove compartment lowered",
+        "Air filter access doors"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Air filter, glove box"
+      },
+      "brief": "Empty the glove compartment, push in on its sides and lower the door.",
+      "summary": "The A/C air filter sits in the fresh air inlet behind the glove compartment. The 2013, 2017 and 2018 documents reach it by emptying the compartment, pushing in on its sides and pivoting it downward. Two air filter access doors, secured by two retaining tabs, close the opening.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front airbag is mounted in the instrument panel above the glove compartment. The manuals warn not to remove the filter while the blower is operating. Do not probe or unplug anything behind the lowered compartment.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the ignition off, open the glove compartment and take out its contents.",
+        "Push in on the sides of the compartment, lower the door and pivot it downward.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "Check that the two filter access doors are closed and held by their tabs.",
+        "Rotate the glove compartment door back into position."
+      ],
+      "normalIndicators": [
+        "Two filter access doors held by retaining tabs"
+      ],
+      "anomalyIndicators": [
+        "Filter access door missing or forced",
+        "Objects in the filter housing or behind the compartment"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2013,
+          "end": 2018
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Jeep Wrangler Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Wrangler/2049.pdf",
+        "reference": "Air Conditioning Filter Replacement (A/C Air Filter), pp. 380–382; Front Air Bags, p. 244",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2013/Wrangler/310.pdf",
+          "reference": "A/C Air Filter, pp. 578–579; Supplemental Restraint System – Air Bags, p. 64",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Jeep Wrangler JK User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JK/9515.pdf",
+          "reference": "Air Conditioning Filter Replacement (A/C Air Filter), pp. 174–176; Front Air Bags, p. 96",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jk-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Storage compartment under the lid"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Press the latch and lift the lid. The ignition key locks and unlocks it.",
+      "summary": "Lockable storage compartment in the center console. The ignition key locks and unlocks it, and pressing the latch lets the cover lift. The 2013 and 2017 manuals add an extra storage area underneath the console lid.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "If the compartment is locked, insert the ignition key and turn.",
+        "Press the latch and lift the cover.",
+        "Check the extra storage area underneath the lid (2013 and 2017 manuals).",
+        "Light the compartment and look before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory fasteners, tape or fresh adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Jeep lists a mini floor console on the 2007 Wrangler X, full-length on higher trims"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Jeep Wrangler Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Wrangler/2049.pdf",
+        "reference": "Console Storage Compartment, p. 170",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2007 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2007/Wrangler/837.pdf",
+          "reference": "Console Storage Compartment, p. 118; Door Locks, p. 29",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2013/Wrangler/310.pdf",
+          "reference": "Console Storage Compartment, pp. 191–192",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Jeep® Drops Floor on Pricing for All-new 2007 Wrangler",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=5742",
+          "reference": "Aug. 31, 2006: standard equipment, mini floor console on Wrangler X; full-length floor console on higher trims",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jk-rear-underfloor-storage",
+      "title": "Rear underfloor storage with jack and lug wrench",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the rear load floor",
+        "Rear storage compartment"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Flip up the pull loop, pull and twist it, then open the cover.",
+      "summary": "Storage compartment under the rear load floor. Its cover is held by a spring-loaded latch with a pull loop. The jack and lug wrench are kept inside. The 2013, 2017 and 2018 documents add that a black plastic wing nut holds the jack to the storage bin, and that hinge pin screws and nuts from removed doors can be stowed in this tray.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Flip up the pull loop so it stands straight up from the tray.",
+        "Pull up on the loop and twist it 90 degrees, in line with the slotted hole, then open the cover.",
+        "Light the compartment and look before reaching in: tools and loose screws may be inside.",
+        "Check that the jack and lug wrench are in place, and look under and around them."
+      ],
+      "normalIndicators": [
+        "Jack and lug wrench stored in the compartment",
+        "2013, 2017 and 2018 documents: jack held to the bin by a black plastic wing nut",
+        "Door hinge pin screws and nuts stowed here when doors are off"
+      ],
+      "anomalyIndicators": [
+        "Jack or lug wrench missing and the space filled",
+        "Cover that does not latch or sit flush",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "The 2017 manual lists the compartment as if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Jeep Wrangler Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Wrangler/2049.pdf",
+        "reference": "Rear Storage Compartment, pp. 170–171; Jack Location, pp. 348–349; Door Removal, pp. 33, 35",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2007 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2007/Wrangler/837.pdf",
+          "reference": "Rear Storage Compartment, p. 119; Jack Location, p. 352",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2013/Wrangler/310.pdf",
+          "reference": "Rear Storage Compartment, p. 192; Jack Location, p. 546; Door Removal, pp. 34, 37",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Jeep Wrangler JK User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JK/9515.pdf",
+          "reference": "Jack/Spare Tire Stowage, p. 151; Rear Door Removal (Four-Door Models), p. 22",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Jeep® Unveils First-ever Four-door Wrangler, the All-new 2007 Jeep Wrangler Unlimited",
+          "publisher": "Stellantis Media",
+          "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=4997",
+          "reference": "April 11, 2006: new lockable underfloor storage area",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jk-tailgate-spare",
+      "title": "Spare tire on the rear carrier",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear exterior",
+        "Tailgate",
+        "Spare tire carrier"
+      ],
+      "pin": {
+        "area": "tailgate",
+        "side": "not_stated",
+        "label": "Spare tire, tailgate"
+      },
+      "brief": "On a carrier at the tailgate, under a tire cover if equipped.",
+      "summary": "The spare tire sits on a carrier at the rear of the vehicle, held by lug nuts and under a tire cover if equipped. The high center stop lamp stands on a bracket that extends upward from the tailgate behind the spare.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "From behind the vehicle, light and look at the spare, its cover and the carrier.",
+        "Look between the spare and the tailgate with a mirror.",
+        "Check that every lug nut is fitted and the stop lamp bracket sits straight.",
+        "Taking the spare off uses the vehicle's lug wrench, as the owner's manual describes."
+      ],
+      "normalIndicators": [
+        "Spare held by its lug nuts",
+        "Stop lamp bracket behind the spare"
+      ],
+      "anomalyIndicators": [
+        "Non-factory fasteners or brackets on the carrier",
+        "Tire cover that does not seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Jeep Wrangler Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Wrangler/2049.pdf",
+        "reference": "Spare Tire Removal, p. 349; Center High-Mounted Stop Lamp, p. 341",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2007 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2007/Wrangler/837.pdf",
+          "reference": "Spare Tire Stowage, p. 353; Center High Mounted Stop Light, p. 411",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2013/Wrangler/310.pdf",
+          "reference": "Spare Tire Stowage, p. 547; Center High-Mounted Stop Lamp, p. 617",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Jeep Wrangler JK User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JK/9515.pdf",
+          "reference": "Spare Tire Removal, p. 151; Center High-Mounted Stop Lamp, p. 146",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jk-b-pillar-access-door",
+      "title": "B-pillar trim access door (four-door)",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "B-pillar",
+        "Trim access door at the bottom"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "not_stated",
+        "label": "B-pillar access door"
+      },
+      "brief": "At the bottom of the B-pillar, with a wiring connector behind it.",
+      "summary": "On four-door models, a trim access door at the bottom of the B-pillar covers the rear door's wiring harness connector. The manuals open it as part of removing the rear door.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "A factory wiring harness connector sits behind the access door. Look only: do not pull or unplug it.",
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Slide the front seat fully forward to reach the bottom of the B-pillar.",
+        "Take off the trim access door.",
+        "Light the opening and look before reaching in.",
+        "Leave the wiring connector plugged in and refit the access door."
+      ],
+      "normalIndicators": [
+        "Wiring harness connector plugged in behind the door"
+      ],
+      "anomalyIndicators": [
+        "Access door missing, broken or glued",
+        "Items other than the harness and connector in the opening"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Four-door models only"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Jeep Wrangler Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Wrangler/2049.pdf",
+        "reference": "Rear Door Removal (Four-Door Models), pp. 34–35",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2007 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2007/Wrangler/837.pdf",
+          "reference": "Rear Door Removal (4 Door Models), pp. 27–28",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2013/Wrangler/310.pdf",
+          "reference": "Rear Door Removal (Four-Door Models), pp. 36–37",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Jeep Wrangler JK User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JK/9515.pdf",
+          "reference": "Rear Door Removal (Four-Door Models), pp. 21–22",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jk-battery-fuse-module",
+      "title": "Battery and fuse module (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Battery",
+        "Totally Integrated Power Module"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse module"
+      },
+      "brief": "Under the hood. The fuse module sits near the battery.",
+      "summary": "The Totally Integrated Power Module, which holds fuses and relays, is in the engine compartment near the battery. The 2013, 2017 and 2018 documents place the battery in the right rear of the engine compartment, behind the Power Distribution Center.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals warn that hot coolant or steam can burn badly, that the radiator fan can start any time the ignition is on, and that batteries contain sulfuric acid and generate explosive hydrogen gas. Look only: do not touch the battery posts, cables or module.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the engine cool and the ignition off, open the hood and find the battery and the fuse module.",
+        "Light the area around and behind them and look only.",
+        "Note any wiring, objects or fasteners that do not look factory."
+      ],
+      "normalIndicators": [
+        "Label naming each fuse printed inside the module cover"
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery or fuse module",
+        "Objects packed around the battery"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Jeep Wrangler Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Wrangler/2049.pdf",
+        "reference": "Totally Integrated Power Module, p. 343; Preparations For Jump Start, p. 353; hot coolant warning, p. 357",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2007 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2007/Wrangler/837.pdf",
+          "reference": "Fuses (Totally Integrated Power Module), p. 400; Cooling System, p. 380",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2013/Wrangler/310.pdf",
+          "reference": "Preparations For Jump-Start, p. 555; Cooling System, p. 584; Totally Integrated Power Module, p. 606",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Jeep Wrangler JK User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JK/9515.pdf",
+          "reference": "Totally Integrated Power Module, p. 147; Preparations For Jump Start, p. 155; Cooling System, p. 169",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "jk-front-seat-side-airbags",
+      "title": "Side airbags in the front seats (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Outboard side of each front seat"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Side airbags, front seats"
+      },
+      "brief": "In the outboard side of the front seats. Look for the airbag label.",
+      "summary": "Where equipped, a side airbag is built into the driver and front passenger seats. The 2017 and 2018 documents place it in the outboard side of the seat, with an airbag label there. The 2007 manual says the airbag covers in the seats are labeled SRS/AIRBAG.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to use accessory seat covers or place objects between an occupant and the side airbag. The 2007 manual also says not to store items under the front seats, because the airbag wiring harnesses may be damaged.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the door open, light the outboard side of each front seat and look for the airbag label.",
+        "Light the space under each seat and look only: airbag wiring runs there.",
+        "Compare the seams and trim of the two seats.",
+        "Do not probe, press or cut the seat trim."
+      ],
+      "normalIndicators": [
+        "Airbag label on the outboard side of the seat, if equipped"
+      ],
+      "anomalyIndicators": [
+        "Outboard seat seam cut, glued or restitched",
+        "Items packed under a front seat near the wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped; the 2018 guide lists them as fitted"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Jeep Wrangler JK User Guide",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2018/Wrangler_JK/9515.pdf",
+        "reference": "Supplemental Seat-Mounted Side Air Bags (SABs), pp. 97–98",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2007 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2007/Wrangler/837.pdf",
+          "reference": "Driver And Front Passenger Supplemental Restraint Systems, pp. 48–49",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2013/Wrangler/310.pdf",
+          "reference": "Supplemental Seat-Mounted Side Air Bags (SAB), pp. 65–67",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Jeep Wrangler Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Wrangler/2049.pdf",
+          "reference": "Supplemental Seat-Mounted Side Air Bags (SABs), pp. 247–248",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
