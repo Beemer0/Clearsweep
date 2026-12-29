@@ -10,9 +10,9 @@ export const PLATFORM_VEHICLE_PATH = "/vehicles/dodge/grand-caravan/2011-2020-ge
 export const PLATFORM_VEHICLE_HEADING = "Dodge Grand Caravan 2011–2020";
 /** The vehicle with the most spots of each body type: the fullest drawings. */
 export const FULLEST_VEHICLE_PATHS = [
-  "/vehicles/tesla/model-3/2017-2023-gen1/",
-  "/vehicles/honda/cr-v/2023-2027-gen6/",
-  "/vehicles/ram/2500/2019-present-my2019/",
+  "/vehicles/honda/accord/2023-present-gen11/",
+  "/vehicles/toyota/rav4/2019-2025-gen5/",
+  "/vehicles/rivian/r1t/2025-present-my2025/",
   "/vehicles/chrysler/pacifica/2017-present-gen2/",
   "/vehicles/ram/promaster/2014-present-gen1/",
 ] as const;
