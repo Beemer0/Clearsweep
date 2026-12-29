@@ -43,6 +43,12 @@ describe("X9 PII guard", () => {
     expect(findPii({ text })).toEqual([expect.objectContaining({ path: "text" })]);
   });
 
+  it("flags a phone number that follows a GUID", () => {
+    const text = "GUID-0A1B2C3D-4E5F-4A6B-8C7D-0E1234567890 5551234567";
+
+    expect(findPii({ text })).toEqual([{ path: "text", kind: "phone number" }]);
+  });
+
   it("flags phone numbers stored as JSON numbers", () => {
     expect(findPii({ contact: 5551234567 })).toEqual([{ path: "contact", kind: "phone number" }]);
   });
@@ -71,6 +77,7 @@ describe("X9 PII guard", () => {
     ["a 17-letter word with no digits", "ABCDEFGHJKLMNPRST"],
     ["page references", "Storage, p. 312"],
     ["a placeholder URL", "https://example.com/press/example-model-2019"],
+    ["ten digits inside a document's GUID", "https://example.com/docs/GUID-0A1B2C3D-4E5F-4A6B-8C7D-0E1234567890.html"],
   ])("does not flag %s", (_label, text) => {
     expect(findPii({ text })).toEqual([]);
   });

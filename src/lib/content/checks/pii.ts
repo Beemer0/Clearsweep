@@ -22,10 +22,14 @@ const PII_PATTERNS: ReadonlyArray<{ readonly kind: string; readonly pattern: Reg
   },
 ];
 
+/** A document ID in an OEM address. Its last group can hold ten digits in a row, which is no phone number. */
+const GUID_PATTERN = /(?<![A-F0-9])[A-F0-9]{8}(?:-[A-F0-9]{4}){3}-[A-F0-9]{12}(?![A-F0-9])/gi;
+
 const REDACTED_KEY = "<redacted key>";
 
 function matchText(text: string, path: readonly PropertyKey[]): PiiFinding[] {
-  return PII_PATTERNS.filter(({ pattern }) => pattern.test(text)).map(({ kind }) => ({
+  const withoutGuids = text.replace(GUID_PATTERN, " ");
+  return PII_PATTERNS.filter(({ pattern }) => pattern.test(withoutGuids)).map(({ kind }) => ({
     path: formatIssuePath(path),
     kind,
   }));
