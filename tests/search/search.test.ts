@@ -145,7 +145,7 @@ describe("alias search", () => {
     ["e350", "model:ford/e-series"],
     ["e-350", "model:ford/e-series"],
     ["f450", SUPER_DUTY_2023],
-    ["cx-50", "model:mazda/cx-50"],
+    ["cx-50", "vehicle:mazda/cx-50/2023-present-gen1"],
     ["f250", SUPER_DUTY_2023],
     ["f-350", SUPER_DUTY_2023],
     ["transit van", TRANSIT_NA],

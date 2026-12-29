@@ -1,0 +1,865 @@
+{
+  "schemaVersion": 3,
+  "make": "mazda",
+  "id": "mazda/cx-50/2023-present-gen1",
+  "model": "cx-50",
+  "generation": {
+    "label": "First-ever CX-50, 2023–present (gas; Hybrid from 2025)",
+    "yearStart": 2023,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Production Starts for First-Ever 2023 CX-50",
+      "publisher": "Mazda North American Operations",
+      "url": "https://news.mazdausa.com/2022-01-26-Production-Starts-for-First-Ever-2023-CX-50",
+      "reference": "Jan. 26, 2022: production starts for the first-ever 2023 CX-50",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 CX-50: Pricing and Packaging",
+      "publisher": "Mazda North American Operations",
+      "url": "https://news.mazdausa.com/2024-07-09-2025-CX-50-Pricing-and-Packaging",
+      "reference": "July 9, 2024: 2025 CX-50, with the introduction of the CX-50 Hybrid",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Mazda CX-50: Pricing and Packaging",
+      "publisher": "Mazda North American Operations",
+      "url": "https://news.mazdausa.com/2026-12-08-2027-Mazda-CX-50-Pricing-and-Packaging",
+      "reference": "Dec. 8, 2026: 2027 CX-50, gas and Hybrid",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "cx50-cargo-underfloor",
+      "title": "Under the cargo floor: spare tire, jack and tools (gas)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Under the luggage mat or luggage board",
+        "Temporary spare tire, jack and tools"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Under the luggage mat or board: spare tire, jack, tools; a subwoofer on some.",
+      "summary": "The manuals reach the jack and the temporary spare tire by removing the luggage mat (2023) or the luggage board (2025, 2026). A hold-down bolt secures the spare tire; on vehicles with a subwoofer, the subwoofer comes out with it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the luggage mat or luggage board.",
+        "Light the space and look before reaching in.",
+        "Check that the spare tire, and the subwoofer if fitted, sit under the hold-down bolt.",
+        "Refit the mat or board and check that it sits flat."
+      ],
+      "normalIndicators": [
+        "Spare tire held by its hold-down bolt"
+      ],
+      "anomalyIndicators": [
+        "Spare tire, jack or tools missing with the space filled",
+        "Non-factory fasteners, tape or adhesive under the floor"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "Subwoofer on some vehicles"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Mazda CX-50 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2023/cx-50/2023-cx-50-owners-manual.pdf",
+        "reference": "Spare Tire and Tool Storage, pp. 7-3, 7-4, 7-5",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50/2025-cx-50-owners-manual.pdf",
+          "reference": "Spare Tire and Tool Storage, pp. 7-66, 7-67",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50/2026-cx-50-owners-manual.pdf",
+          "reference": "Spare Tire and Tool Storage, pp. 7-67, 7-68",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx50-hybrid-cargo-underfloor",
+      "title": "Hybrid cargo floor: spare tire, rear fuse block and hybrid battery (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Luggage compartment",
+        "Under the luggage board",
+        "Spare tire and rear fuse block"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Hybrid cargo floor"
+      },
+      "brief": "Spare tire and fuse block under the luggage board; hybrid battery in the rear floor.",
+      "summary": "On the CX-50 Hybrid the jack, the temporary spare tire (with a subwoofer on some vehicles) and a rear fuse block are under the luggage board. The rear fuse block carries a fuse for the EV control system. Mazda's 2025 release says the cargo area is arranged around the hybrid battery in the rear section of the floor.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to disassemble, modify or remove any high-voltage parts. Do not probe the floor around the spare tire or touch the fuse block or orange cables. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the rear floor of every CX-50 Hybrid as high voltage.",
+        "With the luggage board out, light the space and look only.",
+        "Leave the fuse block, its cover and any orange cables alone."
+      ],
+      "normalIndicators": [
+        "Spare tire held by its hold-down bolt",
+        "Fuse block cover in place"
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the rear fuse block",
+        "Orange cables cut, re-routed or spliced",
+        "Spare tire or jack missing with the space filled"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "Subwoofer on some vehicles"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 Mazda CX-50 Hybrid Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50-hybrid/2025-cx-50-hev-owners-manual.pdf",
+        "reference": "Spare Tire and Tool Storage, pp. 7-67, 7-68; Engine Compartment Inspection, pp. 9-15, 9-21; Hybrid System, p. 5-19",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
+          "reference": "Spare Tire and Tool Storage, pp. 7-67, 7-68; Engine Compartment Inspection, pp. 9-15, 9-21; Hybrid System, p. 5-19",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2025 CX-50: Pricing and Packaging",
+          "publisher": "Mazda North American Operations",
+          "url": "https://news.mazdausa.com/2024-07-09-2025-CX-50-Pricing-and-Packaging",
+          "reference": "CX-50 Hybrid",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx50-center-console",
+      "title": "Center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Center console",
+        "Storage compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Opens with a button (2023 manual).",
+      "summary": "The 2023 manual opens the center console by pushing a button. The 2025 and 2026 gas and Hybrid manuals show opening and closing it in drawings.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the button to open the console.",
+        "Light the compartment and look before reaching in.",
+        "Close the lid and check that it latches."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Mazda CX-50 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2023/cx-50/2023-cx-50-owners-manual.pdf",
+        "reference": "Storage Compartments, p. 5-50",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50/2025-cx-50-owners-manual.pdf",
+          "reference": "Center Console, p. 7-32",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50/2026-cx-50-owners-manual.pdf",
+          "reference": "Center Console, p. 7-32",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50-hybrid/2025-cx-50-hev-owners-manual.pdf",
+          "reference": "Center Console, p. 7-32",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
+          "reference": "Center Console, p. 7-32",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx50-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Dashboard",
+        "Glove compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove compartment"
+      },
+      "brief": "Opens by its knob (2023 manual).",
+      "summary": "The 2023 manual opens the glove compartment by pulling its knob and closes it with a firm press in the center of the lid; the later manuals show its use in a drawing. The front passenger airbag is in the dashboard.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2023 manual mounts the front passenger airbag in the front passenger dashboard; the later manuals say it is stored in the dashboard. Do not pry the dashboard or probe behind the compartment.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove compartment by its knob.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Close the lid and check that it latches."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Mazda CX-50 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2023/cx-50/2023-cx-50-owners-manual.pdf",
+        "reference": "Storage Compartments, p. 5-50; SRS Air Bags, p. 2-62",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50/2025-cx-50-owners-manual.pdf",
+          "reference": "Glove Compartment, p. 7-31; SRS Air Bags, p. 3-5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50/2026-cx-50-owners-manual.pdf",
+          "reference": "Glove Compartment, p. 7-31; SRS Air Bags, p. 3-5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50-hybrid/2025-cx-50-hev-owners-manual.pdf",
+          "reference": "Glove Compartment, p. 7-31; SRS Air Bags, p. 3-5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
+          "reference": "Glove Compartment, p. 7-31; SRS Air Bags, p. 3-5",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx50-overhead-console",
+      "title": "Overhead console: eyeglasses box",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead console",
+        "Eyeglasses box or sunglasses holder"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console"
+      },
+      "brief": "Press to open. Made for eyeglasses.",
+      "summary": "The 2023 manual describes a box in the overhead console, on some models, designed for eyeglasses or other accessories and opened with a push and release. The 2025 Hybrid and 2026 manuals call it a sunglasses holder.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the box to open it.",
+        "Light the box and look before reaching in.",
+        "Close it and check that it latches."
+      ],
+      "anomalyIndicators": [
+        "Box lining cut, loose or re-glued",
+        "Tool marks around the overhead console"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Some models in 2023"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Mazda CX-50 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2023/cx-50/2023-cx-50-owners-manual.pdf",
+        "reference": "Storage Compartments, pp. 5-49, 5-50",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50/2025-cx-50-owners-manual.pdf",
+          "reference": "Overhead Console, p. 7-33",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50/2026-cx-50-owners-manual.pdf",
+          "reference": "Overhead Console, p. 7-33",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50-hybrid/2025-cx-50-hev-owners-manual.pdf",
+          "reference": "Overhead Console, p. 7-33",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
+          "reference": "Overhead Console, p. 7-33",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx50-knee-airbags",
+      "title": "Driver and front passenger knee airbags under the dashboard (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Underside",
+        "Driver and front passenger knee airbags"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "both",
+        "label": "Knee airbags"
+      },
+      "brief": "Under the dashboard, for the driver and front passenger.",
+      "summary": "The 2023 manual equips the knee airbags under the instrument panel; the later manuals say they are stored under the dashboard. They serve the driver and front passenger. The gas manuals mark them as fitted to some models; the Hybrid manuals list them without that note.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry, strike or remove the lower dashboard panels. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the underside of the dashboard from each front footwell.",
+        "Use a mirror to look under the panel; do not touch, pry or unplug anything.",
+        "Note loose, cut or re-fastened trim."
+      ],
+      "anomalyIndicators": [
+        "Lower dashboard panel loose, cut or held with non-factory fasteners",
+        "Non-factory wiring under the dashboard"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Some gas models; Hybrid"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Mazda CX-50 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2023/cx-50/2023-cx-50-owners-manual.pdf",
+        "reference": "SRS Air Bags, pp. 2-53, 2-62",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50/2025-cx-50-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50/2026-cx-50-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50-hybrid/2025-cx-50-hev-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-5",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx50-front-seat-side-airbags",
+      "title": "Front seats: side airbags, and restraint parts underneath (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Outboard sides of the seatbacks, and the area under the seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Front seat airbags"
+      },
+      "brief": "Side airbags in the outboard sides of both front seatbacks. Look only.",
+      "summary": "The front seat side airbags are in the outboard sides of the driver and front passenger seatbacks. The manuals say not to place luggage or other objects under the front seats, because components essential to the restraint system could be damaged, and put a seat position sensor for the airbag system under the driver's seat.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals warn that objects under the seats could damage essential restraint system components. Do not cut, pry or probe the seats, or touch wiring under them. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the outboard side of each seatback with a light; do not press, cut or probe the cover.",
+        "Look under each front seat from the footwell and from behind; do not reach in or move wiring.",
+        "Note any loose object under a front seat."
+      ],
+      "anomalyIndicators": [
+        "Seat cover seams opened, re-stitched or glued",
+        "Non-factory wiring or objects under a front seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Mazda CX-50 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2023/cx-50/2023-cx-50-owners-manual.pdf",
+        "reference": "SRS Air Bags, pp. 2-53, 2-57, 2-61, 2-62",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50/2025-cx-50-owners-manual.pdf",
+          "reference": "SRS Air Bags, pp. 3-4, 3-5, 3-10",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50/2026-cx-50-owners-manual.pdf",
+          "reference": "SRS Air Bags, pp. 3-4, 3-5, 3-10",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50-hybrid/2025-cx-50-hev-owners-manual.pdf",
+          "reference": "SRS Air Bags, pp. 3-4, 3-5, 3-9",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
+          "reference": "SRS Air Bags, pp. 3-4, 3-5, 3-9",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx50-pillar-airbags",
+      "title": "Pillars and roof edges: curtain and rear side airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin sides",
+        "Front and rear pillars",
+        "Roof edge along both sides"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "Airbags, pillars and roof"
+      },
+      "brief": "In the front and rear pillars and along the roof edge, on both sides.",
+      "summary": "The curtain airbags are in the front and rear pillars and in the roof edge along both sides. The rear seat side airbags are installed in the rear pillars; the gas manuals mark them as fitted to some models.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry the pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillar trim and the headliner edge on both sides with a light.",
+        "Compare the left and right sides for gaps.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Pillar trim and headliner edge seated evenly on both sides"
+      ],
+      "anomalyIndicators": [
+        "Pried, gapped or re-glued trim seams",
+        "Objects attached to the pillars or the roof edge"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Mazda CX-50 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2023/cx-50/2023-cx-50-owners-manual.pdf",
+        "reference": "SRS Air Bags, p. 2-63",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50/2025-cx-50-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50/2026-cx-50-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50-hybrid/2025-cx-50-hev-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 3-6",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx50-gas-12v-battery",
+      "title": "12-volt battery in the engine compartment (gas; look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "12-volt battery",
+        "Battery cover"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12V battery, under hood"
+      },
+      "brief": "In the engine compartment, under a battery cover. A fuse block is labeled too.",
+      "summary": "On gas models the manuals' engine compartment drawings label the battery and a fuse block. A battery cover sits over the battery.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals warn that engine compartment parts can become very hot, and that the battery holds sulfuric acid and can give off hydrogen gas. Look only: do not touch the battery or its cables.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the hood open, find the battery using the manual's engine compartment drawing.",
+        "Look only: leave the cover, the battery and its cables alone.",
+        "Note any wiring or objects around the battery that look non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery",
+        "Objects packed around the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Mazda CX-50 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2023/cx-50/2023-cx-50-owners-manual.pdf",
+        "reference": "Engine Compartment Overview, p. 6-14; Battery, pp. 6-27, 6-28; Engine Coolant, p. 6-19; Specifications, p. 9-4",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50/2025-cx-50-owners-manual.pdf",
+          "reference": "Engine Compartment Inspection, pp. 9-14, 9-18, 9-21, 9-22; Specifications, p. 10-63",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50/2026-cx-50-owners-manual.pdf",
+          "reference": "Engine Compartment Inspection, pp. 9-12, 9-16, 9-19, 9-20; Specifications, p. 10-62",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx50-hybrid-12v-battery",
+      "title": "12-volt battery, right side of the luggage compartment (Hybrid; look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Luggage compartment",
+        "Right side",
+        "Behind the trunk side lid"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "12V battery, cargo area"
+      },
+      "brief": "Right side of the luggage compartment, behind the trunk side lid. Leave it closed.",
+      "summary": "The CX-50 Hybrid manuals place the 12-volt lead-acid battery on the right side of the luggage compartment, behind the trunk side lid and a battery cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Find the trunk side lid on the right side of the luggage compartment.",
+        "Look only: leave the lid and the battery cover in place.",
+        "Light around the lid and look for anything non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the side lid",
+        "Tool marks or broken clips on the side lid"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 Mazda CX-50 Hybrid Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50-hybrid/2025-cx-50-hev-owners-manual.pdf",
+        "reference": "Vehicle Interior Inspection, p. 9-35; Specifications, p. 10-63",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
+          "reference": "Vehicle Interior Inspection, p. 9-35; Specifications, p. 10-63",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx50-hybrid-hv-battery-air-intake",
+      "title": "Hybrid high-voltage battery air intake under the rear seat, service plug nearby (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Under the rear seat",
+        "High-voltage battery air intake port"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "HV battery air intake"
+      },
+      "brief": "Under the rear seat. The service plug is near the intake port.",
+      "summary": "An air intake port under the rear seat cools the high-voltage battery, and a service plug for that battery is near the port. The manuals say not to touch the service plug, not to put a hand or foot into the port, not to block it with a seat cover, luggage or carpet, and to keep water and foreign matter out.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals warn that high-voltage parts can cause electrical shock if touched, and say never to touch the service plug or put a hand or foot into the air intake port. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the rear seat of every CX-50 Hybrid as high voltage.",
+        "Light the intake port from outside and look only; do not reach into it or touch the service plug.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Air intake port clear and uncovered"
+      ],
+      "anomalyIndicators": [
+        "Intake port blocked or its cover showing tool marks",
+        "Orange cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 Mazda CX-50 Hybrid Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50-hybrid/2025-cx-50-hev-owners-manual.pdf",
+        "reference": "Hybrid System, pp. 5-19, 5-20, 5-24",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
+          "reference": "Hybrid System, pp. 5-19, 5-20, 5-24",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
