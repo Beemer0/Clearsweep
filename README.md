@@ -32,6 +32,7 @@ npm run build             # validate content, static export to out/, then CSP an
 npm run check:csp         # verify every page's Content-Security-Policy (run before deploying)
 npm run check:offline     # verify the offline precache list (run before deploying)
 npm run check:sources     # check every cited source URL still serves its document (needs network)
+npm run check:recalls     # list NHTSA recalls that bear on inspecting a profiled vehicle (needs network)
 npx playwright install    # once: Chromium, Firefox and WebKit, which the full end-to-end suite needs
 npm run test:e2e          # Playwright against the built out/ (run after npm run build)
 ```
@@ -39,6 +40,8 @@ npm run test:e2e          # Playwright against the built out/ (run after npm run
 For a quick run in Chromium alone, `npx playwright install chromium` is enough: `npm run test:e2e -- --project=desktop`.
 
 `npm run check:sources` requests every https URL cited in `content/` (HEAD, then a small ranged GET), a few hosts at a time and paced per host. It fails on BROKEN URLs (any 4xx/5xx other than 401/403/429, a DNS or TLS error, a web page URL that now serves something other than a page or PDF, or a host that timed out on 3 URLs in a row) and STUB ones (a `.pdf` URL that returns anything but a PDF, usually a JavaScript redirect page). It also fails if it finds no URLs at all. REDIRECTED and BLOCKED (401/403/429: the site refuses scripted requests) URLs are listed for a manual check. Add `-- --report sources-report.txt` to save the report. `.github/workflows/sources.yml` runs it every Monday and on demand, never on push or pull request, and uploads the report. It never edits `content/`: a replacement URL must come from the maintainer.
+
+`npm run check:recalls` asks NHTSA's public recalls API about every model year of every profile, one question at a time (about 10 minutes for all; `-- --make jeep --model wrangler` checks one). It lists the high-voltage, fire, airbag and fuel recalls, one entry per campaign number, with stop-driving and park-outside ones first; add `--report recalls-report.txt` to save the list. It fails only when a question went unanswered. It never edits `content/`: check a recall in its official Part 573 report before using it on a card.
 
 Set `NEXT_PUBLIC_BASE_PATH` (for example `/clearsweep`) when hosting under a sub-path.
 

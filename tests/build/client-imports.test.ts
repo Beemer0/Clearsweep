@@ -26,6 +26,11 @@ describe("client import graph", () => {
     expect(chainTo("minisearch")).toBeUndefined();
   });
 
+  it("never reaches the dev-only tools", () => {
+    const devOnly = [...graph.files.keys()].filter((file) => /[\\/]lib[\\/](recalls|sources|research)[\\/]/.test(file));
+    expect(devOnly).toEqual([]);
+  });
+
   it("never reaches server-only modules", () => {
     expect(chainTo("server-only")).toBeUndefined();
   });

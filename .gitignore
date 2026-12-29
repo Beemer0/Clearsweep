@@ -12,6 +12,7 @@ coverage/
 test-results/
 playwright-report/
 sources-report.txt
+recalls-report.txt
 
 # env and OS
 .env*

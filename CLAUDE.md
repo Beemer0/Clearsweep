@@ -59,6 +59,7 @@ Next.js (App Router, static export) · TypeScript `strict: true` · Tailwind CSS
 | `npm run fetch:source -- <url> [name]` | Dev-only: downloads an OEM document into the git-ignored `.sources/` with a provenance sidecar |
 | `npm run check:quotes -- <quotes.json>` | Dev-only: checks each research quote against its PDF page or HTML text (`--page <txt> <n>` prints a page) |
 | `npm run check:sources` | Checks every source URL cited in `content/` still serves its document (dev and CI only, needs network). Fails on BROKEN or STUB; REDIRECTED and BLOCKED need a manual check. Runs weekly in `.github/workflows/sources.yml`, never on push or PR. Never edits content: replacement URLs come from the maintainer |
+| `npm run check:recalls` | Dev-only, needs network: lists NHTSA recalls (high voltage, fire, airbag, fuel) for the profiled vehicles; `--make`, `--model`, `--report`. Never edits content: a recall goes on a card only from its Part 573 report |
 | `npm run test:e2e` | Playwright (Chromium, Firefox, WebKit; laptop and phone) against `out/` served by `scripts/serve-export.ts`; run after `build` |
 
 ## Layout
@@ -90,14 +91,15 @@ src/
   lib/build/                     # postbuild steps: flatten-segments, csp, precache
   lib/research/                  # dev-only citation tooling for scripts/ (download, quote checks); never imported by the app
   lib/sources/                   # check:sources only (never imported by the app): collect cited URLs, classify, fetch with an injected fetch, report
+  lib/recalls/                   # check:recalls only (never imported by the app): NHTSA names per profile, questions, keyword sorting, report
   lib/page-metadata.ts, sitemap.ts   # page descriptions + Open Graph; static sitemap (NEXT_PUBLIC_SITE_URL)
 public/sw.js, manifest.webmanifest   # hand-written service worker (precaches the whole export, never caches on view) + PWA manifest
 public/.nojekyll                 # keeps GitHub Pages from dropping _next/
 public/_headers, robots.txt      # edge security headers (Cloudflare Pages, Netlify); crawler rules. Never precached
 public/icon-*.png, apple-touch-icon.png   # rendered from icon.svg by scripts/render-icons.ts (one-off)
 scripts/                         # validate-content (prebuild); flatten-export-segments, inject-csp, write-precache (postbuild); serve-export + export-server (E2E);
-                                 # fetch-source, check-quotes (dev-only research); check-sources (weekly)
-tests/                           # schema, content, search/merge/drawing, build (CSP, precache, sw.js, palette contrast), research, sources (link check, no network) suites;
+                                 # fetch-source, check-quotes (dev-only research); check-recalls (dev-only); check-sources (weekly)
+tests/                           # schema, content, search/merge/drawing, build (CSP, precache, sw.js, palette contrast), research, sources (link check) and recalls suites, none using the network;
                                  # components/ (RTL, *.test.tsx); e2e/ (Playwright, *.spec.ts)
 docs/                            # PRD.md, SCHEMA.md, CONTENT-WORKFLOW.md, migrations/
 .sources/                        # git-ignored research downloads and quotes files (untrusted, never committed)
