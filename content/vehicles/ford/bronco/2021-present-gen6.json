@@ -286,7 +286,303 @@
       ],
       "verificationLevel": "oem_documented",
       "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "bro-under-rear-seat-2door",
+      "title": "Space under the rear seat cushions (2-door)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Rear seat (2-door)",
+        "Under the seat cushion"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat"
+      },
+      "brief": "2-door: pull the strap at the front of the cushion and flip it up.",
+      "summary": "On 2-door vehicles, a strap at the front of the rear seat cushion releases it to flip up to a vertical position. The manuals warn that cargo and other objects must not be trapped under the cushion when it goes back down.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the strap at the front of the seat cushion and flip the cushion up.",
+        "Light the space under it and look before reaching in.",
+        "Return the cushion fully down and check that nothing is trapped under it."
+      ],
+      "normalIndicators": [
+        "Cushion returns to the full-down position"
+      ],
+      "anomalyIndicators": [
+        "Objects or loose parts under the cushion",
+        "Non-factory panels or fasteners under the seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "2-door vehicles"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Bronco Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Owners-Manual-version-1B_om_EN-US_03_2021.pdf",
+        "reference": "Rear Seats: Folding the Seats (2-Door); Unfolding the Seats, p. 135",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Bronco Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_U725_Bronco_TG1_OM_EN-US_v1.pdf",
+          "reference": "Rear Seats: Folding the Seats (2-Door), pp. 132–133; Unfolding the Seats, p. 133",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "bro-overhead-glasses-holder",
+      "title": "Glasses holder in the overhead console (if equipped)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead console",
+        "Glasses holder"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Glasses holder, overhead"
+      },
+      "brief": "Press near the rear edge of the door to open it.",
+      "summary": "The glasses holder is in the overhead console; press near the rear edge of its door to open it. Ford's 2026 order guide lists sunglasses storage in the overhead console and says auxiliary switches, where available, replace it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press near the rear edge of the door.",
+        "Light the holder and look before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Loose or gapped console edges",
+        "Non-factory wiring or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2026
+        },
+        "trimNote": "If equipped; auxiliary switches replace it where available (2026)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Bronco Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Owners-Manual-version-1B_om_EN-US_03_2021.pdf",
+        "reference": "Storage: Glasses Holder, p. 150",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Bronco Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2024_Ford_Bronco_Owners_Manual_version_1_om_EN-US.pdf",
+          "reference": "Storage: Glasses Holder (If Equipped), p. 171",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2026 Ford Bronco Order Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fromtheroad.ford.com/content/dam/fordmediasite/us/en/library/2026/order-guides/2026_Ford_Bronco_Order_Guide.pdf",
+          "reference": "Base standard equipment: Storage and note 1, p. 3; Auxiliary Switches, PDF p. 11",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "bro-side-airbags",
+      "title": "Side airbags in the front seats and roof side rails (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both front seat backrests, outermost side",
+        "Roof side rails, behind the trim"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "overhead",
+        "side": "both",
+        "label": "Side airbags, seats and roof"
+      },
+      "brief": "In the outer side of the front seat backrests and behind the roof side rail trim.",
+      "summary": "Side airbags are inside the driver and front passenger seat backrests, on the outermost side. The Safety Canopy curtain airbag is mounted to the roof side rail sheet metal, behind the side rail trim, above each row of seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to place objects or mount equipment on or near the airbag cover on the side of the front seat backrests, and not to place objects in the curtain airbag's deployment path. Do not pry or probe the backrests or the side rail trim. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the outer side of each front seat backrest and the roof side rail trim with a light.",
+        "Check for objects or equipment placed or mounted there.",
+        "Do not pry or probe the backrests or the trim."
+      ],
+      "normalIndicators": [
+        "Backrest covers and side rail trim even and undamaged"
+      ],
+      "anomalyIndicators": [
+        "Objects or equipment mounted on the seat sides or side rails",
+        "Cut, re-stitched or re-glued backrest or trim"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Bronco Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Owners-Manual-version-1B_om_EN-US_03_2021.pdf",
+        "reference": "How Do the Side Airbags Work, pp. 59–60; How Does the Safety Canopy Work, p. 60",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Bronco Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_U725_Bronco_TG1_OM_EN-US_v1.pdf",
+          "reference": "How Do the Side Airbags Work, pp. 50–51; How Does the Safety Canopy Work, p. 51",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "bro-body-control-fuse-box",
+      "title": "Fuse box behind the knee bolster (dealer access)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Front footwell",
+        "Behind the knee bolster"
+      ],
+      "pin": {
+        "area": "front_footwell",
+        "side": "not_stated",
+        "label": "Fuse box, knee bolster"
+      },
+      "brief": "Behind the knee bolster. Look only: access is for a dealer.",
+      "summary": "The 2027 manual puts the body control module fuse box behind the knee bolster and says to contact an authorized dealer to reach the fuses. The 2021 manual shows its place in a drawing only.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the knee bolster and its edges with a light.",
+        "Leave the panel in place; access is for an authorized dealer."
+      ],
+      "anomalyIndicators": [
+        "Loose, gapped or marked knee bolster panel",
+        "Non-factory wiring below the instrument panel"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2027 Bronco Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_U725_Bronco_TG1_OM_EN-US_v1.pdf",
+        "reference": "Fuses: Body Control Module Fuse Box, p. 327",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Bronco Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Owners-Manual-version-1B_om_EN-US_03_2021.pdf",
+          "reference": "Fuses: Locating the Body Control Module Fuse Box, p. 314 (drawing)",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "bro-12v-battery",
+      "title": "12-volt battery in the engine compartment (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "12-volt battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12V battery, under hood"
+      },
+      "brief": "In the engine compartment. The manual's under-hood overview labels it.",
+      "summary": "The 12-volt battery is in the engine compartment, labeled on the manuals' under-hood overviews.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say not to work on a hot engine, and warn that batteries produce explosive gases and contain sulfuric acid. Look only: do not touch the battery or its cables.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the hood open, find the battery using the manual's under-hood overview for the engine fitted.",
+        "Look only: leave the battery and its cables alone.",
+        "Note any wiring or objects around the battery that look non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery",
+        "Objects packed around the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Bronco Owner's Manual",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Bronco-Owners-Manual-version-1B_om_EN-US_03_2021.pdf",
+        "reference": "Maintenance Precautions, p. 318; Under Hood Overview, pp. 319–321; Changing the 12V Battery, pp. 326–327",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Bronco Owner's Manual",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2027_U725_Bronco_TG1_OM_EN-US_v1.pdf",
+          "reference": "Maintenance Precautions, p. 331; Under Hood Overview, pp. 333–335; 12V Battery Precautions, p. 347; Changing the 12V Battery, p. 348",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-09"
+  "lastReviewed": "2026-12-29"
 }
