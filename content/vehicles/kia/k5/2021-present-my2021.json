@@ -1,0 +1,792 @@
+{
+  "schemaVersion": 3,
+  "id": "kia/k5/2021-present-my2021",
+  "make": "kia",
+  "model": "k5",
+  "generation": {
+    "label": "2021–present (all-new for 2021; refreshed for 2025)",
+    "yearStart": 2021,
+    "yearEnd": null
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2021 Kia K5 Set to Disrupt and Inspire the Mid-Size Sedan Market",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/media/pressreleases/16347/all-new-2021-kia-k5-set-to-disrupt-and-inspire-the-mid-size-sedan-market",
+      "reference": "June 30, 2020: all-new 2021 K5 mid-size sedan",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Kia K5 Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/k5/2025",
+      "reference": "Feb. 8, 2024: refreshed 2025 K5",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Kia K5 Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/k5/2027",
+      "reference": "Sept. 22, 2026: 2027 K5, largely a carryover model; 2.5-liter turbocharged engine on GT",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "k5-luggage-side-trim-tools",
+      "title": "Tray in the luggage side trim (jack and tools)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Luggage side trim",
+        "Tray cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Jack and tools, side trim"
+      },
+      "brief": "In the luggage side trim, behind a tray cover.",
+      "summary": "The manuals store the jack, jack handle and wheel lug nut wrench in the luggage side trim, behind a tray cover shown in an illustration.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk and find the tray cover in the luggage side trim.",
+        "Remove the tray cover, and light the space before reaching in.",
+        "Check that the jack, jack handle and lug nut wrench are in place, and look behind them.",
+        "Refit the tray cover."
+      ],
+      "normalIndicators": [
+        "Jack, jack handle and wheel lug nut wrench in place"
+      ],
+      "anomalyIndicators": [
+        "Tools missing with the space filled",
+        "Non-factory fasteners, tape or adhesive on the trim"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia K5 Owner's Manual (Kia Canada)",
+        "publisher": "Kia Canada Inc.",
+        "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2021/21k5.pdf",
+        "reference": "If you have a flat tire (with spare tire), p. 6-16",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2023/23-k5.pdf",
+          "reference": "If you have a flat tire (with spare tire), p. 6-13",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2024/24-k5.pdf",
+          "reference": "If you have a flat tire (with spare tire), p. 7-13",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia K5 Owner's Manual (DL3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/DL3/2027/en_US",
+          "reference": "If you have a flat tire (with spare tire), p. 502",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "k5-trunk-spare-tire",
+      "title": "Compact spare tire in the trunk",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Luggage room floor",
+        "Compact spare tire"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire"
+      },
+      "brief": "In the trunk, held down by a wing bolt.",
+      "summary": "The spare tire is in the trunk (the manuals' luggage room), held by a hold-down wing bolt that turns counterclockwise to release it. The manuals describe a compact spare tire.",
+      "safetyHazards": [
+        "blind_reach_sharps",
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say not to touch the metal surface of the luggage room floor while it, or the engine, is hot, and to wear gloves when removing the spare tire.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the spare tire and the space around it before reaching in.",
+        "Keep bare hands off the metal floor if it may be hot.",
+        "Turn the hold-down wing bolt counterclockwise to release the tire, and look under it.",
+        "Refit the tire under its wing bolt."
+      ],
+      "normalIndicators": [
+        "Spare tire held down by its wing bolt"
+      ],
+      "anomalyIndicators": [
+        "Spare missing with the space filled",
+        "Non-factory fasteners, tape or adhesive around the tire"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia K5 Owner's Manual (Kia Canada)",
+        "publisher": "Kia Canada Inc.",
+        "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2021/21k5.pdf",
+        "reference": "If you have a flat tire (with spare tire), p. 6-17; Compact spare tire, p. 6-22",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2023/23-k5.pdf",
+          "reference": "If you have a flat tire (with spare tire), p. 6-14; Compact spare tire, p. 6-18",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2024/24-k5.pdf",
+          "reference": "If you have a flat tire (with spare tire), p. 7-14; Compact spare tire, p. 7-18",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia K5 Owner's Manual (DL3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/DL3/2027/en_US",
+          "reference": "If you have a flat tire (with spare tire), pp. 503–504; Compact spare tire, p. 508",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "k5-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Center console storage"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Pull up the lever.",
+      "summary": "To open the center console storage, pull up the lever. The manuals say to keep storage compartment covers closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever and open the lid.",
+        "Light the storage and look at its floor and walls before reaching in.",
+        "Close the lid again."
+      ],
+      "normalIndicators": [],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia K5 Owner's Manual (Kia Canada)",
+        "publisher": "Kia Canada Inc.",
+        "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2021/21k5.pdf",
+        "reference": "Storage compartment, pp. 4-156 to 4-157",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2023/23-k5.pdf",
+          "reference": "Storage compartment, p. 4-136",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2024/24-k5.pdf",
+          "reference": "Storage compartment, p. 4-120",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia K5 Owner's Manual (DL3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/DL3/2027/en_US",
+          "reference": "Storage compartment, p. 251",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "k5-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle; it opens by itself.",
+      "summary": "Pull the handle and the glove box opens automatically. The manuals describe no lock. The front passenger's airbag is in the passenger's side front panel, above the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger's front airbag is in the passenger's side front panel pad, above the glove box. Do not pry or probe that panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the panel above the glove box."
+      ],
+      "normalIndicators": [],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia K5 Owner's Manual (Kia Canada)",
+        "publisher": "Kia Canada Inc.",
+        "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2021/21k5.pdf",
+        "reference": "Storage compartment: Glove box, p. 4-157; Driver's and passenger's front airbag, p. 3-55",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2023/23-k5.pdf",
+          "reference": "Storage compartment: Glove box, p. 4-136; Driver's and passenger's front airbag, p. 3-47",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia K5 Owner's Manual (DL3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/DL3/2027/en_US",
+          "reference": "Storage compartment: Glove box, p. 251; Driver's and passenger's front airbag, p. 212",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2024/24-k5.pdf",
+          "reference": "Storage compartment: Glove box, p. 4-121; Driver's and passenger's front airbag, p. 3-48",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "k5-climate-air-filter",
+      "title": "Climate control air filter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box, released at both sides",
+        "Climate control air filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Cabin filter, glove box"
+      },
+      "brief": "Open the glove box and push in both sides so it hangs open.",
+      "summary": "The filter is behind the glove box. With the support rod removed, pushing in both sides of the glove box releases its stopper pins so that it hangs open. The filter cover comes off by pulling out its right side. The passenger's front airbag is in the passenger's side front panel, above the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger's front airbag is in the passenger's side front panel pad, above the glove box. Do not probe, pull or unplug anything behind the lowered glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box and remove the support rod.",
+        "Push in both sides of the glove box so the stopper pins release and it hangs open.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "To see the filter, pull out the right side of the filter cover and take the cover off.",
+        "Reverse the steps, then check that the glove box closes normally."
+      ],
+      "normalIndicators": [
+        "Filter cover fully seated"
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing, broken or held with non-factory fasteners",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia K5 Owner's Manual (Kia Canada)",
+        "publisher": "Kia Canada Inc.",
+        "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2021/21k5.pdf",
+        "reference": "Climate control air filter, p. 4-139; Climate control air filter replacement, pp. 7-27 to 7-28; Driver's and passenger's front airbag, p. 3-55",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2023/23-k5.pdf",
+          "reference": "Climate control air filter, p. 4-121; Climate control air filter replacement, pp. 7-25 to 7-26; Driver's and passenger's front airbag, p. 3-47",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2024/24-k5.pdf",
+          "reference": "Climate control air filter, p. 4-105; Climate control air filter replacement, pp. 8-25 to 8-26; Driver's and passenger's front airbag, p. 3-48",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia K5 Owner's Manual (DL3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/DL3/2027/en_US",
+          "reference": "Climate control air filter replacement, p. 543; Driver's and passenger's front airbag, p. 212",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "k5-driver-side-fuse-panel",
+      "title": "Fuse panel in the driver's side panel bolster",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Driver's side",
+        "Fuse panel cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse panel"
+      },
+      "brief": "In the driver's side panel bolster, behind a cover.",
+      "summary": "The manuals place one of the vehicle's fuse panels in the driver's side panel bolster, behind a fuse panel cover. They also list a driver's knee airbag.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a driver's knee airbag. Do not pry or probe the lower instrument panel, and leave the fuses in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the driver's side of the instrument panel and find the fuse panel cover.",
+        "Open the cover and look at the fuses and wiring without moving them.",
+        "Close the cover and check that it sits flush."
+      ],
+      "normalIndicators": [
+        "Cover closed and flush"
+      ],
+      "anomalyIndicators": [
+        "Added or spliced wiring near the fuses",
+        "Cover missing, broken or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia K5 Owner's Manual (Kia Canada)",
+        "publisher": "Kia Canada Inc.",
+        "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2021/21k5.pdf",
+        "reference": "Fuses, p. 7-47; Replacing inner panel fuse, p. 7-49; Airbags, p. 3-41",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2023/23-k5.pdf",
+          "reference": "Fuses, p. 7-40; Replacing inner panel fuse, p. 7-42; Airbags, p. 3-36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2024/24-k5.pdf",
+          "reference": "Fuses, p. 8-41; Replacing inner panel fuse, p. 8-42; Airbags, p. 3-36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia K5 Owner's Manual (DL3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/DL3/2027/en_US",
+          "reference": "Fuses, p. 569; Replacing inner panel fuse, p. 571; Airbags, p. 197",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "k5-rear-seat-trunk-opening",
+      "title": "Fold-down rear seatbacks and the opening to the trunk",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear seat",
+        "Folding seatbacks",
+        "Opening to the trunk"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Fold-down rear seat"
+      },
+      "brief": "Pull the seatback folding lever inside the trunk, then fold the seatback forward.",
+      "summary": "Where equipped, the rear seatbacks fold to carry long items or enlarge the luggage space, using a seatback folding lever in the trunk. The manuals list side airbags for the rear seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list rear side airbags. Do not probe the seatbacks.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk, pull the seatback folding lever and fold the seatback forward.",
+        "Light the opening and the back of each seatback, and look before reaching in.",
+        "Raise the seatback until it locks in place."
+      ],
+      "normalIndicators": [
+        "Seatback locks firmly in place"
+      ],
+      "anomalyIndicators": [
+        "Seatback that will not lock",
+        "Seatback panel loose, cut or re-glued"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia K5 Owner's Manual (Kia Canada)",
+        "publisher": "Kia Canada Inc.",
+        "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2021/21k5.pdf",
+        "reference": "Folding the rear seat, pp. 3-15 to 3-16; SRS components, p. 3-45",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2023/23-k5.pdf",
+          "reference": "Folding the rear seat, pp. 3-16 to 3-17; SRS components, p. 3-39",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2024/24-k5.pdf",
+          "reference": "Folding the rear seat, pp. 3-16 to 3-17; SRS components, p. 3-39",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia K5 Owner's Manual (DL3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/DL3/2027/en_US",
+          "reference": "Folding the rear seat, pp. 174–175; SRS components, p. 204",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "k5-seat-side-airbags",
+      "title": "Front and rear seats: side airbags, and wiring under the front seats (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front and rear seats",
+        "Seats, and the area under the front seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "rear_seat",
+        "side": "both",
+        "label": "Seat side airbags"
+      },
+      "brief": "A side airbag is in each front seat; rear side airbags are listed too.",
+      "summary": "The manuals put a side airbag in each front seat and list rear side airbags. They say not to place items under the front seats, because that could interfere with the airbag system's sensing components and wiring harnesses.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to modify the front seats. Do not cut, pry or probe the seats, and do not pull or unplug wiring under them. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the sides of each seat with a light; do not press, cut or probe the cover.",
+        "Look under each front seat from the footwell and from behind; do not reach in or move wiring.",
+        "Note any loose object under a front seat."
+      ],
+      "normalIndicators": [
+        "Nothing stowed under the front seats"
+      ],
+      "anomalyIndicators": [
+        "Seat cover seams opened, re-stitched or glued",
+        "Non-factory wiring or objects under a front seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia K5 Owner's Manual (Kia Canada)",
+        "publisher": "Kia Canada Inc.",
+        "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2021/21k5.pdf",
+        "reference": "Side airbag, p. 3-57; SRS components, p. 3-45; Additional safety precautions, p. 3-67",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2023/23-k5.pdf",
+          "reference": "Side airbag, p. 3-49; SRS components, p. 3-39; Additional safety precautions, p. 3-57",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2024/24-k5.pdf",
+          "reference": "Side airbag, p. 3-50; SRS components, p. 3-39; Additional safety precautions, p. 3-58",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia K5 Owner's Manual (DL3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/DL3/2027/en_US",
+          "reference": "Side airbag, p. 214; SRS components, p. 204; Additional safety precautions, p. 222",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "k5-roof-rail-curtain-airbags",
+      "title": "Roof rails above the doors: curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin sides",
+        "Roof rails above the front and rear doors"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags"
+      },
+      "brief": "In the roof rails, above the front and rear doors.",
+      "summary": "The manuals place curtain airbags along both sides of the roof rails, above the front and rear doors. They say not to attach objects around the area where the airbag inflates, such as the door, side door glass, and front and rear pillars.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry the headliner edge, pillar trim or door trim. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner edge, pillars and door trim on both sides with a light.",
+        "Check for anything attached to these areas.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Headliner edge and pillar trim seated evenly on both sides"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof rails or door glass",
+        "Pried, gapped or re-glued trim seams"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia K5 Owner's Manual (Kia Canada)",
+        "publisher": "Kia Canada Inc.",
+        "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2021/21k5.pdf",
+        "reference": "Curtain airbag, pp. 3-59 to 3-60",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2023/23-k5.pdf",
+          "reference": "Curtain airbag, p. 3-51",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2024/24-k5.pdf",
+          "reference": "Curtain airbag, pp. 3-51 to 3-52",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia K5 Owner's Manual (DL3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/DL3/2027/en_US",
+          "reference": "Curtain airbag, pp. 215–216",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "k5-engine-compartment-battery",
+      "title": "Battery terminal and fuse box in the engine compartment (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Engine compartment"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse box"
+      },
+      "brief": "Under the hood. One of the fuse panels is near the battery.",
+      "summary": "The manuals' engine compartment drawings label a fuse box and the positive battery terminal, and the fuse section says one of the vehicle's fuse panels is in the engine compartment, near the battery.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say the electric cooling fan may sometimes operate even when the vehicle is not running, and not to touch metal parts while the vehicle is operating or hot.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Let the engine cool, then open the hood as the owner's manual describes.",
+        "Light the battery, the fuse box and the space around them; keep hands and clothing away from the fan and do not touch the battery terminals.",
+        "Note any wiring, tape or container that is not factory."
+      ],
+      "normalIndicators": [],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery or fuse box",
+        "Tape or containers near the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Kia K5 Owner's Manual (Kia Canada)",
+        "publisher": "Kia Canada Inc.",
+        "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2021/21k5.pdf",
+        "reference": "Engine compartment, p. 7-4; Fuses, p. 7-47; Engine coolant: cooling fan warning, p. 7-22; Maintenance warnings, p. 7-6",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2023/23-k5.pdf",
+          "reference": "Engine compartment, p. 7-4; Fuses, p. 7-40; Engine coolant: cooling fan warning, p. 7-20; Maintenance warnings, p. 7-6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Kia K5 Owner's Manual (Kia Canada)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/content/dam/marketing/documents/en/owners/2024/24-k5.pdf",
+          "reference": "Engine compartment, p. 8-4; Fuses, p. 8-41; Engine coolant: cooling fan warning, p. 8-20; Maintenance warnings, p. 8-6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia K5 Owner's Manual (DL3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/DL3/2027/en_US",
+          "reference": "Engine compartment, p. 515; Fuses, p. 569; Engine coolant: cooling fan warning, p. 536; Maintenance warnings, p. 518",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
