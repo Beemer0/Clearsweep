@@ -20,6 +20,7 @@ const RAV4_GEN5 = "vehicle:toyota/rav4/2019-2025-gen5";
 const F150_2021 = "vehicle:ford/f-150/2021-present-2021-platform";
 const F150_2015 = "vehicle:ford/f-150/2015-2020-tfc";
 const WRANGLER_JK = "vehicle:jeep/wrangler-jk/2007-2018-jk";
+const CIVIC_GEN10 = "vehicle:honda/civic/2016-2021-gen10";
 const CIVIC_GEN11 = "vehicle:honda/civic/2022-present-gen11";
 const TRANSIT_NA = "vehicle:ford/transit/2015-present-north-america";
 const SPRINTER_GEN3 = "vehicle:mercedes-benz/sprinter/2019-2025-gen3";
@@ -389,12 +390,13 @@ describe("vehicle profiles", () => {
     expect(later.hits[0]?.yearNote).toBe("No page for 2026. We have 2019–2025.");
   });
 
-  it("resolves a Civic year to the 11th-generation profile and explains an earlier year", () => {
+  it("resolves Civic years to the 10th or 11th generation and explains an earlier year", () => {
     expect(topId("honda civic")).toBe(CIVIC_GEN11);
     expect(topId("2025 civic hybrid")).toBe(CIVIC_GEN11);
-    const earlier = catalog.search("2021 civic");
+    expect(topId("2021 civic")).toBe(CIVIC_GEN10);
+    const earlier = catalog.search("2015 civic");
     expect(earlier.hits[0]?.doc.id).toBe("model:honda/civic");
-    expect(earlier.hits[0]?.yearNote).toBe("No page for 2021. We have 2022–now.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2015. We have 2016–2021, 2022–now.");
   });
 
   it("resolves a Transit or E-Transit year to the 2015–present profile, never the Transit Connect", () => {

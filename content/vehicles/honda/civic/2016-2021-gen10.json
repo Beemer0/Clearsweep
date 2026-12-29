@@ -1,0 +1,1027 @@
+{
+  "schemaVersion": 3,
+  "id": "honda/civic/2016-2021-gen10",
+  "make": "honda",
+  "model": "civic",
+  "generation": {
+    "label": "10th generation, 2016–2021",
+    "yearStart": 2016,
+    "yearEnd": 2021
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Honda Debuts Dynamic New 10th Generation Civic Sedan for North America",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/releases/honda-debuts-dynamic-new-10th-generation-civic-sedan-for-north-america-the-most-ambitious-remake-of-civic-ever",
+      "reference": "Sept. 16, 2015: 10th-generation 2016 Civic Sedan; first in a series with a coupe, Si models, a 5-door hatchback and Type R",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2016 Honda Civic Sedan Owner's Guide",
+      "publisher": "Honda Motor Co., Ltd.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/ATBA1616OG/enu/ATBA1616OG.pdf",
+      "reference": "Cover: 2016 Civic Sedan Owner's Guide",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2021 Honda Civic Sedan Owner's Manual",
+      "publisher": "Honda Motor Co., Ltd.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA2121OM/enu/ATBA2121OM.pdf",
+      "reference": "Cover: Owner's Manual 2021 CIVIC Sedan; Fuel Information, p. 505: unleaded gasoline",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2021 Honda Civic Hatchback On Sale Now",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-0105593f978caa92e9791e015d030a95-2021-honda-civic-hatchback-on-sale-now",
+      "reference": "Sept. 3, 2020: the Civic Hatchback is unchanged for 2021",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2022 Honda Civic Sedan Press Kit",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/2022-honda-civic-sedan-press-kit",
+      "reference": "June 16, 2021: the outgoing 10th-generation Civic; the all-new 11th-generation Civic Sedan (2022)",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "civ10-trunk-underfloor",
+      "title": "Trunk underfloor: spare tire well or tire repair kit (Sedan and Coupe)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the trunk floor lid",
+        "Spare tire well or repair kit"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Trunk floor (Sedan, Coupe)"
+      },
+      "brief": "Open the trunk floor lid. Spare tire or tire repair kit, by model.",
+      "summary": "Under the trunk floor lid. Models with a compact spare keep it in the spare tire well, held by a wing bolt and spacer cone; the jack and wheel nut wrench are in a tool case stored in the trunk. The 2017 and 2019 Sedan and the 2017 and 2020 Coupe manuals also describe models with a tire repair kit, in a case under the same lid.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that loose items can fly around the interior in a crash: the wheel, jack and tools must be stored securely before driving.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk floor lid.",
+        "Light the area under the lid and look before reaching in.",
+        "Compact-spare models: take out the tool case, unscrew the wing bolt, remove the spacer cone and lift out the spare to see the well.",
+        "Repair-kit models: take the kit out of its case and check the case.",
+        "Put the spare, kit and tools back securely before driving."
+      ],
+      "normalIndicators": [
+        "Spare held by its wing bolt and spacer cone, or repair kit in its case",
+        "Jack and wheel nut wrench in the tool case"
+      ],
+      "anomalyIndicators": [
+        "Spare or kit missing with the space filled",
+        "Floor lid that does not sit flat; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Sedan and Coupe. Compact spare or tire repair kit, by model"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Honda Civic Sedan Owner's Guide",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/ATBA1616OG/enu/ATBA1616OG.pdf",
+        "reference": "Changing a Flat Tire: Getting Ready to Change the Tire, p. 120; Storing the Flat Tire, p. 122",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1717OM/enu/ATBA1717OM.pdf",
+          "reference": "Types of Tools, p. 572; Getting Ready to Replace the Flat Tire, p. 574; Storing the Flat Tire, p. 578; Temporarily Repairing a Flat Tire, p. 582",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1919OM/enu/ATBA1919OM.pdf",
+          "reference": "Getting Ready to Replace the Flat Tire, p. 610; Storing the Flat Tire, p. 614; Temporarily Repairing a Flat Tire, p. 618",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA2121OM/enu/ATBA2121OM.pdf",
+          "reference": "Getting Ready to Replace the Flat Tire, p. 574; Storing the Flat Tire, p. 578",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG1717OM/enu/ATBG1717OM.pdf",
+          "reference": "Getting Ready to Replace the Flat Tire, p. 564; Temporarily Repairing a Flat Tire, p. 572",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG2020OM/enu/ATBG2020OM.pdf",
+          "reference": "Getting Ready to Replace the Flat Tire, p. 604; Temporarily Repairing a Flat Tire, p. 612",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2016 Honda Civic Sedan Press Kit - Interior",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-10367ec891f146e797c72f4a61e7cb96-2016-honda-civic-sedan-press-kit-interior",
+          "reference": "Oct. 18, 2015, Trunk: a temporary spare in a well under a removable section of the cargo-area floor",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "civ10-hatch-cargo-underfloor",
+      "title": "Cargo area underfloor: spare tire well or tire repair kit (Hatchback)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the cargo area floor lid",
+        "Spare tire well or repair kit"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Cargo floor (Hatchback)"
+      },
+      "brief": "Open the cargo floor lid. Spare tire or tire repair kit, by model.",
+      "summary": "Under the cargo area floor lid, which opens by a strap on some models. Models with a compact spare keep it in the spare tire well, held by a wing bolt and spacer cone; the jack handle bar and wheel nut wrench are in a tool case in the cargo area, or in a tool bag in the compartment on the left side of the cargo area. Models with a tire repair kit keep the kit in a case under the lid.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that loose items can fly around the interior in a crash: the wheel, jack and tools must be stored securely before driving.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the cargo area floor lid; pull its strap where fitted.",
+        "Light the area under the lid and look before reaching in.",
+        "Compact-spare models: unscrew the wing bolt, remove the spacer cone and lift out the spare to see the well.",
+        "Repair-kit models: take the kit out of its case and check the case.",
+        "Put everything back securely before driving."
+      ],
+      "normalIndicators": [
+        "Spare held by its wing bolt and spacer cone, or repair kit in its case"
+      ],
+      "anomalyIndicators": [
+        "Spare or kit missing with the space filled",
+        "Floor lid that does not sit flat; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2017,
+          "end": 2021
+        },
+        "trimNote": "Hatchback (Type R manual not reviewed). Spare or repair kit, by model"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda Civic Hatchback Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG1717OM/enu/ATGG1717OM.pdf",
+        "reference": "Types of Tools, p. 612; Temporarily Repairing a Flat Tire, pp. 613, 615; Getting Ready to Replace the Flat Tire, pp. 627–628; Storing the Flat Tire, p. 632",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG2121OM/enu/ATGG2121OM.pdf",
+          "reference": "Types of Tools, p. 634; Temporarily Repairing a Flat Tire, pp. 635, 637; Getting Ready to Replace the Flat Tire, pp. 649–650; Storing the Flat Tire, p. 654",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "civ10-hatch-left-compartment",
+      "title": "Cargo area left side compartment: jack and fuel door release cord (Hatchback)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Left side of the cargo area",
+        "Compartment cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Left side compartment"
+      },
+      "brief": "Left side of the cargo area. Turn and pull the tab to open the cover.",
+      "summary": "A compartment behind a cover on the left side of the cargo area, opened after the cargo area floor lid by turning and pulling a tab. The manuals store the jack here, held by its end bracket, and on models with a tool bag the bag too. The release cord that unlocks the fuel fill door is also behind this cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the cargo area floor lid.",
+        "Turn and pull the tab to open the compartment cover on the left side of the cargo area.",
+        "Light the compartment and look behind the jack before reaching in.",
+        "Leave the release cord alone: pulling it unlocks the fuel fill door.",
+        "Close the cover."
+      ],
+      "normalIndicators": [
+        "Jack locked in place by its end bracket",
+        "Release cord behind the cover"
+      ],
+      "anomalyIndicators": [
+        "Jack missing with the compartment filled",
+        "Cover loose or held by non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2017,
+          "end": 2021
+        },
+        "trimNote": "Hatchback (Type R manual not reviewed). Contents vary by model"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda Civic Hatchback Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG1717OM/enu/ATGG1717OM.pdf",
+        "reference": "Getting Ready to Replace the Flat Tire, pp. 627–628; Storing the Flat Tire, p. 632; What to Do When Unable to Unlock the Fuel Fill Door, p. 657",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG2121OM/enu/ATGG2121OM.pdf",
+          "reference": "Getting Ready to Replace the Flat Tire, pp. 649–650; Storing the Flat Tire, p. 654; What to Do If Unable to Unlock the Fuel Fill Door, p. 680",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "civ10-center-console",
+      "title": "Center console compartment (sliding armrest, removable drink holder tray)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Slide the armrest fully back, then pull the handle.",
+      "summary": "Center console with a storage compartment under a sliding armrest: slide the armrest to the rearmost position and pull the handle to open it. A sliding tray (not on all models) holds small items, and the beverage holder tray and a divider lift out to make more space. Honda gives 7.2 liters of storage with the cup holder removed.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Slide the armrest to the rearmost position and pull the handle to open the compartment.",
+        "Light the compartment and look before reaching in.",
+        "Take out the beverage holder tray and the divider and check the floor and walls under them.",
+        "Put the tray and divider back and close the armrest."
+      ],
+      "normalIndicators": [
+        "Beverage holder tray and divider lift out by hand"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Tray or divider fixed in place; fresh adhesive or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "2016 Honda Civic Sedan Press Kit - Interior",
+        "publisher": "American Honda Motor Co., Inc. (Honda News)",
+        "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-10367ec891f146e797c72f4a61e7cb96-2016-honda-civic-sedan-press-kit-interior",
+        "reference": "Oct. 18, 2015, Center Console: sliding armrest, small item tray, 7.2 liters with the cup holder removed",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1717OM/enu/ATBA1717OM.pdf",
+          "reference": "Console Compartment, p. 190",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1919OM/enu/ATBA1919OM.pdf",
+          "reference": "Console Compartment, p. 191",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA2121OM/enu/ATBA2121OM.pdf",
+          "reference": "Console Compartment, p. 183",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG1717OM/enu/ATGG1717OM.pdf",
+          "reference": "Console Compartment, p. 206",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG2121OM/enu/ATGG2121OM.pdf",
+          "reference": "Console Compartment, p. 204",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG1717OM/enu/ATBG1717OM.pdf",
+          "reference": "Console Compartment, p. 183",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG2020OM/enu/ATBG2020OM.pdf",
+          "reference": "Console Compartment, p. 193",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "civ10-lower-console-tray",
+      "title": "Lower deck of the center console, below the center stack",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Center console, below the center stack",
+        "Lower deck under the phone tray"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "center",
+        "label": "Lower console deck"
+      },
+      "brief": "Under the phone tray, below the center stack. Look below the top deck.",
+      "summary": "Honda describes a two-deck console just below the center stack: a phone tray on the upper deck with a pass-through for the cable, and a lower deck under it with the USB port at its front. Small items can be stored there; select models add an LED and a rubber mat.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the lower deck, under the phone tray, and look before reaching in.",
+        "Follow any cable from the pass-through to the USB port.",
+        "Lift the rubber mat, where fitted, and look under it."
+      ],
+      "anomalyIndicators": [
+        "Cables that do not lead to the USB port",
+        "Non-factory screws, tape or adhesive on the deck"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "LED light and rubber mat on select models"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "Innovative Storage Solutions - 2021 Honda Civic Sedan",
+        "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+        "url": "https://www.hondainfocenter.com/2021/Civic-Sedan/Feature-Guide/Interior-Features/Innovative-Storage-Solutions/",
+        "reference": "The Feature: dual-deck console just below the center stack; upper-tier pass-through; USB at the front of the lower deck",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Innovative Storage Solutions - 2021 Honda Civic Hatchback",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2021/Civic-Hatchback/Feature-Guide/Interior-Features/Innovative-Storage-Solutions/",
+          "reference": "The Feature: dual-deck console just below the center stack; upper-tier pass-through; USB at the front of the lower deck",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Innovative Storage Solutions - 2018 Honda Civic Sedan",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2018/Civic-Sedan/Feature-Guide/Interior-Features/Innovative-Storage-Solutions/",
+          "reference": "The Feature: dual-deck console just below the center stack; upper-tier pass-through; USB at the front of the lower deck",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2016 Honda Civic Sedan Press Kit - Interior",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-10367ec891f146e797c72f4a61e7cb96-2016-honda-civic-sedan-press-kit-interior",
+          "reference": "Oct. 18, 2015, Center Console: 2-tier smartphone tray with a wire management pass-through",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2016 Honda Civic Coupe Press Kit - Interior",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/releases/2016-honda-civic-coupe-press-kit-interior",
+          "reference": "Feb. 22, 2016, Center Console: 2-tier smartphone tray with a wire management pass-through",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2017 Honda Civic Hatchback Press Kit - Interior",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/releases/2017-honda-civic-hatchback-press-kit-interior",
+          "reference": "Sept. 23, 2016, Center Console: 2-tier smartphone tray with a wire management pass-through",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "civ10-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle.",
+      "summary": "Pull the handle to open the glove box. The manuals warn to keep it closed while driving.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the front passenger's airbag is stored in the dashboard and marked SRS AIRBAG. Do not attach or place objects on the front airbag covers.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard.",
+        "Close the glove box."
+      ],
+      "normalIndicators": [
+        "Door opens on its handle and closes fully"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Honda Civic Sedan Owner's Guide",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/ATBA1616OG/enu/ATBA1616OG.pdf",
+        "reference": "Important Facts About Your Airbags (glove box warning), p. 10; Airbag System Components, p. 12",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1717OM/enu/ATBA1717OM.pdf",
+          "reference": "Glove Box, p. 189; Airbag System Components, pp. 47–48; Visual Index drawing, p. 6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1919OM/enu/ATBA1919OM.pdf",
+          "reference": "Glove Box, p. 190; Airbag System Components, pp. 47–48; Visual Index drawing, p. 6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA2121OM/enu/ATBA2121OM.pdf",
+          "reference": "Glove Box, p. 182; Airbag System Components, pp. 47–48; Visual Index drawing, p. 8",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG1717OM/enu/ATGG1717OM.pdf",
+          "reference": "Glove Box, p. 205; Airbag System Components, pp. 47–48; Visual Index drawing, p. 6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG2121OM/enu/ATGG2121OM.pdf",
+          "reference": "Glove Box, p. 203; Airbag System Components, pp. 49–50; Visual Index drawing, p. 8",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG1717OM/enu/ATBG1717OM.pdf",
+          "reference": "Glove Box, p. 182; Airbag System Components, pp. 47–48; Visual Index drawing, p. 6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG2020OM/enu/ATBG2020OM.pdf",
+          "reference": "Glove Box, p. 192; Airbag System Components, pp. 47–48; Visual Index drawing, p. 6",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "civ10-interior-fuse-box",
+      "title": "Interior fuse box under the dashboard",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side",
+        "Under the dashboard"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Interior fuse box"
+      },
+      "brief": "Under the dashboard, driver's side. Look only; it has an SRS indicator fuse.",
+      "summary": "The interior fuse box is under the dashboard on the driver's side: the 2016 Sedan guide and the Hatchback manuals say so, and the later Sedan and the Coupe manuals draw it there. From 2017 the manuals show the fuse positions on a label on the side panel. The fuse chart includes an SRS indicator circuit.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The interior fuse chart lists an SRS indicator fuse. Do not pull fuses or disturb the wiring.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the dashboard and find the fuse box.",
+        "Look at the box and the trim around it without removing anything."
+      ],
+      "normalIndicators": [
+        "Fuse label on the side panel (2017 and later manuals)"
+      ],
+      "anomalyIndicators": [
+        "Spliced or added wiring near the box",
+        "Tool marks on the surrounding trim"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Honda Civic Sedan Owner's Guide",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/ATBA1616OG/enu/ATBA1616OG.pdf",
+        "reference": "Fuse Locations: Interior Fuse Box (driver's side) and fuse chart, p. 125",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1717OM/enu/ATBA1717OM.pdf",
+          "reference": "Interior Fuse Box and fuse chart, p. 608; Visual Index drawing, p. 6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1919OM/enu/ATBA1919OM.pdf",
+          "reference": "Interior Fuse Box and fuse chart, p. 645; Visual Index drawing, p. 6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA2121OM/enu/ATBA2121OM.pdf",
+          "reference": "Interior Fuse Box and fuse chart, p. 596; Visual Index drawing, p. 8",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG1717OM/enu/ATGG1717OM.pdf",
+          "reference": "Interior Fuse Box (driver's side) and fuse chart, p. 653; Visual Index drawing, p. 6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG2121OM/enu/ATGG2121OM.pdf",
+          "reference": "Interior Fuse Box (driver's side) and fuse chart, pp. 676–677; Visual Index drawing, p. 8",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG1717OM/enu/ATBG1717OM.pdf",
+          "reference": "Interior Fuse Box and fuse chart, p. 598; Visual Index drawing, p. 6",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG2020OM/enu/ATBG2020OM.pdf",
+          "reference": "Interior Fuse Box and fuse chart, p. 639; Visual Index drawing, p. 6",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "civ10-front-seatback-airbags",
+      "title": "Front seatbacks: side airbags in the outside edges (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Outside edge of each seatback"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Front side airbags"
+      },
+      "brief": "In the outside edge of each front seatback.",
+      "summary": "The manuals say the driver's and front passenger's side airbags are housed in the outside edge of the seatbacks, each marked SIDE AIRBAG.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach accessories on or near the side airbags, and not to cover or replace the front seat-back covers without consulting a dealer. Do not pry, cut or probe the seatback edges. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the outside edge and the back of each front seatback and look only.",
+        "Compare the covers and seams of the two seats.",
+        "Do not press, probe or cut the outside edges."
+      ],
+      "normalIndicators": [
+        "SIDE AIRBAG mark on each front seatback"
+      ],
+      "anomalyIndicators": [
+        "Seatback cover replaced, cut, re-sewn or glued",
+        "Accessories attached on or near the outside edge"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Honda Civic Sedan Owner's Guide",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/ATBA1616OG/enu/ATBA1616OG.pdf",
+        "reference": "Side Airbags (driver's and front passenger's seat-backs), p. 9; Important Facts About Your Airbags, p. 10; Airbag System Components, p. 12",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1717OM/enu/ATBA1717OM.pdf",
+          "reference": "Airbag System Components, p. 47; Side Airbags (driver's and passenger's seatbacks), p. 53",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1919OM/enu/ATBA1919OM.pdf",
+          "reference": "Airbag System Components, p. 47; Side Airbags (driver's and passenger's seatbacks), p. 53",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA2121OM/enu/ATBA2121OM.pdf",
+          "reference": "Airbag System Components, p. 47; Side Airbags (driver's and passenger's seatbacks), p. 54",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG1717OM/enu/ATGG1717OM.pdf",
+          "reference": "Airbag System Components, p. 47; Side Airbags (driver's and passenger's seatbacks), p. 53",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG2121OM/enu/ATGG2121OM.pdf",
+          "reference": "Airbag System Components, p. 49; Side Airbags (driver's and passenger's seatbacks), p. 56",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG1717OM/enu/ATBG1717OM.pdf",
+          "reference": "Airbag System Components, p. 47; Side Airbags (driver's and passenger's seatbacks), p. 53",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG2020OM/enu/ATBG2020OM.pdf",
+          "reference": "Airbag System Components, p. 47; Side Airbags (driver's and passenger's seatbacks), p. 53",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "civ10-side-curtain-airbags",
+      "title": "Roof edge and pillars: side curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front and rear pillars",
+        "Ceiling above the side windows"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "Side curtain airbags"
+      },
+      "brief": "In the ceiling above the side windows, on both sides.",
+      "summary": "The manuals say the side curtain airbags are stored in the ceiling, above the side windows on both sides of the vehicle. The front and rear pillars are marked SIDE CURTAIN AIRBAG.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach any objects to the side windows or roof pillars, because they can interfere with the side curtain airbags. Do not pry or pull the pillar trim or the edge of the headliner. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the front and rear pillars and the ceiling above the side windows and look only.",
+        "Compare the fit of the trim on the two sides.",
+        "Do not pry or pull the trim."
+      ],
+      "normalIndicators": [
+        "Front and rear pillars marked SIDE CURTAIN AIRBAG"
+      ],
+      "anomalyIndicators": [
+        "Pillar trim or headliner edge loose, cut or glued",
+        "Objects attached to a pillar or side window"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Honda Civic Sedan Owner's Guide",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/ATBA1616OG/enu/ATBA1616OG.pdf",
+        "reference": "Side Curtain Airbags, p. 9; Important Facts About Your Airbags, p. 10; Airbag System Components (marked pillars), p. 12",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1717OM/enu/ATBA1717OM.pdf",
+          "reference": "Airbag System Components (marked pillars), p. 47; Side Curtain Airbags, p. 55",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1919OM/enu/ATBA1919OM.pdf",
+          "reference": "Airbag System Components (marked pillars), p. 47; Side Curtain Airbags, p. 55",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA2121OM/enu/ATBA2121OM.pdf",
+          "reference": "Airbag System Components (marked pillars), p. 47; Side Curtain Airbags, p. 56",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG1717OM/enu/ATGG1717OM.pdf",
+          "reference": "Airbag System Components (marked pillars), p. 47; Side Curtain Airbags, p. 55",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG2121OM/enu/ATGG2121OM.pdf",
+          "reference": "Airbag System Components (marked pillars), p. 49; Side Curtain Airbags, p. 58",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG1717OM/enu/ATBG1717OM.pdf",
+          "reference": "Airbag System Components (marked pillars), p. 47; Side Curtain Airbags, p. 55",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG2020OM/enu/ATBG2020OM.pdf",
+          "reference": "Airbag System Components (marked pillars), p. 47; Side Curtain Airbags, p. 55",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "civ10-engine-bay-12v-battery",
+      "title": "12-volt battery and fuse box under the hood",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "12-volt battery and fuse box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12V battery, under hood"
+      },
+      "brief": "Under the hood, with a fuse box near it.",
+      "summary": "The 2016 guide places the engine compartment fuse box under the hood near the battery; the later manuals also say it is near the battery.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say hot parts can burn you, and to let the engine and exhaust system cool thoroughly before touching vehicle parts. They also say the battery gives off explosive hydrogen gas and that a spark or flame can cause it to explode.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Let the engine and exhaust system cool, then open the hood as the owner's manual describes.",
+        "Light the battery, the fuse box and the space around them and look before reaching in.",
+        "Do not touch the battery terminals."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring, tape or devices near the battery",
+        "Containers or packed material around the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Honda Civic Sedan Owner's Guide",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/ATBA1616OG/enu/ATBA1616OG.pdf",
+        "reference": "Fuse Locations: Engine Compartment Fuse Box, p. 124; hot parts, p. 126; Battery, p. 138",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1717OM/enu/ATBA1717OM.pdf",
+          "reference": "Safety When Performing Maintenance, p. 509; Battery, p. 558; Jump Starting, p. 595; Engine Compartment Fuse Box, p. 607",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA1919OM/enu/ATBA1919OM.pdf",
+          "reference": "Safety When Performing Maintenance, p. 549; Battery, p. 594; Engine Compartment Fuse Box, p. 643",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Sedan Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBA2121OM/enu/ATBA2121OM.pdf",
+          "reference": "Safety When Performing Maintenance, p. 513; Battery, p. 558; If the Battery Is Dead, p. 583; Engine Compartment Fuse Box, p. 595",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG1717OM/enu/ATGG1717OM.pdf",
+          "reference": "Safety When Performing Maintenance, p. 547; Battery, p. 597; Engine Compartment Fuse Box, p. 652",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Honda Civic Hatchback Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATGG2121OM/enu/ATGG2121OM.pdf",
+          "reference": "Safety When Performing Maintenance, p. 571; Battery, p. 620; Engine Compartment Fuse Box, p. 674",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG1717OM/enu/ATBG1717OM.pdf",
+          "reference": "Safety When Performing Maintenance, p. 501; Battery, p. 549; Engine Compartment Fuse Box, p. 597",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Honda Civic Coupe Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATBG2020OM/enu/ATBG2020OM.pdf",
+          "reference": "Safety When Performing Maintenance, p. 543; Battery, p. 588; Engine Compartment Fuse Box, p. 638",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
