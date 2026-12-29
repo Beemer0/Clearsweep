@@ -45,6 +45,7 @@ const BRONCO_GEN6 = "vehicle:ford/bronco/2021-present-gen6";
 const SUPER_DUTY_2023 = "vehicle:ford/super-duty/2023-present-my2023";
 const COROLLA_GEN12 = "vehicle:toyota/corolla/2020-present-gen12";
 const ACCORD_GEN10 = "vehicle:honda/accord/2018-2022-gen10";
+const ACCORD_GEN11 = "vehicle:honda/accord/2023-present-gen11";
 const HIGHLANDER_GEN4 = "vehicle:toyota/highlander/2020-2026-gen4";
 const ROGUE_GEN3 = "vehicle:nissan/rogue/2021-present-gen3";
 const SIENNA_GEN4 = "vehicle:toyota/sienna/2021-present-gen4";
@@ -519,12 +520,13 @@ describe("vehicle profiles", () => {
   });
 
 
-  it("resolves Accord years to the tenth-generation profile and notes later years", () => {
-    expect(topId("honda accord")).toBe(ACCORD_GEN10);
+  it("resolves Accord years to the tenth- and eleventh-generation profiles and notes earlier years", () => {
+    expect(topId("honda accord")).toBe(ACCORD_GEN11);
     expect(topId("2020 accord hybrid")).toBe(ACCORD_GEN10);
-    const later = catalog.search("2023 accord");
-    expect(later.hits[0]?.doc.id).toBe("model:honda/accord");
-    expect(later.hits[0]?.yearNote).toBe("No page for 2023. We have 2018–2022.");
+    expect(topId("2023 accord")).toBe(ACCORD_GEN11);
+    const earlier = catalog.search("2017 accord");
+    expect(earlier.hits[0]?.doc.id).toBe("model:honda/accord");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2017. We have 2018–2022, 2023–now.");
   });
 
 

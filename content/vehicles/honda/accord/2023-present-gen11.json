@@ -1,0 +1,1175 @@
+{
+  "schemaVersion": 3,
+  "id": "honda/accord/2023-present-gen11",
+  "make": "honda",
+  "model": "accord",
+  "generation": {
+    "label": "11th generation, 2023–present (gas and Hybrid; refreshed for 2026)",
+    "yearStart": 2023,
+    "yearEnd": null
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Honda Accord Timeline and Milestones",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/releases/release-13f25e90cfe47cd58453f1f71003d7c7-honda-accord-timeline-and-milestones",
+      "reference": "Feb. 2, 2026: 11th-Generation Accord: 2023-Present; refreshed 2026 Accord",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2023 Honda Accord Press Kit",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/releases/2023-honda-accord-press-kit",
+      "reference": "Feb. 2023, Overview: 11th-generation Accord; turbocharged LX and EX; hybrid-powered Sport, EX-L, Sport-L and Touring",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Honda Accord Increases Class-Leading Value For Money With New LX Hybrid and Well-Equipped SE-L Models",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/releases/release-13ba6c2e3059d1e0065b1d398b0927e2-honda-accord-increases-class-leading-value-for-money-with-new-lx-hybrid-and-well-equipped-se-l-models-arriving-at-honda-dealers-today",
+      "reference": "Dec. 3, 2026: 2027 Accord on sale; 11th-generation Accord; turbocharged and Hybrid trims",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Honda Accord Specifications & Features",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13ba6c2e3059d1e0065b1d398b09719e-2027-honda-accord-specifications-features",
+      "reference": "Dec. 3, 2026: 2027 Accord, In-Line 4-Cylinder with Turbocharger or Two-Motor Hybrid System",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "2023-Present Honda Accord Hybrid Emergency Response Guide (Version 5)",
+      "publisher": "American Honda Motor Co., Inc.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG21319.pdf",
+      "reference": "Cover: 2023 - Present Honda Accord Hybrid, 4-door sedan hybrid electric vehicle",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "acc11-trunk-floor-spare",
+      "title": "Trunk floor well: compact spare tire and tool case (gas)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the trunk floor lid",
+        "Spare tire well"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire, trunk floor"
+      },
+      "brief": "Open the trunk floor lid.",
+      "summary": "Gas models carry a compact spare tire under the trunk floor lid, held by a wing bolt and spacer cone. The tool case, stored in the trunk, holds the jack, wheel nut wrench and jack handle bar.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk floor lid.",
+        "Light the well and look before reaching in.",
+        "Check that the wing bolt and spacer cone hold the spare, and that the tool case holds the jack and wrench.",
+        "Unscrew the wing bolt only if the spare must be lifted out to see under it."
+      ],
+      "normalIndicators": [
+        "Spare held by its wing bolt and spacer cone",
+        "Tool case with the jack, wheel nut wrench and jack handle bar"
+      ],
+      "anomalyIndicators": [
+        "Spare missing with the well filled",
+        "Floor lid that does not sit flat; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "Gas trims; Hybrid trims carry a tire repair kit instead"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda Accord Owner's Manual (online edition)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-15363.html",
+        "reference": "Handling the Unexpected: If a Tire Goes Flat (unpaginated)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-15337.html",
+          "reference": "Handling the Unexpected: Tools (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2626OMEN/enu/A30A2626OMEN.PDF",
+          "reference": "Tools, p. 299; If a Tire Goes Flat, pp. 303–304, 307",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Honda Accord Specifications & Features",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13ba6c2e3059d1e0065b1d398b09719e-2027-honda-accord-specifications-features",
+          "reference": "Dec. 3, 2026: Compact Spare Tire on LX, SE and SE-L; Tire Repair Kit on the five Hybrid trims",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "acc11-hybrid-trunk-underfloor",
+      "title": "Trunk under-floor storage and tire repair kit (Hybrid)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the trunk floor lid",
+        "Under-floor storage area"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
+      "brief": "Pull up the trunk floor lid. The tire repair kit is in a case.",
+      "summary": "Hybrid models have an under-floor storage area below the trunk floor lid. The temporary tire repair kit is in a case under the same lid; Honda's 2027 specifications list the kit, not a compact spare tire, for the Hybrid trims.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the trunk floor lid.",
+        "Light the under-floor storage area and look before reaching in.",
+        "Take the tire repair kit out of its case and check the space it leaves.",
+        "Put the kit back and check that the floor lid sits flat."
+      ],
+      "normalIndicators": [
+        "Tire repair kit in its case"
+      ],
+      "anomalyIndicators": [
+        "Kit missing with its space filled",
+        "Floor lid that does not sit flat; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-7768.html",
+        "reference": "Controls: Storage Items, Under-Floor Storage Area (unpaginated)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131241047-15363.html",
+          "reference": "Handling the Unexpected: If a Tire Goes Flat (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-7768.html",
+          "reference": "Controls: Storage Items, Under-Floor Storage Area (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131241047-15363.html",
+          "reference": "Handling the Unexpected: If a Tire Goes Flat (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2626OMEN/enu/A30B2626OMEN.PDF",
+          "reference": "Under-Floor Storage Area, p. 151; Taking out the Tire Repair Kit, p. 355",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Honda Accord Specifications & Features",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13ba6c2e3059d1e0065b1d398b09719e-2027-honda-accord-specifications-features",
+          "reference": "Dec. 3, 2026: Compact Spare Tire on LX, SE and SE-L; Tire Repair Kit on the five Hybrid trims",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "acc11-hybrid-battery-rear-seat",
+      "title": "Hybrid high-voltage battery and vent under the rear seats (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Underneath, high-voltage battery and vent"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Under the rear seats, with a vent under the seat cushion.",
+      "summary": "Honda's emergency response guide says the high-voltage battery is located under the rear seats and refers to a high-voltage battery vent under the rear seat cushion. The owner's manuals say not to cover the air intake: if it is obstructed, the high-voltage battery can become too hot.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say taking a high-voltage component apart can cause severe electrical shock, and not to touch the high-voltage battery and wiring (orange). Honda's guide says to always assume the battery contains stranded energy. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the rear seat of every Accord Hybrid as high voltage.",
+        "If the air intake is in view, light it and look only: do not put a hand, tool or probe into it.",
+        "Note anything covering or packed against the air intake.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Air intake uncovered and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Air intake cover missing, loose or with tool marks",
+        "Objects or material packed against the air intake"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2023-Present Honda Accord Hybrid Emergency Response Guide (Version 5)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG21319.pdf",
+        "reference": "High-Voltage Battery - Location, p. 8; 6. In Case of Fire (battery vent; stranded energy), p. 21",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/driving_i-mmd.html",
+          "reference": "SPORT HYBRID i-MMD: safety precautions, air intake (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-12517.html",
+          "reference": "Maintenance: Safety When Performing Maintenance (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2626OMEN/enu/A30B2626OMEN.PDF",
+          "reference": "High Voltage System: Safety Precautions (air intake), p. 19; Maintenance Safety, p. 313",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Honda Accord Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/releases/2023-honda-accord-press-kit",
+          "reference": "Feb. 2023, Powertrain: Intelligent Power Unit with the battery pack mounted under the rear seat",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "acc11-center-console",
+      "title": "Center console compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Push in the lock knob to open it.",
+      "summary": "Push in the lock knob to open the console compartment. An accessory power socket with its own cover is under the console lid.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push in the lock knob and open the console lid.",
+        "Light the compartment and look before reaching in.",
+        "Check the compartment floor and walls, and the cover of the power socket."
+      ],
+      "normalIndicators": [
+        "Accessory power socket with its cover"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda Accord Owner's Manual (online edition)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-7768.html",
+        "reference": "Controls: Storage Items, Console Compartment (unpaginated)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-488459.html",
+          "reference": "Other Interior Convenience Items: Accessory Power Socket, console compartment (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-7768.html",
+          "reference": "Controls: Storage Items, Console Compartment (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-495739.html",
+          "reference": "Other Interior Convenience Items: Accessory Power Socket, console compartment (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-7768.html",
+          "reference": "Controls: Storage Items, Console Compartment (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2626OMEN/enu/A30A2626OMEN.PDF",
+          "reference": "Center Console Box and Accessory Power Socket, pp. 134–135",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2626OMEN/enu/A30B2626OMEN.PDF",
+          "reference": "Center Console Box and Accessory Power Socket, pp. 145–146",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "acc11-glove-box",
+      "title": "Glove box (trunk main switch inside)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle. Locked? Use the built-in key.",
+      "summary": "Pull the handle to open the glove box. It locks with the built-in key on Hybrid models and on gas models that have the trunk main switch, which is in the glove box. The front passenger's knee airbag is stored under the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the front passenger's airbag is stored in the dashboard and the front passenger's knee airbag under the glove box, and not to attach accessories on or near a knee airbag.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box; if it is locked, use the built-in key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Leave the trunk main switch as found, and do not pry the dashboard or the knee airbag area under the glove box."
+      ],
+      "normalIndicators": [
+        "Trunk main switch inside (factory, if equipped)"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda Accord Owner's Manual (online edition)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-7768.html",
+        "reference": "Controls: Storage Items, Glove Box (unpaginated)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-28764.html",
+          "reference": "Controls: Trunk Main Switch, in the glove box (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-2625.html",
+          "reference": "Safe Driving: Airbag System Components (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-7768.html",
+          "reference": "Controls: Storage Items, Glove Box (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-2625.html",
+          "reference": "Safe Driving: Airbag System Components (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-7768.html",
+          "reference": "Controls: Storage Items, Glove Box (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2626OMEN/enu/A30A2626OMEN.PDF",
+          "reference": "Airbag System Components, p. 34; Knee Airbags, pp. 38–39; Trunk Main Switch, p. 81; Glove Box, p. 134",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2626OMEN/enu/A30B2626OMEN.PDF",
+          "reference": "Airbag System Components, p. 41; Knee Airbags, p. 45; Trunk Main Switch, p. 91; Glove Box, p. 145",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "acc11-driver-knee-airbag",
+      "title": "Driver's knee airbag under the steering column (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side",
+        "Under the steering column"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver knee airbag"
+      },
+      "brief": "Under the steering column. Look only.",
+      "summary": "The manuals say the driver's knee airbag is stored under the steering column and marked SRS AIRBAG. The interior fuse box is also under the dashboard.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach accessories on or near a knee airbag, and that the driver should not store items under the seat or behind their feet. Do not pry, strike or remove the panel under the steering column. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "From the footwell, light the area under the steering column and look only.",
+        "Note any object, bracket or wiring on or near the knee airbag cover.",
+        "Compare the fit of the lower panel with the trim around it; do not pry or pull it."
+      ],
+      "normalIndicators": [
+        "Cover marked SRS AIRBAG, with nothing attached to it"
+      ],
+      "anomalyIndicators": [
+        "Objects or accessories attached on or near the airbag cover",
+        "Lower panel loose, gapped or held with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda Accord Owner's Manual (online edition)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-373361.html",
+        "reference": "Safe Driving: Knee Airbags, Housing Locations (unpaginated)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-2625.html",
+          "reference": "Safe Driving: Airbag System Components (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16249.html",
+          "reference": "Fuses: Interior Fuse Box (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-351301.html",
+          "reference": "Safe Driving: Knee Airbags, Housing Locations (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16249.html",
+          "reference": "Fuses: Interior Fuse Box (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-2625.html",
+          "reference": "Safe Driving: Airbag System Components (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2626OMEN/enu/A30A2626OMEN.PDF",
+          "reference": "Airbag System Components, p. 34; Knee Airbags, pp. 38–39; Interior Fuse Box, p. 319",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2626OMEN/enu/A30B2626OMEN.PDF",
+          "reference": "Airbag System Components, p. 41; Knee Airbags, p. 45; Interior Fuse Box, p. 376",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "acc11-front-seatback-airbags",
+      "title": "Front seatbacks: side airbags in the outside edges (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Outside edge of each seatback"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Front side airbags"
+      },
+      "brief": "In the outside edge of each front seatback.",
+      "summary": "The manuals say the driver's and front passenger's side airbags are housed in the outside edge of the seatbacks, each marked SIDE AIRBAG.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach accessories on or near the side airbags, and not to cover or replace the front seat-back covers without consulting a dealer. Do not pry, cut or probe the seatback edges. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the outside edge and the back of each front seatback and look only.",
+        "Compare the covers and seams of the two seats.",
+        "Do not press, probe or cut the outside edges."
+      ],
+      "normalIndicators": [
+        "SIDE AIRBAG mark on each front seatback"
+      ],
+      "anomalyIndicators": [
+        "Seatback cover replaced, cut, re-sewn or glued",
+        "Accessories attached on or near the outside edge"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda Accord Owner's Manual (online edition)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-2829.html",
+        "reference": "Safe Driving: Side Airbags, Housing Locations: driver's and passenger's seatbacks (unpaginated)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-2829.html",
+          "reference": "Safe Driving: Side Airbags, Housing Locations: driver's and passenger's seatbacks (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-2625.html",
+          "reference": "Safe Driving: Airbag System Components (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-2625.html",
+          "reference": "Safe Driving: Airbag System Components (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2626OMEN/enu/A30A2626OMEN.PDF",
+          "reference": "Airbag System Components, p. 34; Side Airbags, pp. 40–41",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2626OMEN/enu/A30B2626OMEN.PDF",
+          "reference": "Airbag System Components, p. 41; Side Airbags, pp. 47–48",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "acc11-side-curtain-airbags",
+      "title": "Roof edge and pillars: side curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front and rear pillars",
+        "Ceiling above the side windows"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "Side curtain airbags"
+      },
+      "brief": "In the ceiling above the side windows, on both sides.",
+      "summary": "The manuals say the side curtain airbags are stored in the ceiling, above the side windows on both sides of the vehicle. The front and rear pillars are marked SIDE CURTAIN AIRBAG.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach any objects to the side windows or roof pillars, because they can interfere with the side curtain airbags. Do not pry or pull the pillar trim or the edge of the headliner. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the front and rear pillars and the ceiling above the side windows and look only.",
+        "Compare the fit of the trim on the two sides.",
+        "Do not pry or pull the trim."
+      ],
+      "normalIndicators": [
+        "Front and rear pillars marked SIDE CURTAIN AIRBAG"
+      ],
+      "anomalyIndicators": [
+        "Pillar trim or headliner edge loose, cut or glued",
+        "Objects attached to a pillar or side window"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda Accord Owner's Manual (online edition)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-2933.html",
+        "reference": "Safe Driving: Side Curtain Airbags, Housing Locations (unpaginated)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-2625.html",
+          "reference": "Safe Driving: Airbag System Components, marked pillars (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-2933.html",
+          "reference": "Safe Driving: Side Curtain Airbags, Housing Locations (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-2625.html",
+          "reference": "Safe Driving: Airbag System Components, marked pillars (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2525IOM/enu/details/131244047-2625.html",
+          "reference": "Safe Driving: Airbag System Components, marked pillars (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-2625.html",
+          "reference": "Safe Driving: Airbag System Components, marked pillars (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2626OMEN/enu/A30A2626OMEN.PDF",
+          "reference": "Airbag System Components (marked pillars), p. 34; Side Curtain Airbags, p. 42",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2626OMEN/enu/A30B2626OMEN.PDF",
+          "reference": "Airbag System Components (marked pillars), p. 41; Side Curtain Airbags, p. 49",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "acc11-rear-seatback-fold",
+      "title": "Fold-down rear seatback and opening to the trunk",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Fold-down seatback and trunk opening"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Fold-down rear seatback"
+      },
+      "brief": "Pull the release lever in the trunk, then fold the seatback down.",
+      "summary": "The rear seatback folds down to carry bulkier items in the trunk. The center shoulder belt comes out of its guide first, and a release lever in the trunk releases the lock. The rear side airbags are housed next to the outer rear seating positions.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals house the rear side airbags next to the outer rear seating positions and say not to attach accessories on or near the side airbags. On the Hybrid, the high-voltage battery is under the rear seats (see its card): leave the seat cushion in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Take the center shoulder belt out of its guide.",
+        "Pull the release lever in the trunk, then fold the seatback down.",
+        "Light the opening and look before reaching in; do not probe next to the outer rear seating positions.",
+        "Push the seatback firmly back until it locks, with the shoulder belts in front of it."
+      ],
+      "normalIndicators": [
+        "Seatback locks when pushed back"
+      ],
+      "anomalyIndicators": [
+        "Seatback that will not lock or sits out of line",
+        "Seatback rear panel loose or with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda Accord Owner's Manual (online edition)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-7600.html",
+        "reference": "Controls: Rear Seats, Folding Down the Rear Seat(s) (unpaginated)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-2829.html",
+          "reference": "Safe Driving: Side Airbags, Housing Locations (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-356898.html",
+          "reference": "Controls: Rear Seats, Folding Down the Rear Seats (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-2829.html",
+          "reference": "Safe Driving: Side Airbags, Housing Locations (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2626OMEN/enu/A30A2626OMEN.PDF",
+          "reference": "Side Airbags, pp. 40–41; Folding down the rear seat(s), pp. 67–68",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2626OMEN/enu/A30B2626OMEN.PDF",
+          "reference": "Side Airbags, pp. 47–48; Folding down the rear seats, pp. 74–75",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2023-Present Honda Accord Hybrid Emergency Response Guide (Version 5)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG21319.pdf",
+          "reference": "High-Voltage Battery - Location, p. 8",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "acc11-engine-bay-12v-battery",
+      "title": "12-volt battery and fuse box under the hood (gas)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "12-volt battery and fuse box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12V battery, under hood"
+      },
+      "brief": "Under the hood, with a fuse box near it.",
+      "summary": "On gas models the manuals show the battery among the maintenance items under the hood, and place the engine compartment fuse box near the battery.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say hot parts can burn you, and to let the engine and exhaust system cool thoroughly before touching vehicle parts. They also say the battery gives off explosive hydrogen gas and that a spark can cause it to explode: keep metal tools off its terminals.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Let the engine and exhaust system cool, then open the hood as the owner's manual describes.",
+        "Light the battery, the fuse box and the space around them and look before reaching in.",
+        "Do not touch the battery terminals."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring, tape or devices near the battery or fuse box",
+        "Containers or packed material around the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Honda Accord Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2626OMEN/enu/A30A2626OMEN.PDF",
+        "reference": "Maintenance Safety, p. 262; Maintenance Items Under the Hood, p. 269; Checking the 12-Volt Battery, p. 292; Engine Compartment Fuse Box, p. 317",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-16249.html",
+          "reference": "Fuses: Engine Compartment Fuse Box (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-12517.html",
+          "reference": "Maintenance: Safety When Performing Maintenance (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30A2323IOM/enu/details/131244047-14991.html",
+          "reference": "Maintenance: Checking the Battery (unpaginated)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "acc11-hybrid-engine-bay-hv",
+      "title": "Hybrid engine compartment: orange cables and 12-volt battery (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Engine compartment"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "Orange high-voltage cables run through the engine compartment.",
+      "summary": "Honda's emergency response guide says the Accord Hybrid can be identified by the orange cables throughout the engine compartment. The owner's manuals show the 12-volt battery under the hood, with the engine compartment fuse box near it. The 2023 press kit places the hybrid system's Power Control Unit under the hood.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The owner's manuals say not to touch the high-voltage battery and wiring (orange), and that hot parts can burn you. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look with a light only; do not touch orange cables or the 12-volt battery terminals.",
+        "Note any non-factory wiring, tape or devices.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or taped",
+        "Non-factory wiring or containers in the engine compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2023-Present Honda Accord Hybrid Emergency Response Guide (Version 5)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG21319.pdf",
+        "reference": "1. Identification / Recognition, p. 4",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-16249.html",
+          "reference": "Fuses: Engine Compartment Fuse Box (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-12517.html",
+          "reference": "Maintenance: Safety When Performing Maintenance (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2525IOM/enu/details/131245047-12517.html",
+          "reference": "Maintenance: Safety When Performing Maintenance (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2626OMEN/enu/A30B2626OMEN.PDF",
+          "reference": "Maintenance Safety, p. 313; Maintenance Items Under the Hood, p. 320; Engine Compartment Fuse Box, p. 374",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Honda Accord Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/releases/2023-honda-accord-press-kit",
+          "reference": "Feb. 2023, Powertrain: Power Control Unit housed under the hood",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "acc11-hybrid-underbody-cables",
+      "title": "Orange high-voltage cables under the vehicle (Hybrid, look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the vehicle",
+        "Orange high-voltage cables"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "Orange cables, underbody"
+      },
+      "brief": "Orange cables run under the vehicle. Look only.",
+      "summary": "Honda's emergency response guide says the Accord Hybrid can be identified by the orange cables throughout the engine compartment and under the vehicle.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Honda's guide says exposed parts of damaged orange high-voltage cables or covers should never be touched. The owner's manual says not to touch the high-voltage battery and wiring (orange). Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the underbody of every Accord Hybrid as high voltage.",
+        "Look at the underside from a distance with a light; do not touch orange cables or their covers.",
+        "Note any cable or cover that is cut, re-routed or has tool marks.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Underbody covers with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2023-Present Honda Accord Hybrid Emergency Response Guide (Version 5)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/web/AEG21319.pdf",
+        "reference": "1. Identification / Recognition, p. 4; 8. Towing / Transportation / Storage (damaged orange cables), p. 24",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Honda Accord Hybrid Owner's Manual (online edition)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2323IOM/enu/details/131245047-12517.html",
+          "reference": "Maintenance: Safety When Performing Maintenance (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda Accord Hybrid Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A30B2626OMEN/enu/A30B2626OMEN.PDF",
+          "reference": "Maintenance Safety (do not touch orange wiring), p. 313",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
