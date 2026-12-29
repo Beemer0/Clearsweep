@@ -1,0 +1,989 @@
+{
+  "schemaVersion": 3,
+  "id": "gm-express-savana-2003",
+  "name": "Chevrolet Express and GMC Savana (2003–present)",
+  "description": "Voids common to the Chevrolet Express and GMC Savana from the 2003 model year. GM's body builder manuals cover both vans under one code, GMT 610; each void is documented in the owner's manuals or body builder manuals for the years it applies to.",
+  "bodyTypes": [
+    "cargo_van"
+  ],
+  "voids": [
+    {
+      "id": "gmvan-front-storage",
+      "title": "Front storage compartment by the floor",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Center extension, by the floor",
+        "Front storage compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Front storage, by the floor"
+      },
+      "brief": "Pull up on the latch. On a 2003, press down on the inside part of the handle.",
+      "summary": "A closed compartment at the center of the instrument panel extension, by the floor. The 2003 manuals say to press down on the inside portion of the handle, and it opens by itself. The 2010, 2015 and 2027 manuals say to pull up on the latch, and list the compartment as fitted to some vans only.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the compartment: pull up on the latch, or on a 2003 press down on the inside portion of the handle.",
+        "Light the space and look before reaching in.",
+        "Check the floor and back wall by sight.",
+        "Close it and check that the door latches."
+      ],
+      "normalIndicators": [
+        "Door closes flush and latches by hand"
+      ],
+      "anomalyIndicators": [
+        "Bin looks shallower than its opening suggests",
+        "Tool marks or non-factory fasteners in or around the compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (from the 2010 manual on)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2003 Chevrolet Express Owner Manual",
+        "publisher": "General Motors Corporation",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03ExpVan.pdf",
+        "reference": "Storage Areas, p. 2-36",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2003 GMC Savana Owner Manual",
+          "publisher": "General Motors Corporation",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03Svan.pdf",
+          "reference": "Storage Areas, p. 2-36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Chevrolet Express Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2010/2k10express.pdf",
+          "reference": "Storage Areas, p. 3-44",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 GMC Savana Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2015/2k15savana3rdPrint.pdf",
+          "reference": "Front Storage, p. 4-1",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Express Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/express/27_CHEV_Express_OM_en_US_U_86403342B_2026NOV19_2P.pdf",
+          "reference": "Front Storage, p. 64",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Savana Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/savana/27_GMC_Savana_OM_en_US_U_86403341B_2026NOV19_2P.pdf",
+          "reference": "Front Storage, p. 64",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "gmvan-front-door-storage",
+      "title": "Front door storage",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front doors",
+        "Inside of each door",
+        "Storage compartment"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "side": "both",
+        "label": "Front door storage"
+      },
+      "brief": "On the inside of each front door, if the van has it.",
+      "summary": "The manuals say there may be storage compartments on the inside of each front door.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open each front door.",
+        "Light the storage and look before reaching in.",
+        "Check that the door panel around it is even and tight."
+      ],
+      "anomalyIndicators": [
+        "Door panel loose or uneven around the storage",
+        "Tool marks or non-factory fasteners on the panel"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2003 Chevrolet Express Owner Manual",
+        "publisher": "General Motors Corporation",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03ExpVan.pdf",
+        "reference": "Storage Areas, p. 2-36",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2003 GMC Savana Owner Manual",
+          "publisher": "General Motors Corporation",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03Svan.pdf",
+          "reference": "Storage Areas, p. 2-36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Chevrolet Express Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2010/2k10express.pdf",
+          "reference": "Storage Areas, p. 3-44",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 GMC Savana Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2015/2k15savana3rdPrint.pdf",
+          "reference": "Front Storage, p. 4-1",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Express Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/express/27_CHEV_Express_OM_en_US_U_86403342B_2026NOV19_2P.pdf",
+          "reference": "Front Storage, p. 64",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Savana Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/savana/27_GMC_Savana_OM_en_US_U_86403341B_2026NOV19_2P.pdf",
+          "reference": "Front Storage, p. 64",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "gmvan-jack-and-tools",
+      "title": "Jack and tools at the rear, passenger side",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear of the van",
+        "Passenger side",
+        "Jack and tools on a mounting bracket"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "Jack and tools"
+      },
+      "brief": "Passenger side rear corner. On a 15-passenger van, on the rear floor.",
+      "summary": "On cargo and passenger vans, the tire-changing equipment is in the passenger side rear corner. On vans with 15-passenger seating, it is secured on the rear floor on the passenger side. A retaining wing bolt holds it to a mounting bracket. The 2027 manuals also mention a jack cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find the jack and tools in the passenger side rear corner, or on the rear floor on a 15-passenger van.",
+        "Light the space and look before reaching in; check around and behind the equipment.",
+        "Check that the wing bolt holds the equipment to its bracket, and that any cover is back in place."
+      ],
+      "normalIndicators": [
+        "Jack and tools held to the bracket by the wing bolt"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing, or moved to make room",
+        "Cover loose, or held by non-factory fasteners",
+        "Tape, adhesive or added panels in the corner"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2003 Chevrolet Express Owner Manual",
+        "publisher": "General Motors Corporation",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03ExpVan.pdf",
+        "reference": "Removing the Spare Tire and Tools, p. 5-66",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2003 GMC Savana Owner Manual",
+          "publisher": "General Motors Corporation",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03Svan.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 5-67",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Chevrolet Express Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2010/2k10express.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 6-87",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 GMC Savana Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2015/2k15savana3rdPrint.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 10-66",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Express Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/express/27_CHEV_Express_OM_en_US_U_86403342B_2026NOV19_2P.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 203; Storing a Flat or Spare Tire and Tools, p. 211",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Savana Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/savana/27_GMC_Savana_OM_en_US_U_86403341B_2026NOV19_2P.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 203; Storing a Flat or Spare Tire and Tools, p. 211",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "gmvan-underbody-spare",
+      "title": "Spare tire under the rear of the van",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear of the van",
+        "Spare tire on its hoist cable"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "Under the rear of the van, held by a hoist cable.",
+      "summary": "The spare tire is mounted under the rear of the van and is raised and lowered on a hoist cable. The 2027 manuals say the hoist is worked through a hole in the rear floor panel above the bumper. For a van completed from a cab and chassis, they point to the body supplier's information instead.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "The manuals warn that getting under a lifted vehicle is dangerous without the right safety equipment and training. Look from the ground, with the van on its wheels.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its cable from the ground with a light.",
+        "Use a mirror to see the top of the wheel.",
+        "Check that the spare sits tight against its mount."
+      ],
+      "normalIndicators": [
+        "Spare held tight, cable in place"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low or tilted",
+        "Non-factory straps, brackets or fasteners at the hoist",
+        "Objects inside or on top of the wheel"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "trimNote": "Vans with a spare tire"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2003 Chevrolet Express Owner Manual",
+        "publisher": "General Motors Corporation",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03ExpVan.pdf",
+        "reference": "Removing the Spare Tire and Tools, p. 5-67",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2003 GMC Savana Owner Manual",
+          "publisher": "General Motors Corporation",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03Svan.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 5-68",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Chevrolet Express Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2010/2k10express.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 6-88",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 GMC Savana Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2015/2k15savana3rdPrint.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 10-67",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Express Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/express/27_CHEV_Express_OM_en_US_U_86403342B_2026NOV19_2P.pdf",
+          "reference": "If a Tire Goes Flat, p. 202; Removing the Spare Tire and Tools, pp. 204–205",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Savana Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/savana/27_GMC_Savana_OM_en_US_U_86403341B_2026NOV19_2P.pdf",
+          "reference": "If a Tire Goes Flat, p. 202; Removing the Spare Tire and Tools, pp. 204–205",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "gmvan-under-seat-fuse-block",
+      "title": "Fuse block under the driver seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Under the driver seat",
+        "Floor console fuse block"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "driver",
+        "label": "Fuse block, under seat"
+      },
+      "brief": "Under the driver seat, where the airbag control module also is.",
+      "summary": "The manuals call it the floor console fuse block and place it under the driver seat. GM's body builder manuals place the airbag system's sensing and diagnostic module under the driver seat too.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The airbag control module is under the same seat. Do not move, unplug or probe anything there. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the space under the driver seat and look before reaching.",
+        "Use a mirror to see behind the fuse block.",
+        "Leave the fuses, wiring and modules alone."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wires or taps at the fuse block",
+        "Objects packed around the fuse block or the module"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2003 Chevrolet Express Owner Manual",
+        "publisher": "General Motors Corporation",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03ExpVan.pdf",
+        "reference": "Floor Console Fuse Block, p. 5-92",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2003 GMC Savana Owner Manual",
+          "publisher": "General Motors Corporation",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03Svan.pdf",
+          "reference": "Floor Console Fuse Block, p. 5-92",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Chevrolet Express Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2010/2k10express.pdf",
+          "reference": "Floor Console Fuse Block, p. 6-111",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 GMC Savana Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2015/2k15savana3rdPrint.pdf",
+          "reference": "Floor Console Fuse Block, p. 10-39",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Express Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/express/27_CHEV_Express_OM_en_US_U_86403342B_2026NOV19_2P.pdf",
+          "reference": "Floor Console Fuse Block, p. 183",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Savana Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/savana/27_GMC_Savana_OM_en_US_U_86403341B_2026NOV19_2P.pdf",
+          "reference": "Floor Console Fuse Block, p. 183",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "G/H Van (GMT 610) 2003 body builder manual",
+          "publisher": "General Motors (GM Upfitter)",
+          "url": "https://www.gmupfitter.com/wp-content/uploads/2021/05/2003_LD_GHVan.pdf",
+          "reference": "Section 0, General Information: Sensing and Diagnostic Module, p. 1",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "2027 GMT610 body builder manual (revised August 2026)",
+          "publisher": "General Motors (GM Upfitter)",
+          "url": "https://www.gmupfitter.com/wp-content/uploads/2026/09/MY2027-GMT610-BBM-Converted_1-9.16.26.pdf",
+          "reference": "Section 0, General Information: welding precautions, p. 6",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "gmvan-roof-rail-airbags",
+      "title": "Roof-rail airbags above the side windows (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Ceiling above the side windows, both sides",
+        "Roof-rail airbags"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Roof-rail airbags"
+      },
+      "brief": "In the ceiling above the side windows, if the van has them.",
+      "summary": "On vans that have them, the roof-rail airbags are in the ceiling above the side windows, on the driver and passenger sides. The 2027 manuals add that seat-mounted side airbags, if fitted, are in the sides of the front seatbacks closest to the door.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry or probe the headliner edge or the seatbacks. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the ceiling above the side windows with a light.",
+        "Look at the door side of each front seatback.",
+        "Do not pry or probe the headliner or the seatbacks."
+      ],
+      "normalIndicators": [
+        "Headliner edge and seatback covers even and undamaged"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or sagging headliner edge",
+        "Cut or re-stitched seatback covers"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2010,
+          "end": 2027
+        },
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2010 Chevrolet Express Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2010/2k10express.pdf",
+        "reference": "Where Are the Airbags?, p. 2-64",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 GMC Savana Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2015/2k15savana3rdPrint.pdf",
+          "reference": "Where Are the Airbags?, p. 3-19",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Express Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/express/27_CHEV_Express_OM_en_US_U_86403342B_2026NOV19_2P.pdf",
+          "reference": "Where Are the Airbags?, p. 38",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Savana Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/savana/27_GMC_Savana_OM_en_US_U_86403341B_2026NOV19_2P.pdf",
+          "reference": "Where Are the Airbags?, p. 38",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "gmvan-engine-fuse-block",
+      "title": "Fuse block in the engine compartment",
+      "zone": "engine_bay_firewall",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Under the hood",
+        "Driver side",
+        "Engine compartment fuse block"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "driver",
+        "label": "Fuse block, under hood"
+      },
+      "brief": "Under the hood, on the driver side.",
+      "summary": "The manuals place this fuse block in the engine compartment on the driver side of the van.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "Turn the engine off before opening the hood. The manuals say parts under the hood can get hot, and not to touch them until they have cooled.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the engine off and cool, open the hood and find the fuse block on the driver side.",
+        "Look around it with a light; leave the fuses and wiring alone.",
+        "Check that its cover sits flat."
+      ],
+      "anomalyIndicators": [
+        "Cover loose or missing",
+        "Non-factory wires or taps at the fuse block"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2003 Chevrolet Express Owner Manual",
+        "publisher": "General Motors Corporation",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03ExpVan.pdf",
+        "reference": "Engine Compartment Fuse Block, p. 5-94",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2003 GMC Savana Owner Manual",
+          "publisher": "General Motors Corporation",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03Svan.pdf",
+          "reference": "Engine Compartment Fuse Block, p. 5-94",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Chevrolet Express Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2010/2k10express.pdf",
+          "reference": "Engine Compartment Fuse Block, p. 6-112",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 GMC Savana Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2015/2k15savana3rdPrint.pdf",
+          "reference": "Engine Compartment Fuse Block, p. 10-36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Express Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/express/27_CHEV_Express_OM_en_US_U_86403342B_2026NOV19_2P.pdf",
+          "reference": "Hood, p. 154; Engine Compartment Fuse Block, p. 178",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Savana Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/savana/27_GMC_Savana_OM_en_US_U_86403341B_2026NOV19_2P.pdf",
+          "reference": "Hood, p. 154; Engine Compartment Fuse Block, p. 178",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "gmvan-engine-air-filter",
+      "title": "Engine air filter housing",
+      "zone": "engine_bay_firewall",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Under the hood",
+        "Engine air cleaner/filter housing"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine air filter housing"
+      },
+      "brief": "Near the center on 2003 to 2015 vans; front, driver side on a 2027.",
+      "summary": "A closed housing that holds the engine air filter. The 2003, 2010 and 2015 manuals place it near the center of the engine compartment, with a cover held by retainer clips. The 2027 manuals place it at the front of the engine compartment, on the driver side.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say parts under the hood can get hot, and not to start or run the engine with the filter housing open.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the engine off and cool, open the hood and find the housing.",
+        "Check that the cover is seated and its clips or fasteners are in place.",
+        "If it is opened, look inside with a light, keep dirt out, and close it fully before the engine is started."
+      ],
+      "normalIndicators": [
+        "Cover seated evenly, filter fits its housing"
+      ],
+      "anomalyIndicators": [
+        "Cover not seated, or clips missing",
+        "Anything in the housing besides the filter"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2003 Chevrolet Express Owner Manual",
+        "publisher": "General Motors Corporation",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03ExpVan.pdf",
+        "reference": "Engine Air Cleaner/Filter, p. 5-18",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2003 GMC Savana Owner Manual",
+          "publisher": "General Motors Corporation",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03Svan.pdf",
+          "reference": "Engine Air Cleaner/Filter, p. 5-18",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Chevrolet Express Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2010/2k10express.pdf",
+          "reference": "Engine Air Cleaner/Filter, p. 6-20",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 GMC Savana Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2015/2k15savana3rdPrint.pdf",
+          "reference": "Engine Air Cleaner/Filter, pp. 10-13 to 10-14",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Express Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/express/27_CHEV_Express_OM_en_US_U_86403342B_2026NOV19_2P.pdf",
+          "reference": "Hood, p. 154; Engine Air Cleaner/Filter, p. 162",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Savana Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/savana/27_GMC_Savana_OM_en_US_U_86403341B_2026NOV19_2P.pdf",
+          "reference": "Hood, p. 154; Engine Air Cleaner/Filter, p. 162",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "gmvan-battery-under-hood",
+      "title": "Battery under the hood (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery, under hood"
+      },
+      "brief": "Under the hood. The manual's overview labels it.",
+      "summary": "The manuals' engine compartment overviews label the battery.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The 2027 manuals warn that batteries have acid that can burn you and gas that can explode, and that parts under the hood can get hot. Look only: do not touch the battery or its cables.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the engine off and cool, open the hood and find the battery using the manual's overview.",
+        "Look only: leave the battery and its cables alone.",
+        "Note any wiring or objects around it that look non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery",
+        "Objects packed around the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2003 Chevrolet Express Owner Manual",
+        "publisher": "General Motors Corporation",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03ExpVan.pdf",
+        "reference": "Engine Compartment Overview, pp. 5-12 to 5-13",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2003 GMC Savana Owner Manual",
+          "publisher": "General Motors Corporation",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2003/2k03Svan.pdf",
+          "reference": "Engine Compartment Overview, pp. 5-12 to 5-13",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Chevrolet Express Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2010/2k10express.pdf",
+          "reference": "Engine Compartment Overview, pp. 6-14 to 6-15",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Express Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/express/27_CHEV_Express_OM_en_US_U_86403342B_2026NOV19_2P.pdf",
+          "reference": "Hood, p. 154; Engine Compartment Overview, pp. 156–157; Vehicle Storage, p. 171",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Savana Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/savana/27_GMC_Savana_OM_en_US_U_86403341B_2026NOV19_2P.pdf",
+          "reference": "Hood, p. 154; Engine Compartment Overview, pp. 156–157; Vehicle Storage, p. 171",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "gmvan-auxiliary-battery",
+      "title": "Second battery on the frame rail (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Frame rail, between the axles",
+        "Auxiliary battery in its tray"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "Second battery, underneath"
+      },
+      "brief": "In a tray on the frame rail, on vans with a second battery.",
+      "summary": "GM's 2027 electrical manual puts the auxiliary battery under the vehicle, in a tray bolted to the frame rail. The 2013 body builder manual draws the second battery between the axles and says vans with a diesel engine need two.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Batteries have acid that can burn you and gas that can explode. Look only, from the ground with the van on its wheels: do not touch the battery, its tray or its cables.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the frame rail between the axles from the ground with a light.",
+        "Look only: leave the battery, tray and cables alone.",
+        "Note any box or bracket on the frame that does not look like the battery tray."
+      ],
+      "normalIndicators": [
+        "Battery seated in its tray, tray tight on the frame rail"
+      ],
+      "anomalyIndicators": [
+        "Non-factory box, straps or brackets on the frame rail",
+        "Non-factory wiring at the battery"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2013,
+          "end": 2027
+        },
+        "trimNote": "Vans with a second battery"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "2027 Express, Savana Electrical Body Builder Manual",
+        "publisher": "General Motors (GM Upfitter)",
+        "url": "https://www.gmupfitter.com/wp-content/uploads/2026/10/Express-Savana-Electrical-Body-Builder-Manual-Service-Manual-2027_en_US-1.pdf",
+        "reference": "Auxiliary Battery and Tray Replacement, pp. 3-88 to 3-90",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "G/H Van 2013 body builder manual",
+          "publisher": "General Motors (GM Upfitter)",
+          "url": "https://www.gmupfitter.com/wp-content/uploads/2021/07/2013_GH_Van_060116b.pdf",
+          "reference": "Battery Box Locations, Dual, required with diesel engine (drawings), pp. 65–66",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "2027 GMT610 body builder manual (revised August 2026)",
+          "publisher": "General Motors (GM Upfitter)",
+          "url": "https://www.gmupfitter.com/wp-content/uploads/2026/09/MY2027-GMT610-BBM-Converted_1-9.16.26.pdf",
+          "reference": "Battery Box Locations, Dual (drawing), p. 61",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Express Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/chevrolet/express/27_CHEV_Express_OM_en_US_U_86403342B_2026NOV19_2P.pdf",
+          "reference": "Vehicle Storage, p. 171",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Savana Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/savana/27_GMC_Savana_OM_en_US_U_86403341B_2026NOV19_2P.pdf",
+          "reference": "Vehicle Storage, p. 171",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "gmvan-natural-gas-tanks",
+      "title": "Natural gas tanks, cargo area and underbody (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cargo area",
+        "Driver side, just inboard of the wheel well",
+        "Fuel tank behind its shield"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Natural gas tank"
+      },
+      "brief": "Four-tank natural gas vans have one tank here. The others are under the van.",
+      "summary": "Some vans run on compressed natural gas (CNG). Their fuel tanks are under the vehicle; vans with the four-tank system have one more in the cargo area, on the driver side just inboard of the wheel well, behind a shield. A blue diamond-shaped CNG label is on the right rear cargo door.",
+      "safetyHazards": [
+        "fuel_lines"
+      ],
+      "safetyNote": "The gas is stored under high pressure and is highly explosive. The supplement says not to modify, tamper with or perforate the tank shield. If you smell gas or hear hissing, keep heat, sparks and flame away.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look for the blue diamond-shaped CNG label on the right rear cargo door.",
+        "Look at the tank shield from the cargo area with a light. Do not open, drill or probe it.",
+        "Look at the tanks under the van from the ground."
+      ],
+      "normalIndicators": [
+        "Shield intact and tight, CNG label in place"
+      ],
+      "anomalyIndicators": [
+        "Holes, cuts or non-factory fasteners in the shield",
+        "A tank or shield in the cargo area with no CNG label on the van"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2013,
+          "end": 2016
+        },
+        "trimNote": "Natural gas (CNG) vans"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 Express/Savana CNG Compressed Natural Gas Supplement",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2015/2k15cngsupp1stPrint4254934501034828145.pdf",
+        "reference": "Fuel, p. 9-2; Filling the Tank, p. 9-3; Fuel System Leak, p. 9-7; Fuel System Components, p. 10-3",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "G/H Van 2013 body builder manual",
+          "publisher": "General Motors (GM Upfitter)",
+          "url": "https://www.gmupfitter.com/wp-content/uploads/2021/07/2013_GH_Van_060116b.pdf",
+          "reference": "Fuel Tanks, CNG, 3 and 4 Tank System (drawing with interior tank shield), p. 75",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2016 Chevrolet Express Cargo",
+          "publisher": "General Motors (Chevrolet Pressroom)",
+          "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/chevrolet/express-cargo-van/2016.html",
+          "reference": "Compressed natural gas: three-tank (UFM) and four-tank (UFP) systems",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}

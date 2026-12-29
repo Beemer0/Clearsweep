@@ -23,6 +23,7 @@ const WRANGLER_JK = "vehicle:jeep/wrangler-jk/2007-2018-jk";
 const CIVIC_GEN10 = "vehicle:honda/civic/2016-2021-gen10";
 const CIVIC_GEN11 = "vehicle:honda/civic/2022-present-gen11";
 const TRANSIT_NA = "vehicle:ford/transit/2015-present-north-america";
+const EXPRESS_GMT610 = "vehicle:chevrolet/express/2003-present-gmt610";
 const SPRINTER_GEN3 = "vehicle:mercedes-benz/sprinter/2019-2025-gen3";
 const CAMRY_GEN8 = "vehicle:toyota/camry/2018-2024-gen8";
 const CAMRY_GEN9 = "vehicle:toyota/camry/2025-present-gen9";
@@ -136,7 +137,8 @@ describe("alias search", () => {
     ["crossover", "baseline:suv"],
     ["phev", "baseline:ev_hybrid"],
     ["burban", SUBURBAN_2021],
-    ["express van", "model:chevrolet/express"],
+    ["express van", EXPRESS_GMT610],
+    ["chevy express", EXPRESS_GMT610],
     ["silverado 2500", SILVERADO_HD_2020],
     ["silverado 3500", SILVERADO_HD_2020],
     ["t&c", TOWN_COUNTRY_GEN5],
@@ -183,7 +185,7 @@ describe("alias search", () => {
 describe("everyday queries", () => {
   it.each([
     ["2019 elantra", "model:hyundai/elantra", "sedan"],
-    ["chevy express", "model:chevrolet/express", "cargo_van"],
+    ["promaster city", "model:ram/promaster-city", "cargo_van"],
     ["jeep compass", "model:jeep/compass", "suv"],
     ["tesla model s", "model:tesla/model-s", "sedan"],
     // Discontinued models still common on the road.
