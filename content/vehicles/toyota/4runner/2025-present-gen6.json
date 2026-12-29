@@ -1,0 +1,1077 @@
+{
+  "schemaVersion": 3,
+  "id": "toyota/4runner/2025-present-gen6",
+  "make": "toyota",
+  "model": "4runner",
+  "generation": {
+    "label": "6th generation, 2025–present (gas and i-FORCE MAX hybrid)",
+    "yearStart": 2025,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2025 Toyota 4Runner Refines Adventure Ready Heritage",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2025-toyota-4runner-refines-adventure-ready-heritage/",
+      "reference": "April 9, 2024: the all-new 2025 4Runner, the sixth-generation model; gas i-FORCE and i-FORCE MAX hybrid",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "The 2027 Toyota 4Runner: Legendary Capability, Refined for the Road Ahead",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/the-2027-toyota-4runner-legendary-capability-refined-for-the-road-ahead/",
+      "reference": "Nov. 25, 2026: the 2027 4Runner builds on the current generation; i-FORCE and i-FORCE MAX; available third-row seating",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Toyota 4Runner rescue sheet (T-ERG-122-D)",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-122-D/pdf/T-ERG-122-D.pdf?sisuffix=ff&locale=en",
+      "reference": "p. 1: Toyota 4Runner, 5 seats or 7 seats, MY: 2025 - Present",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Toyota 4Runner HV rescue sheet (T-ERG-124-D)",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-124-D/pdf/T-ERG-124-D.pdf?sisuffix=ff&locale=en",
+      "reference": "p. 1: Toyota 4Runner HV, 5 seats, MY: 2025 - present",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "4r6-hybrid-hv-battery-cargo-floor",
+      "title": "Hybrid battery at the rear seat and cargo floor (Hybrid; look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Luggage compartment",
+        "Cargo floor behind the rear seat",
+        "Underneath: hybrid battery"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "The drawings show it in the cargo floor, behind the rear seat.",
+      "summary": "The system drawing in the 4Runner HV manuals and the drawing in Toyota's rescue sheet show the hybrid battery (traction battery) in the cargo floor, behind the rear seat. The manuals' text also says sounds may be heard from it under the rear seats, and puts the service plug access hole behind the right side of the rear seat. Toyota's release and rescue sheet describe a nickel-metal hydride battery.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch, disassemble, remove or replace the high-voltage parts, cables or their connectors, and never to try to open the service plug access hole. Toyota's rescue sheet says never to breach or remove the battery assembly cover, and that lack of engine noise does not mean the vehicle is off. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the cargo floor and the space under and behind the rear seat of every 4Runner HV as high voltage.",
+        "Light the floor and its edges and inspect by looking only.",
+        "Do not lift, pry or probe the fixed floor panels, and do not touch orange cables or connectors.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Fixed floor panels seated evenly"
+      ],
+      "anomalyIndicators": [
+        "Tool marks, gaps or non-factory fasteners at the floor panels",
+        "Non-factory wiring at the floor edges"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 4Runner HV Owner's Manual for USA and Canada Only (OM35B86U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B86U/pdf/OM35B86U.pdf",
+        "reference": "Hybrid system, pp. 71, 74; System components, p. 73 (drawing, item C)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2026 from June 2026 Prod. Owner's Manual USA and Canada Only (OM35C29U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C29U/pdf/OM35C29U.pdf",
+          "reference": "Hybrid system, pp. 74, 77; System components, p. 76 (drawing)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2027 Owner's Manual USA and Canada Only (OM35B80U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B80U/pdf/OM35B80U.pdf",
+          "reference": "Hybrid system, pp. 76, 79; System components, p. 78 (drawing)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota 4Runner HV rescue sheet (T-ERG-124-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-124-D/pdf/T-ERG-124-D.pdf?sisuffix=ff&locale=en",
+          "reference": "MY 2025 - present, p. 1 drawing: battery pack, high-voltage; p. 2: nickel metal hydride battery, silent vehicle; p. 4: never breach the battery assembly cover",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2025 Toyota 4Runner Refines Adventure Ready Heritage",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/2025-toyota-4runner-refines-adventure-ready-heritage/",
+          "reference": "April 9, 2024: i-FORCE MAX hybrid with a 1.87-kWh NiMH battery pack",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "4r6-hybrid-hv-battery-air-intakes",
+      "title": "Hybrid battery air intake vents, each side of the rear seatback (Hybrid; look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seatback, each side",
+        "Hybrid battery air intake vents"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "both",
+        "label": "HV battery air intakes"
+      },
+      "brief": "One vent on each side of the rear seatback.",
+      "summary": "The 4Runner HV manuals place air intake vents on each side of the rear seatback. They cool the hybrid battery (traction battery). The manuals say not to block them with anything, such as a seat cover, plastic cover or luggage.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals warn not to put a hand or leg in the air intake vents: a cooling fan or a high-voltage part can cause an electric shock, death or serious injury. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat both vents and the space behind them as high voltage.",
+        "Light each vent from outside and look only: do not put a hand, tool or probe into it, and do not remove its cover.",
+        "Note anything blocking a vent.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Both vent covers in place and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside a vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 4Runner HV Owner's Manual for USA and Canada Only (OM35B86U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B86U/pdf/OM35B86U.pdf",
+        "reference": "Hybrid battery (traction battery) air intake vents, p. 76; Cleaning the air intake vents, pp. 555, 557",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2026 from June 2026 Prod. Owner's Manual USA and Canada Only (OM35C29U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C29U/pdf/OM35C29U.pdf",
+          "reference": "Hybrid battery (traction battery) air intake vents, p. 79; Cleaning the air intake vents, pp. 557, 559",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2027 Owner's Manual USA and Canada Only (OM35B80U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B80U/pdf/OM35B80U.pdf",
+          "reference": "Hybrid battery (traction battery) air intake vents, p. 81; Cleaning the air intake vents, pp. 565, 567",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "4r6-hybrid-12v-battery-cargo",
+      "title": "12-volt battery, left-hand side of the luggage compartment (Hybrid; look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Luggage compartment",
+        "Left-hand side",
+        "12-volt battery behind the trim cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "12V battery, cargo area"
+      },
+      "brief": "Behind the trim cover on the left-hand side. Leave it closed.",
+      "summary": "The 4Runner HV manuals state that the 12-volt battery is in the left-hand side of the luggage compartment, behind the left-hand luggage trim cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "On the 4Runner HV the high-voltage battery is drawn in the cargo floor. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Find the luggage trim cover on the left-hand side of the luggage compartment.",
+        "Look only: do not remove the cover and do not touch the battery terminals.",
+        "Light the edges of the cover and look for anything that is not factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery area",
+        "Tool marks or fresh adhesive on the trim cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 4Runner HV Owner's Manual for USA and Canada Only (OM35B86U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B86U/pdf/OM35B86U.pdf",
+        "reference": "12-volt battery: Location; Removing the 12-volt battery cover, p. 533",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2026 from June 2026 Prod. Owner's Manual USA and Canada Only (OM35C29U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C29U/pdf/OM35C29U.pdf",
+          "reference": "12-volt battery: Location; Removing the 12-volt battery cover, p. 535",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2027 Owner's Manual USA and Canada Only (OM35B80U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B80U/pdf/OM35B80U.pdf",
+          "reference": "12-volt battery: Location; Removing the 12-volt battery cover, p. 543",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota 4Runner HV rescue sheet (T-ERG-124-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-124-D/pdf/T-ERG-124-D.pdf?sisuffix=ff&locale=en",
+          "reference": "MY 2025 - present, p. 1 drawing: battery pack, high-voltage; battery low voltage",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "4r6-hybrid-deck-board-storage",
+      "title": "Cargo floor deck boards and storage boxes (Hybrid)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Cargo floor",
+        "Under the deck boards and storage box covers"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Deck board storage"
+      },
+      "brief": "Look under the deck board and the storage box covers only, not the fixed floor.",
+      "summary": "On the 4Runner HV the height of the deck board can be changed by setting it under the floor (upper or lower position), and the manuals warn about items stored under it. They also list storage compartments: one drawn in the side trim, one under a panel at the front of the floor, and an under storage box and a side storage box at the back, whose covers lift out.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The high-voltage battery is drawn in this cargo floor. Lift only the deck board and the storage box covers the manual describes; do not remove, pry or probe any fixed floor panel. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Clear the deck board first: the manuals say not to place anything on it while operating it.",
+        "Lift the deck board and the storage box covers by hand, as the manual shows, and light each space before reaching in.",
+        "Leave every fixed floor panel in place and touch no orange cable or connector.",
+        "Return the deck board to its groove and keep it closed while driving."
+      ],
+      "normalIndicators": [
+        "Deck board sits in its groove",
+        "Storage box covers lift out by hand"
+      ],
+      "anomalyIndicators": [
+        "Storage box floor or wall closer than expected",
+        "Non-factory fasteners, tape or adhesive at the floor panels"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "Storage compartments vary by type; if equipped (2027 manual)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 4Runner HV Owner's Manual for USA and Canada Only (OM35B86U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B86U/pdf/OM35B86U.pdf",
+        "reference": "Deck board, pp. 466–467; Storage compartment, Types A–C, pp. 467–468",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2026 from June 2026 Prod. Owner's Manual USA and Canada Only (OM35C29U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C29U/pdf/OM35C29U.pdf",
+          "reference": "Deck board, pp. 470–471; Storage compartment, Types A–C, p. 472",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2027 Owner's Manual USA and Canada Only (OM35B80U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B80U/pdf/OM35B80U.pdf",
+          "reference": "Deck board, pp. 476–477; Storage compartment (if equipped), Types A–C, pp. 477–478",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota 4Runner HV rescue sheet (T-ERG-124-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-124-D/pdf/T-ERG-124-D.pdf?sisuffix=ff&locale=en",
+          "reference": "MY 2025 - present, p. 1 drawing: battery pack, high-voltage; p. 4: never breach the battery assembly cover",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "4r6-gas-cargo-storage",
+      "title": "Luggage compartment storage boxes (gas models)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Side trim and cargo floor",
+        "Storage compartments"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Cargo storage boxes"
+      },
+      "brief": "Boxes in the side trim and under covers in the floor.",
+      "summary": "The gas manuals list four types of storage compartment (if equipped) in the luggage compartment. Their drawings show Types A and B in the side trim, Type C under a corner cover in the floor and Type D under a floor lid at the back; the covers of Types C and D lift by a strap.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look along the side trim for a storage compartment and light it before reaching in.",
+        "Lift any corner cover or floor lid by its strap and light the space underneath.",
+        "Compare the depth of each box with the panels around it."
+      ],
+      "normalIndicators": [
+        "Covers lift by hand on their straps and sit flush"
+      ],
+      "anomalyIndicators": [
+        "Box floor or wall closer than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "If equipped; type varies"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 4Runner Owner's Manual for USA and Canada Only (OM35B85U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B85U/pdf/OM35B85U.pdf",
+        "reference": "Storage compartment (if equipped), Types A–D, p. 479 (drawings)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 4Runner From June 2026 Prod. Owner's Manual for USA and Canada Only (OM35C28U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C28U/pdf/OM35C28U.pdf",
+          "reference": "Storage compartment (if equipped), Types A–D, p. 479 (drawings)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 4Runner Owner's Manual for USA and Canada Only (OM35B79U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B79U/pdf/OM35B79U.pdf",
+          "reference": "Storage compartment (if equipped), Types A–D, pp. 481–482 (drawings)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "4r6-third-seats",
+      "title": "Stowed third seats in the cargo floor (gas models with third seats)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Luggage compartment",
+        "Third seats",
+        "Seat cushion stowed in the floor"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Third seats"
+      },
+      "brief": "The seat cushion goes into the floor when the seatback is folded.",
+      "summary": "On 4Runners with third seats, the third seat cushion is stowed into the floor when its seatback is folded. To use the seat again, the manuals return the seatback until it locks, then pull the grip and pull out the seat cushion. Toyota's rescue sheets list five or seven seats for the gas 4Runner and five for the 4Runner HV.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Check that no luggage or people are around the seat, and keep hands and feet out of its moving parts.",
+        "Return the seatback until it locks, then pull the grip and pull out the seat cushion.",
+        "Light the floor space the cushion came from and look before reaching in.",
+        "Stow the seat again as the manual describes."
+      ],
+      "normalIndicators": [
+        "Cushion drops into the floor and the seatback folds flat"
+      ],
+      "anomalyIndicators": [
+        "Cushion does not go fully down",
+        "Objects or non-factory panels in the floor space"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "Vehicles with third seats"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 4Runner Owner's Manual for USA and Canada Only (OM35B85U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B85U/pdf/OM35B85U.pdf",
+        "reference": "When stowing the third seat (if equipped), pp. 156–157",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 4Runner From June 2026 Prod. Owner's Manual for USA and Canada Only (OM35C28U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C28U/pdf/OM35C28U.pdf",
+          "reference": "When stowing the third seat (if equipped), p. 157",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 4Runner Owner's Manual for USA and Canada Only (OM35B79U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B79U/pdf/OM35B79U.pdf",
+          "reference": "When stowing the third seat (if equipped), pp. 156–157",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota 4Runner rescue sheet (T-ERG-122-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-122-D/pdf/T-ERG-122-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1: 5 seats or 7 seats, MY: 2025 - Present",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota 4Runner HV rescue sheet (T-ERG-124-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-124-D/pdf/T-ERG-124-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1: 5 seats, MY: 2025 - present",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "4r6-jack-tool-bag",
+      "title": "Jack and tool bag in the luggage compartment",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Side trim cover and deck board",
+        "Jack and tool bag"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Jack and tool bag"
+      },
+      "brief": "Jack behind a side cover. Tool bag behind a cover or under the deck board.",
+      "summary": "The manuals take the jack out from behind a cover, drawn in the side trim, where a rubber strap secures it. The tool bag is behind another cover on gas models without third seats, under the deck board on models with third seats, and under the deck board and side deck board on the 4Runner HV.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "On the 4Runner HV the high-voltage battery is drawn in the cargo floor. Lift only the deck boards the manual describes. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Take off the jack cover, as the manual shows, and light the space before reaching in.",
+        "Find the tool bag behind its cover or under the deck board, and light that space too.",
+        "Check that the jack is held by its rubber strap and that the tool bag is in place.",
+        "Refit the covers and the deck board."
+      ],
+      "normalIndicators": [
+        "Jack secured by its rubber strap",
+        "Tool bag strapped in place"
+      ],
+      "anomalyIndicators": [
+        "Jack or tool bag missing with the space filled",
+        "Non-factory fasteners, tape or adhesive behind the covers"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 4Runner Owner's Manual for USA and Canada Only (OM35B85U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B85U/pdf/OM35B85U.pdf",
+        "reference": "Location of the spare tire, jack and tools, pp. 593–594; Taking out the jack, p. 595; Taking out the tool bag, p. 596",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 4Runner HV Owner's Manual for USA and Canada Only (OM35B86U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B86U/pdf/OM35B86U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 592; Taking out the jack, p. 594; Taking out the tool bag, pp. 594–595",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 4Runner From June 2026 Prod. Owner's Manual for USA and Canada Only (OM35C28U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C28U/pdf/OM35C28U.pdf",
+          "reference": "Location of the spare tire, jack and tools, pp. 594–595; Taking out the jack, p. 596; Taking out the tool bag, p. 597",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2026 from June 2026 Prod. Owner's Manual USA and Canada Only (OM35C29U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C29U/pdf/OM35C29U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 594; Taking out the jack, p. 596; Taking out the tool bag, pp. 596–597",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 4Runner Owner's Manual for USA and Canada Only (OM35B79U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B79U/pdf/OM35B79U.pdf",
+          "reference": "Location of the spare tire, jack and tools, pp. 596–597; Taking out the jack, p. 598; Taking out the tool bag, p. 599",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2027 Owner's Manual USA and Canada Only (OM35B80U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B80U/pdf/OM35B80U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 603; Taking out the jack, p. 605; Taking out the tool bag, pp. 605–606",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "4r6-dash-storage-box",
+      "title": "Dashboard storage box behind a pull-out panel",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Storage box behind a pull-out panel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Dash storage box"
+      },
+      "brief": "Small storage box at the dashboard. Its panel pulls out.",
+      "summary": "The manuals list a storage box that opens by pulling out its panel, drawn at the end of the dashboard by the front door, and give a low weight limit for its contents. An arrow on the back of the cover shows which way up it goes back in.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list SRS knee airbags and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the panel out by hand, as the manual shows.",
+        "Light the box and look before reaching in.",
+        "Refit the cover with the arrow on its back side pointing up.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Cover pulls out and refits by hand"
+      ],
+      "anomalyIndicators": [
+        "Box deeper than expected, or its walls cut",
+        "Tool marks around the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 4Runner Owner's Manual for USA and Canada Only (OM35B85U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B85U/pdf/OM35B85U.pdf",
+        "reference": "Storage box, p. 476; SRS airbags, pp. 36, 41",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 4Runner HV Owner's Manual for USA and Canada Only (OM35B86U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B86U/pdf/OM35B86U.pdf",
+          "reference": "Storage box, p. 463; SRS airbags, pp. 35, 40",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 4Runner From June 2026 Prod. Owner's Manual for USA and Canada Only (OM35C28U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C28U/pdf/OM35C28U.pdf",
+          "reference": "Storage box, p. 476; SRS airbags, pp. 36, 42",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2026 from June 2026 Prod. Owner's Manual USA and Canada Only (OM35C29U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C29U/pdf/OM35C29U.pdf",
+          "reference": "Storage box, p. 467; SRS airbags, pp. 38, 44",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 4Runner Owner's Manual for USA and Canada Only (OM35B79U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B79U/pdf/OM35B79U.pdf",
+          "reference": "Storage box, p. 478; SRS airbags, pp. 36, 42",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2027 Owner's Manual USA and Canada Only (OM35B80U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B80U/pdf/OM35B80U.pdf",
+          "reference": "Storage box, p. 473; SRS airbags, pp. 40, 46",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "4r6-console-box",
+      "title": "Console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front console",
+        "Console box"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Console box"
+      },
+      "brief": "Pull up the lever and lift the lid.",
+      "summary": "The console box opens by lifting the lid while pulling up the lever. The manuals say to keep it closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever and lift the lid.",
+        "Light the box and look at its floor and walls before reaching in.",
+        "Compare the depth of the box with the outside of the console."
+      ],
+      "normalIndicators": [
+        "Lid opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 4Runner Owner's Manual for USA and Canada Only (OM35B85U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B85U/pdf/OM35B85U.pdf",
+        "reference": "Console box, p. 475",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 4Runner HV Owner's Manual for USA and Canada Only (OM35B86U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B86U/pdf/OM35B86U.pdf",
+          "reference": "Console box, p. 462",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 4Runner From June 2026 Prod. Owner's Manual for USA and Canada Only (OM35C28U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C28U/pdf/OM35C28U.pdf",
+          "reference": "Console box, p. 475",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2026 from June 2026 Prod. Owner's Manual USA and Canada Only (OM35C29U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C29U/pdf/OM35C29U.pdf",
+          "reference": "Console box, p. 466",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 4Runner Owner's Manual for USA and Canada Only (OM35B79U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B79U/pdf/OM35B79U.pdf",
+          "reference": "Console box, p. 477",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2027 Owner's Manual USA and Canada Only (OM35B80U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B80U/pdf/OM35B80U.pdf",
+          "reference": "Console box, p. 472",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "4r6-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull up the lever. Locked? Use the mechanical key.",
+      "summary": "The glove box opens by pulling up its lever and locks and unlocks with the mechanical key. The manuals store the wheel lock key (if equipped) in the glove box and say to keep the glove box closed while driving.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag and a front passenger knee airbag, and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever; if it is locked, use the mechanical key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Lid opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 4Runner Owner's Manual for USA and Canada Only (OM35B85U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B85U/pdf/OM35B85U.pdf",
+        "reference": "List of storage features, p. 472, item B; Glove box, p. 474; Wheel lock nut, p. 595; SRS airbags, pp. 36, 41, 45",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 4Runner HV Owner's Manual for USA and Canada Only (OM35B86U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B86U/pdf/OM35B86U.pdf",
+          "reference": "List of storage features, p. 460, item B; Glove box, p. 461; Wheel lock nut, p. 593; SRS airbags, pp. 35, 40, 43",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 4Runner From June 2026 Prod. Owner's Manual for USA and Canada Only (OM35C28U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C28U/pdf/OM35C28U.pdf",
+          "reference": "List of storage features, p. 472, item B; Glove box, p. 474; Wheel lock nut, p. 596; SRS airbags, pp. 36, 42, 44",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2026 from June 2026 Prod. Owner's Manual USA and Canada Only (OM35C29U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C29U/pdf/OM35C29U.pdf",
+          "reference": "List of storage features, p. 464, item B; Glove box, p. 465; Wheel lock nut, p. 595; SRS airbags, pp. 38, 44, 46",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 4Runner Owner's Manual for USA and Canada Only (OM35B79U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B79U/pdf/OM35B79U.pdf",
+          "reference": "List of storage features, p. 474, item B; Glove box, p. 476; Wheel lock nut, p. 598; SRS airbags, pp. 36, 42, 44",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2027 Owner's Manual USA and Canada Only (OM35B80U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B80U/pdf/OM35B80U.pdf",
+          "reference": "List of storage features, p. 470, item B; Glove box, p. 471; Wheel lock nut, p. 604; SRS airbags, pp. 40, 46, 48",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "4r6-underbody-spare",
+      "title": "Spare tire under the vehicle",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Spare tire carrier"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "Under the vehicle. Look from behind and beneath.",
+      "summary": "The spare tire is carried under the vehicle. The manuals lower it with the jack handle extension in the lowering screw, completely to the ground before removing it from under the vehicle, and then remove the holding bracket. After stowing, the tire is pushed, pulled and rotated to confirm that it is not loose, and checked so that it is not hung on surrounding parts.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its carrier from behind and beneath the vehicle with a light.",
+        "A correctly stowed spare is not loose and is not hung on surrounding parts.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight, holding bracket centered in the wheel hub"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 4Runner Owner's Manual for USA and Canada Only (OM35B85U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B85U/pdf/OM35B85U.pdf",
+        "reference": "Taking out the spare tire, pp. 596–598; stowing check, p. 601",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 4Runner HV Owner's Manual for USA and Canada Only (OM35B86U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B86U/pdf/OM35B86U.pdf",
+          "reference": "Taking out the spare tire, pp. 595, 597; stowing check, p. 599",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 4Runner From June 2026 Prod. Owner's Manual for USA and Canada Only (OM35C28U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C28U/pdf/OM35C28U.pdf",
+          "reference": "Taking out the spare tire, pp. 597–599; stowing check, p. 602",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2026 from June 2026 Prod. Owner's Manual USA and Canada Only (OM35C29U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C29U/pdf/OM35C29U.pdf",
+          "reference": "Taking out the spare tire, pp. 597, 599; stowing check, p. 601",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 4Runner Owner's Manual for USA and Canada Only (OM35B79U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B79U/pdf/OM35B79U.pdf",
+          "reference": "Taking out the spare tire, pp. 599–601; stowing check, p. 604",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2027 Owner's Manual USA and Canada Only (OM35B80U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B80U/pdf/OM35B80U.pdf",
+          "reference": "Taking out the spare tire, pp. 606, 608; stowing check, p. 610",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "4r6-curtain-airbags",
+      "title": "Pillars and roof side rails: curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags, pillars"
+      },
+      "brief": "Look along the pillars and roof side rails.",
+      "summary": "The manuals list left and right SRS curtain shield airbags, covered by the garnish (padding) of the front pillars, rear pillars or roof side rails. They also list SRS side airbags for the front seat occupants. They say not to attach anything to the doors, windshield, side windows, pillars or roof side rails, and not to strike or apply significant force to the SRS airbag components.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry pillar trim, door trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars and roof side rails with a light.",
+        "Check for anything attached to the pillars, the roof side rails, the doors or the windows.",
+        "Note any scratched, cracked or damaged garnish.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Garnishes even, undamaged and fully seated"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars or roof side rails",
+        "Scratched, cracked, gapped or re-glued garnishes"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 4Runner Owner's Manual for USA and Canada Only (OM35B85U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B85U/pdf/OM35B85U.pdf",
+        "reference": "SRS airbags, pp. 36, 38–39; precautions, p. 42",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 4Runner HV Owner's Manual for USA and Canada Only (OM35B86U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B86U/pdf/OM35B86U.pdf",
+          "reference": "SRS airbags, pp. 35, 37–38; precautions, p. 41",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 4Runner From June 2026 Prod. Owner's Manual for USA and Canada Only (OM35C28U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C28U/pdf/OM35C28U.pdf",
+          "reference": "SRS airbags, pp. 36, 38–39; precautions, p. 42",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2026 from June 2026 Prod. Owner's Manual USA and Canada Only (OM35C29U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35C29U/pdf/OM35C29U.pdf",
+          "reference": "SRS airbags, pp. 38, 40–41; precautions, p. 44",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 4Runner Owner's Manual for USA and Canada Only (OM35B79U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B79U/pdf/OM35B79U.pdf",
+          "reference": "SRS airbags, pp. 36, 38–39; precautions, p. 42",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 4Runner HV 2027 Owner's Manual USA and Canada Only (OM35B80U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM35B80U/pdf/OM35B80U.pdf",
+          "reference": "SRS airbags, pp. 40, 42–43; precautions, p. 46",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}

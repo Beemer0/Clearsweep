@@ -57,6 +57,7 @@ const ODYSSEY_GEN5 = "vehicle:honda/odyssey/2018-present-gen5";
 const TACOMA_GEN3 = "vehicle:toyota/tacoma/2016-2023-gen3";
 const TACOMA_GEN4 = "vehicle:toyota/tacoma/2024-present-gen4";
 const FOURRUNNER_GEN5 = "vehicle:toyota/4runner/2010-2024-gen5";
+const FOURRUNNER_GEN6 = "vehicle:toyota/4runner/2025-present-gen6";
 const GLADIATOR_2020 = "vehicle:jeep/gladiator/2020-present-my2020";
 const DURANGO_GEN3 = "vehicle:dodge/durango/2011-present-gen3";
 const SILVERADO_HD_2020 = "vehicle:chevrolet/silverado-hd/2020-present-my2020";
@@ -127,7 +128,7 @@ describe("alias search", () => {
     ["f150", F150_2021],
     ["crv", CRV_GEN6],
     ["rav 4", RAV4_GEN5],
-    ["4runner", FOURRUNNER_GEN5],
+    ["4runner", FOURRUNNER_GEN6],
     ["ram 1500", RAM_1500_DT],
     ["caravan", GRAND_CARAVAN],
     ["truck", "baseline:pickup"],
@@ -474,12 +475,13 @@ describe("vehicle profiles", () => {
   });
 
 
-  it("resolves 4Runner years to the fifth-generation profile and notes later years", () => {
-    expect(topId("toyota 4runner")).toBe(FOURRUNNER_GEN5);
+  it("resolves 4Runner years to the fifth or sixth generation and notes earlier years", () => {
+    expect(topId("toyota 4runner")).toBe(FOURRUNNER_GEN6);
+    expect(topId("2025 4runner")).toBe(FOURRUNNER_GEN6);
     expect(topId("2016 4runner")).toBe(FOURRUNNER_GEN5);
-    const later = catalog.search("2025 4runner");
-    expect(later.hits[0]?.doc.id).toBe("model:toyota/4runner");
-    expect(later.hits[0]?.yearNote).toBe("No page for 2025. We have 2010–2024.");
+    const earlier = catalog.search("2009 4runner");
+    expect(earlier.hits[0]?.doc.id).toBe("model:toyota/4runner");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2009. We have 2010–2024, 2025–now.");
   });
 
 
