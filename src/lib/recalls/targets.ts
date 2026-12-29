@@ -35,6 +35,7 @@ export interface TargetOptions {
  * only to its own exact names (upper or lower case), and answers a wrong one as if there were no recalls.
  */
 const NHTSA_MODELS: Readonly<Record<string, readonly string[]>> = {
+  "acura/mdx": ["MDX", "MDX TYPE S"],
   "chevrolet/bolt": ["BOLT EV", "BOLT EUV"],
   "chevrolet/silverado": ["SILVERADO 1500"],
   "chevrolet/silverado-hd": ["SILVERADO 2500", "SILVERADO 3500"],
@@ -47,9 +48,12 @@ const NHTSA_MODELS: Readonly<Record<string, readonly string[]>> = {
   "gmc/sierra-hd": ["SIERRA 2500", "SIERRA 3500"],
   "jeep/grand-cherokee": ["GRAND CHEROKEE", "GRAND CHEROKEE L", "GRAND CHEROKEE 4XE"],
   "jeep/wrangler": ["WRANGLER", "WRANGLER 4XE"],
+  "jeep/wrangler-jk": ["WRANGLER"],
   "kia/sorento": ["SORENTO", "SORENTO HYBRID", "SORENTO PHEV"],
   "kia/sportage": ["SPORTAGE", "SPORTAGE HYBRID", "SPORTAGE PHEV"],
   "mercedes-benz/sprinter": ["SPRINTER 1500", "SPRINTER 2500", "SPRINTER 3500", "SPRINTER 4500", "ESPRINTER"],
+  "mitsubishi/outlander": ["OUTLANDER", "OUTLANDER PHEV"],
+  "ram/1500-classic": ["1500"],
   "toyota/prius": ["PRIUS", "PRIUS PRIME", "PRIUS PLUG-IN HYBRID"],
   "toyota/rav4": ["RAV4", "RAV4 HYBRID", "RAV4 PRIME", "RAV4 PLUG-IN HYBRID"],
 };

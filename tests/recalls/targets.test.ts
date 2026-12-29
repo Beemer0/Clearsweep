@@ -48,6 +48,18 @@ describe("recallTargets", () => {
     expect(target?.models).toEqual(["MUSTANG MACH E"]);
   });
 
+  it.each([
+    ["jeep", "wrangler-jk", "Wrangler JK", "WRANGLER"],
+    ["ram", "1500-classic", "1500 Classic", "1500"],
+    ["acura", "mdx", "MDX", "MDX", "MDX TYPE S"],
+    ["mitsubishi", "outlander", "Outlander", "OUTLANDER", "OUTLANDER PHEV"],
+  ])("asks for %s %s under NHTSA's names", (make, model, name, ...expected) => {
+    const registry = { makes: [{ id: make, name: make, models: [{ id: model, name }] }] };
+    const [target] = recallTargets([profile({ make, model })], registry, { currentYear: 2026 });
+
+    expect(target?.models).toEqual(expected);
+  });
+
   it("keeps only the make and model asked for", () => {
     const profiles = [profile({ id: "a" }), profile({ id: "b", model: "example-van" }), profile({ id: "c", make: "other-make" })];
 
