@@ -241,7 +241,468 @@
         }
       ],
       "lastVerified": "2026-12-10"
+    },
+    {
+      "id": "alt-rear-seat-trunk-access",
+      "title": "Fold-down rear seat and trunk access",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear seat",
+        "Folding seatbacks",
+        "Opening to the trunk"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Fold-down rear seat"
+      },
+      "brief": "Pull the knob inside the trunk for that side of the rear seat to fold it down.",
+      "summary": "Either side of the rear seat folds down after the trunk is opened and the knob for that side is pulled. The trunk can also be reached from the cabin through the passenger side of the rear seat, starting at an access cover on the rear parcel shelf.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals place side air bags in the outside of the seatback of the rear outboard seats and say not to place any objects near the rear seatbacks. Do not probe the seatbacks.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk, pull the knob for one side of the rear seat and fold that seatback down.",
+        "Light the opening and the space behind the seatback and look before reaching in.",
+        "Look at the access cover on the rear parcel shelf and check that it sits flush.",
+        "Raise each seatback and check that it is completely secured in the latched position."
+      ],
+      "normalIndicators": [
+        "Seatbacks completely secured in the latched position"
+      ],
+      "anomalyIndicators": [
+        "Seatback that will not latch",
+        "Access cover on the parcel shelf loose, forced or missing"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Nissan Altima Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+        "reference": "Folding rear seat, pp. 1-6 to 1-7; side air bags, pp. 1-61 to 1-62; Interior trunk access, p. 3-26",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+          "reference": "Folding rear seat, pp. 1-6 to 1-7; side air bags, pp. 1-61 to 1-62; Interior trunk access, p. 3-24",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2027/2027-nissan-altima-owner-manual.pdf",
+          "reference": "Folding rear seat, pp. 15–16; side air bags, pp. 58–59; Interior trunk access, p. 153",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "alt-front-passenger-seat-underside",
+      "title": "Under the front passenger seat (nothing should be stowed here)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Under the seat"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Under passenger seat"
+      },
+      "brief": "Under the front passenger seat. The manuals say to stow nothing here.",
+      "summary": "The manuals say not to stow any objects under the front passenger seat, its cushion or its seatback, because they may interfere with the occupant classification sensor. A side air bag is in the outside of the front seatback.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. The manuals say the air bag wiring harness connectors are yellow and orange, and that the harnesses should not be modified and test probes should not be used on the system.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the front passenger seat from the footwells and look without reaching in.",
+        "Check for any object under the seat; the manuals say none should be there.",
+        "Do not touch any wiring or connector."
+      ],
+      "normalIndicators": [
+        "Nothing stowed under the seat"
+      ],
+      "anomalyIndicators": [
+        "Objects under the seat",
+        "Yellow or orange connectors taped, spliced or re-routed"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Nissan Altima Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+        "reference": "Front passenger air bag and occupant classification sensor warnings; SRS wiring; side air bags, p. 1-61",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+          "reference": "Front passenger air bag and occupant classification sensor warnings; SRS wiring; side air bags, p. 1-61",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2027/2027-nissan-altima-owner-manual.pdf",
+          "reference": "Front passenger air bag and occupant classification sensor warnings; SRS wiring; side air bags, p. 58",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "alt-side-curtain-airbags",
+      "title": "Outboard seatbacks and side roof rails: side and curtain air bags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and roof edge",
+        "Outboard seatbacks and side roof rails"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "not_stated",
+        "label": "Side and curtain air bags"
+      },
+      "brief": "In the outer part of the outboard seatbacks and in the side roof rails.",
+      "summary": "Side air bags are in the outside of the seatback of the front and rear outboard seats. Curtain air bags are in the side roof rails. The manuals say not to place any objects near the front and rear seatbacks, or between the door finishers and the seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. Do not pry or probe the seatbacks, door finishers or roof edge trim. Follow the OEM emergency response guide; if unknown, treat air bag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the side roof rails, door finishers and outer seatbacks with a light.",
+        "Check for objects between the doors and the seats; the manuals say none should be there.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Nothing between the door finishers and the seats"
+      ],
+      "anomalyIndicators": [
+        "Seatback seams opened, re-stitched or glued",
+        "Pried, gapped or re-glued trim along the roof rail"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Nissan Altima Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+        "reference": "Side and curtain air bag systems, pp. 1-61 to 1-62",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+          "reference": "Side and curtain air bag systems, pp. 1-61 to 1-62",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2027/2027-nissan-altima-owner-manual.pdf",
+          "reference": "Side and curtain air bag systems, pp. 58–59",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "alt-overhead-sunglasses",
+      "title": "Overhead sunglasses storage",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead",
+        "Sunglasses holder"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Sunglasses holder"
+      },
+      "brief": "Push and release to open it.",
+      "summary": "The overhead sunglasses holder opens by pushing and releasing it. The manuals say to store only one pair of sunglasses and nothing else in it, and to keep it closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push and release the holder to open it.",
+        "Light it and look before reaching in.",
+        "Close it again."
+      ],
+      "normalIndicators": [
+        "Empty, or one pair of sunglasses"
+      ],
+      "anomalyIndicators": [
+        "Holder loose in the headliner or cut through behind"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Nissan Altima Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+        "reference": "Overhead sunglasses storage, p. 2-58",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+          "reference": "Overhead sunglasses storage, p. 2-84",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2027/2027-nissan-altima-owner-manual.pdf",
+          "reference": "Overhead sunglasses storage, p. 123",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "alt-cabin-microfilter",
+      "title": "In-cabin microfilter in the instrument panel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Behind the glove box (2019 and 2023 manuals)",
+        "In-cabin microfilter"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Cabin filter"
+      },
+      "brief": "In the instrument panel. The 2019 and 2023 manuals say behind the glove box.",
+      "summary": "The in-cabin microfilter is behind the glove box in the 2019 and 2023 manuals. The 2027 manual says it is within the instrument panel, if the car has one. All three manuals give no removal steps and recommend a Nissan dealer for replacement.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Knee air bags are in the knee bolster on the driver's and passenger's sides. Do not pry the instrument panel or the knee bolster.",
+      "accessLevel": "specialist",
+      "inspectionSteps": [
+        "Open the glove box and light its walls and edges.",
+        "Check that the glove box and the trim around it are complete and sit evenly.",
+        "Leave the filter to a dealer: the manuals give no removal steps."
+      ],
+      "anomalyIndicators": [
+        "Glove box or surrounding trim loose, cut or re-glued",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Nissan Altima Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+        "reference": "In-cabin microfilter, p. 8-19; knee air bags, p. 1-63",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 8-18; knee air bags, p. 1-63",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2027/2027-nissan-altima-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 356; knee air bags, p. 60",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "alt-instrument-fuse-panel",
+      "title": "Passenger compartment fuse panel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Left of the steering wheel",
+        "Fuse panel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse panel"
+      },
+      "brief": "Behind a cover on the instrument panel, left of the steering wheel.",
+      "summary": "The fuse panel is to the left of the steering wheel on the instrument panel, behind a fuse box cover. It holds the extended storage switch, the fuse puller and the spare fuses.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "A knee air bag is in the knee bolster on the driver's side. Do not pry or probe the knee bolster, and leave the fuses and the switch as they are.",
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Light the instrument panel to the left of the steering wheel and find the fuse box cover.",
+        "Take the cover off with a suitable tool and a cloth against the trim, as the manuals describe.",
+        "Look at the fuses, puller and wiring without moving them, then push the cover back on."
+      ],
+      "normalIndicators": [
+        "Fuse puller in the center of the fuse block; spare fuses in the box"
+      ],
+      "anomalyIndicators": [
+        "Added or spliced wiring near the fuses",
+        "Tool marks on the cover or surrounding trim"
+      ],
+      "tools": [
+        "flashlight",
+        "trim_panel_tool"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Nissan Altima Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+        "reference": "Extended storage switch, p. 2-56; Fuses, pp. 8-22 to 8-23; knee air bags, p. 1-63",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+          "reference": "Extended storage switch, p. 2-81; Fuses, pp. 8-21 to 8-22; knee air bags, p. 1-63",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2027/2027-nissan-altima-owner-manual.pdf",
+          "reference": "Extended storage switch, p. 121; Fuses, pp. 358–359; knee air bags, p. 60",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "alt-engine-bay-battery",
+      "title": "Battery and fuse/fusible link box in the engine compartment",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Engine compartment",
+        "Battery and fuse/fusible link box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse box"
+      },
+      "brief": "In the engine compartment. The manuals' drawings label both.",
+      "summary": "The engine compartment drawings label the battery and the fuse/fusible link box, for both the KR20DDET and PR25DD engines in 2019 and 2023 and for the PR25DD engine in 2027.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say the engine cooling fan may come on at any time without warning, not to work under the hood while the engine is hot, and that gas from the battery is explosive.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Let the engine cool, then open the hood as the manual describes.",
+        "Light the battery and the fuse/fusible link box; keep hands and clothing away from the fan.",
+        "Look for added wiring or devices around them without touching the terminals."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring or devices near the battery",
+        "Objects or containers fixed in the engine compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Nissan Altima Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2019/2019-nissan-altima-owner-manual.pdf",
+        "reference": "Engine compartment check locations, pp. 8-4 to 8-5; Maintenance precautions, p. 8-2; Battery, p. 8-15",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2023/2023-nissan-altima-owner-manual.pdf",
+          "reference": "Engine compartment check locations, pp. 8-3 to 8-4; Maintenance precautions, p. 8-2; Battery, p. 8-14",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Nissan Altima Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/altima/2027/2027-nissan-altima-owner-manual.pdf",
+          "reference": "Engine compartment check locations, p. 345; Maintenance precautions, p. 344; Battery, p. 352",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-10"
+  "lastReviewed": "2026-12-29"
 }
