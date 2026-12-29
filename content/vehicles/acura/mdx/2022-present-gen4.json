@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 3,
+  "id": "acura/mdx/2022-present-gen4",
+  "make": "acura",
+  "model": "mdx",
+  "generation": {
+    "label": "4th generation, 2022–present (refreshed for 2027)",
+    "yearStart": 2022,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2022 Acura MDX Press Kit",
+      "publisher": "American Honda Motor Co., Inc. (Acura News)",
+      "url": "https://acuranews.com/en-US/releases/release-0d4299c7fc28e9f9054be9d007166845-2022-acura-mdx-press-kit",
+      "reference": "Jan. 28, 2021: the 2022 MDX is the fourth-generation MDX; standard 3.5-liter V6",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2022 Acura MDX Type S Press Kit",
+      "publisher": "American Honda Motor Co., Inc. (Acura News)",
+      "url": "https://acuranews.com/en-US/releases/release-b7c602e7f6feb65d30b129b0f61adb7c-2022-acura-mdx-type-s-press-kit",
+      "reference": "March 8, 2022: MDX Type S with a 3.0-liter turbocharged V6",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Refreshed 2027 Acura MDX Arriving with Enhanced Styling, Premium Cabin Updates and New Urban Spec Trim",
+      "publisher": "American Honda Motor Co., Inc. (Acura News)",
+      "url": "https://acuranews.com/en-US/releases/release-13ba6c2e3059d1e0065b1d398b088dfa-refreshed-2027-acura-mdx-arriving-with-enhanced-styling-premium-cabin-updates-and-new-urban-spec-trim",
+      "reference": "Dec. 2, 2026: refreshed 2027 MDX arriving at dealers December 8; 3.5-liter V6",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2022 Acura MDX Owner's Manual",
+      "publisher": "Honda Motor Co., Ltd.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2222OM/enu/BTYA2222OM.PDF",
+      "reference": "Cover: \"Owner's Manual 2022 MDX\"",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 Acura MDX Owner's Manual",
+      "publisher": "Honda Motor Co., Ltd.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2424OMEN/enu/BTYA2424OMEN.PDF",
+      "reference": "Cover: \"Owner's Manual 2024 MDX\"; fuel, p. 588: unleaded premium gasoline",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "mdx-underfloor-storage",
+      "title": "Under-floor storage area beneath the reversible cargo floor lid",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the cargo floor lid",
+        "Under-floor storage area"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Behind the third row. Pull the handle to open the cargo floor lid.",
+      "summary": "Storage area under the rear cargo floor, behind the third row. Pull the handle to open the lid; it can be flipped over (carpet on one side, a hard easy-to-clean face on the other) and set in an upper or lower position. In the lower position its far end rests at the bottom of the area. Acura's 2022 press kit gives 1.8 cubic feet; the 2027 lineup still lists hidden cargo storage with a reversible lid.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle and open the cargo floor lid.",
+        "Light the whole area before reaching in.",
+        "Check whether the lid is in its upper or lower position, and look at both faces of it.",
+        "Close the lid and check that it sits level."
+      ],
+      "normalIndicators": [
+        "Lid fitted carpet side up or hard side up, in the upper or lower position"
+      ],
+      "anomalyIndicators": [
+        "Floor of the area higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Acura MDX Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2222OM/enu/BTYA2222OM.PDF",
+        "reference": "Storage Items: Under-floor Storage Area, pp. 221–222",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Acura MDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2424OMEN/enu/BTYA2424OMEN.PDF",
+          "reference": "Storage Items: Under-floor Storage Area, pp. 221–222",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Acura MDX Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Acura News)",
+          "url": "https://acuranews.com/en-US/releases/release-0d4299c7fc28e9f9054be9d007166845-2022-acura-mdx-press-kit",
+          "reference": "Jan. 28, 2021, Two-Tier, Reversible Cargo Floor: 1.8 cubic feet hidden storage area, behind the third row, reversible panel",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Acura MDX Model Lineup",
+          "publisher": "American Honda Motor Co., Inc. (Acura Information Center)",
+          "url": "https://www.acurainfocenter.com/-/media/Acura-Sales-Tool-Media-Folder/VLP-Images/2027-MDX/8-PDFs/MY27_MDX_AIC_MODEL_LINEUP_v2_0.ashx",
+          "reference": "MDX, Comfort and Convenience: hidden cargo storage with reversible smart lid",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "mdx-tool-case",
+      "title": "Tool case or tire repair kit under the cargo floor lid",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the cargo floor lid",
+        "Tool case or tire repair kit"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Tool case or tire kit"
+      },
+      "brief": "Open the cargo floor lid. The case or kit is behind its own cover.",
+      "summary": "The 2022 and 2024 manuals store the tools in the cargo area. With the floor lid open, turning the knobs counter-clockwise frees the tool case cover: the jack is strapped in the case, and the wheel nut wrench and jack handle bar are held in the cover. U.S. models with a tire repair kit have it behind a cover under the same lid; for 2027 Acura says the kit is stowed beneath the cargo floor.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that loose items can fly around the interior in a crash: the jack and tools must be stored securely before driving.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the cargo floor lid by its handle.",
+        "On models with a tool case, turn the knobs counter-clockwise and remove the case cover.",
+        "On models with a repair kit, remove the cover over the kit.",
+        "Light the space and look before reaching in; check that the contents match the equipment listed here.",
+        "Refit the cover so the contents are held securely."
+      ],
+      "normalIndicators": [
+        "Jack strapped in the tool case, wrench and handle bar in its cover",
+        "Tire repair kit in place on models that carry one"
+      ],
+      "anomalyIndicators": [
+        "Tools or kit missing with the space filled",
+        "Cover that does not sit flush; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Tools or repair kit by model; the manuals say some models may have neither"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Acura MDX Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2222OM/enu/BTYA2222OM.PDF",
+        "reference": "Types of Tools, p. 660; Getting Ready to Replace the Flat Tire, p. 662; Storing the Flat Tire, p. 667; Getting Ready to Temporarily Repair the Flat Tire (U.S. models), p. 671",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Acura MDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2424OMEN/enu/BTYA2424OMEN.PDF",
+          "reference": "Types of Tools, p. 652; Getting Ready to Replace the Flat Tire, p. 654; Storing the Flat Tire, p. 659; Getting Ready to Temporarily Repair the Flat Tire (U.S. models), p. 663",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Acura MDX Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Acura News)",
+          "url": "https://acuranews.com/en-US/releases/release-0d4299c7fc28e9f9054be9d007166845-2022-acura-mdx-press-kit",
+          "reference": "Jan. 28, 2021: jack and lug wrench secured under the cargo area floor; FWD models include a tire repair kit",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Tire Sealant and Inflator Kit (2027 MDX)",
+          "publisher": "American Honda Motor Co., Inc. (Acura Information Center)",
+          "url": "https://www.acurainfocenter.com/2027/MDX/Feature-Guide/Safety-and-Driver-Assistance-Features/Tire-Sealant-and-Inflator-Kit/",
+          "reference": "Kit stowed beneath the cargo floor",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "mdx-underbody-spare",
+      "title": "Compact spare tire under the vehicle, below the cargo area (cable hoist)",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Below the cargo area",
+        "Spare tire hoist"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "Outside the vehicle, under the cargo area, on a cable hoist.",
+      "summary": "The compact spare is carried below the cargo area floor, outside the vehicle, on a cable hoist. The hoist shaft is reached from the cargo area behind a cover in the lining; the supplied wheel nut wrench turns it to lower the spare to the ground. After a tire change the flat is hoisted back up until it rests against the underbody and the hoist clicks.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "The manuals say the supplied wheel nut wrench is specially adapted to fit the shaft and no other tool should be used on it.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its hoist from behind and below the vehicle with a light.",
+        "Check that the wheel sits up against the underbody.",
+        "In the cargo area, check that the hoist access cover in the lining is in place.",
+        "Lowering the spare follows the owner's manual flat-tire procedure, with only the supplied wheel nut wrench on the shaft."
+      ],
+      "normalIndicators": [
+        "Wheel held up against the underbody"
+      ],
+      "anomalyIndicators": [
+        "Wheel hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the hoist",
+        "Hoist access cover missing"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2024
+        },
+        "trimNote": "Models with a spare (2022: SH-AWD; FWD has a repair kit, Type S has self-sealing tires)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Acura MDX Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2222OM/enu/BTYA2222OM.PDF",
+        "reference": "Flat Tire, p. 28; Types of Tools, p. 660; Getting Ready to Replace the Flat Tire, pp. 662–663; Storing the Flat Tire, p. 667",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Acura MDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2424OMEN/enu/BTYA2424OMEN.PDF",
+          "reference": "Flat Tire, p. 28; Types of Tools, p. 652; Getting Ready to Replace the Flat Tire, pp. 654–655; Storing the Flat Tire, p. 659",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Acura MDX Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Acura News)",
+          "url": "https://acuranews.com/en-US/releases/release-0d4299c7fc28e9f9054be9d007166845-2022-acura-mdx-press-kit",
+          "reference": "Jan. 28, 2021: SH-AWD models carry a T155/85D18 convenience spare below the cargo area floor, outside the vehicle; FWD models include a tire repair kit",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Acura MDX Type S Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Acura News)",
+          "url": "https://acuranews.com/en-US/releases/release-b7c602e7f6feb65d30b129b0f61adb7c-2022-acura-mdx-type-s-press-kit",
+          "reference": "March 8, 2022: self-sealing tires standard on MDX Type S",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "mdx-second-row-center-seat",
+      "title": "Removable second-row center seat",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Second row",
+        "Center seat",
+        "Floor beneath it"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "center",
+        "label": "2nd-row center seat"
+      },
+      "brief": "The center seat lifts out by hand and unhooks from the floor.",
+      "summary": "The second-row center seat is removable. With its belt stowed and the seat-back folded, pull the lock release strap under the cushion and lift the rear of the seat; pivoting it upward unhooks the front from the floor. An indicator shows red when the seat is not installed properly. Acura lists the removable middle seat for 2022 and 2027.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look under and around the center seat with a light before reaching in.",
+        "Check the indicator: red means the seat is not installed properly.",
+        "If the seat has to come out, store its belt, fold the seat-back, pull the strap under the cushion and lift the rear first.",
+        "Look at the floor where the seat attaches and at the underside of the seat.",
+        "Clear objects and debris from the floor before the seat goes back in."
+      ],
+      "normalIndicators": [
+        "Indicator not showing red with the seat in place"
+      ],
+      "anomalyIndicators": [
+        "Seat that does not latch, or red showing at the indicator",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Acura MDX Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2222OM/enu/BTYA2222OM.PDF",
+        "reference": "Second Row Seats: Removing the Second Row Center Seat, p. 202",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Acura MDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2424OMEN/enu/BTYA2424OMEN.PDF",
+          "reference": "Second Row Seats: Removing the Second Row Center Seat, p. 202",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Acura MDX Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Acura News)",
+          "url": "https://acuranews.com/en-US/releases/release-0d4299c7fc28e9f9054be9d007166845-2022-acura-mdx-press-kit",
+          "reference": "Jan. 28, 2021: 40/20/40 multi-function second row with removable middle seat",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2nd-Row 4-Way Manual Seats with Removable Center Seat (2027 MDX)",
+          "publisher": "American Honda Motor Co., Inc. (Acura Information Center)",
+          "url": "https://www.acurainfocenter.com/2027/MDX/Feature-Guide/Interior-Features/2nd-Row-4-Way-Manual-Seats-with-Removable-Center-Seat/",
+          "reference": "40/20/40 multi-function second row with removable middle seat",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "mdx-type-s-cargo-battery",
+      "title": "12-volt battery in the cargo area (Type S)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Battery cover",
+        "12-volt battery"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "12V battery, cargo area"
+      },
+      "brief": "Type S only: behind a cover in the cargo area, not under the hood.",
+      "summary": "On 3.0-liter (Type S) models the battery is in the cargo area behind a cover held by knobs, with a rear fuse box on the battery. Acura's 2022 Type S press kit says the battery was moved there from under the hood to improve weight balance.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that the battery gives off explosive hydrogen gas in normal operation and that a spark or flame can make it explode. Keep sparks and flames away, and leave the battery, its terminals and its fuse box alone.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Find the battery cover in the cargo area.",
+        "Look at the cover and its knobs with a light: leave the battery and its fuse box alone.",
+        "Note any non-factory wiring running to the cover."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring or devices at the battery cover",
+        "Cover loose, damaged or not hooked in place"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2024
+        },
+        "trimNote": "Type S (3.0-liter engine) only"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Acura MDX Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2222OM/enu/BTYA2222OM.PDF",
+        "reference": "Checking the Battery, pp. 645–646; Rear Fuse Box Type B, p. 720",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Acura MDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2424OMEN/enu/BTYA2424OMEN.PDF",
+          "reference": "Checking the Battery, pp. 637–638; Rear Fuse Box Type B, p. 713",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Acura MDX Type S Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Acura News)",
+          "url": "https://acuranews.com/en-US/releases/release-b7c602e7f6feb65d30b129b0f61adb7c-2022-acura-mdx-type-s-press-kit",
+          "reference": "March 8, 2022: 3.0-liter V6; battery relocated from under the hood to the cargo area",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "mdx-cargo-side-bin",
+      "title": "Storage bin at the left side of the cargo area",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Left side, behind the rear seat",
+        "Storage bin"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Side bin, cargo area"
+      },
+      "brief": "At the left side of the cargo area, behind the rear seat.",
+      "summary": "Acura's 2022 press kit describes a storage bin at the left side of the cargo area behind the rear seat, with a 12-volt power outlet nearby.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find the bin at the left side of the cargo area, behind the rear seat.",
+        "Light the bin and look at its floor and walls before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2022
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "2022 Acura MDX Press Kit",
+        "publisher": "American Honda Motor Co., Inc. (Acura News)",
+        "url": "https://acuranews.com/en-US/releases/release-0d4299c7fc28e9f9054be9d007166845-2022-acura-mdx-press-kit",
+        "reference": "Jan. 28, 2021: storage bin at the left side of the cargo area behind the rear seat, 12-volt power outlet nearby",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "mdx-console-compartment",
+      "title": "Center console compartment and utility tray",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Pull the knob to open it. A second, small tray sits in the lid.",
+      "summary": "Storage compartment in the center console, opened by pulling the knob; a button opens a separate utility tray in the console lid. Acura's 2022 press kit describes a small item tray and a larger illuminated main compartment. Acura changed the console for 2025, so this card covers 2022 to 2024.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button and look in the utility tray in the lid.",
+        "Pull the knob to open the console compartment.",
+        "Light the bin and look at its floor and walls before reaching in.",
+        "Close the lid."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2024
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Acura MDX Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2222OM/enu/BTYA2222OM.PDF",
+        "reference": "Storage Items: Console Compartment, p. 216",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Acura MDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2424OMEN/enu/BTYA2424OMEN.PDF",
+          "reference": "Storage Items: Console Compartment, p. 216",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 Acura MDX Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Acura News)",
+          "url": "https://acuranews.com/en-US/releases/release-0d4299c7fc28e9f9054be9d007166845-2022-acura-mdx-press-kit",
+          "reference": "Jan. 28, 2021: center console storage bin; small item tray and larger illuminated main compartment",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Bolder, Quieter 2025 Acura MDX Now on Sale with Bang & Olufsen Audio, New Touchscreen and Safety Advances",
+          "publisher": "American Honda Motor Co., Inc. (Acura News)",
+          "url": "https://acuranews.com/en-US/releases/release-7ce6a5f7123225a8a75c24e1fb01bcef-bolder-quieter-2025-acura-mdx-now-on-sale-with-bang-olufsen-audio-new-touchscreen-and-safety-advances",
+          "reference": "May 28, 2024: more functional center console with increased storage for 2025",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "mdx-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Dashboard",
+        "Front passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle. Locked? Use the built-in key.",
+      "summary": "Pull the handle to open the glove box; it locks with the built-in key. The 2022 and 2024 manuals put the front passenger's knee airbag under it and warn to keep it closed while driving. The 2027 specifications list a light inside the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals put the front passenger's airbag in the dashboard and a knee airbag under the glove box, both marked SRS AIRBAG. Keep tools and probes off the dashboard and the area below the glove box; follow the OEM emergency response guide, and if the airbag state is unknown, treat it as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box.",
+        "Light the bin and look before reaching in.",
+        "Look at the panel below for the SRS AIRBAG marking and leave that panel alone.",
+        "Close the glove box."
+      ],
+      "normalIndicators": [
+        "SRS AIRBAG marking on the dashboard and below the glove box"
+      ],
+      "anomalyIndicators": [
+        "Bin floor or back wall that looks added",
+        "Tool marks or loose trim at the airbag covers"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Acura MDX Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2222OM/enu/BTYA2222OM.PDF",
+        "reference": "Airbag System Components, p. 48; Storage Items: Glove Box, p. 215",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Acura MDX Owner's Manual",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/BTYA2424OMEN/enu/BTYA2424OMEN.PDF",
+          "reference": "Airbag System Components, p. 48; Storage Items: Glove Box, p. 215",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Acura MDX Specifications and Features",
+          "publisher": "American Honda Motor Co., Inc. (Acura Information Center)",
+          "url": "https://www.acurainfocenter.com/-/media/Acura-Sales-Tool-Media-Folder/VLP-Images/2027-MDX/8-PDFs/MY27_MDX_AIC_SPECIFICATIONS_AND_FEATURES_v2_1.ashx",
+          "reference": "Interior (Continued): LED task light, inner glove box",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
