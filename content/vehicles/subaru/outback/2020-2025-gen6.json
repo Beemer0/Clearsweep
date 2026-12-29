@@ -227,7 +227,472 @@
       ],
       "verificationLevel": "oem_documented",
       "lastVerified": "2026-12-26"
+    },
+    {
+      "id": "ob-overhead-console",
+      "title": "Overhead console",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead",
+        "Overhead console"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console"
+      },
+      "brief": "Push the lid lightly. It opens by itself.",
+      "summary": "The overhead console opens by itself after a light push on its lid. The manuals say not to pull the lid, and to keep the console closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push lightly on the lid and let it open; do not pull it.",
+        "Light the console and look before reaching in.",
+        "Close the lid again."
+      ],
+      "normalIndicators": [
+        "Lid opens on a light push and closes"
+      ],
+      "anomalyIndicators": [
+        "Console loose in the headliner or cut through behind",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Outback Owner's Manual (Subaru Canada online edition, MSA5M2004A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617",
+        "reference": "Storage Compartment: Overhead Console, pp. 299–300",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Outback Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2023-outback-owners-manual/0151593001661952797",
+          "reference": "Storage Compartment: Overhead Console, p. 328",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outback Owner's Manual (Subaru Canada online edition, MSA5M2504A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2025-outback-owners-manual/0008821001718224549",
+          "reference": "Storage Compartment: Overhead Console, p. 334",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ob-cabin-air-filter",
+      "title": "Cabin air filter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box removed",
+        "Cabin air filter"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Air filter, glove box"
+      },
+      "brief": "Behind the glove box. Free its stoppers, then pull it down and out.",
+      "summary": "The glove box comes out to reach the cabin air filter: its damper shaft comes off, both sides are pushed inward to free the stoppers, and it is pulled down and then out horizontally. The filter sits behind a cover with two tabs. The manuals say to have the filter checked or replaced by a Subaru dealer.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger's SRS frontal airbag is near the top of the dashboard. Do not probe or unplug anything behind the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box and take the damper shaft off it.",
+        "Free the stoppers on both sides, pull the glove box down, then pull it out horizontally without damaging the hinge.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "Refit the glove box and its damper shaft, then close it."
+      ],
+      "normalIndicators": [
+        "Filter seated in its housing"
+      ],
+      "anomalyIndicators": [
+        "Filter cover or housing loose, forced or missing",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Outback Owner's Manual (Subaru Canada online edition, MSA5M2004A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617",
+        "reference": "Air Filtration System, pp. 287–289; SRS Airbag Components, p. 83",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Outback Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2023-outback-owners-manual/0151593001661952797",
+          "reference": "Air Filtration System, pp. 316–318; SRS Airbag Components, p. 86",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outback Owner's Manual (Subaru Canada online edition, MSA5M2504A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2025-outback-owners-manual/0008821001718224549",
+          "reference": "Air Filtration System, pp. 322–324; SRS Airbag Components, p. 89",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ob-interior-fuse-box",
+      "title": "Interior fuse box under the instrument panel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Driver's side",
+        "Under the panel, behind the fuse box cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Interior fuse box"
+      },
+      "brief": "Under the panel on the driver's side. Pull the cover out.",
+      "summary": "One of the two fuse boxes is under the instrument panel, behind the fuse box cover on the driver's seat side; the cover pulls out. The other, the main fuse box, is in the engine compartment, with spare fuses and a fuse puller in its cover.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The SRS knee airbag is under the steering column, on the same side. Do not pry or probe the lower panel, and leave the fuses in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the area under the instrument panel on the driver's side and find the fuse box cover.",
+        "Pull the cover out and look at the fuses and wiring without moving them.",
+        "Refit the cover and check that it sits flush."
+      ],
+      "normalIndicators": [
+        "Cover in place; no loose wiring around the box"
+      ],
+      "anomalyIndicators": [
+        "Added or spliced wiring near the fuses",
+        "Tool marks on the cover or surrounding trim"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Outback Owner's Manual (Subaru Canada online edition, MSA5M2004A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617",
+        "reference": "Fuses, p. 508; SRS Airbag Components, p. 83",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Outback Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2023-outback-owners-manual/0151593001661952797",
+          "reference": "Fuses, pp. 546–547; SRS Airbag Components, p. 86",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outback Owner's Manual (Subaru Canada online edition, MSA5M2504A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2025-outback-owners-manual/0008821001718224549",
+          "reference": "Fuses, p. 554; SRS Airbag Components, p. 89",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ob-driver-knee-airbag-area",
+      "title": "Under the driver's side of the instrument panel (knee airbag)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Driver's side",
+        "Under the steering column"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver knee airbag"
+      },
+      "brief": "Under the steering column, on the driver's side.",
+      "summary": "The SRS knee airbag is under the steering column, with an \"SRS AIRBAG\" mark at its door. The manuals say not to put any objects under the driver's side of the instrument panel, where they could interfere with the knee airbag.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. Do not reach behind, pry or probe the lower panel under the steering column.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the driver's side of the instrument panel from the footwell.",
+        "Check for objects placed or fixed under the panel; the manuals say none should be there.",
+        "Compare the lower panel's fit and fasteners with the passenger side."
+      ],
+      "normalIndicators": [
+        "\"SRS AIRBAG\" mark at the knee airbag door"
+      ],
+      "anomalyIndicators": [
+        "Objects, brackets or wiring fixed under the panel",
+        "Lower panel loose, gapped or misaligned"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Outback Owner's Manual (Subaru Canada online edition, MSA5M2004A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617",
+        "reference": "SRS Airbag: General Precautions for Accessories and Any Objects, p. 78; Components, p. 83",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Outback Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2023-outback-owners-manual/0151593001661952797",
+          "reference": "SRS Airbag: General Precautions for Accessories and Any Objects, p. 81; Components, p. 86",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outback Owner's Manual (Subaru Canada online edition, MSA5M2504A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2025-outback-owners-manual/0008821001718224549",
+          "reference": "SRS Airbag: General Precautions for Accessories and Any Objects, p. 85; Components, p. 89",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ob-passenger-seat-cushion-airbag",
+      "title": "Front passenger seat cushion and the space under it (seat cushion airbag)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Seat cushion and under the seat"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Passenger seat airbag"
+      },
+      "brief": "In the console side of the seat cushion. Nothing should be under the seat.",
+      "summary": "An SRS seat cushion airbag is in the center console side of the front passenger's seat cushion, which bears an \"SRS AIRBAG\" label. The manuals say not to place anything under the front passenger's seat and not to pierce the seat upholstery.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. Do not cut, pry, press into or strike the passenger seat cushion, and do not reach under the seat.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Inspect the passenger seat cushion, its label and its trim by sight with a light.",
+        "Look under the seat from the footwells without reaching in or moving anything.",
+        "Compare the cushion's shape and seams with the driver's seat."
+      ],
+      "normalIndicators": [
+        "\"SRS AIRBAG\" label on the seat cushion",
+        "Nothing under the seat"
+      ],
+      "anomalyIndicators": [
+        "Cushion seams opened, re-stitched or glued",
+        "Objects under the seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Outback Owner's Manual (Subaru Canada online edition, MSA5M2004A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617",
+        "reference": "SRS Airbag: Components, p. 83; front passenger's seat precautions, p. 87",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Outback Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2023-outback-owners-manual/0151593001661952797",
+          "reference": "SRS Airbag: Components, p. 86; front passenger's seat precautions, p. 90",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outback Owner's Manual (Subaru Canada online edition, MSA5M2504A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2025-outback-owners-manual/0008821001718224549",
+          "reference": "SRS Airbag: Components, p. 89; front passenger's seat precautions, p. 93",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Side and curtain airbags"
+      },
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. Do not pry pillar trim, door trim, seatbacks or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side and door trim on both sides with a light.",
+        "Check for anything attached to the pillars, assist grips or door trim; the manuals say nothing should be.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "anomalyIndicators": [
+        "Objects or accessories attached to pillars, grips or door trim",
+        "Pried, gapped or re-glued trim seams"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "id": "ob-side-curtain-airbags",
+      "title": "Doors, pillars and roof side: side and curtain airbags (look only)",
+      "locationPath": [
+        "Doors and pillars",
+        "Front seats, door side; roof side above the doors"
+      ],
+      "brief": "In the roof side on both sides, and in the door side of each front seat.",
+      "summary": "Curtain airbags are in the roof side on both sides of the cabin, from the front pillar to above the rear seat, and side airbags are in the door side of each front seat. The manuals say not to attach accessories to the door trim, pillars, windshield, side windows or assist grips.",
+      "normalIndicators": [
+        "\"SRS AIRBAG\" marks at the top of each center pillar"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Outback Owner's Manual (Subaru Canada online edition, MSA5M2004A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617",
+        "reference": "SRS Airbag: precautions, pp. 76–77, 79; Components, p. 83",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Outback Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2023-outback-owners-manual/0151593001661952797",
+          "reference": "SRS Airbag: precautions, pp. 79–80, 82; Components, p. 86",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outback Owner's Manual (Subaru Canada online edition, MSA5M2504A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2025-outback-owners-manual/0008821001718224549",
+          "reference": "SRS Airbag: precautions, pp. 83, 85; Components, p. 89",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ob-engine-bay-battery",
+      "title": "Battery and main fuse box in the engine compartment",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Engine compartment",
+        "Battery and main fuse box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse box"
+      },
+      "brief": "In the engine compartment. The manuals' drawings label both.",
+      "summary": "The engine compartment overview labels the battery and the fuse box, for the 2.5-liter and the 2.4-liter turbocharged engines. The manuals call this the main fuse box, one of two in the vehicle.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say batteries give off a gas that is highly flammable and explosive, and never to lean over one. They also say engine parts become very hot and stay hot for some time after the engine is stopped.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Let the engine cool, then open the hood as the manual describes.",
+        "Light the battery and the main fuse box; do not lean over the battery.",
+        "Look for added wiring or devices around them without touching the terminals."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring or devices near the battery",
+        "Objects or containers fixed in the engine compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Outback Owner's Manual (Subaru Canada online edition, MSA5M2004A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-outback-manuals-2020-outback-owners-manual/0975153001594245617",
+        "reference": "Engine Compartment Overview, pp. 481–482; Battery, p. 507; Fuses, p. 508; Maintenance Precautions, p. 476",
+        "accessedDate": "2026-12-09"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Outback Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2023-outback-owners-manual/0151593001661952797",
+          "reference": "Engine Compartment Overview, pp. 519–520; Battery, p. 545; Fuses, pp. 546–547; Maintenance Precautions, p. 514",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Outback Owner's Manual (Subaru Canada online edition, MSA5M2504A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-outback-manuals-2025-outback-owners-manual/0008821001718224549",
+          "reference": "Engine Compartment Overview, pp. 525–526; Battery, p. 553; Fuses, p. 554; Maintenance Precautions, p. 520",
+          "accessedDate": "2026-12-09"
+        }
+      ],
+      "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-09"
+  "lastReviewed": "2026-12-29"
 }
