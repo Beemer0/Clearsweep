@@ -1,0 +1,1020 @@
+{
+  "schemaVersion": 3,
+  "id": "honda/cr-v/2017-2022-gen5",
+  "make": "honda",
+  "model": "cr-v",
+  "generation": {
+    "label": "5th generation, 2017–2022 (Hybrid from 2020)",
+    "yearStart": 2017,
+    "yearEnd": 2022
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Honda CR-V Timeline and Milestones",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-13f25e90cfe47cd58453f1f710057d45-honda-cr-v-timeline-and-milestones",
+      "reference": "June 12, 2023: Fifth-Generation CR-V: 2017 – 2022; first CR-V Hybrid in 2020; sixth generation from 2023",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2017 Honda CR-V Press Kit",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-40fde7e3aa47477f86c3d735579e6a5a-2017-honda-cr-v-overview",
+      "reference": "Nov. 30, 2016: 2017 CR-V, fifth generation; 1.5-liter turbocharged engine",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2020 Honda CR-V Hybrid Press Kit",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/releases/release-168a00342ac55d54baad38f03e0055f5-2020-honda-cr-v-hybrid-press-kit",
+      "reference": "Mar. 17, 2020: 2020 CR-V Hybrid; third-generation two-motor hybrid system",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Specifications - 2022 Honda CR-V",
+      "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+      "url": "https://www.hondainfocenter.com/2022/CR-V/Feature-Guide/Specifications/",
+      "reference": "2022 CR-V specifications: gas and Hybrid trims",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "2020-22 Honda CR-V Hybrid Emergency Response Guide (Version 3)",
+      "publisher": "American Honda Motor Co., Inc.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/web/AER14177.pdf",
+      "reference": "Cover: 2020-22 Honda CR-V Hybrid",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "crv5-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle. It can be locked.",
+      "summary": "The 2017 to 2019 manuals say to pull the handle to open the glove box, and that it locks with the master key or the built-in key. Honda's 2022 specifications list a lockable glove compartment on the gas and Hybrid models.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2017 to 2019 manuals say the front passenger's airbag is stored in the dashboard. Honda's 2020–22 Hybrid guide also lists a front passenger airbag. Do not pry the dashboard around the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box; if it is locked, use the key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard: the front passenger's airbag is stored there."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda CR-V Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATLA1717OM/enu/ATLA1717OM.PDF",
+        "reference": "Airbag System Components, p. 50; Glove Box, p. 209",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13196)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13196.pdf",
+          "reference": "Airbag System Components, p. 50; Glove Box, p. 211",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 and 2019 Honda CR-V Owner's Manuals, in part (NHTSA copy INRD-PE22003-13197)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13197.pdf",
+          "reference": "2019 manual: Airbag System Components, p. 50",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13198)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13198.pdf",
+          "reference": "Glove Box, p. 209",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Specifications - 2022 Honda CR-V",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2022/CR-V/Feature-Guide/Specifications/",
+          "reference": "Interior: Lockable Glove Compartment",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Specifications - 2022 Honda CR-V Hybrid",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2022/CR-V-Hybrid/Feature-Guide/Specifications/",
+          "reference": "Interior: Lockable Glove Compartment",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2020-22 Honda CR-V Hybrid Emergency Response Guide (Version 3)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/web/AER14177.pdf",
+          "reference": "9. Important Additional Information: Seat Belts and Airbags, p. 38",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "crv5-center-console",
+      "title": "Center console storage under a sliding tray",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console box under the tray"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "The tray on top slides back; look in the space below it.",
+      "summary": "The 2017 to 2019 manuals say to pull the knob to open the console box; its tray slides, lifts out and can be stored in slots at the rear of the box. The console was redesigned for 2020: Honda's 2020 and 2022 guides describe a 2-piece tray that slides back and flips up, with a 12-volt power outlet at the front of the compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the console box and slide the tray back.",
+        "2017 to 2019: lift the edge of the tray and pull it out. 2020 to 2022: flip the tray up.",
+        "Light the compartment and look before reaching in, including the rear section."
+      ],
+      "normalIndicators": [
+        "Tray slides freely and seats in its slots"
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda CR-V Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATLA1717OM/enu/ATLA1717OM.PDF",
+        "reference": "Center Console Box, pp. 210–211",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13196)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13196.pdf",
+          "reference": "Center Console Box, pp. 212–213",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13198)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13198.pdf",
+          "reference": "Center Console Box, pp. 210–211",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2020 Honda CR-V Hybrid Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/releases/release-168a00342ac55d54baad38f03e0055f5-2020-honda-cr-v-hybrid-press-kit",
+          "reference": "Mar. 17, 2020, Interior: redesigned center console introduced for the 2020 model year",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Center Storage Console - 2020 Honda CR-V Hybrid",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2020/CR-V-Hybrid/Feature-Guide/Interior-Features/Center-Storage-Console/",
+          "reference": "Center Storage Console: 2-piece tray, 12-volt power outlet",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Center Storage Console - 2022 Honda CR-V",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2022/CR-V/Feature-Guide/Interior-Features/Center-Storage-Console/",
+          "reference": "Center Storage Console: 2-piece tray, 12-volt power outlet",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Center Storage Console - 2022 Honda CR-V Hybrid",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2022/CR-V-Hybrid/Feature-Guide/Interior-Features/Center-Storage-Console/",
+          "reference": "Center Storage Console: 2-piece tray, 12-volt power outlet",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "crv5-cargo-underfloor-spare",
+      "title": "Cargo floor lid and spare tire well (gas)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the cargo floor lid",
+        "Spare tire well"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire, cargo floor"
+      },
+      "brief": "Under the cargo floor lid, in the spare tire well.",
+      "summary": "The 2017 to 2019 manuals say to pull the strap to open the cargo floor lid, which can also sit in a bottom position for tall items. Under it are the compact spare, held by a wing bolt and spacer cone, and the jack in the spare tire area; the tool bag is in the cargo area. Honda's 2022 guide says the cargo floor has two positions and puts the refueling funnel in the spare-tire well beneath it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the strap to open the cargo floor lid; note whether the lid sits in its upper or bottom position.",
+        "Light the spare tire well and look before reaching in.",
+        "Check that the wing bolt and spacer cone hold the spare, and that the jack is in the spare tire area.",
+        "Unscrew the wing bolt only if the spare must be lifted out to see under it."
+      ],
+      "normalIndicators": [
+        "Spare held by its wing bolt and spacer cone",
+        "Jack in the spare tire area; tool bag in the cargo area"
+      ],
+      "anomalyIndicators": [
+        "Spare missing with the well filled",
+        "Floor lid that does not sit level; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "Gas models; the Hybrid carries a tire repair kit instead"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda CR-V Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATLA1717OM/enu/ATLA1717OM.PDF",
+        "reference": "Under-floor Storage Area, p. 212; Types of Tools, p. 602; Getting Ready to Replace the Flat Tire, p. 604",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13196)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13196.pdf",
+          "reference": "Under-floor Storage Area, p. 214",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 and 2019 Honda CR-V Owner's Manuals, in part (NHTSA copy INRD-PE22003-13197)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13197.pdf",
+          "reference": "2018 manual: Types of Tools, p. 618; Getting Ready to Replace the Flat Tire, p. 620",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13198)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13198.pdf",
+          "reference": "Under-floor Storage Area, p. 212",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13199)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13199.pdf",
+          "reference": "Types of Tools, p. 616; Getting Ready to Replace the Flat Tire, p. 618",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Capless Fuel Filler - 2022 Honda CR-V",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2022/CR-V/Feature-Guide/Exterior-Features/Capless-Fuel-Filler/",
+          "reference": "Important Note: funnel in the spare-tire well beneath the cargo floor",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Cargo Area - 2022 Honda CR-V",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2022/CR-V/Feature-Guide/Interior-Features/Cargo-Area/",
+          "reference": "Cargo Area: the cargo floor can be set to two positions",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Specifications - 2022 Honda CR-V",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2022/CR-V/Feature-Guide/Specifications/",
+          "reference": "Compact Spare Tire (Gas); Tire Repair Kit (Hybrid)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "crv5-hybrid-cargo-floor-battery",
+      "title": "Cargo floor over the high-voltage battery (Hybrid)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Under the cargo area floor lid",
+        "High-voltage battery"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Under the cargo floor, behind the rear seats. Leave the lid on.",
+      "summary": "Honda's emergency response guide says the high-voltage battery is behind the rear seats in the rear cargo compartment, under a cargo area floor lid secured with two screws at the front cargo hooks. The 2020 press kit places the unit below the cargo floor. Honda's 2022 specifications list a tire repair kit, not a compact spare, for the Hybrid.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Honda's guide says exposed parts of damaged orange high-voltage cables or covers should never be touched, and that responders should always assume the high-voltage system is powered on. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "specialist",
+      "inspectionSteps": [
+        "Inspect the surface of the cargo floor only; leave the floor lid on.",
+        "Check that the lid sits flat, with both screws at the front cargo hooks in place.",
+        "If the lid is loose, damaged or raised, stop and treat the area as high voltage.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Floor lid flat, with its screws at the front cargo hooks"
+      ],
+      "anomalyIndicators": [
+        "Floor lid screws missing or non-factory",
+        "Floor lid raised, warped or uneven"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "fastenerNotes": "Honda's guide states the cargo area floor lid is secured with two (JIS) screws at the front cargo hooks.",
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2020,
+          "end": 2022
+        }
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2020-22 Honda CR-V Hybrid Emergency Response Guide (Version 3)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/web/AER14177.pdf",
+        "reference": "High-Voltage Battery - Location, p. 9; High-Voltage Battery Access (floor lid), p. 24; damaged orange cables, p. 29; system assumed powered on, p. 38",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2020 Honda CR-V Hybrid Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/releases/release-168a00342ac55d54baad38f03e0055f5-2020-honda-cr-v-hybrid-press-kit",
+          "reference": "Mar. 17, 2020, Powertrain: Intelligent Power Unit below the cargo floor",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Specifications - 2022 Honda CR-V Hybrid",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2022/CR-V-Hybrid/Feature-Guide/Specifications/",
+          "reference": "Compact Spare Tire (Gas); Tire Repair Kit (Hybrid)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "crv5-hybrid-battery-vents",
+      "title": "High-voltage battery cooling vents by the rear seatbacks (Hybrid)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Rear seat",
+        "To the right of the rear seatbacks",
+        "Battery cooling vents"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "passenger",
+        "label": "HV battery air vents"
+      },
+      "brief": "To the right of the rear seatbacks. Look only.",
+      "summary": "Honda's 2020 press kit says the air-cooled battery pack is fed by a fan that draws cabin air from vents located to the right of the rear seatbacks.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "These vents feed the high-voltage battery. Do not put a hand, tool or probe into them. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the vents to the right of the rear seatbacks and look only.",
+        "Note anything covering or packed against the vents.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vents open and uncovered"
+      ],
+      "anomalyIndicators": [
+        "Objects or material placed in or over the vents",
+        "Vent trim loose, cut or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2020,
+          "end": 2020
+        }
+      },
+      "source": {
+        "type": "oem_press_material",
+        "title": "2020 Honda CR-V Hybrid Press Kit",
+        "publisher": "American Honda Motor Co., Inc. (Honda News)",
+        "url": "https://hondanews.com/en-US/releases/release-168a00342ac55d54baad38f03e0055f5-2020-honda-cr-v-hybrid-press-kit",
+        "reference": "Mar. 17, 2020, Powertrain: vents to the right of the rear seatbacks",
+        "accessedDate": "2026-12-29"
+      },
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "crv5-hybrid-engine-bay-hv",
+      "title": "Hybrid engine compartment: orange high-voltage cables (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Engine compartment"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "Orange high-voltage cables run through the engine compartment.",
+      "summary": "Honda's emergency response guide says that under the hood the CR-V Hybrid can be identified by the orange cables throughout the engine compartment. It says high-voltage cables can be identified by their orange color.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Honda's guide says exposed parts of damaged orange high-voltage cables or covers should never be touched, and that responders should always assume the high-voltage system is powered on. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look with a light only; do not touch orange cables or their covers.",
+        "Note any non-factory wiring, tape or devices.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or taped",
+        "Non-factory wiring or containers in the engine compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2020,
+          "end": 2022
+        }
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2020-22 Honda CR-V Hybrid Emergency Response Guide (Version 3)",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/web/AER14177.pdf",
+        "reference": "1. Identification / Recognition, p. 4; damaged orange cables, p. 29; orange cable color, p. 37; system assumed powered on, p. 38",
+        "accessedDate": "2026-12-29"
+      },
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "crv5-engine-bay-12v-battery",
+      "title": "12-volt battery and fuse box under the hood (2017 to 2019)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Battery and fuse box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12V battery, under hood"
+      },
+      "brief": "Under the hood. The fuse box is near the brake fluid reservoir.",
+      "summary": "The 2017 to 2019 manuals show the battery among the maintenance items under the hood, and place the engine compartment fuse box near the brake fluid reservoir.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say hot parts can burn you, and to let the engine and exhaust system cool thoroughly before touching vehicle parts. They also say the battery gives off explosive hydrogen gas and that a spark can cause it to explode: keep metal tools off its terminals.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Let the engine and exhaust system cool, then open the hood as the owner's manual describes.",
+        "Light the battery, the fuse box and the space around them and look before reaching in.",
+        "Do not touch the battery terminals."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring, tape or devices near the battery or fuse box",
+        "Containers or packed material around the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2017,
+          "end": 2019
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda CR-V Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATLA1717OM/enu/ATLA1717OM.PDF",
+        "reference": "Safety When Performing Maintenance, p. 541; Maintenance Items Under the Hood, pp. 553–554; Battery, p. 590; Engine Compartment Fuse Box, p. 627",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 and 2019 Honda CR-V Owner's Manuals, in part (NHTSA copy INRD-PE22003-13197)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13197.pdf",
+          "reference": "2018 manual: Safety When Performing Maintenance, p. 557; Maintenance Items Under the Hood, pp. 569–570; Battery, p. 606; Engine Compartment Fuse Box, p. 644",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13198)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13198.pdf",
+          "reference": "Safety When Performing Maintenance, p. 555; Maintenance Items Under the Hood, p. 567",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13199)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13199.pdf",
+          "reference": "Battery, p. 604; Engine Compartment Fuse Box, p. 640",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "crv5-interior-fuse-box",
+      "title": "Interior fuse box under the dashboard (2017 to 2019)",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Under the dashboard",
+        "Interior fuse box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Interior fuse box"
+      },
+      "brief": "Under the dashboard. The label is on the steering column lower cover.",
+      "summary": "The interior fuse box is under the dashboard, with the fuse positions shown on a label on the steering column lower cover. Its fuse chart includes an SRS indicator circuit.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The interior fuse chart lists an SRS indicator fuse. Do not pull fuses or disturb the wiring.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the dashboard and find the fuse box.",
+        "Look at the box and the trim around it without removing anything."
+      ],
+      "normalIndicators": [
+        "Fuse label on the steering column lower cover"
+      ],
+      "anomalyIndicators": [
+        "Spliced or added wiring near the box",
+        "Tool marks on the surrounding trim"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2017,
+          "end": 2019
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda CR-V Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATLA1717OM/enu/ATLA1717OM.PDF",
+        "reference": "Fuse Locations: Interior Fuse Box and fuse chart, p. 628",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 and 2019 Honda CR-V Owner's Manuals, in part (NHTSA copy INRD-PE22003-13197)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13197.pdf",
+          "reference": "2018 manual, Fuse Locations: Interior Fuse Box, p. 645; fuse chart, p. 646",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13199)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13199.pdf",
+          "reference": "Fuse Locations: Interior Fuse Box, p. 641; fuse chart, p. 642",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "crv5-rear-seatback-fold",
+      "title": "Fold-down rear seatbacks, 60/40 split",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Fold-down seatbacks"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Fold-down rear seatbacks"
+      },
+      "brief": "Pull the release lever, then fold the seatback down.",
+      "summary": "The 60/40 split rear seatbacks fold down to carry bulkier items. The 2017 to 2019 manuals show release levers on the rear seat side and on the cargo area side. Honda's 2022 guides describe a cargo-area release lever and releases atop the outboard edge of each seatback.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "On the Hybrid, Honda's emergency response guide places the high-voltage battery behind the rear seats in the rear cargo compartment (see its card): leave the cargo floor lid in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Clear the seats, then pull a release lever and fold the seatback down.",
+        "Light the back of each seatback and the gap behind it and look before reaching in.",
+        "Push each seatback firmly back and check that it is latched."
+      ],
+      "normalIndicators": [
+        "Each seatback latches when pushed back"
+      ],
+      "anomalyIndicators": [
+        "Seatback that will not latch or sits out of line",
+        "Seatback rear panel loose or with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda CR-V Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATLA1717OM/enu/ATLA1717OM.PDF",
+        "reference": "Rear Seats: Folding Down the Rear Seats, p. 204",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13196)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13196.pdf",
+          "reference": "Rear Seats: Folding Down the Rear Seats, pp. 201–202",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13198)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13198.pdf",
+          "reference": "Rear Seats: Folding Down the Rear Seats, pp. 199–200",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2017 Honda CR-V Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-40fde7e3aa47477f86c3d735579e6a5a-2017-honda-cr-v-overview",
+          "reference": "Nov. 30, 2016, Interior: one-motion dive-down 60/40 split rear seat",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Easy Fold-Down 60/40 Split Rear Seatback (2022 Honda CR-V)",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2022/CR-V/Feature-Guide/Interior-Features/Easy-Fold-Down-60-40-Split-Rear-Seatback/",
+          "reference": "The Feature: cargo-area release lever; releases atop the outboard edge of each seatback",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Easy Fold-Down 60/40 Split Rear Seatback - 2022 Honda CR-V Hybrid",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2022/CR-V-Hybrid/Feature-Guide/Interior-Features/Easy-Fold-Down-60-40-Split-Rear-Seatback/",
+          "reference": "The Feature: cargo-area release lever; releases atop the outboard edge of each seatback",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2020-22 Honda CR-V Hybrid Emergency Response Guide (Version 3)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/web/AER14177.pdf",
+          "reference": "High-Voltage Battery - Location, p. 9",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "crv5-tailgate-access-cover",
+      "title": "Tailgate inner access cover (2017 to 2019)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Tailgate",
+        "Inside of the tailgate",
+        "Access cover"
+      ],
+      "pin": {
+        "area": "tailgate",
+        "side": "not_stated",
+        "label": "Tailgate access cover"
+      },
+      "brief": "Cover on the inside of the tailgate. Use a wrapped flat-tip screwdriver.",
+      "summary": "The 2017 to 2019 manuals show a cover on the inside of the tailgate with a lever behind it, for use when the tailgate cannot be opened. The cover is removed with a flat-tip screwdriver wrapped in a cloth to prevent scratches.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "With the tailgate open, find the cover on the inside of the tailgate.",
+        "Wrap a flat-tip screwdriver in a cloth and remove the cover, as the manual describes.",
+        "Light the opening and look; do not reach into the mechanism.",
+        "Refit the cover."
+      ],
+      "anomalyIndicators": [
+        "Cover missing, damaged or held by non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "screwdriver_set"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2017,
+          "end": 2019
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda CR-V Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATLA1717OM/enu/ATLA1717OM.PDF",
+        "reference": "When You Cannot Open the Tailgate, p. 632",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 and 2019 Honda CR-V Owner's Manuals, in part (NHTSA copy INRD-PE22003-13197)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13197.pdf",
+          "reference": "2018 manual: When You Cannot Open the Tailgate, p. 649",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13199)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13199.pdf",
+          "reference": "When You Cannot Open the Tailgate, p. 645",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "crv5-front-seatback-airbags",
+      "title": "Front seatbacks: side airbags in the outside edges (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Outside edge of each seatback"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Front side airbags"
+      },
+      "brief": "In the outside edge of each front seatback.",
+      "summary": "The manuals say the driver's and front passenger's side airbags are housed in the outside edge of the seatbacks, each marked SIDE AIRBAG. A pressure sensor inside each front door controls their deployment.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach accessories on or near the side airbags, and not to cover or replace the front seat-back covers without consulting a dealer. Do not pry, cut or probe the seatback edges. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the outside edge and the back of each front seatback and look only.",
+        "Compare the covers and seams of the two seats.",
+        "Do not press, probe or cut the outside edges."
+      ],
+      "normalIndicators": [
+        "SIDE AIRBAG mark on each front seatback"
+      ],
+      "anomalyIndicators": [
+        "Seatback cover replaced, cut, re-sewn or glued",
+        "Accessories attached on or near the outside edge"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2017,
+          "end": 2019
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda CR-V Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATLA1717OM/enu/ATLA1717OM.PDF",
+        "reference": "Airbag System Components, p. 50; Side Airbags (driver's and passenger's seatbacks), p. 56",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13196)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13196.pdf",
+          "reference": "Airbag System Components, p. 50; Side Airbags (driver's and passenger's seatbacks), p. 56",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 and 2019 Honda CR-V Owner's Manuals, in part (NHTSA copy INRD-PE22003-13197)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13197.pdf",
+          "reference": "2019 manual: Airbag System Components, p. 50; Side Airbags (driver's and passenger's seatbacks), p. 56",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "crv5-side-curtain-airbags",
+      "title": "Roof edge and pillars: side curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front and rear pillars",
+        "Ceiling above the side windows"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "Side curtain airbags"
+      },
+      "brief": "In the ceiling above the side windows, on both sides.",
+      "summary": "The manuals say the side curtain airbags are stored in the ceiling, above the side windows on both sides of the vehicle. The front and rear pillars are marked SIDE CURTAIN AIRBAG.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach any objects to the side windows or roof pillars, because they can interfere with the side curtain airbags. Do not pry or pull the pillar trim or the edge of the headliner. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the front and rear pillars and the ceiling above the side windows and look only.",
+        "Compare the fit of the trim on the two sides.",
+        "Do not pry or pull the trim."
+      ],
+      "normalIndicators": [
+        "Front and rear pillars marked SIDE CURTAIN AIRBAG"
+      ],
+      "anomalyIndicators": [
+        "Pillar trim or headliner edge loose, cut or glued",
+        "Objects attached to a pillar or side window"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2017,
+          "end": 2019
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Honda CR-V Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/ATLA1717OM/enu/ATLA1717OM.PDF",
+        "reference": "Airbag System Components (marked pillars), p. 50; Side Curtain Airbags, p. 58",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Honda CR-V Owner's Manual, in part (NHTSA copy INRD-PE22003-13196)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13196.pdf",
+          "reference": "Airbag System Components (marked pillars), p. 50; Side Curtain Airbags, p. 58",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 and 2019 Honda CR-V Owner's Manuals, in part (NHTSA copy INRD-PE22003-13197)",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://static.nhtsa.gov/odi/inv/2022/INRD-PE22003-13197.pdf",
+          "reference": "2019 manual: Airbag System Components (marked pillars), p. 50; Side Curtain Airbags, p. 58",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}

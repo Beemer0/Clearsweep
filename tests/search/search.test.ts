@@ -9,6 +9,7 @@ const GRAND_CARAVAN = "vehicle:dodge/grand-caravan/2011-2020-gen5";
 const RAM_1500_DT = "vehicle:ram/1500/2019-present-dt";
 const RAM_1500_CLASSIC = "vehicle:ram/1500-classic/2019-2024-ds";
 const CRV_GEN6 = "vehicle:honda/cr-v/2023-2027-gen6";
+const CRV_GEN5 = "vehicle:honda/cr-v/2017-2022-gen5";
 const WRANGLER_JL = "vehicle:jeep/wrangler/2018-present-jl";
 const MODEL_Y_GEN1 = "vehicle:tesla/model-y/2020-2024-gen1";
 const MODEL_3_GEN1 = "vehicle:tesla/model-3/2017-2023-gen1";
@@ -330,11 +331,12 @@ describe("vehicle profiles", () => {
     expect(response.hasProfileMatch).toBe(true);
   });
 
-  it("resolves a CR-V model year to the 6th-generation profile, and explains a year it does not cover", () => {
+  it("resolves a CR-V model year to its generation's profile, and explains a year neither covers", () => {
     expect(topId("2024 honda cr-v")).toBe(CRV_GEN6);
+    expect(topId("2019 honda cr-v")).toBe(CRV_GEN5);
     const later = catalog.search("2028 cr-v");
     expect(later.hits[0]?.doc.id).toBe("model:honda/cr-v");
-    expect(later.hits[0]?.yearNote).toBe("No page for 2028. We have 2023–2027.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2028. We have 2017–2022, 2023–2027.");
     expect(later.hasProfileMatch).toBe(false);
   });
 
