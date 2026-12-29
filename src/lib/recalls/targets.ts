@@ -37,6 +37,7 @@ export interface TargetOptions {
 const NHTSA_MODELS: Readonly<Record<string, readonly string[]>> = {
   "acura/mdx": ["MDX", "MDX TYPE S"],
   "chevrolet/bolt": ["BOLT EV", "BOLT EUV"],
+  "chevrolet/express": ["EXPRESS", "EXPRESS 1500", "EXPRESS 2500", "EXPRESS 3500", "EXPRESS CUTAWAY VAN"],
   "chevrolet/silverado": ["SILVERADO 1500"],
   "chevrolet/silverado-hd": ["SILVERADO 2500", "SILVERADO 3500"],
   "chrysler/town-and-country": ["TOWN AND COUNTRY"],
@@ -45,6 +46,7 @@ const NHTSA_MODELS: Readonly<Record<string, readonly string[]>> = {
   "ford/mustang-mach-e": ["MUSTANG MACH E"],
   "ford/super-duty": ["F-250 SD", "F-350 SD", "F-450 SD", "F-550 SD", "F-600 SD"],
   "ford/transit": ["TRANSIT", "E-TRANSIT"],
+  "gmc/savana": ["SAVANA", "SAVANA 1500", "SAVANA 2500", "SAVANA 3500", "SAVANA CUTAWAY VAN"],
   "gmc/sierra-hd": ["SIERRA 2500", "SIERRA 3500"],
   "jeep/grand-cherokee": ["GRAND CHEROKEE", "GRAND CHEROKEE L", "GRAND CHEROKEE 4XE"],
   "jeep/wrangler": ["WRANGLER", "WRANGLER 4XE"],

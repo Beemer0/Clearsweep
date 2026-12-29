@@ -53,6 +53,8 @@ describe("recallTargets", () => {
     ["ram", "1500-classic", "1500 Classic", "1500"],
     ["acura", "mdx", "MDX", "MDX", "MDX TYPE S"],
     ["mitsubishi", "outlander", "Outlander", "OUTLANDER", "OUTLANDER PHEV"],
+    ["chevrolet", "express", "Express", "EXPRESS", "EXPRESS 1500", "EXPRESS 2500", "EXPRESS 3500", "EXPRESS CUTAWAY VAN"],
+    ["gmc", "savana", "Savana", "SAVANA", "SAVANA 1500", "SAVANA 2500", "SAVANA 3500", "SAVANA CUTAWAY VAN"],
   ])("asks for %s %s under NHTSA's names", (make, model, name, ...expected) => {
     const registry = { makes: [{ id: make, name: make, models: [{ id: model, name }] }] };
     const [target] = recallTargets([profile({ make, model })], registry, { currentYear: 2026 });
