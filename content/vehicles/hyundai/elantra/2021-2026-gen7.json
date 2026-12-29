@@ -64,7 +64,7 @@
         "label": "Under the trunk floor"
       },
       "brief": "Lift the luggage box cover. Some have a tire mobility kit instead of a spare.",
-      "summary": "The 2023 gas and Hybrid manuals store the jack, jack handle and wheel lug nut wrench in the luggage compartment under the luggage box cover, with the spare tire held in the same compartment by a winged hold-down bolt. The 2026 Hybrid manual covers a tire mobility kit (if equipped) instead.",
+      "summary": "The 2023 gas and Hybrid manuals store the jack, jack handle and wheel lug nut wrench in the luggage compartment under the luggage box cover, with the spare tire held in the same compartment by a winged hold-down bolt. The 2026 Hybrid manual covers a tire mobility kit (if equipped) instead. The 2021 and 2026 gas manuals also store the jack and lug wrench there; the 2026 gas manual covers both a spare tire and a tire mobility kit, each if equipped.",
       "safetyHazards": [
         "blind_reach_sharps"
       ],
@@ -109,10 +109,26 @@
           "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2026/en_US",
           "reference": "If You Have a Flat Tire (with Tire Mobility Kit, if equipped), p. 8-15",
           "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Hyundai Elantra Owner's Manual (CN7a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7a/2021/en_US",
+          "reference": "Jack and Tools, p. 8-14",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Owner's Manual (CN7)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7/2026/en_US",
+          "reference": "If You Have A Flat Tire (With Spare Tire, if equipped), Jack and tools, p. 553; (With Tire Mobility Kit, if equipped), p. 563",
+          "accessedDate": "2026-12-29"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-29"
     },
     {
       "id": "ela-hybrid-hv-battery",
@@ -130,11 +146,11 @@
         "label": "High-voltage battery"
       },
       "brief": "Under the rear seats. Leave the seat cushion in place.",
-      "summary": "Hyundai's Elantra Hybrid manuals place the high-voltage battery under the rear seats, with its cooling duct on the middle side of the rear seats; the 12-volt battery is integrated into the high-voltage battery. The 2023 manual's duct warning calls it the battery located in the luggage compartment and warns against piling items behind it.",
+      "summary": "Hyundai's Elantra Hybrid manuals place the high-voltage battery under the rear seats, with its cooling duct on the middle side of the rear seats; the 12-volt battery is integrated into the high-voltage battery. The 2023 manual's duct warning calls it the battery located in the luggage compartment and warns against piling items behind it. Hyundai's emergency response guides for the 2021–2023 and 2024-on Hybrid say the battery is under the chassis.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "The manuals say never to touch orange or high-voltage-labeled components, wires, cables or connections, not to cover the cooling duct, and never to place liquids on or near it. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "Hyundai's emergency response guides tell responders to assume that any Elantra is a Hybrid. The manuals say never to touch orange or high-voltage-labeled components, wires, cables or connections, not to cover the cooling duct, and never to place liquids on or near it. Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Treat the rear seat area and the front of the trunk of an Elantra Hybrid as high voltage.",
@@ -177,10 +193,26 @@
           "url": "https://www.prnewswire.com/news-releases/all-new-2021-hyundai-elantra-and-elantra-hybrid-make-world-premiere-in-hollywood-301025793.html",
           "reference": "Mar. 17, 2020: battery positioned under the rear seats",
           "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Elantra Hybrid Emergency Response Guide (2021MY-2023MY)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://www.hyundaitechinfo.com/files/emergency_response_guide/00_Elantra%20Hybrid%20(2021MY-2023MY)/01_ERG/Emergency%20Response%20Guide%20-%20Elantra%20Hybrid%20(2021MY-on).pdf",
+          "reference": "1. Identification / recognition, p. 2: assume any Elantra is a Hybrid; 5.1 High voltage system, p. 15: under the chassis; 5.2 High voltage orange cabling, p. 16: never touch",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Elantra Hybrid Emergency Response Guide (2024MY-on)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://www.hyundaitechinfo.com/files/emergency_response_guide/01_Elantra%20Hybrid%20(2024MY-on)/01_ERG/Emergency%20Response%20Guide%20Elantra%20Hybrid%20(2024MY).pdf",
+          "reference": "1. Identification / recognition, p. 2: assume any Elantra is a Hybrid; 5.1 High voltage system, p. 13: under the chassis; 5.2 High voltage orange cabling, p. 14: never touch",
+          "accessedDate": "2026-12-29"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-29"
     },
     {
       "id": "ela-center-console",
@@ -231,10 +263,34 @@
           "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra-hybrid/2023-Elantra-Hybrid-Owners-Manual.pdf",
           "reference": "Center Console Storage, p. 5-102",
           "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Hyundai Elantra Owner's Manual (CN7a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7a/2021/en_US",
+          "reference": "Center console storage, p. 5-110",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Owner's Manual (CN7)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7/2026/en_US",
+          "reference": "Center console storage, p. 269",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Hybrid Owner's Manual (CN7HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2026/en_US",
+          "reference": "Center Console Storage, p. 5-100",
+          "accessedDate": "2026-12-10"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-29"
     },
     {
       "id": "ela-glove-box",
@@ -287,11 +343,563 @@
           "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra-hybrid/2023-Elantra-Hybrid-Owners-Manual.pdf",
           "reference": "Glove Box, p. 5-102; air bag locations, p. 3-38",
           "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Hyundai Elantra Owner's Manual (CN7a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7a/2021/en_US",
+          "reference": "Glove box, p. 5-110; Where Are the Air Bags?, p. 3-37",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Owner's Manual (CN7)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7/2026/en_US",
+          "reference": "Glove box, pp. 269-270; Where are the airbags?, p. 62",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Hybrid Owner's Manual (CN7HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2026/en_US",
+          "reference": "Glove Box, p. 5-100; airbag locations and warnings, p. 3-38",
+          "accessedDate": "2026-12-10"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ela-hybrid-engine-compartment-hv",
+      "title": "Hybrid engine compartment: high-voltage parts and orange cables (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Engine compartment"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "The power control unit, drive motor and orange cables are in the engine compartment.",
+      "summary": "The Hybrid manuals place the HPCU (Hybrid Power Control Unit) and the drive motor in the engine compartment, and the 2026 manual places the high-voltage cut-off switch there. Hyundai's emergency response guides also place the service interlock connector there, and say orange high-voltage cables are in the motor compartment and that its plastic cover is marked \"Hybrid\".",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say never to touch orange or high-voltage-labeled components or the HPCU, and that the engine compartment is hot after driving. The 2026 manual says never to touch the high-voltage cut-off switch. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the engine compartment of an Elantra Hybrid as high voltage.",
+        "With the hood open, look with a light only; do not touch orange cables, connectors, the HPCU or the cut-off switch.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Plastic cover marked \"Hybrid\" in place"
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Non-factory wiring, tape or containers in the engine compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Hyundai Elantra Hybrid Owner's Manual",
+        "publisher": "Hyundai Motor America",
+        "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra-hybrid/2023-Elantra-Hybrid-Owners-Manual.pdf",
+        "reference": "Hybrid Vehicle Components, p. 1-20; Hood, support rod warning, p. 5-62",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Hyundai Elantra Hybrid Owner's Manual (CN7HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2021/en_US",
+          "reference": "Hybrid Vehicle Components, p. 1-20; Hood, support rod warning, p. 5-62",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Hybrid Owner's Manual (CN7HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2026/en_US",
+          "reference": "Hybrid Vehicle Components, p. 1-20; High Voltage Cut-off Switch, p. 1-22; Hood, support rod warning, p. 5-59",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Elantra Hybrid Emergency Response Guide (2021MY-2023MY)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://www.hyundaitechinfo.com/files/emergency_response_guide/00_Elantra%20Hybrid%20(2021MY-2023MY)/01_ERG/Emergency%20Response%20Guide%20-%20Elantra%20Hybrid%20(2021MY-on).pdf",
+          "reference": "1.1 Identifying a Hyundai Elantra HEV, p. 3; 3. Disable direct hazards (service interlock connector location only), pp. 8, 10",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Elantra Hybrid Emergency Response Guide (2024MY-on)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://www.hyundaitechinfo.com/files/emergency_response_guide/01_Elantra%20Hybrid%20(2024MY-on)/01_ERG/Emergency%20Response%20Guide%20Elantra%20Hybrid%20(2024MY).pdf",
+          "reference": "1.1 Identifying a Hyundai Elantra Hybrid, p. 3; 3.3 (service interlock connector location only), p. 8",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ela-hybrid-underfloor-hv-cables",
+      "title": "Hybrid orange high-voltage cables under the floor (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the floor of the vehicle",
+        "Orange high-voltage cables"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage cables"
+      },
+      "brief": "Under the floor, from the high-voltage battery toward the front of the vehicle.",
+      "summary": "Hyundai's Elantra Hybrid emergency response guides say the high-voltage cabling is orange and runs under the floor of the vehicle. It connects the high-voltage battery to the HPCU, motor, LDC, inverter, A/C compressor and other high-voltage components toward the front.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The guides say never to touch the metal chassis wires, cables, connectors or any electric components, and that exposed cables or wires may be visible inside or outside the vehicle. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the underbody of an Elantra Hybrid as high voltage.",
+        "Look at the underside from a distance with a light; do not touch orange cables, connectors or covers.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Underbody covers with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Elantra Hybrid Emergency Response Guide (2021MY-2023MY)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://www.hyundaitechinfo.com/files/emergency_response_guide/00_Elantra%20Hybrid%20(2021MY-2023MY)/01_ERG/Emergency%20Response%20Guide%20-%20Elantra%20Hybrid%20(2021MY-on).pdf",
+        "reference": "1.1 Identifying a Hyundai Elantra HEV, p. 3; 5.2 High voltage orange cabling, p. 16",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Elantra Hybrid Emergency Response Guide (2024MY-on)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://www.hyundaitechinfo.com/files/emergency_response_guide/01_Elantra%20Hybrid%20(2024MY-on)/01_ERG/Emergency%20Response%20Guide%20Elantra%20Hybrid%20(2024MY).pdf",
+          "reference": "5.2 High voltage orange cabling, p. 14",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ela-roof-rail-curtain-airbags",
+      "title": "Roof rails above the doors: curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin sides",
+        "Roof rails above the front and rear doors"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags"
+      },
+      "brief": "In the roof rails, above the front and rear doors.",
+      "summary": "The gas and Hybrid manuals place curtain airbags along both sides of the roof rails, above the front and rear doors. They say not to attach objects around the area where the airbag inflates, such as the door, side door glass, front and rear pillars and roof side rail.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry the headliner edge, pillar trim or door trim. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner edge, pillars and door trim on both sides with a light.",
+        "Check for anything attached to these areas.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Headliner edge and pillar trim seated evenly on both sides"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or door glass",
+        "Pried, gapped or re-glued trim seams"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Hyundai Elantra Owner's Manual",
+        "publisher": "Hyundai Motor America",
+        "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra/2023-Elantra-Owners-Manual.pdf",
+        "reference": "Curtain air bags, p. 3-39; warning, p. 3-40",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Hyundai Elantra Owner's Manual (CN7a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7a/2021/en_US",
+          "reference": "Curtain air bags, p. 3-39; warning, p. 3-40",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Owner's Manual (CN7)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7/2026/en_US",
+          "reference": "Curtain airbags, p. 66; warning, p. 67",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Hyundai Elantra Hybrid Owner's Manual (CN7HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2021/en_US",
+          "reference": "Curtain air bags, p. 3-40; warning, p. 3-41",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Elantra Hybrid Owner's Manual",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra-hybrid/2023-Elantra-Hybrid-Owners-Manual.pdf",
+          "reference": "Curtain air bags, p. 3-40; warning, p. 3-41",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Hybrid Owner's Manual (CN7HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2026/en_US",
+          "reference": "Curtain airbags, p. 3-40; warning, p. 3-41",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Elantra Hybrid Emergency Response Guide (2021MY-2023MY)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://www.hyundaitechinfo.com/files/emergency_response_guide/00_Elantra%20Hybrid%20(2021MY-2023MY)/01_ERG/Emergency%20Response%20Guide%20-%20Elantra%20Hybrid%20(2021MY-on).pdf",
+          "reference": "9.2 Airbag system, p. 27: passenger and driver curtain airbags",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Elantra Hybrid Emergency Response Guide (2024MY-on)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://www.hyundaitechinfo.com/files/emergency_response_guide/01_Elantra%20Hybrid%20(2024MY-on)/01_ERG/Emergency%20Response%20Guide%20Elantra%20Hybrid%20(2024MY).pdf",
+          "reference": "9.2 Airbag system, p. 24: curtain airbag (x2)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ela-front-seat-side-airbags",
+      "title": "Front seats: side airbags, and airbag wiring underneath (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Seats and the area underneath"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Front seat airbags"
+      },
+      "brief": "A side airbag is in each front seat. Look under the seats without reaching in.",
+      "summary": "The manuals put a side airbag in each front seat. They say not to place items under the front seats, because that could interfere with the airbag system's sensing components and wiring harnesses. The 2026 manuals also show side airbags in the rear seat (if equipped, in the Hybrid manual), and Hyundai's guide for the 2024-on Hybrid lists rear side airbags.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to modify the front seats and not to use accessory seat covers. Do not cut, pry or probe the seats, and do not pull or unplug wiring under them. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the sides of each front seat with a light; do not press, cut or probe the cover.",
+        "Look under each front seat from the footwell and from behind; do not reach in or move wiring.",
+        "Note any loose object under a front seat."
+      ],
+      "anomalyIndicators": [
+        "Seat cover seams opened, re-stitched or glued",
+        "Non-factory wiring or objects under a front seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Hyundai Elantra Owner's Manual",
+        "publisher": "Hyundai Motor America",
+        "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra/2023-Elantra-Owners-Manual.pdf",
+        "reference": "Side air bags, p. 3-38; Additional Safety Precautions, p. 3-55",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Hyundai Elantra Owner's Manual (CN7a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7a/2021/en_US",
+          "reference": "Side air bags, p. 3-38; Additional Safety Precautions, p. 3-55",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Owner's Manual (CN7)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7/2026/en_US",
+          "reference": "Side airbags (Front seats), p. 63; (Rear seat), p. 64; warning, p. 66; Additional safety precautions, p. 90",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Hyundai Elantra Hybrid Owner's Manual (CN7HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2021/en_US",
+          "reference": "Side air bags, p. 3-39; Additional Safety Precautions, p. 3-56",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Elantra Hybrid Owner's Manual",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra-hybrid/2023-Elantra-Hybrid-Owners-Manual.pdf",
+          "reference": "Side air bags, p. 3-39; Additional Safety Precautions, p. 3-56",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Hybrid Owner's Manual (CN7HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2026/en_US",
+          "reference": "Side airbags, p. 3-39; SRS components, p. 3-41; Additional Safety Precautions, p. 3-56",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Elantra Hybrid Emergency Response Guide (2021MY-2023MY)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://www.hyundaitechinfo.com/files/emergency_response_guide/00_Elantra%20Hybrid%20(2021MY-2023MY)/01_ERG/Emergency%20Response%20Guide%20-%20Elantra%20Hybrid%20(2021MY-on).pdf",
+          "reference": "9.2 Airbag system, p. 27: passenger and driver side airbags",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Elantra Hybrid Emergency Response Guide (2024MY-on)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://www.hyundaitechinfo.com/files/emergency_response_guide/01_Elantra%20Hybrid%20(2024MY-on)/01_ERG/Emergency%20Response%20Guide%20Elantra%20Hybrid%20(2024MY).pdf",
+          "reference": "9.2 Airbag system, p. 24: front and rear side airbags (x2 each)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ela-cabin-air-filter",
+      "title": "Cabin air filter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box released from its stopper pins",
+        "Cabin air filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Cabin filter, glove box"
+      },
+      "brief": "Open the glove box and push in both sides so it hangs open.",
+      "summary": "The manuals place the cabin air filter behind the glove box. Pushing in both sides of the glove box releases its stopper pins so that it hangs open. The filter cover has a lock on its right side. The passenger's front airbag is in the front panel pad above the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger's front airbag is in the front panel pad above the glove box. Do not probe, pull or unplug anything behind the lowered glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box and push in both sides so the stopper pins release and it hangs open.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "To see the filter, press the lock on the right side of the cover and take the cover off.",
+        "Reverse the steps, then check that the glove box closes normally."
+      ],
+      "normalIndicators": [
+        "Filter cover closed and locked"
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing, broken or held with non-factory fasteners",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Hyundai Elantra Owner's Manual",
+        "publisher": "Hyundai Motor America",
+        "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra/2023-Elantra-Owners-Manual.pdf",
+        "reference": "Cabin air filter, p. 5-90; Cabin Air Filter, p. 9-26; Where are the air bags?, p. 3-37",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Hyundai Elantra Owner's Manual (CN7a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7a/2021/en_US",
+          "reference": "Cabin air filter, p. 5-90; Cabin Air Filter, p. 9-22; Where Are the Air Bags?, p. 3-37",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Owner's Manual (CN7)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7/2026/en_US",
+          "reference": "Cabin Air Filter, p. 618; Where are the airbags?, p. 62",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Hyundai Elantra Hybrid Owner's Manual (CN7HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2021/en_US",
+          "reference": "Cabin air filter, p. 5-95; Cabin Air Filter, p. 9-26; Where Are the Air Bags?, p. 3-38",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Elantra Hybrid Owner's Manual",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra-hybrid/2023-Elantra-Hybrid-Owners-Manual.pdf",
+          "reference": "Cabin air filter, p. 5-95; Cabin Air Filter, p. 9-27; Where are the air bags?, p. 3-38",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Hybrid Owner's Manual (CN7HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7HEV/2026/en_US",
+          "reference": "Cabin air filter, p. 5-92; Cabin Air Filter, p. 9-28; Where are the Airbags?, p. 3-38",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ela-gas-engine-compartment-battery",
+      "title": "Battery and fuse panel in the engine compartment (gas)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Engine compartment"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse panel"
+      },
+      "brief": "Under the hood. One of the fuse panels is near the battery.",
+      "summary": "The gas manuals show the battery and a fuse box in the engine compartment, and say one of the vehicle's fuse panels is there, near the battery. On the Hybrid, the 12-volt battery is integrated into the high-voltage battery instead.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The 2021 and 2023 manuals say the engine compartment and hood support rod are hot after driving. All three gas manuals say to hold the rod by the area wrapped in rubber.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Let the engine cool, then open the hood as the owner's manual describes.",
+        "Light the battery, the fuse box and the space around them; do not touch the battery terminals.",
+        "Note any wiring, tape or container that is not factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery or fuse box",
+        "Tape or containers near the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Hyundai Elantra Owner's Manual",
+        "publisher": "Hyundai Motor America",
+        "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra/2023-Elantra-Owners-Manual.pdf",
+        "reference": "Engine Compartment, p. 9-3; Fuses, p. 9-45; Hood, support rod warning, p. 5-59",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Hyundai Elantra Owner's Manual (CN7a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7a/2021/en_US",
+          "reference": "Engine Compartment, p. 9-3; Fuses, p. 9-41; Hood, support rod warning, p. 5-59",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Elantra Owner's Manual (CN7)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/CN7/2026/en_US",
+          "reference": "Engine Compartment, p. 589; Fuses, p. 640; Hood, p. 204",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai Elantra Hybrid Owner's Manual",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/glovebox-manual/2023/elantra-hybrid/2023-Elantra-Hybrid-Owners-Manual.pdf",
+          "reference": "12 Volt Battery, p. 8-4",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-10"
+  "lastReviewed": "2026-12-29"
 }
