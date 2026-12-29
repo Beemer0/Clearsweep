@@ -14,6 +14,7 @@ const MODEL_3_GEN1 = "vehicle:tesla/model-3/2017-2023-gen1";
 const CHARGER_GEN7 = "vehicle:dodge/charger/2011-2023-gen7";
 const RAV4_GEN5 = "vehicle:toyota/rav4/2019-2025-gen5";
 const F150_2021 = "vehicle:ford/f-150/2021-present-2021-platform";
+const F150_2015 = "vehicle:ford/f-150/2015-2020-tfc";
 const CIVIC_GEN11 = "vehicle:honda/civic/2022-present-gen11";
 const TRANSIT_NA = "vehicle:ford/transit/2015-present-north-america";
 const SPRINTER_GEN3 = "vehicle:mercedes-benz/sprinter/2019-2025-gen3";
@@ -282,7 +283,7 @@ describe("multi-word queries match every word", () => {
     ["grand caravan sxt", GRAND_CARAVAN],
     ["dodge grand caravan sxt", GRAND_CARAVAN],
     ["ford f150 xlt", F150_2021],
-    ["2019 ford f150 xlt", "model:ford/f-150"],
+    ["2019 ford f150 xlt", F150_2015],
     ["crown vic blue", "model:ford/crown-victoria"],
     ["dodge charger blue", CHARGER_GEN7],
     ["dodge ram 1500", RAM_1500_DT],
@@ -741,12 +742,29 @@ describe("year-to-generation matching", () => {
     },
   );
 
-  it("explains an F-150 year before the 2021–present profile", () => {
-    const hit = catalog.search("2019 f150").hits[0];
+  it("explains a year no generation covers, listing every range there is", () => {
+    const hit = catalog.search("2012 f150").hits[0];
 
     expect(hit?.doc.id).toBe("model:ford/f-150");
-    expect(hit?.yearNote).toBe("No page for 2019. We have 2021–now.");
-    expect(topId("2023 ford f-150")).toBe(F150_2021);
+    expect(hit?.yearNote).toBe("No page for 2012. We have 2015–2020, 2021–now.");
+  });
+
+  it.each([
+    ["2015 f150", F150_2015],
+    ["2020 ford f-150", F150_2015],
+    ["2021 f150", F150_2021],
+    ["2023 ford f-150", F150_2021],
+  ])("%j picks the generation that covers the year", (query, id) => {
+    const vehicles = catalog.search(query).hits.filter((hit) => hit.doc.keys.split(" ").includes("fordf150") && hit.doc.kind === "vehicle");
+
+    expect(vehicles.map((hit) => hit.doc.id)).toEqual([id]);
+  });
+
+  it.each(["f150", "ford f-150", "ford", "f150 xlt"])("%j lists the newest generation of a model first", (query) => {
+    const found = catalog.search(query, Number.MAX_SAFE_INTEGER).hits.map((hit) => hit.doc.id);
+
+    expect(found).toContain(F150_2015);
+    expect(found.indexOf(F150_2021)).toBeLessThan(found.indexOf(F150_2015));
   });
 
   it("reports no profile match for a model without profiles", () => {

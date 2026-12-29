@@ -1,0 +1,741 @@
+{
+  "schemaVersion": 3,
+  "id": "ford/f-150/2015-2020-tfc",
+  "make": "ford",
+  "model": "f-150",
+  "generation": {
+    "label": "2015–2020 (Regular Cab, SuperCab and SuperCrew)",
+    "code": "TFC",
+    "yearStart": 2015,
+    "yearEnd": 2020
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_owners_manual",
+      "title": "2014 F-150 Owner's Manual (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-F-150-Owner-Manual-version-2_OM_EN-US_01_2014.pdf",
+      "reference": "Footer: F150 (TF6), the code before TFC",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2015 F-150 Owner's Manual (Fourth Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-F-150-Owners-Manual-version-4_om_EN-US_08_2015.pdf",
+      "reference": "Cover: 2015 F-150; footer F-150 (TFC); Engine Specifications, p. 361: gasoline V6 and V8 engines",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2018 F-150 Owner's Manual (Fifth Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-F-150-Owners-Manual-version-5_om_EN-US_09_2018.pdf",
+      "reference": "Cover: 2018 F-150; footer F-150 (TFC), edition 201709; the 2016, 2017 and 2019 manuals carry the same code",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 F-150 Owner's Manual (Third Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-F-150-Owners-Manual-version3_om_EN-US_04_2020.pdf",
+      "reference": "Cover: 2020 F-150; footer F-150 (TFC), edition 201907",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2021 F-150 Supplemental Owner's Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-F-150-Supplemental-Owners-Guide-version-1_su_EN-US_09_2020.pdf",
+      "reference": "Footer: F-150 (TFD), edition 202008: the code after TFC",
+      "accessedDate": "2026-12-22"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2020 Ford F-150 Technical Specifications",
+      "publisher": "Ford Motor Company",
+      "url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2020/f150/2020-F150-TechSpecs.pdf",
+      "reference": "PDF p. 1: Regular Cab, SuperCab, SuperCrew; gasoline and diesel engines, no hybrid listed",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "f150tfc-glove-box-cabin-filter",
+      "title": "Glove box and the cabin air filter behind it",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box",
+        "Cabin air filter behind it"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box, cabin filter"
+      },
+      "brief": "The cabin air filter is behind the glove box.",
+      "summary": "The manuals place the cabin air filter behind the glove box and send filter replacement to an authorized dealer.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box and light it before reaching in.",
+        "Look at its floor, sides and back wall.",
+        "Leave the filter space behind it to an authorized dealer."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose glove box walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 F-150 Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-F-150-Owners-Manual-version-4_om_EN-US_08_2015.pdf",
+        "reference": "Climate Control: Cabin Air Filter, pp. 137–138",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 F-150 Owner's Manual (Fifth Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-F-150-Owners-Manual-version-5_om_EN-US_09_2018.pdf",
+          "reference": "Climate Control: Cabin Air Filter, p. 149",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 F-150 Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-F-150-Owners-Manual-version3_om_EN-US_04_2020.pdf",
+          "reference": "Climate Control: Cabin Air Filter, pp. 156–157",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "f150tfc-center-console",
+      "title": "Center console with locking storage (if equipped)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front",
+        "Center console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Lift the lid. Some have a locking compartment with hanging file supports.",
+      "summary": "Lift the console lid up to open. With a console-mounted shifter, available features include a locking storage compartment with hanging file folder supports and room for a laptop computer. With a 40-20-40 split-bench seat, the cup holders are inside the folding console.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the console lid up to open.",
+        "Light the compartment and look at its floor and walls before reaching in.",
+        "Look behind and under any hanging files."
+      ],
+      "normalIndicators": [
+        "Hanging file folder supports",
+        "A power point inside"
+      ],
+      "anomalyIndicators": [
+        "Console floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 F-150 Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-F-150-Owners-Manual-version-4_om_EN-US_08_2015.pdf",
+        "reference": "Center Console, p. 156; Auxiliary Power Points: Locations, p. 154",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 F-150 Owner's Manual (Fifth Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-F-150-Owners-Manual-version-5_om_EN-US_09_2018.pdf",
+          "reference": "Center Console, p. 168; Auxiliary Power Points: Locations, p. 166",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 F-150 Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-F-150-Owners-Manual-version3_om_EN-US_04_2020.pdf",
+          "reference": "Center Console, p. 177; Auxiliary Power Points: Locations, p. 176",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "f150tfc-front-center-seat-storage",
+      "title": "Storage under the front center seat cushion (optional)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front bench",
+        "Under the center seat cushion"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "center",
+        "label": "Under the front center seat"
+      },
+      "brief": "Lift the latch to open the lid.",
+      "summary": "Lift the latch to open the lid of the optional storage compartment under the center seat cushion. The manuals list a power point in the seat bin.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the latch and open the lid.",
+        "Light the bin and look at its floor and walls before reaching in.",
+        "Close the lid and check that it latches."
+      ],
+      "normalIndicators": [
+        "A power point in the seat bin"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Optional; front bench with a center seat"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 F-150 Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-F-150-Owners-Manual-version-4_om_EN-US_08_2015.pdf",
+        "reference": "Front Seat Armrest, p. 149; Auxiliary Power Points: Locations, p. 154",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 F-150 Owner's Manual (Fifth Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-F-150-Owners-Manual-version-5_om_EN-US_09_2018.pdf",
+          "reference": "Front Seat Armrest, p. 160; Auxiliary Power Points: Locations, p. 166",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 F-150 Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-F-150-Owners-Manual-version3_om_EN-US_04_2020.pdf",
+          "reference": "Front Seat Armrest, p. 167; Auxiliary Power Points: Locations, p. 176",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "f150tfc-under-rear-seat",
+      "title": "Space under the flip-up rear seat cushions",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat cushions"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat"
+      },
+      "brief": "Flip each cushion up until it locks. The seat splits 60/40.",
+      "summary": "The rear seat has a split 60/40 cushion, and each part flips up and locks in a vertical storage position. The manuals warn that cargo or other objects must not be trapped under the cushion when it goes back down.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Rotate each seat cushion up until it locks in the vertical position.",
+        "Light the space under it and look before reaching in.",
+        "To lower it, pull the control on the bottom of the cushion (2020: the strap).",
+        "Check that nothing is trapped under the cushion."
+      ],
+      "normalIndicators": [
+        "Each cushion locks up and returns fully down"
+      ],
+      "anomalyIndicators": [
+        "Objects or loose parts under the cushion",
+        "Non-factory panels or fasteners under the seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Trucks with a rear seat"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 F-150 Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-F-150-Owners-Manual-version-4_om_EN-US_08_2015.pdf",
+        "reference": "Rear Seats: Folding Up the Rear Seat Cushion; Returning the Seat to the Seating Position, p. 146",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 F-150 Owner's Manual (Fifth Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-F-150-Owners-Manual-version-5_om_EN-US_09_2018.pdf",
+          "reference": "Rear Seats (If Equipped): Folding Up the Rear Seat Cushion; Returning the Seat to the Seating Position, p. 158",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 F-150 Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-F-150-Owners-Manual-version3_om_EN-US_04_2020.pdf",
+          "reference": "Rear Seats (If Equipped): Folding Up the Rear Seat Cushion; Returning the Seat to the Seating Position, p. 165",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "f150tfc-jack-tools-funnel",
+      "title": "Jack, tool bag and fuel funnel on the passenger side",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear, passenger side",
+        "Jack, tool bag and fuel funnel"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "otherArea": "behind_front_seats",
+        "side": "passenger",
+        "label": "Jack, tools and funnel"
+      },
+      "brief": "Strapped to posts in the floor. The fuel funnel is kept with them.",
+      "summary": "The jack and tool bag are strapped to floor posts on the rear passenger side. The 2015 manual gives the place by cab: behind the passenger seat on a Regular Cab, behind the rear seat on the passenger side on a SuperCab or crew cab. The fuel filler funnel is behind the right-hand front seat on a Regular Cab and under the second row right-hand seat on a SuperCab or SuperCrew.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Regular Cab: move the passenger seat forward. Other cabs: look at the rear seat, passenger side.",
+        "Light the area and look before reaching in.",
+        "To take the kit out, release the strap, slide it toward the passenger side and lift it off the posts.",
+        "Look in the tool bag, then strap the kit and funnel back in place."
+      ],
+      "normalIndicators": [
+        "Jack and tool bag strapped to the floor posts",
+        "Fuel funnel clipped in place"
+      ],
+      "anomalyIndicators": [
+        "Jack, tools or funnel missing or replaced by other items",
+        "Loose strap, or non-factory fasteners at the posts"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Foam top over the jack on Raptor (2020 manual)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 F-150 Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-F-150-Owners-Manual-version-4_om_EN-US_08_2015.pdf",
+        "reference": "Location of the Spare Tire and Tools, p. 353; Removing the Jack and Tools, p. 355; Stowing the Jack and Tools, pp. 358–359; Refilling With a Portable Fuel Container (funnel, passenger side), p. 168",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 F-150 Owner's Manual (Fifth Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-F-150-Owners-Manual-version-5_om_EN-US_09_2018.pdf",
+          "reference": "Remove the Vehicle Jack and Tool Bag, pp. 407–408 (rear passenger side); Fuel Filler Funnel Location, p. 189",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 F-150 Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-F-150-Owners-Manual-version3_om_EN-US_04_2020.pdf",
+          "reference": "Removing the Vehicle Jack and Tool Bag, pp. 416–417 (rear passenger side); Stowing the Vehicle Jack and Tool Bag, p. 421; Fuel Filler Funnel Location, p. 198",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "f150tfc-passenger-footwell-fuse-panel",
+      "title": "Fuse panel behind the passenger footwell trim",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Passenger footwell",
+        "Right-hand side, behind the trim panel"
+      ],
+      "pin": {
+        "area": "front_footwell",
+        "side": "passenger",
+        "label": "Footwell fuse panel"
+      },
+      "brief": "Pull the trim panel toward you and swing it away from the side.",
+      "summary": "The passenger compartment fuse panel is in the right-hand side of the passenger footwell, behind a trim panel. The trim panel pulls toward you and swings away from the side; it goes back by lining up its tabs with the grooves and pushing it shut.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the trim panel toward you and swing it away from the side.",
+        "Light the space and look; leave the fuse panel cover and fuses in place.",
+        "Line up the tabs with the grooves and push the trim panel shut."
+      ],
+      "normalIndicators": [
+        "Trim panel tabs seated in their grooves"
+      ],
+      "anomalyIndicators": [
+        "Broken tabs or a loose trim panel",
+        "Non-factory wiring at the fuse panel"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 F-150 Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-F-150-Owners-Manual-version-4_om_EN-US_08_2015.pdf",
+        "reference": "Fuses: Passenger Compartment Fuse Panel, p. 294",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 F-150 Owner's Manual (Fifth Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-F-150-Owners-Manual-version-5_om_EN-US_09_2018.pdf",
+          "reference": "Fuses: Passenger Compartment Fuse Panel, p. 341",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 F-150 Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-F-150-Owners-Manual-version3_om_EN-US_04_2020.pdf",
+          "reference": "Fuses: Passenger Compartment Fuse Panel, p. 350",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "f150tfc-overhead-console",
+      "title": "Overhead console compartment (if equipped)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead",
+        "Overhead console"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console"
+      },
+      "brief": "Press near the rear edge of the door to open it.",
+      "summary": "The overhead console has a door. Press near its rear edge to open it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press near the rear edge of the door.",
+        "Light the compartment and look before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Loose or gapped console edges",
+        "Non-factory wiring or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 F-150 Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-F-150-Owners-Manual-version-4_om_EN-US_08_2015.pdf",
+        "reference": "Storage Compartments: Overhead Console, p. 157",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 F-150 Owner's Manual (Fifth Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-F-150-Owners-Manual-version-5_om_EN-US_09_2018.pdf",
+          "reference": "Storage Compartments: Overhead Console, p. 169",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 F-150 Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-F-150-Owners-Manual-version3_om_EN-US_04_2020.pdf",
+          "reference": "Storage Compartments: Overhead Console, p. 178",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "f150tfc-side-airbags",
+      "title": "Side airbags in the front seats and roof side rails (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both front seatbacks, outboard side",
+        "Roof side rails, behind the headliner"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "overhead",
+        "side": "both",
+        "label": "Side airbags, seats and roof"
+      },
+      "brief": "In the outer side of the front seatbacks and behind the headliner above each row.",
+      "summary": "Side airbags are inside the driver and front passenger seatbacks, on the outboard side. The Safety Canopy curtain airbag is mounted to the roof side rail sheet metal, behind the headliner, above each row of seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to place objects or mount equipment on or near the headliner at the siderail, where a deploying curtain airbag may touch them. Do not pry or probe the seatbacks or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the outer side of each front seatback and the headliner edge above each row with a light.",
+        "Check for anything placed or mounted near the headliner at the siderail.",
+        "Do not pry or probe the seatbacks or the headliner."
+      ],
+      "normalIndicators": [
+        "Seatback covers and headliner edge even and undamaged"
+      ],
+      "anomalyIndicators": [
+        "Objects or equipment mounted near the headliner",
+        "Cut, re-stitched or re-glued seatback or headliner"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 F-150 Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-F-150-Owners-Manual-version-4_om_EN-US_08_2015.pdf",
+        "reference": "Side Airbags, p. 48; Safety Canopy, pp. 48–49",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 F-150 Owner's Manual (Fifth Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-F-150-Owners-Manual-version-5_om_EN-US_09_2018.pdf",
+          "reference": "Side Airbags, p. 52; Safety Canopy, pp. 52–53",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 F-150 Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-F-150-Owners-Manual-version3_om_EN-US_04_2020.pdf",
+          "reference": "Side Airbags, p. 56; Safety Canopy, p. 57",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "f150tfc-12v-battery",
+      "title": "12-volt battery under the hood (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "12-volt battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12V battery, under hood"
+      },
+      "brief": "Under the hood. The manual's overview for each engine labels it.",
+      "summary": "The manuals' under-hood overviews label the 12-volt battery for each engine.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say not to work on a hot engine, and warn that batteries produce explosive gases and contain sulfuric acid. Look only: do not touch the battery or its cables.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the hood open, find the battery using the manual's under-hood overview for the engine fitted.",
+        "Look only: leave the battery and its cables alone.",
+        "Note any wiring or objects around the battery that look non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery",
+        "Objects packed around the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 F-150 Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-F-150-Owners-Manual-version-4_om_EN-US_08_2015.pdf",
+        "reference": "Maintenance: Precautions, p. 298; Under Hood Overview, pp. 299–302; Changing the 12V Battery, p. 309",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 F-150 Owner's Manual (Fifth Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-F-150-Owners-Manual-version-5_om_EN-US_09_2018.pdf",
+          "reference": "Maintenance: Precautions, p. 345; Under Hood Overview, pp. 346–350; Changing the 12V Battery, pp. 360–361",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 F-150 Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-F-150-Owners-Manual-version3_om_EN-US_04_2020.pdf",
+          "reference": "Maintenance: Precautions, p. 355; Under Hood Overview, pp. 356–360; Changing the 12V Battery, p. 373",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "f150tfc-underbody-spare",
+      "title": "Spare tire under the rear of the truck",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Undercarriage",
+        "Just forward of the rear bumper",
+        "Spare tire carrier"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "Look from the ground, just forward of the rear bumper.",
+      "summary": "The spare tire is under the vehicle, just forward of the rear bumper, on a winch-type carrier. Its guide tube is reached through an access hole in the rear bumper, behind a lock cylinder that the key removes.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "The manuals say not to use impact or power tools above 200 RPM on the spare tire carrier, and to stow only the specified tire and wheel on it.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the truck parked, look under the rear from the ground with a light; do not go under a truck held by a jack.",
+        "Check that the spare lies flat against the frame.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare flat and tight against the frame",
+        "Lock cylinder in the bumper access hole"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging loose or not flat against the frame",
+        "Objects between the spare and the truck",
+        "Lock cylinder missing or damaged"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 F-150 Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-F-150-Owners-Manual-version-4_om_EN-US_08_2015.pdf",
+        "reference": "Tire Change Procedure, p. 354; Location of the Spare Tire and Tools, p. 353; Removing the Spare Tire, p. 356; Stowing the Flat or Spare Tire, p. 358",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 F-150 Owner's Manual (Fifth Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-F-150-Owners-Manual-version-5_om_EN-US_09_2018.pdf",
+          "reference": "Tire Change Procedure, p. 407; Removing the Spare Tire, p. 408; Stowing the Flat or Spare Tire, p. 411",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 F-150 Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-F-150-Owners-Manual-version3_om_EN-US_04_2020.pdf",
+          "reference": "Tire Change Procedure, p. 416; Removing the Spare Tire, p. 417; Stowing the Flat or Spare Tire, p. 420",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
