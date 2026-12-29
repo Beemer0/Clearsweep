@@ -152,7 +152,7 @@ describe("alias search", () => {
     ["savana van", "model:gmc/savana"],
     ["sierra", SIERRA_2019],
     ["sierra 2500", SIERRA_HD_2020],
-    ["hrv", "model:honda/hr-v"],
+    ["hrv", "vehicle:honda/hr-v/2023-present-gen2"],
     ["cx5", "model:mazda/cx-5"],
     ["cx-9", "model:mazda/cx-9"],
     ["sprinter van", SPRINTER_GEN3],
@@ -789,6 +789,7 @@ describe("year-to-generation matching", () => {
   });
 
   it("reports no profile match for a model without profiles", () => {
-    expect(catalog.search("hrv").hasProfileMatch).toBe(false);
+    expect(catalog.search("subaru legacy").hits[0]?.doc.id).toBe("model:subaru/legacy");
+    expect(catalog.search("subaru legacy").hasProfileMatch).toBe(false);
   });
 });

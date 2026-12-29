@@ -1,0 +1,728 @@
+{
+  "schemaVersion": 3,
+  "id": "honda/hr-v/2023-present-gen2",
+  "make": "honda",
+  "model": "hr-v",
+  "generation": {
+    "label": "2nd generation, 2023–present",
+    "yearStart": 2023,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2023 Honda HR-V Press Kit",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-db2492147c55da663fd32edfea1e6a46-2023-honda-hr-v-press-kit",
+      "reference": "June 23, 2022: the all-new 2023 HR-V; the second-generation HR-V; 2.0-liter 4-cylinder engine in all grades",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Honda HR-V Owner's Manual",
+      "publisher": "Honda Motor Co., Ltd.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02323OM/enu/A3V02323OM.PDF",
+      "reference": "Cover: Owner's Manual 2023 HR-V; Fuel Information, p. 547: unleaded gasoline",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Honda HR-V Specifications & Features",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-8fa536ee8b843d5cf766c5861600c43c-2027-honda-hr-v-specifications-and-features",
+      "reference": "April 1, 2026: 2027 HR-V specifications; in-line 4-cylinder engine; compact spare tire",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Honda HR-V Owner's Manual (online edition)",
+      "publisher": "Honda Motor Co., Ltd.",
+      "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-178324.html",
+      "reference": "Page title: Storage Items, HR-V 2027 (unpaginated)",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "hrv2-cargo-underfloor",
+      "title": "Cargo area underfloor: cargo floor box, compact spare and tool case",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the three-part floor lid",
+        "Cargo floor box and spare tire well"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Fold the floor lid into three parts. Compact spare and tool case below.",
+      "summary": "The cargo area floor lid folds into three parts. The manuals call the space under it the Cargo Floor Box and store the tool case there, with the jack, wheel nut wrench and jack handle bar. The compact spare tire sits in the spare tire well, held by a wing bolt and spacer cone.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that loose items can fly around the interior in a crash: the wheel, jack and tools must be stored securely before driving.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Fold the cargo area floor lid into three parts.",
+        "Light the area under the lid and look before reaching in.",
+        "Take out the tool case and check it holds the jack, wheel nut wrench and jack handle bar.",
+        "Unscrew the wing bolt, remove the spacer cone and lift out the spare to see the well.",
+        "Put the spare and the tool case back securely before driving."
+      ],
+      "normalIndicators": [
+        "Compact spare held by its wing bolt and spacer cone",
+        "Jack and wheel tools in the tool case"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Floor lid that does not sit flat; non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda HR-V Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02323OM/enu/A3V02323OM.PDF",
+        "reference": "Cargo Floor Box, p. 195; Types of Tools, p. 604; Getting Ready to Replace the Flat Tire, p. 606; Storing the Flat Tire, p. 610",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02626IOM/enu/details/131237047-15363.html",
+          "reference": "If a Tire Goes Flat: Getting Ready to Replace the Flat Tire; Storing the Flat Tire (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-178324.html",
+          "reference": "Storage Items: Cargo Floor Box (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-15363.html",
+          "reference": "If a Tire Goes Flat: Getting Ready to Replace the Flat Tire; Storing the Flat Tire (unpaginated)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "hrv2-fuel-door-release-cover",
+      "title": "Access cover for the fuel door release cord",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area, tailgate open",
+        "Removable cover",
+        "Release cord behind the cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Fuel door release cover"
+      },
+      "brief": "With the tailgate open, push on the corner of the cover to remove it.",
+      "summary": "A removable cover, reached with the tailgate open, hides a release cord that unlocks the fuel fill door. The manuals say to push on the corner of the cover, then remove it. They do not say in words which side it is on.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the tailgate and find the cover.",
+        "Push on the corner of the cover, then remove it, as the manual describes.",
+        "Light the opening and look before reaching in.",
+        "Leave the release cord alone: pulling it unlocks the fuel fill door.",
+        "Refit the cover."
+      ],
+      "normalIndicators": [
+        "Release cord behind the cover"
+      ],
+      "anomalyIndicators": [
+        "Cover missing, damaged or held by non-factory fasteners",
+        "Anything other than the release cord packed behind the cover"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda HR-V Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02323OM/enu/A3V02323OM.PDF",
+        "reference": "What to Do If Unable to Unlock the Fuel Fill Door, p. 635",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-194660.html",
+          "reference": "If You Cannot Unlock the Fuel Fill Door (unpaginated)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "hrv2-center-console",
+      "title": "Center console compartment (under the armrest)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Console between the front seats",
+        "Console compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Press the button. The lid is also the armrest.",
+      "summary": "Storage compartment in the center console, between the front seats; press the button to open it. Its lid is the front armrest. Honda says it has enough space for a tablet or a large map book.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button to open the console compartment.",
+        "Light the compartment and look at its floor and walls before reaching in.",
+        "Close the lid."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda HR-V Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02323OM/enu/A3V02323OM.PDF",
+        "reference": "Armrest, p. 188; Console Compartment, p. 192; front seat beverage holders in the console between the front seats, p. 193",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02626IOM/enu/details/131237047-178324.html",
+          "reference": "Storage Items: Console Compartment (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-178324.html",
+          "reference": "Storage Items: Console Compartment (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2023 Honda HR-V Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-db2492147c55da663fd32edfea1e6a46-2023-honda-hr-v-press-kit",
+          "reference": "June 23, 2022, Generous Storage and Cargo Space: center console has enough space for a tablet or large map book",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Center Console - 2027 Honda HR-V",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2027/HR-V/Feature-Guide/Interior-Features/Center-Console/",
+          "reference": "The Feature: the armrest flips up to reveal a large storage compartment",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "hrv2-console-pass-through",
+      "title": "Pass-through tray under the center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Pass-through under the console"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "center",
+        "label": "Console pass-through"
+      },
+      "brief": "Under the center console, with USB charging ports.",
+      "summary": "The center console has a pass-through under it that Honda describes as storage for small items such as a smartphone, with USB charging ports inside. Honda's 2027 page describes a lower center-console tray with a USB-C charging port on its driver's side.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the pass-through under the center console and look before reaching in.",
+        "Follow any cable to a USB port or to a device."
+      ],
+      "anomalyIndicators": [
+        "Cables that do not lead to a USB port or a device",
+        "Non-factory screws, tape or adhesive on the tray"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "2023 Honda HR-V Press Kit",
+        "publisher": "American Honda Motor Co., Inc. (Honda News)",
+        "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-db2492147c55da663fd32edfea1e6a46-2023-honda-hr-v-press-kit",
+        "reference": "June 23, 2022: pass-through with USB charging ports, storage for small items; USB-A ports in the passthrough under the center console",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Center Console - 2027 Honda HR-V",
+          "publisher": "American Honda Motor Co., Inc. (Honda Info Center)",
+          "url": "https://www.hondainfocenter.com/2027/HR-V/Feature-Guide/Interior-Features/Center-Console/",
+          "reference": "The Feature: USB-C charging port on the driver's side of the lower center-console tray",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "hrv2-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle.",
+      "summary": "Pull the handle to open the glove box. The front passenger's knee airbag is stored under it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the front passenger's knee airbag is stored under the glove box and the front passenger's airbag in the dashboard, both marked SRS AIRBAG. Do not attach or place objects on the airbag covers, and keep the glove box closed while driving.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the panel under the glove box.",
+        "Close the glove box."
+      ],
+      "normalIndicators": [
+        "Door opens on its handle and closes fully"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda HR-V Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02323OM/enu/A3V02323OM.PDF",
+        "reference": "Airbag System Components (front passenger's knee airbag under the glove box), pp. 51–52; Knee Airbags, p. 58; Glove Box, p. 192",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02626IOM/enu/details/131237047-178324.html",
+          "reference": "Storage Items: Glove Box (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-178324.html",
+          "reference": "Storage Items: Glove Box (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-2625.html",
+          "reference": "Airbag System Components: front passenger's airbag and knee airbag (unpaginated)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "hrv2-driver-knee-airbag",
+      "title": "Driver's knee airbag under the steering column (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side",
+        "Under the steering column"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver's knee airbag"
+      },
+      "brief": "Under the steering column, marked SRS AIRBAG.",
+      "summary": "The manuals say the driver's knee airbag is stored under the steering column. It is marked SRS AIRBAG.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach accessories on or near a knee airbag, and not to attach or place objects on its cover. Do not pry or probe the panel under the steering column. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the panel under the steering column and look only.",
+        "Check that the panel is seated and carries its SRS AIRBAG mark.",
+        "Do not press, pry or probe the panel."
+      ],
+      "normalIndicators": [
+        "SRS AIRBAG mark on the panel"
+      ],
+      "anomalyIndicators": [
+        "Panel loose, cut, glued or out of line",
+        "Accessories or objects attached to the panel"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda HR-V Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02323OM/enu/A3V02323OM.PDF",
+        "reference": "Airbag System Components, pp. 51–52; Knee Airbags (driver: under the steering column), p. 58",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02626IOM/enu/details/131237047-174526.html",
+          "reference": "Knee Airbags: Housing Locations (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-174526.html",
+          "reference": "Knee Airbags: Housing Locations (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-2625.html",
+          "reference": "Airbag System Components: driver's knee airbag (unpaginated)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "hrv2-interior-fuse-box",
+      "title": "Interior fuse box under the dashboard",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Under the dashboard",
+        "Interior fuse box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Interior fuse box"
+      },
+      "brief": "Under the dashboard. The fuse label is under the steering column.",
+      "summary": "The interior fuse box is under the dashboard, with the fuse positions shown on a label under the steering column. Its fuse chart includes SRS circuits.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The interior fuse chart lists SRS fuses, and the driver's knee airbag is stored under the steering column. Do not pull fuses or disturb the wiring.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the dashboard and find the fuse box.",
+        "Look at the box and the trim around it without removing anything."
+      ],
+      "normalIndicators": [
+        "Fuse label under the steering column"
+      ],
+      "anomalyIndicators": [
+        "Spliced or added wiring near the box",
+        "Tool marks on the surrounding trim"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda HR-V Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02323OM/enu/A3V02323OM.PDF",
+        "reference": "Airbag System Components, p. 51; Interior Fuse Box, p. 630; fuse chart, p. 631",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-16249.html",
+          "reference": "Fuse Locations: Interior Fuse Box and fuse chart (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-2625.html",
+          "reference": "Airbag System Components: driver's knee airbag (unpaginated)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "hrv2-side-airbags",
+      "title": "Front seatbacks and rear outer seats: side airbags (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seatbacks and rear outer seats",
+        "Side airbag places"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "rear_seat",
+        "side": "both",
+        "label": "Side airbags"
+      },
+      "brief": "Outside edges of the front seatbacks and beside the outer rear seats.",
+      "summary": "The manuals list four side airbags: one for the driver and one for the front passenger, in the outside edges of the front seatbacks, and two for the rear, next to the outer rear seating positions. All are marked SIDE AIRBAG.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach accessories on or near the side airbags, and not to cover or replace the front seat-back covers without consulting a dealer. Do not pry, cut or probe the seat edges. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the outside edge of each front seatback and the area next to each outer rear seat and look only.",
+        "Compare the covers, seams and trim on the two sides.",
+        "Do not press, probe or cut these areas."
+      ],
+      "normalIndicators": [
+        "SIDE AIRBAG mark at each place"
+      ],
+      "anomalyIndicators": [
+        "Seat cover or trim replaced, cut, re-sewn or glued",
+        "Accessories attached on or near a side airbag"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda HR-V Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02323OM/enu/A3V02323OM.PDF",
+        "reference": "Airbag System Components (driver, front passenger, rear outer seats), p. 51; Side Airbags, p. 61",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-2625.html",
+          "reference": "Airbag System Components: four side airbags (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-174598.html",
+          "reference": "Side Airbags: Housing Locations (unpaginated)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "hrv2-side-curtain-airbags",
+      "title": "Roof edge and pillars: side curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front and rear pillars",
+        "Ceiling above the side windows"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "Side curtain airbags"
+      },
+      "brief": "In the ceiling above the side windows, on both sides.",
+      "summary": "The manuals say the side curtain airbags are stored in the ceiling, above the side windows on both sides of the vehicle. The front and rear pillars are marked SIDE CURTAIN AIRBAG.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach any objects to the side windows or roof pillars, because they can interfere with the side curtain airbags. Do not pry or pull the pillar trim or the edge of the headliner. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the front and rear pillars and the ceiling above the side windows and look only.",
+        "Compare the fit of the trim on the two sides.",
+        "Do not pry or pull the trim."
+      ],
+      "normalIndicators": [
+        "Front and rear pillars marked SIDE CURTAIN AIRBAG"
+      ],
+      "anomalyIndicators": [
+        "Pillar trim or headliner edge loose, cut or glued",
+        "Objects attached to a pillar or side window"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda HR-V Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02323OM/enu/A3V02323OM.PDF",
+        "reference": "Airbag System Components (marked pillars), p. 51; Side Curtain Airbags, p. 64",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-2933.html",
+          "reference": "Side Curtain Airbags: Housing Locations (unpaginated)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-2625.html",
+          "reference": "Airbag System Components: marked pillars (unpaginated)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "hrv2-engine-bay-12v-battery",
+      "title": "12-volt battery and fuse box under the hood",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "12-volt battery and fuse box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12V battery, under hood"
+      },
+      "brief": "Under the hood, with a fuse box near it.",
+      "summary": "The 2023 manual shows the battery among the maintenance items under the hood. The manuals place the engine compartment fuse box near the battery.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The 2023 manual says hot parts can burn you, and to let the engine and exhaust system cool thoroughly before touching vehicle parts. It also says the battery gives off explosive hydrogen gas and that a spark or flame can cause it to explode.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Let the engine and exhaust system cool, then open the hood as the owner's manual describes.",
+        "Light the battery, the fuse box and the space around them and look before reaching in.",
+        "Do not touch the battery terminals."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring, tape or devices near the battery",
+        "Containers or packed material around the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Honda HR-V Owner's Manual",
+        "publisher": "Honda Motor Co., Ltd.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02323OM/enu/A3V02323OM.PDF",
+        "reference": "Safety When Performing Maintenance, p. 553; Maintenance Items Under the Hood, p. 563; Battery, p. 592; If the Battery Is Dead, p. 617; Engine Compartment Fuse Box, p. 628",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Honda HR-V Owner's Manual (online edition)",
+          "publisher": "Honda Motor Co., Ltd.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/A3V02727IOM/enu/details/131237047-16249.html",
+          "reference": "Fuse Locations: Engine Compartment Fuse Box (unpaginated)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
