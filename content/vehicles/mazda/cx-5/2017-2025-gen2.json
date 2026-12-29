@@ -1,0 +1,556 @@
+{
+  "schemaVersion": 3,
+  "make": "mazda",
+  "id": "mazda/cx-5/2017-2025-gen2",
+  "model": "cx-5",
+  "generation": {
+    "label": "2nd generation, 2017–2025 (before the third-generation 2026 CX-5)",
+    "yearStart": 2017,
+    "yearEnd": 2025
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2017 Mazda CX-5 makes Canadian debut in Toronto",
+      "publisher": "Mazda Canada Inc.",
+      "url": "https://en.media.mazda.ca/2017-02-16-2017-Mazda-CX-5-makes-Canadian-debut-in-Toronto",
+      "reference": "Feb. 16, 2017: the new 2017 CX-5, a second generation compact crossover",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Mazda CX-5: Pricing and Packaging",
+      "publisher": "Mazda North American Operations",
+      "url": "https://news.mazdausa.com/2024-07-16-2025-Mazda-CX-5-Pricing-and-Packaging",
+      "reference": "July 16, 2024: pricing and packaging for the 2025 CX-5",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Mazda Reveals All-New 2026 CX-5",
+      "publisher": "Mazda North American Operations",
+      "url": "https://news.mazdausa.com/2025-07-10-Mazda-Reveals-All-New-2026-CX-5",
+      "reference": "The all-new 2026 CX-5 is the third-generation model",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "cx5-cargo-underfloor",
+      "title": "Under the luggage board: spare tire, jack and tools",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Under the luggage board",
+        "Temporary spare tire, jack and tools"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the luggage board"
+      },
+      "brief": "Lift the luggage board. Under it: spare tire, jack, tools; a subwoofer on some.",
+      "summary": "The manuals open and lift the luggage board to reach the jack, and remove the board to reach the temporary spare tire, which a hold-down bolt secures. On vehicles with a subwoofer, the woofer comes out together with the spare tire. The 2025 manual adds that the luggage board can be installed at another height to adjust the floor.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the luggage board and lift it.",
+        "Light the space and look before reaching in.",
+        "Check that the spare tire, and the subwoofer if fitted, sit under the hold-down bolt.",
+        "Refit the luggage board and check that it sits flat."
+      ],
+      "normalIndicators": [
+        "Spare tire held by its hold-down bolt"
+      ],
+      "anomalyIndicators": [
+        "Spare tire, jack or tools missing with the space filled",
+        "Non-factory fasteners, tape or adhesive under the floor"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Subwoofer on some vehicles"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Mazda CX-5 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2017/cx-5/2017-cx-5-owners-manual.pdf",
+        "reference": "Spare Tire and Tool Storage, pp. 7-3, 7-4, 7-5",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2021/cx-5/2021-cx-5-owners-manual.pdf",
+          "reference": "Spare Tire and Tool Storage, pp. 7-3, 7-4, 7-5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-5/2025-cx-5-owners-manual.pdf",
+          "reference": "Spare Tire and Tool Storage, pp. 7-3, 7-4, 7-5; Luggage Compartment, p. 5-52",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx5-cargo-sub-compartment",
+      "title": "Cargo sub-compartment",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Cargo sub-compartment"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Cargo sub-compartment"
+      },
+      "brief": "A compartment for small items in the luggage compartment.",
+      "summary": "The manuals list a cargo sub-compartment for small items in the luggage compartment. The 2017 and 2021 manuals open its cover; the 2025 manual places it under the luggage board.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the cover, or lift the luggage board on later vehicles.",
+        "Light the compartment and look before reaching in.",
+        "Close the cover or lower the board and check that it sits flat."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Mazda CX-5 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2017/cx-5/2017-cx-5-owners-manual.pdf",
+        "reference": "Cargo Sub-Compartment, p. 5-133",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2021/cx-5/2021-cx-5-owners-manual.pdf",
+          "reference": "Cargo Sub-Compartment, p. 5-63",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-5/2025-cx-5-owners-manual.pdf",
+          "reference": "Luggage Compartment, p. 5-51",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx5-center-console",
+      "title": "Center console with a removable storage tray",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Center console",
+        "Storage compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Pull the release latch to open. The storage tray can be removed.",
+      "summary": "The center console opens by pulling its release latch. Its storage tray can be removed.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the release latch to open the console.",
+        "Light the compartment and look before reaching in.",
+        "Take out the storage tray and look at the space below it.",
+        "Close the lid and check that it latches."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Mazda CX-5 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2017/cx-5/2017-cx-5-owners-manual.pdf",
+        "reference": "Storage Compartments, p. 5-131",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2021/cx-5/2021-cx-5-owners-manual.pdf",
+          "reference": "Storage Compartments, p. 5-62",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-5/2025-cx-5-owners-manual.pdf",
+          "reference": "Storage Compartments, p. 5-50",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx5-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
+      "brief": "Pull the latch toward you.",
+      "summary": "The glove compartment opens by pulling its latch, and closes with a firm press in the center of the lid. The front passenger airbag is mounted in the front passenger dashboard.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals mount the front passenger airbag in the front passenger dashboard. Do not pry the dashboard or probe behind the compartment.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the latch toward you to open the glove compartment.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Close the lid and check that it latches."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Mazda CX-5 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2017/cx-5/2017-cx-5-owners-manual.pdf",
+        "reference": "Storage Compartments, p. 5-131; SRS Air Bags, p. 2-51; Interior Equipment (View B), p. 1-3, item 9",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2021/cx-5/2021-cx-5-owners-manual.pdf",
+          "reference": "Storage Compartments, p. 5-62; SRS Air Bags, p. 2-65; Interior Equipment (View B), p. 1-3, item 9",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-5/2025-cx-5-owners-manual.pdf",
+          "reference": "Storage Compartments, p. 5-50; SRS Air Bags, p. 2-65; Interior Equipment (View B), p. 1-4, item 9",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx5-overhead-console",
+      "title": "Overhead console: eyeglasses box",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead console",
+        "Eyeglasses box"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console"
+      },
+      "brief": "Push and release to open. Made for eyeglasses.",
+      "summary": "The overhead console holds a box designed to store eyeglasses or other accessories. It opens with a push and release.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push and release the box to open it.",
+        "Light the box and look before reaching in.",
+        "Close it and check that it latches."
+      ],
+      "anomalyIndicators": [
+        "Box lining cut, loose or re-glued",
+        "Tool marks around the overhead console"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Mazda CX-5 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2017/cx-5/2017-cx-5-owners-manual.pdf",
+        "reference": "Storage Compartments, p. 5-131",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2021/cx-5/2021-cx-5-owners-manual.pdf",
+          "reference": "Storage Compartments, pp. 5-61, 5-62",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-5/2025-cx-5-owners-manual.pdf",
+          "reference": "Storage Compartments, pp. 5-49, 5-50",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx5-front-seat-side-airbags",
+      "title": "Front seats: side airbags, and restraint parts underneath (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Outboard sides of the seatbacks, and the area under the seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Front seat airbags"
+      },
+      "brief": "Side airbags in the outboard sides of both front seatbacks. Look only.",
+      "summary": "The side airbags are mounted in the outboard sides of the front seatbacks. The manuals say not to place luggage or other objects under the front seats, because components essential to the restraint system could be damaged.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals warn that objects under the seats could damage essential restraint system components. Do not cut, pry or probe the seats, or touch wiring under them. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the outboard side of each seatback with a light; do not press, cut or probe the cover.",
+        "Look under each front seat from the footwell and from behind; do not reach in or move wiring.",
+        "Note any loose object under a front seat."
+      ],
+      "anomalyIndicators": [
+        "Seat cover seams opened, re-stitched or glued",
+        "Non-factory wiring or objects under a front seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Mazda CX-5 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2017/cx-5/2017-cx-5-owners-manual.pdf",
+        "reference": "SRS Air Bags, pp. 2-43, 2-47, 2-52",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2021/cx-5/2021-cx-5-owners-manual.pdf",
+          "reference": "SRS Air Bags, pp. 2-56, 2-61, 2-66",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-5/2025-cx-5-owners-manual.pdf",
+          "reference": "SRS Air Bags, pp. 2-56, 2-60, 2-66",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx5-curtain-airbags",
+      "title": "Pillars and roof edges: curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin sides",
+        "Front and rear pillars",
+        "Roof edge along both sides"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "Curtain airbags, pillars"
+      },
+      "brief": "In the front and rear pillars and along the roof edge, on both sides.",
+      "summary": "The curtain airbags are mounted in the front and rear window pillars and in the roof edge along both sides.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry the pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillar trim and the headliner edge on both sides with a light.",
+        "Compare the left and right sides for gaps.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Pillar trim and headliner edge seated evenly on both sides"
+      ],
+      "anomalyIndicators": [
+        "Pried, gapped or re-glued trim seams",
+        "Objects attached to the pillars or the roof edge"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Mazda CX-5 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2017/cx-5/2017-cx-5-owners-manual.pdf",
+        "reference": "SRS Air Bags, p. 2-52",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2021/cx-5/2021-cx-5-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 2-66",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-5/2025-cx-5-owners-manual.pdf",
+          "reference": "SRS Air Bags, p. 2-66",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "cx5-12v-battery",
+      "title": "12-volt battery in the engine compartment (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "12-volt battery",
+        "Battery cover"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12V battery, under hood"
+      },
+      "brief": "In the engine compartment, under a battery cover. A fuse block is labeled too.",
+      "summary": "The manuals' engine compartment drawings label the battery and a fuse block. A battery cover sits over the battery.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals warn that engine compartment parts can become very hot, and that the battery holds sulfuric acid and can give off hydrogen gas. Look only: do not touch the battery or its cables.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the hood open, find the battery using the manual's engine compartment drawing.",
+        "Look only: leave the cover, the battery and its cables alone.",
+        "Note any wiring or objects around the battery that look non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery",
+        "Objects packed around the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Mazda CX-5 Owner's Manual",
+        "publisher": "Mazda Motor Corporation",
+        "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2017/cx-5/2017-cx-5-owners-manual.pdf",
+        "reference": "Engine Compartment Overview, p. 6-22; Battery, pp. 6-34, 6-35; Engine Coolant, p. 6-25; Specifications, p. 9-4",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/pdf/owners-optimized/2021/cx-5/2021-cx-5-owners-manual.pdf",
+          "reference": "Engine Compartment Overview, p. 6-20; Battery, pp. 6-39, 6-40; Engine Coolant, p. 6-26; Specifications, p. 9-4",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-5 Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-5/2025-cx-5-owners-manual.pdf",
+          "reference": "Engine Compartment Overview, p. 6-22; Battery, pp. 6-34, 6-35; Engine Coolant, p. 6-25; Specifications, p. 9-6",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}

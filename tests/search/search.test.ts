@@ -153,7 +153,7 @@ describe("alias search", () => {
     ["sierra", SIERRA_2019],
     ["sierra 2500", SIERRA_HD_2020],
     ["hrv", "vehicle:honda/hr-v/2023-present-gen2"],
-    ["cx5", "model:mazda/cx-5"],
+    ["cx5", "vehicle:mazda/cx-5/2017-2025-gen2"],
     ["cx-9", "model:mazda/cx-9"],
     ["sprinter van", SPRINTER_GEN3],
     ["ram 3500", RAM_3500_2019],
