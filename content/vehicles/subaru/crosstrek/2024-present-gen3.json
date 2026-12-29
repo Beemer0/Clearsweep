@@ -473,7 +473,7 @@
         "ev_high_voltage",
         "hot_components"
       ],
-      "safetyNote": "The manuals give up to about 650 volts, say never to touch, disassemble or remove high-voltage parts, cables or connectors, and say the hybrid system becomes hot after starting. Follow the OEM emergency response guide; if unknown, treat the system as live.",
+      "safetyNote": "The manuals give up to about 650 volts, say never to touch, disassemble or remove high-voltage parts, cables or connectors, and say the hybrid system becomes hot after starting. Subaru's emergency response guide says never to breach or remove the battery cover. Follow the OEM emergency response guide; if unknown, treat the system as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Look over the cargo area with a light; do not lift, open or remove any cover, trim or component over the high-voltage battery.",
@@ -525,9 +525,25 @@
           "url": "https://techinfo.subaru.com/stis/doc/ownerManual/MSA5M2708A_STIS-opt.pdf",
           "reference": "Hybrid System, pp. 30, 37–39; Maintenance Tools, p. 415; Flat Tires, pp. 416, 418",
           "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide: Subaru Hybrid Electric Vehicles (V8440BE, Ver. 02, 2025.10)",
+          "publisher": "Subaru (copy hosted by NHTSA)",
+          "url": "https://static.nhtsa.gov/erg/SUBARU/EmergencyResponseGuide-Subaru-Crosstrek-Hybrid-V8440BE.pdf",
+          "reference": "0. Rescue Sheets (models covered), p. 2; 3. Disable direct hazards, p. 12; 5. Stored energy: High voltage battery, High voltage cables, p. 37",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rescue Sheet: SUBARU Crosstrek HYBRID (JF2-T1670BE, Version 03, 03/2026)",
+          "publisher": "Subaru (copy hosted by NHTSA)",
+          "url": "https://static.nhtsa.gov/erg/SUBARU/RescueSheet-Subaru-Crosstrek-Hybrid-T1670BE(v2).pdf",
+          "reference": "Vehicle drawing and legend (259 V Li-ion battery pack, high voltage power cable), p. 1; 5. Stored energy, p. 4",
+          "accessedDate": "2026-12-29"
         }
       ],
-      "lastVerified": "2026-12-22"
+      "lastVerified": "2026-12-29"
     },
     {
       "id": "ct3-hybrid-hv-air-intake",
@@ -660,7 +676,317 @@
           "accessedDate": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "ct3-hybrid-service-plug",
+      "title": "High-voltage service plug under the rear floor mat (Hybrid, look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cargo area",
+        "Under the rear floor mat",
+        "Service plug, behind its own cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "HV service plug"
+      },
+      "brief": "Under the rear floor mat in the cargo area, behind its own cover.",
+      "summary": "Subaru's emergency response guide, which covers the Crosstrek Hybrid, places the service plug under the rear floor mat, reached through the rear gate, behind its own cover. The rescue sheet's drawing shows it on the high-voltage battery. The owner's manuals label it in their high-voltage component drawing.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Leave the plug and its cover alone. Subaru's guide says not to touch high-voltage parts, and the rescue sheet says not to touch the plug when the vehicle is submerged. Follow the OEM emergency response guide; if unknown, treat the system as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the cargo floor with a light; leave the floor mat and the plug's cover in place.",
+        "Note any sign that the floor or the cover beneath it has been disturbed.",
+        "Follow the OEM emergency response guide; if unknown, treat the system as live."
+      ],
+      "anomalyIndicators": [
+        "Floor mat or cover cut, taped or refitted unevenly",
+        "Non-factory wiring or fasteners near the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2026,
+          "end": 2027
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide: Subaru Hybrid Electric Vehicles (V8440BE, Ver. 02, 2025.10)",
+        "publisher": "Subaru (copy hosted by NHTSA)",
+        "url": "https://static.nhtsa.gov/erg/SUBARU/EmergencyResponseGuide-Subaru-Crosstrek-Hybrid-V8440BE.pdf",
+        "reference": "0. Rescue Sheets (models covered), p. 2; 3. Disable direct hazards, pp. 12, 17",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rescue Sheet: SUBARU Crosstrek HYBRID (JF2-T1670BE, Version 03, 03/2026)",
+          "publisher": "Subaru (copy hosted by NHTSA)",
+          "url": "https://static.nhtsa.gov/erg/SUBARU/RescueSheet-Subaru-Crosstrek-Hybrid-T1670BE(v2).pdf",
+          "reference": "Vehicle drawing and legend, p. 1; 3. Disable direct hazards, p. 2; 7. In case of submersion, p. 4",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Crosstrek Hybrid Owner's Manual (Subaru Canada online edition, MSA5M2608A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2026-crosstrek-hybrid-owners-manual/0287552001761140421",
+          "reference": "Hybrid System Precautions, pp. 36–37",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Crosstrek Hybrid Owner's Manual (MSA5M2708A)",
+          "publisher": "Subaru of America, Inc.",
+          "url": "https://techinfo.subaru.com/stis/doc/ownerManual/MSA5M2708A_STIS-opt.pdf",
+          "reference": "Hybrid System Precautions, pp. 38–39",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ct3-hybrid-engine-bay-hv",
+      "title": "Engine compartment: high-voltage parts, orange cables and 12-volt battery (Hybrid)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Engine compartment",
+        "High-voltage parts and 12 V battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "Orange high-voltage cables run in the engine compartment. Look only.",
+      "summary": "On the Crosstrek Hybrid, Subaru's emergency response guide says orange high-voltage cables are in the engine compartment, and that the 12 V battery is there too. The rescue sheet's drawing shows high-voltage components at the front. The owner's manuals label the 12 V battery, the main fuse box and the inverter coolant reservoir.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The guide says not to touch orange high-voltage cables or parts, and the manuals say engine parts become very hot and 12 V batteries give off explosive gas. Follow the OEM emergency response guide; if unknown, treat the system as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Lack of engine noise does not mean the vehicle is off; follow the OEM emergency response guide.",
+        "With the hood open, look only with a light; keep hands and tools away from orange cables and the 12 V battery terminals.",
+        "Note any non-factory wiring, tape or devices near the high-voltage parts or the 12 V battery."
+      ],
+      "normalIndicators": [
+        "All high-voltage cable coverings are orange"
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or taped",
+        "Non-factory wiring or devices near the 12 V battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2026,
+          "end": 2027
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide: Subaru Hybrid Electric Vehicles (V8440BE, Ver. 02, 2025.10)",
+        "publisher": "Subaru (copy hosted by NHTSA)",
+        "url": "https://static.nhtsa.gov/erg/SUBARU/EmergencyResponseGuide-Subaru-Crosstrek-Hybrid-V8440BE.pdf",
+        "reference": "0. Rescue Sheets (models covered), p. 2; 3. Disable direct hazards, p. 12; 5. Stored energy: 12 V battery, p. 33; High voltage system, p. 34; High voltage cables, p. 37",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rescue Sheet: SUBARU Crosstrek HYBRID (JF2-T1670BE, Version 03, 03/2026)",
+          "publisher": "Subaru (copy hosted by NHTSA)",
+          "url": "https://static.nhtsa.gov/erg/SUBARU/RescueSheet-Subaru-Crosstrek-Hybrid-T1670BE(v2).pdf",
+          "reference": "Vehicle drawing and legend, p. 1; 1. Identification / Recognition, p. 2",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Crosstrek Hybrid Owner's Manual (Subaru Canada online edition, MSA5M2608A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2026-crosstrek-hybrid-owners-manual/0287552001761140421",
+          "reference": "Hybrid System Precautions, p. 36; Maintenance Precautions, p. 458; Engine Compartment Overview, p. 464; 12 V Battery, p. 492",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Crosstrek Hybrid Owner's Manual (MSA5M2708A)",
+          "publisher": "Subaru of America, Inc.",
+          "url": "https://techinfo.subaru.com/stis/doc/ownerManual/MSA5M2708A_STIS-opt.pdf",
+          "reference": "Hybrid System Precautions, p. 38; Maintenance Precautions, p. 452; Engine Compartment Overview, p. 458; 12 V Battery, p. 486",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ct3-hybrid-underbody-hv-cable",
+      "title": "Orange high-voltage cable under the vehicle (Hybrid, look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the cabin",
+        "High-voltage cable"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage cable"
+      },
+      "brief": "An orange cable runs under the cabin floor. Look only.",
+      "summary": "The rescue sheet's underside drawing of the Crosstrek Hybrid marks a high-voltage cable running along the underbody. Both the rescue sheet and Subaru's emergency response guide say not to place cribbing under the orange cables, the exhaust system or the fuel system.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components",
+        "fuel_lines"
+      ],
+      "safetyNote": "Subaru's guide says not to touch the orange high-voltage cables or high-voltage parts. The exhaust and fuel systems are also under the vehicle. Follow the OEM emergency response guide; if unknown, treat the system as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the underside from beside the vehicle with a light and mirror; do not touch orange cables or shields.",
+        "Place no cribbing under the orange cable, exhaust system or fuel system.",
+        "Note any orange cable that is cut, re-routed or covered over."
+      ],
+      "anomalyIndicators": [
+        "Orange cable cut, spliced or re-routed",
+        "Non-factory brackets, straps or containers on the underbody"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2026,
+          "end": 2027
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Rescue Sheet: SUBARU Crosstrek HYBRID (JF2-T1670BE, Version 03, 03/2026)",
+        "publisher": "Subaru (copy hosted by NHTSA)",
+        "url": "https://static.nhtsa.gov/erg/SUBARU/RescueSheet-Subaru-Crosstrek-Hybrid-T1670BE(v2).pdf",
+        "reference": "Vehicle drawing and legend, p. 1; 2. Immobilisation / Stabilisation / Lifting: underside drawing, p. 2",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide: Subaru Hybrid Electric Vehicles (V8440BE, Ver. 02, 2025.10)",
+          "publisher": "Subaru (copy hosted by NHTSA)",
+          "url": "https://static.nhtsa.gov/erg/SUBARU/EmergencyResponseGuide-Subaru-Crosstrek-Hybrid-V8440BE.pdf",
+          "reference": "0. Rescue Sheets (models covered), p. 2; 2. Lifting point, p. 9; 3. Disable direct hazards, p. 12; 5. High voltage cables, p. 37",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Side and curtain airbags"
+      },
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. Do not pry pillar trim, door trim, seatbacks or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side and door trim on both sides with a light.",
+        "Check for anything attached to the pillars, assist grips or door trim; the manuals say nothing should be.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "anomalyIndicators": [
+        "Objects or accessories attached to pillars, grips or door trim",
+        "Pried, gapped or re-glued trim seams"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "id": "ct3-side-curtain-airbags",
+      "title": "Doors, pillars and roof side: side and curtain airbags (look only)",
+      "locationPath": [
+        "Doors and pillars",
+        "Front seatbacks, door side; roof side; rear pillars"
+      ],
+      "brief": "In the roof side and each front seatback. Later manuals add each rear pillar.",
+      "summary": "Curtain airbags are in the roof side, from the front pillar to above the rear seat, and side airbags are in the door side of each front seatback. The 2026 Hybrid and 2027 manuals also list a rear seat side airbag in each rear pillar; the 2024 manual does not. The manuals say not to attach accessories to the door trim, pillars, windshield, side windows or assist grips.",
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2407A)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2024-crosstrek-owners-manual/0245158001686340145",
+        "reference": "SRS Airbag: General precautions for accessories and any objects, p. 77; Components, p. 81",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Crosstrek Owner's Manual (Subaru Canada online edition, MSA5M2707A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/2027-crosstrek-owners-manual/0323373001792697178",
+          "reference": "SRS Airbag: General precautions for accessories and any objects, p. 80; Components, p. 84",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Crosstrek Hybrid Owner's Manual (Subaru Canada online edition, MSA5M2608A)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-crosstrek-manuals-2026-crosstrek-hybrid-owners-manual/0287552001761140421",
+          "reference": "SRS Airbag: General precautions for accessories and any objects, p. 95; Components, p. 99",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Crosstrek Hybrid Owner's Manual (MSA5M2708A)",
+          "publisher": "Subaru of America, Inc.",
+          "url": "https://techinfo.subaru.com/stis/doc/ownerManual/MSA5M2708A_STIS-opt.pdf",
+          "reference": "SRS Airbag: General precautions for accessories and any objects, p. 97; Components, p. 101",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Rescue Sheet: SUBARU Crosstrek HYBRID (JF2-T1670BE, Version 03, 03/2026)",
+          "publisher": "Subaru (copy hosted by NHTSA)",
+          "url": "https://static.nhtsa.gov/erg/SUBARU/RescueSheet-Subaru-Crosstrek-Hybrid-T1670BE(v2).pdf",
+          "reference": "Vehicle drawing and legend (airbags, stored gas inflators), p. 1",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-10"
+  "lastReviewed": "2026-12-29"
 }
