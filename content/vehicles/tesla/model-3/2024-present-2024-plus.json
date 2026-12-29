@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 3,
+  "make": "tesla",
+  "powertrains": [
+    "EV"
+  ],
+  "lastReviewed": "2026-12-29",
+  "id": "tesla/model-3/2024-present-2024-plus",
+  "model": "model-3",
+  "generation": {
+    "label": "Model 3 2024+",
+    "yearStart": 2024,
+    "yearEnd": null
+  },
+  "bodyType": "sedan",
+  "identitySources": [
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Tesla Model 3 From 2024 - Present rescue sheet, TESLA-2024M3-001, version 04",
+      "publisher": "Tesla, Inc.",
+      "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2024_Model_3_Rescue_Sheet.pdf",
+      "reference": "Header: 'From 2024 - Present', '4 doors / 5 seats / sedan' (p. 1); 'fully electric vehicle' (p. 2)",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Model 3 2024+ Service Manual: Vehicle Identification Number (VIN)",
+      "publisher": "Tesla, Inc.",
+      "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-B7B9507C-C984-41F2-89EE-D23CA4E682ED.html",
+      "reference": "Digit 10, Model Year: 2024, 2025, 2026; digit 11: Fremont (CA); digit 5: Sedan 4 DR",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Model 3 2024+ Service Manual: Electrical Precautions",
+      "publisher": "Tesla, Inc.",
+      "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-EEC21776-1522-407E-8314-BF40E3E3E17E.html",
+      "reference": "16V Battery: '2024+ Model 3'",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "m324-front-trunk",
+      "title": "Front trunk (underhood storage unit)",
+      "zone": "engine_bay_firewall",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Front trunk"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Front trunk"
+      },
+      "brief": "Under the hood, which opens from the touchscreen.",
+      "summary": "Storage tub under the hood, which the service manual lists as the underhood storage unit. The hood opens with the open hood button on the touchscreen. The manual also lists a clipped access panel and a clipped rear underhood apron here.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Tesla's rescue sheet says all high-voltage cables have orange insulation, not every high-voltage part is labeled, and none should be cut or opened. Leave the panels around the tub in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the vehicle in Park and no one near the hood, touch the open hood button on the touchscreen and raise the hood.",
+        "Light the whole compartment and look before reaching in.",
+        "Check that the tub, access panel and apron are seated. Leave them in place.",
+        "Close the hood and check that it is latched."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Tesla Model 3 From 2024 - Present rescue sheet, TESLA-2024M3-001, version 04",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2024_Model_3_Rescue_Sheet.pdf",
+        "reference": "Disable Direct Hazards p. 2; Opening Hood from Inside with Power, Stored Energy p. 3",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Underhood Storage Unit (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-BED1AE93-61E1-4E86-9DCD-3163EEB60C52.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Underhood Apron - Rear (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-FBBB127D-2964-4D2E-A7FE-B61A017F188D.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "m324-low-voltage-battery",
+      "title": "Low-voltage battery under the rear apron",
+      "zone": "engine_bay_firewall",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Under the hood",
+        "Rear underhood apron",
+        "Low-voltage battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Low-voltage battery"
+      },
+      "brief": "Under the hood, beneath the clipped rear apron.",
+      "summary": "A 16 V lithium-ion low-voltage battery sits on a bracket under the hood. The service manual takes off the clipped rear underhood apron to get to it. A first responder loop label may also sit under the apron: the manual says it should not be visible once the apron is on.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Do not touch or cut the first responder loop, the battery or any cable. Tesla: never cut or open high-voltage components or cables. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the front trunk (see the front trunk card).",
+        "Find the rear underhood apron and check that its clips are seated.",
+        "Look around its edges with a light. Leave the apron, battery, loop and wiring alone."
+      ],
+      "normalIndicators": [
+        "Rear apron clipped in place, no loop label showing"
+      ],
+      "anomalyIndicators": [
+        "Apron loose or with missing clips",
+        "Cut, spliced or re-routed wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Model 3 2024+ Service Manual: Underhood Apron - Rear (Remove and Replace)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-FBBB127D-2964-4D2E-A7FE-B61A017F188D.html",
+        "reference": "Remove; Install",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: LV Power (Disconnect and Connect) (Modify)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-C392D1B4-3007-45A4-A469-1B92676863F1.html",
+          "reference": "Battery connector location only",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: LV Battery (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-4FD5CD43-F951-44DD-B12A-B4D3C6BD84A9.html",
+          "reference": "Torque Specifications; Install",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Electrical Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-EEC21776-1522-407E-8314-BF40E3E3E17E.html",
+          "reference": "16V Battery",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Tesla Model 3 From 2024 - Present rescue sheet, TESLA-2024M3-001, version 04",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2024_Model_3_Rescue_Sheet.pdf",
+          "reference": "Stored Energy p. 3",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "m324-center-console",
+      "title": "Center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "A front bin and cup holder under sliding doors, and an armrest that opens.",
+      "summary": "The service manual lists a front media bin and a cup holder with sliding doors, a sliding bin lid and an armrest that opens. The Model 3 Standard has its own sliding lid and cup holder panel, and an armrest that lifts.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The driver's seat has an inboard airbag as well as an outboard one. Tesla warns against drilling down from inside the vehicle because of the high-voltage battery. Leave the console's base and the floor around it alone.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Slide the front bin and cup holder doors open and light them before reaching in.",
+        "Open the armrest and look at the space under it.",
+        "Use a mirror for the back walls. Leave the console and its trim in place."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Non-factory screws, tape or wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Lid and cup holder design differ on the Model 3 Standard"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Model 3 2024+ Service Manual: Front Bin - Center Console (Remove and Replace)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-B5D07E75-4DBF-4EDC-8F6D-F0AA4106913C.html",
+        "reference": "Remove",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Sliding Door Assembly - Center Console (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-5D656297-E010-417C-BD09-9F6F7ADAD659.html",
+          "reference": "Torque Specifications; Remove",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Armrest - Outer - Center Console (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-23C7B19F-6501-4844-9F90-C288ABDD3889.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Sliding Doors Assembly - Center Console (Model 3 Standard) (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-52C1578E-34F9-4243-AA9A-CB09ABB6E5CA.html",
+          "reference": "Procedure",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Electrical Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-EEC21776-1522-407E-8314-BF40E3E3E17E.html",
+          "reference": "HV Battery",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Airbag and Supplementary Restraint System (SRS) Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-2F9DB994-2578-46CF-BFAE-6E1686458045.html",
+          "reference": "Components located near the SRS: 1st Row seats",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "m324-glovebox",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Tap Controls, then Glovebox, on the touchscreen.",
+      "summary": "The glove box is in the passenger side of the instrument panel and opens from the touchscreen: Controls, then Glovebox. A USB cable runs to it. North American vehicles have a passenger knee airbag bolted to the instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "On North American vehicles Tesla removes the front passenger knee airbag, bolted to the instrument panel, before the glove box. Leave the panels around the glove box in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box from the touchscreen: Controls, then Glovebox.",
+        "Light the interior and look before reaching in; check the back wall and the USB cable.",
+        "Leave the instrument panel and footwell trim around it closed.",
+        "Close the glove box until it latches."
+      ],
+      "anomalyIndicators": [
+        "Liner or back wall not seated",
+        "Non-factory screws, tape or wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Model 3 2024+ Service Manual: Glove Box (Remove and Replace)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-FB9C9F1E-9755-4DBD-A078-CFF632A64DA2.html",
+        "reference": "Torque Specifications; Remove",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Glove Box (Model 3 Standard) (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-2B51056C-94D5-4235-B315-FC2F9D687E46.html",
+          "reference": "Procedure",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Airbag - Knee - RH (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-2A1BCAF5-CCFE-435E-9B9D-5E9C9B1AEF21.html",
+          "reference": "Remove; note on North American vehicles",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Tesla Model 3 From 2024 - Present rescue sheet, TESLA-2024M3-001, version 04",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2024_Model_3_Rescue_Sheet.pdf",
+          "reference": "Airbags p. 4",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "m324-trunk-underfloor",
+      "title": "Under the rear trunk floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear trunk",
+        "Trunk load floor",
+        "Rear trunk tub"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
+      "brief": "Under the trunk floor, which lifts out by a pull tab at its rear edge.",
+      "summary": "The rear trunk floor lifts out with a pull tab at its rear edge. Below it are the left and right load floor brackets and the rear trunk tub.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Tesla's service manual puts the charge port's busbars behind the left trunk trim. Never cut or open high-voltage components or orange cables. Leave the tub and the trim around it in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the vehicle in Park, open the rear trunk.",
+        "Lift out the trunk floor by the pull tab at its rear edge.",
+        "Light the tub and look before reaching in; check its floor and side walls.",
+        "Refit the trunk floor and close the trunk."
+      ],
+      "anomalyIndicators": [
+        "Tub floor higher or shallower than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Model 3 2024+ Service Manual: Load Floor - Trunk (Remove and Replace)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-793F48FD-9C9A-493E-BCB8-892E6A2CE5EF.html",
+        "reference": "Remove",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Tub Carpet - Rear Trunk (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-3B5051F6-C008-4AF0-B0FA-207D6D7585AA.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Charge Port (NACS) (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-5475E182-A632-472E-8C7E-18CB51893BA4.html",
+          "reference": "Procedure",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Tesla Model 3 From 2024 - Present rescue sheet, TESLA-2024M3-001, version 04",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2024_Model_3_Rescue_Sheet.pdf",
+          "reference": "Stored Energy p. 3",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "m324-left-trunk-side-trim",
+      "title": "Left trunk side trim (charge cable release)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Rear trunk",
+        "Left side trim",
+        "Release tag opening"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Left trunk side trim"
+      },
+      "brief": "Left wall of the trunk, with an opening for the charge cable release tag.",
+      "summary": "The left wall of the trunk has an opening with a tag that releases the charging cable from the charge port by hand. Clips hold the left side trim, which carries the trunk's left task light. The charge port and its busbars are behind this trim.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Charge port busbars are high-voltage parts. Do not pull the tag, reach into the opening or open the trim, and never cut or open orange cables.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the trunk and light the left side trim.",
+        "Find the release tag in the wall opening and look past it with a light or mirror.",
+        "Do not reach in, pull the tag or open the trim."
+      ],
+      "normalIndicators": [
+        "Release tag in place, with nothing attached"
+      ],
+      "anomalyIndicators": [
+        "Trim loose or with non-factory fasteners",
+        "Exposed orange cables: stop and keep clear"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Model 3 2024+ Service Manual: Charge Port - Manual Release of Cable",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-D01FADA1-075B-47F1-B2D1-A65C572AA45B.html",
+        "reference": "Remove",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Trim - Side - Trunk - LH (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-0EB4A186-726C-460F-83B3-B9FD9E29F3D5.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Charge Port (NACS) (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-5475E182-A632-472E-8C7E-18CB51893BA4.html",
+          "reference": "Procedure",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Tesla Model 3 From 2024 - Present rescue sheet, TESLA-2024M3-001, version 04",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2024_Model_3_Rescue_Sheet.pdf",
+          "reference": "Stored Energy p. 3",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "m324-headliner-edges",
+      "title": "Headliner edges and roof rails (airbags)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Edge of the headliner",
+        "Side rail above the doors"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Curtain airbags"
+      },
+      "brief": "Along the headliner edges. Airbags sit behind them: look, do not touch.",
+      "summary": "Left and right curtain airbags are bolted to the body and clipped to its side rail, behind the headliner.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Curtain airbags are here. Tesla warns that airbag system parts can be hazardous if not handled properly. Do not lift the headliner or open trim; follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner's edges with a light, front to rear.",
+        "Compare the left and right sides for gaps, sagging or loose trim.",
+        "Leave the headliner and trim closed."
+      ],
+      "anomalyIndicators": [
+        "Headliner edge loose, sagging or re-glued",
+        "Non-factory fasteners in the trim"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Model 3 2024+ Service Manual: Airbag - Curtain - LH (LHD) (Remove and Replace)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-E8459076-3A6E-4199-BB96-48FF1765727D.html",
+        "reference": "Warnings; Torque Specifications; Remove",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "m324-front-tow-hook-cover",
+      "title": "Front tow hook cover",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Front bumper fascia",
+        "Tow hook cover"
+      ],
+      "pin": {
+        "area": "under_front",
+        "side": "not_stated",
+        "label": "Front tow hook cover"
+      },
+      "brief": "Front bumper: press the cover's edge at the 1 to 2 o'clock position.",
+      "summary": "A snap-in cover closes the tow hook opening in the front bumper fascia. Thumb pressure on its outer edge, at the 1 and 2 o'clock positions, frees it. Two 12 V jumper wire terminals are held in the back of the cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Leave the jumper wires on the cover: do not pull them off, cut them or connect anything to them.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the outer edge of the cover with both thumbs at the 1 and 2 o'clock positions until it comes free.",
+        "Hold the cover close and look into the opening with a light. Leave the wires on the cover.",
+        "Seat the cover back so it snaps in."
+      ],
+      "normalIndicators": [
+        "Jumper wire terminals seated on the back of the cover"
+      ],
+      "anomalyIndicators": [
+        "Cover missing, loose or not snapping in",
+        "Non-factory items or tape in the opening"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Model 3 2024+ Service Manual: Cover - Tow Hook - Front (Remove and Replace)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-B277DF62-E18C-4760-A2D4-14E37F5B1E20.html",
+        "reference": "Remove; Install",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "m324-underbody-hv-battery",
+      "title": "Underbody high-voltage battery pack",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Below the cabin",
+        "High-voltage battery pack"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "On the underside of the car, below the cabin.",
+      "summary": "A 400 V lithium-based high-voltage battery is on the underside of the car, below the cabin. Tesla's service manual puts the shop lift points on the battery itself. A rear aero shield panel covers part of the underside. All high-voltage cables have orange insulation.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Tesla: do not push on, open or cut into the high-voltage battery, and never cut or open high-voltage components or cables. Not every such part is labeled. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from the ground with a light and mirror.",
+        "Look along the pack's underside for damage, leaks (Tesla's coolant is blue) or attached items, without touching it.",
+        "Leave the pack, the shields and all orange cables alone.",
+        "If you see damage, a leak or smoke, stop and keep clear."
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or attached items",
+        "Missing or non-factory shield fasteners",
+        "Blue coolant leak or pack damage: keep clear"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Tesla Model 3 From 2024 - Present rescue sheet, TESLA-2024M3-001, version 04",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2024_Model_3_Rescue_Sheet.pdf",
+        "reference": "Lifting, Disable Direct Hazards p. 2; Stored Energy p. 3; In Case of Fire p. 4",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Electrical Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-EEC21776-1522-407E-8314-BF40E3E3E17E.html",
+          "reference": "High Voltage; HV Battery",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Raise Vehicle - 2 Post Lift",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-4B307370-A10B-42E2-B961-88BB21122192.html",
+          "reference": "Lift arm positions",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model 3 2024+ Service Manual: Panel - Aero Shield - Rear (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/GUID-EF3BA63F-3292-4AF1-AD3B-4FAD7B8F2554.html",
+          "reference": "Install",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ]
+}
