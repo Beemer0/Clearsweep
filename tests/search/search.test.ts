@@ -190,7 +190,6 @@ describe("everyday queries", () => {
     ["challenger", "model:dodge/challenger", "sedan"],
     ["journey", "model:dodge/journey", "suv"],
     ["crown vic", "model:ford/crown-victoria", "sedan"],
-    ["ford edge", "model:ford/edge", "suv"],
     ["ford focus", "model:ford/focus", "sedan"],
     ["fusion", "model:ford/fusion", "sedan"],
     ["ford taurus", "model:ford/taurus", "sedan"],

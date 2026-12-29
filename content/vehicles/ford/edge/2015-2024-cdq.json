@@ -1,0 +1,657 @@
+{
+  "schemaVersion": 3,
+  "id": "ford/edge/2015-2024-cdq",
+  "make": "ford",
+  "model": "edge",
+  "generation": {
+    "label": "2015–2024 (all-new Edge; North American production ended in 2024)",
+    "code": "CDQ",
+    "yearStart": 2015,
+    "yearEnd": 2024
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_owners_manual",
+      "title": "2014 Edge Owner's Manual (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/ford_content/catalog/owner_information/2014-edge-owners-manual-version-2_om_en-us_03_2014.pdf",
+      "reference": "Footer: 2014 Edge (edg): a different vehicle code from the 2015 manual",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2015 Edge Owner's Manual (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Edge-Owner-Manual-version-2_om_EN-US_06_2015.pdf",
+      "reference": "Cover: June 2015; footer: Edge (CDQ), p. 1; Engine Specifications 2.0L EcoBoost, 2.7L EcoBoost and 3.5L, pp. 322–323",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 Edge Owner's Manual (First Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Edge-Owners-Manual-version-1_om_EN-US_07_2018.pdf",
+      "reference": "Footer: Edge (CDQ), edition 201806; Engine Specifications 2.0L and 2.7L EcoBoost, p. 343",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2021 Edge Owner's Manual (First Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Edge-Owners-Manual-version-1_om_EN-US_12_2020.pdf",
+      "reference": "Footer: 2021 Edge (CDQ), edition 202011; Engine Specifications 2.0L and 2.7L EcoBoost, pp. 347–348",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 Edge Owner's Manual (online edition)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?variantid=9611&languageCode=en&countryCode=USA&Uid=G2358303&ProcUid=G2358305&vFilteringEnabled=False&buildtype=web&div=f",
+      "reference": "Online, no page numbers: title 2024 Edge; Engine Specifications 2.0L and 2.7L EcoBoost",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Ford second quarter 2015 news release",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799615000044/newsreleasea01.pdf",
+      "reference": "p. 1: launched the all-new Ford Edge",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Ford 2024 Annual Report",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000110465925029103/tm259451d1_ars.pdf",
+      "reference": "pp. 46–47: end of production of the Edge in North America in 2024",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Edge page (ford.ca)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.ford.ca/suvs-crossovers/edge/",
+      "reference": "Accessed Dec. 29, 2026: Ford has phased out the Edge",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "edge-cargo-underfloor",
+      "title": "Cargo floor storage, spare tire or inflator kit",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the load floor",
+        "Storage, spare tire or inflator kit"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Lift the handle in the cargo floor. Spare tire or inflator kit below.",
+      "summary": "The manuals describe a storage system in the floor of the cargo area that opens by lifting a handle. Under the carpeted load floor panel is the spare tire compartment with the mini spare and jack, or the tire sealant and inflator kit, as equipped. The fuel filler funnel is there too: in the spare wheel storage tray (2015 manual) or under the luggage compartment floor covering (2018 and later manuals).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the handle in the cargo floor, then the carpeted load floor panel.",
+        "Light the compartment and look before reaching in; check around and under the spare or the inflator kit.",
+        "Lower the panel and check that it sits level."
+      ],
+      "normalIndicators": [
+        "Spare and jack, or the inflator kit, under the floor",
+        "Fuel filler funnel under the floor covering"
+      ],
+      "anomalyIndicators": [
+        "Load floor panel sits high or uneven",
+        "Non-factory fasteners, tape or adhesive",
+        "Extra panels or boxes in the compartment"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Spare tire or inflator kit, as equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 Edge Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Edge-Owner-Manual-version-2_om_EN-US_06_2015.pdf",
+        "reference": "Fuel Filler Funnel Location, p. 158; Cargo Management System, p. 217; Tire Sealant and Inflator Kit, p. 289; Tire Change Procedure, p. 318",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Edge Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Edge-Owners-Manual-version-2_om_EN-US_EN-CA_02_2018.pdf",
+          "reference": "Fuel Filler Funnel Location, p. 167; Cargo Management System, p. 230; Tire Sealant and Inflator Kit, p. 303; Tire Change Procedure, p. 332",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Edge Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Edge-Owners-Manual-version-1_om_EN-US_12_2020.pdf",
+          "reference": "Locating the Rear Under Floor Storage, p. 159; Fuel Filler Funnel, p. 171; Tire Sealant and Inflator Kit, p. 330; Tire Change Procedure, p. 343",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Edge Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?variantid=9611&languageCode=en&countryCode=USA&Uid=G2358303&ProcUid=G2358305&vFilteringEnabled=False&buildtype=web&div=f",
+          "reference": "Online, no page numbers: Locating the Rear Under Floor Storage; Locating the Fuel Filler Funnel; Locating the Tire Sealant and Inflator Kit; Changing a Flat Tire",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "edge-glove-box",
+      "title": "Glove box, with a knee airbag at its door",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box",
+        "Cabin air filter behind it"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "A knee airbag is at its door. Locked? Use the key.",
+      "summary": "The passenger knee airbag is within the glove box door (2015 manual) or within or under it (2018 and later manuals). The 2015 to 2021 manuals cited here place the cabin air filter behind the glove box. The 2024 manual says the lower glove compartment locks with the key.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger knee airbag is within or under the glove box door, and the manuals say to keep the door closed while driving. Do not pry or probe the door. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box and light it before reaching in.",
+        "Look at its floor, sides and back wall.",
+        "Do not pry the door or its lining: the knee airbag is there."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose door lining or walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 Edge Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Edge-Owner-Manual-version-2_om_EN-US_06_2015.pdf",
+        "reference": "Driver and Passenger Knee Airbags, pp. 43–44; Cabin Air Filter, p. 129",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Edge Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Edge-Owners-Manual-version-2_om_EN-US_EN-CA_02_2018.pdf",
+          "reference": "Driver and Passenger Knee Airbags, p. 49; Cabin Air Filter, p. 139",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Edge Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Edge-Owners-Manual-version-1_om_EN-US_12_2020.pdf",
+          "reference": "Driver and Passenger Knee Airbags, p. 51; Cabin Air Filter, p. 132",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Edge Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?variantid=9611&languageCode=en&countryCode=USA&Uid=G2358303&ProcUid=G2358305&vFilteringEnabled=False&buildtype=web&div=f",
+          "reference": "Online, no page numbers: Driver and Passenger Knee Airbags; Locking the Glove Compartment",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "edge-center-console",
+      "title": "Center console storage compartments",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Center console",
+        "Storage compartments"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Two storage compartments, one with the media hub.",
+      "summary": "The 2015 and 2019 manuals list two storage compartments among the available center console features: one with the media hub and an optional USB port, and one with an auxiliary power point (or a cigar lighter in 2019). The 2021 and 2024 manuals say USB ports may be inside the center console.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open each compartment and light it before reaching in.",
+        "Look at the floor and sides, and around the ports and power points."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wires at the ports or power points",
+        "Loose, cut or re-glued compartment walls"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 Edge Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Edge-Owner-Manual-version-2_om_EN-US_06_2015.pdf",
+        "reference": "Center Console, p. 148",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Edge Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Edge-Owners-Manual-version-1_om_EN-US_07_2018.pdf",
+          "reference": "Center Console, p. 155",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Edge Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Edge-Owners-Manual-version-1_om_EN-US_12_2020.pdf",
+          "reference": "USB Ports, p. 153",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Edge Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?variantid=9611&languageCode=en&countryCode=USA&Uid=G2358303&ProcUid=G2358305&vFilteringEnabled=False&buildtype=web&div=f",
+          "reference": "Online, no page numbers: Locating the USB Ports",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "edge-media-bin",
+      "title": "Media bin below the instrument panel",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Below the instrument panel",
+        "Media bin"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Media bin"
+      },
+      "brief": "Below the instrument panel. It may hold a USB port or charging area.",
+      "summary": "The 2021 and 2024 manuals name a media bin below the instrument panel. It may hold USB ports, and it is one of two places they give for the wireless charging area; the other is the center console.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the media bin and look before reaching in.",
+        "Look at its back wall and around the USB ports or charging area, if fitted."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wires at the ports or charging area",
+        "Loose, cut or re-glued bin walls"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2021,
+          "end": 2024
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Edge Owner's Manual (First Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Edge-Owners-Manual-version-1_om_EN-US_12_2020.pdf",
+        "reference": "USB Ports, p. 153; Locating the Wireless Accessory Charger, p. 157",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Edge Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?variantid=9611&languageCode=en&countryCode=USA&Uid=G2358303&ProcUid=G2358305&vFilteringEnabled=False&buildtype=web&div=f",
+          "reference": "Online, no page numbers: Locating the USB Ports; Locating the Wireless Accessory Charger",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "edge-overhead-console",
+      "title": "Overhead console glasses holder",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead",
+        "Overhead console"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console"
+      },
+      "brief": "Press near the rear edge of the door.",
+      "summary": "A compartment in the overhead console opens by pressing near the rear edge of its door. The 2021 and 2023 manuals call it the glasses holder.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press near the rear edge of the door to open it.",
+        "Light the compartment and look before reaching in.",
+        "Check that the console sits flush with the headliner."
+      ],
+      "anomalyIndicators": [
+        "Console sits loose or away from the headliner",
+        "Non-factory fasteners or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2015,
+          "end": 2023
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 Edge Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Edge-Owner-Manual-version-2_om_EN-US_06_2015.pdf",
+        "reference": "Overhead Console, p. 148",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Edge Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Edge-Owners-Manual-version-1_om_EN-US_07_2018.pdf",
+          "reference": "Overhead Console, p. 155",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Edge Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Edge-Owners-Manual-version-1_om_EN-US_12_2020.pdf",
+          "reference": "Locating the Glasses Holder, p. 159",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Edge Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?variantid=8987&languageCode=en&countryCode=USA&Uid=G2186319&ProcUid=G2186320&userMarket=usa&div=f&vFilteringEnabled=False&buildtype=web",
+          "reference": "Online, no page numbers: Locating the Glasses Holder",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "edge-fuse-panel",
+      "title": "Fuse panel under the instrument panel (look only)",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Under the panel, left of the steering column",
+        "Passenger compartment fuse panel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse panel"
+      },
+      "brief": "Under the instrument panel, to the left of the steering column.",
+      "summary": "The 2015 to 2020 manuals cited here place the passenger compartment fuse panel under the instrument panel, to the left of the steering column, near a finish trim piece. A driver knee airbag is under or within the same instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The driver knee airbag is under or within the instrument panel. Leave the trim in place. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look under the instrument panel to the left of the steering column with a light.",
+        "Leave the trim, fuses and wiring alone.",
+        "Note non-factory wires or taps near the fuse panel."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wires or taps at the fuse panel",
+        "Trim missing, loose or cut"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2015,
+          "end": 2020
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 Edge Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Edge-Owner-Manual-version-2_om_EN-US_06_2015.pdf",
+        "reference": "Passenger Compartment Fuse Panel, p. 254; Driver and Passenger Knee Airbags, p. 44",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Edge Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Edge-Owners-Manual-version-2_om_EN-US_EN-CA_02_2018.pdf",
+          "reference": "Passenger Compartment Fuse Panel, p. 264; Driver and Passenger Knee Airbags, p. 49",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Edge Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Edge-Owners-Manual-version-3_om_EN-US_09_2020.pdf",
+          "reference": "Passenger Compartment Fuse Panel, p. 271; Driver and Passenger Knee Airbags, p. 49",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "edge-side-airbags",
+      "title": "Side airbags in the front seats and roof side rails (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both front seat backrests, outer side",
+        "Roof side rails, behind the headliner"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "overhead",
+        "side": "both",
+        "label": "Side airbags, seats and roof"
+      },
+      "brief": "In the outer side of the front seat backrests and behind the headliner above each row.",
+      "summary": "Side airbags are inside the driver and front passenger seat backrests, on the outer side. The Safety Canopy curtain airbag is mounted to the roof side-rail sheet metal, behind the headliner, above each row of seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to place objects or mount equipment on or near the headliner at the siderail. Do not pry or probe the backrests or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the outer side of each front seat backrest and the headliner edge above each row with a light.",
+        "Check for anything placed or mounted near the headliner at the siderail.",
+        "Do not pry or probe the backrests or the headliner."
+      ],
+      "normalIndicators": [
+        "Backrest covers and headliner edge even and undamaged"
+      ],
+      "anomalyIndicators": [
+        "Objects or equipment mounted near the headliner",
+        "Cut, re-stitched or re-glued backrest or headliner"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 Edge Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Edge-Owner-Manual-version-2_om_EN-US_06_2015.pdf",
+        "reference": "Side Airbags, p. 43; Safety Canopy, p. 44",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Edge Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Edge-Owners-Manual-version-1_om_EN-US_07_2018.pdf",
+          "reference": "Side Airbags, p. 45; Safety Canopy, pp. 46–47",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Edge Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Edge-Owners-Manual-version-1_om_EN-US_12_2020.pdf",
+          "reference": "Side Airbags, p. 51; Safety Canopy, pp. 51–52",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Edge Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?variantid=9611&languageCode=en&countryCode=USA&Uid=G2358303&ProcUid=G2358305&vFilteringEnabled=False&buildtype=web&div=f",
+          "reference": "Online, no page numbers: Side Airbags; Safety Canopy",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "edge-12v-battery",
+      "title": "12-volt battery in the engine compartment (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "12-volt battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12V battery, under hood"
+      },
+      "brief": "In the engine compartment. The manual's under-hood overview labels it.",
+      "summary": "The 12-volt battery is in the engine compartment, labeled on the manuals' under-hood overviews.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say not to work on a hot engine, and warn that batteries produce explosive gases and contain sulfuric acid. Look only: do not touch the battery or its cables.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the hood open, find the battery using the manual's under-hood overview for the engine fitted.",
+        "Look only: leave the battery and its cables alone.",
+        "Note any wiring or objects around the battery that look non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery",
+        "Objects packed around the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 Edge Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Edge-Owner-Manual-version-2_om_EN-US_06_2015.pdf",
+        "reference": "Maintenance: General Information, p. 259; Under Hood Overview, pp. 260–262; Changing the 12V Battery, p. 271",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Edge Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Edge-Owners-Manual-version-1_om_EN-US_07_2018.pdf",
+          "reference": "Maintenance: General Information, p. 280; Under Hood Overview, pp. 282–283; Changing the 12V Battery, pp. 291–292",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Edge Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2021-Ford-Edge-Owners-Manual-version-1_om_EN-US_12_2020.pdf",
+          "reference": "Maintenance Precautions, p. 290; Changing the 12V Battery, pp. 299–300",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Edge Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?variantid=9611&languageCode=en&countryCode=USA&Uid=G2358303&ProcUid=G2358305&vFilteringEnabled=False&buildtype=web&div=f",
+          "reference": "Online, no page numbers: Maintenance Precautions; Under Hood Overview; 12V Battery Precautions; Changing the 12V Battery",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
