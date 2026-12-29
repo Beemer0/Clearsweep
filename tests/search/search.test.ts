@@ -24,6 +24,7 @@ const CIVIC_GEN11 = "vehicle:honda/civic/2022-present-gen11";
 const TRANSIT_NA = "vehicle:ford/transit/2015-present-north-america";
 const SPRINTER_GEN3 = "vehicle:mercedes-benz/sprinter/2019-2025-gen3";
 const CAMRY_GEN8 = "vehicle:toyota/camry/2018-2024-gen8";
+const CAMRY_GEN9 = "vehicle:toyota/camry/2025-present-gen9";
 const PROMASTER = "vehicle:ram/promaster/2014-present-gen1";
 const TAHOE_2021 = "vehicle:chevrolet/tahoe/2021-present-my2021";
 const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
@@ -411,12 +412,13 @@ describe("vehicle profiles", () => {
     expect(later.hits[0]?.yearNote).toBe("No page for 2026. We have 2019–2025.");
   });
 
-  it("resolves a Camry year to the eighth-generation profile and explains a later year", () => {
+  it("resolves Camry years to the eighth or ninth generation and explains an earlier year", () => {
     expect(topId("2019 camry")).toBe(CAMRY_GEN8);
     expect(topId("2022 toyota camry hybrid")).toBe(CAMRY_GEN8);
-    const later = catalog.search("2025 camry");
-    expect(later.hits[0]?.doc.id).toBe("model:toyota/camry");
-    expect(later.hits[0]?.yearNote).toBe("No page for 2025. We have 2018–2024.");
+    expect(topId("2025 camry")).toBe(CAMRY_GEN9);
+    const earlier = catalog.search("2017 camry");
+    expect(earlier.hits[0]?.doc.id).toBe("model:toyota/camry");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2017. We have 2018–2024, 2025–now.");
   });
 
   it("resolves gas and electric ProMaster years to the 2014–present profile", () => {

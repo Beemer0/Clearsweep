@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 3,
+  "id": "toyota/camry/2025-present-gen9",
+  "make": "toyota",
+  "model": "camry",
+  "generation": {
+    "label": "9th generation, 2025–present (hybrid only)",
+    "yearStart": 2025,
+    "yearEnd": null
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Toyota Camry Goes Exclusively Hybrid Plus a New Look and More Technology",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/toyota-camry-goes-exclusively-hybrid-plus-a-new-look-and-more-technology/",
+      "reference": "April 18, 2024: the 2025 Camry goes exclusively hybrid; the ninth-generation Camry",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Toyota Unveils the Powerful and Purely Hybrid Next Generation Camry",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/toyota-unveils-the-powerful-and-purely-hybrid-next-generation-camry/",
+      "reference": "Nov. 14, 2023: the Toyota Camry enters its ninth generation",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Toyota Camry Brings Hybrid Power and Standout Style to Every Drive",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2027-toyota-camry-brings-hybrid-power-and-standout-style-to-every-drive/",
+      "reference": "Oct. 13, 2026: the 2027 Camry is exclusively hybrid; the ninth-generation Camry",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Toyota Camry rescue sheet (T-ERG-107-D)",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-107-D/pdf/T-ERG-107-D.pdf?sisuffix=ff&locale=en",
+      "reference": "p. 1: Toyota Camry, 4 doors / 5 seats / sedan, MY: 2025 –",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "camry9-hv-battery-rear-seat",
+      "title": "Hybrid battery under the rear seats (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Underneath: hybrid battery"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Under the rear seats of every Camry of this generation.",
+      "summary": "The manuals place the hybrid battery (traction battery) under the rear seats and the service plug access hole under the right side of the rear seat. Toyota's releases and rescue sheet describe a lithium-ion battery. Every Camry of this generation is a hybrid.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch, disassemble, remove or replace the high-voltage parts, cables or their connectors, and never to try to open the service plug access hole. Toyota's rescue sheet says never to breach or remove the battery assembly cover, and that lack of engine noise does not mean the vehicle is off. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the space under the rear seat of every 2025 and newer Camry as high voltage.",
+        "Light the rear footwells and the seat edges, and inspect by looking only.",
+        "Do not lift, pry or probe the rear seat cushion, and do not touch orange cables or connectors.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Rear seat cushion seated evenly"
+      ],
+      "anomalyIndicators": [
+        "Tool marks or fresh adhesive at the seat base",
+        "Non-factory wiring at the seat edges"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 Camry HV Owner's Manual USA and Canada Only (OM06266U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06266U/pdf/OM06266U.pdf",
+        "reference": "Hybrid system, pp. 69, 73",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Camry HV from May 2026 Owner's Manual USA and Canada Only (OM06228U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06228U/pdf/OM06228U.pdf",
+          "reference": "Hybrid system, pp. 69, 73",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Camry HV Owner's Manual USA and Canada Only (OM06325U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06325U/pdf/OM06325U.pdf",
+          "reference": "Hybrid system, pp. 69, 73",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Camry rescue sheet (T-ERG-107-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-107-D/pdf/T-ERG-107-D.pdf?sisuffix=ff&locale=en",
+          "reference": "MY 2025 –, p. 1 drawing: battery pack, high-voltage; p. 2: lithium-ion battery, silent vehicle; p. 4: never breach the battery assembly cover",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Toyota Camry Goes Exclusively Hybrid Plus a New Look and More Technology",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/toyota-camry-goes-exclusively-hybrid-plus-a-new-look-and-more-technology/",
+          "reference": "April 18, 2024: exclusively hybrid; lithium-ion traction battery",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Toyota Camry Brings Hybrid Power and Standout Style to Every Drive",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/2027-toyota-camry-brings-hybrid-power-and-standout-style-to-every-drive/",
+          "reference": "Oct. 13, 2026: exclusively hybrid; lithium-ion traction battery",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "camry9-hv-battery-air-intake",
+      "title": "Hybrid battery air intake vent, left side of the rear seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat, left side",
+        "Hybrid battery air intake vent"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "driver",
+        "label": "HV battery air intake"
+      },
+      "brief": "Vent under the left side of the rear seat.",
+      "summary": "The manuals place an air intake vent under the left side of the rear seat. It cools the hybrid battery (traction battery). They say not to block the vent with anything, such as a seat cover, plastic cover or luggage.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals warn not to put a hand or leg in the air intake vent: a cooling fan or a high-voltage part can cause an electric shock, death or serious injury. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the vent and the space behind it as high voltage.",
+        "Light the vent from outside and look only: do not put a hand, tool or probe into it, and do not remove its cover.",
+        "Note anything blocking the vent.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vent cover in place and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside the vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 Camry HV Owner's Manual USA and Canada Only (OM06266U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06266U/pdf/OM06266U.pdf",
+        "reference": "Hybrid battery (traction battery) air intake vent, p. 75; Cleaning the air intake vent, p. 413",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Camry HV from May 2026 Owner's Manual USA and Canada Only (OM06228U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06228U/pdf/OM06228U.pdf",
+          "reference": "Hybrid battery (traction battery) air intake vent, p. 75; Cleaning the air intake vent, p. 413",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Camry HV Owner's Manual USA and Canada Only (OM06325U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06325U/pdf/OM06325U.pdf",
+          "reference": "Hybrid battery (traction battery) air intake vent, p. 75; Cleaning the air intake vent, p. 411",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "camry9-12v-battery-trunk",
+      "title": "12-volt battery, right-hand side of the trunk (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Trunk",
+        "Right-hand side",
+        "12-volt battery"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "12V battery, trunk"
+      },
+      "brief": "In the right-hand side of the trunk.",
+      "summary": "The manuals state that the 12-volt battery is in the right-hand side of the trunk.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the trunk and look at its right-hand side.",
+        "Look only: do not remove any cover and do not touch the battery terminals.",
+        "Light the area and look for anything that is not factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery area",
+        "Tool marks or fresh adhesive on the trim"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 Camry HV Owner's Manual USA and Canada Only (OM06266U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06266U/pdf/OM06266U.pdf",
+        "reference": "12-volt battery: Location, p. 391",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Camry HV from May 2026 Owner's Manual USA and Canada Only (OM06228U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06228U/pdf/OM06228U.pdf",
+          "reference": "12-volt battery: Location, p. 391",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Camry HV Owner's Manual USA and Canada Only (OM06325U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06325U/pdf/OM06325U.pdf",
+          "reference": "12-volt battery: Location, p. 389",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "camry9-trunk-spare-tools",
+      "title": "Trunk underfloor: luggage under tray, tool tray and spare tire",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the luggage mat",
+        "Tool tray and spare tire"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
+      "brief": "Lift the luggage mat by its hook. The spare tire is under the tool tray.",
+      "summary": "The manuals lift the luggage mat (luggage floor cover) and hold it up with its hook to reach the luggage under tray. The spare tire, jack, jack handle and wheel nut wrench are stowed there; the wheel lock key (if equipped) is stored in the tray. The tool tray comes out to reach the spare tire, which a center fastener secures.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the luggage mat by its hook and secure it with the hook.",
+        "Light the tray and look before reaching in.",
+        "Lift out the tool tray to see the spare tire and its center fastener.",
+        "Check that the jack, jack handle and wheel nut wrench are present. To lift the spare, loosen its center fastener.",
+        "Unhook the mat before closing the trunk."
+      ],
+      "normalIndicators": [
+        "Spare tire held by its center fastener",
+        "Jack, jack handle and wheel nut wrench present"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Wheel lock key if equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 Camry HV Owner's Manual USA and Canada Only (OM06266U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06266U/pdf/OM06266U.pdf",
+        "reference": "Luggage mats and Luggage under tray, p. 348; Location of the spare tire, jack and tools, pp. 458–459; Wheel lock nut, p. 460; Taking out the jack and spare tire, pp. 461–462",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Camry HV from May 2026 Owner's Manual USA and Canada Only (OM06228U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06228U/pdf/OM06228U.pdf",
+          "reference": "Luggage mats and Luggage under tray, p. 348; Location of the spare tire, jack and tools, pp. 459–460; Wheel lock nut, p. 461; Taking out the jack and spare tire, pp. 462–463",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Camry HV Owner's Manual USA and Canada Only (OM06325U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06325U/pdf/OM06325U.pdf",
+          "reference": "Luggage mats and Luggage under tray, p. 346; Location of the spare tire, jack and tools, pp. 457–458; Wheel lock nut, p. 459; Taking out the jack and spare tire, pp. 460–461",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "camry9-console-box",
+      "title": "Console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front console",
+        "Console box"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Console box"
+      },
+      "brief": "Press the button to open it.",
+      "summary": "The manuals list a console box that opens with a button, and say to keep it closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button to open the console box.",
+        "Light the box and look at its floor and walls before reaching in.",
+        "Compare the depth of the box with the outside of the console."
+      ],
+      "normalIndicators": [
+        "Lid opens on its button and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 Camry HV Owner's Manual USA and Canada Only (OM06266U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06266U/pdf/OM06266U.pdf",
+        "reference": "List of storage features, p. 344; Console box, p. 346",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Camry HV from May 2026 Owner's Manual USA and Canada Only (OM06228U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06228U/pdf/OM06228U.pdf",
+          "reference": "List of storage features, p. 344; Console box, p. 346",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Camry HV Owner's Manual USA and Canada Only (OM06325U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06325U/pdf/OM06325U.pdf",
+          "reference": "List of storage features, p. 342; Console box, p. 344",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "camry9-glove-box",
+      "title": "Glove box and air conditioning filter",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull up the lever. A cover inside leads to the air filter.",
+      "summary": "The glove box opens by pulling up its lever. A glove box cover inside the glove box comes off to reach the air conditioning filter. The manuals say to keep the glove box closed while driving.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag and a front passenger knee airbag, and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Lid opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 Camry HV Owner's Manual USA and Canada Only (OM06266U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06266U/pdf/OM06266U.pdf",
+        "reference": "List of storage features, p. 344, item D; Glove box, p. 345; Air conditioning filter, p. 410; SRS airbags, pp. 34, 39, 44",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Camry HV from May 2026 Owner's Manual USA and Canada Only (OM06228U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06228U/pdf/OM06228U.pdf",
+          "reference": "List of storage features, p. 344, item D; Glove box, p. 345; Air conditioning filter, p. 410; SRS airbags, pp. 34, 39, 45",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Camry HV Owner's Manual USA and Canada Only (OM06325U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06325U/pdf/OM06325U.pdf",
+          "reference": "List of storage features, p. 342, item D; Glove box, p. 343; Air conditioning filter, p. 408; SRS airbags, pp. 34, 39, 45",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "camry9-curtain-airbags",
+      "title": "Pillars and roof side rails: curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags, pillars"
+      },
+      "brief": "Look along the pillars and roof side rails.",
+      "summary": "The manuals list left and right SRS curtain shield airbags, covered by the garnish (padding) of the front pillars, rear pillars or roof side rails. They also list SRS side airbags for the front seat occupants, and mention an SRS front center airbag in a seat. They say not to attach anything to the doors, windshield, side windows, pillars or roof side rails, and not to strike or apply significant force to the SRS airbag components.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry pillar trim, door trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars and roof side rails with a light.",
+        "Check for anything attached to the pillars, the roof side rails, the doors or the windows.",
+        "Note any scratched, cracked or damaged garnish.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Garnishes even, undamaged and fully seated"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars or roof side rails",
+        "Scratched, cracked, gapped or re-glued garnishes"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2025 Camry HV Owner's Manual USA and Canada Only (OM06266U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06266U/pdf/OM06266U.pdf",
+        "reference": "SRS airbags, pp. 34, 36–37; precautions, p. 40",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Camry HV from May 2026 Owner's Manual USA and Canada Only (OM06228U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06228U/pdf/OM06228U.pdf",
+          "reference": "SRS airbags, pp. 34, 36–37; precautions, p. 40",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Camry HV Owner's Manual USA and Canada Only (OM06325U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06325U/pdf/OM06325U.pdf",
+          "reference": "SRS airbags, pp. 34, 36–37; precautions, p. 40",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
