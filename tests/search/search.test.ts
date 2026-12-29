@@ -149,6 +149,7 @@ describe("alias search", () => {
     ["f250", SUPER_DUTY_2023],
     ["f-350", SUPER_DUTY_2023],
     ["transit van", TRANSIT_NA],
+    ["transit connect", "vehicle:ford/transit-connect/2014-2023-chc"],
     ["savana van", "model:gmc/savana"],
     ["sierra", SIERRA_2019],
     ["sierra 2500", SIERRA_HD_2020],
@@ -193,7 +194,6 @@ describe("everyday queries", () => {
     ["ford focus", "model:ford/focus", "sedan"],
     ["fusion", "model:ford/fusion", "sedan"],
     ["ford taurus", "model:ford/taurus", "sedan"],
-    ["transit connect", "model:ford/transit-connect", "cargo_van"],
     ["kia sedona", "model:kia/sedona", "minivan"],
     ["nissan titan", "model:nissan/titan", "pickup"],
     ["subaru legacy", "model:subaru/legacy", "sedan"],
@@ -400,7 +400,7 @@ describe("vehicle profiles", () => {
   it("resolves a Transit or E-Transit year to the 2015–present profile, never the Transit Connect", () => {
     expect(topId("2019 ford transit")).toBe(TRANSIT_NA);
     expect(topId("e-transit")).toBe(TRANSIT_NA);
-    expect(topId("transit connect")).toBe("model:ford/transit-connect");
+    expect(topId("transit connect")).toBe("vehicle:ford/transit-connect/2014-2023-chc");
     const earlier = catalog.search("2014 transit");
     expect(earlier.hits[0]?.doc.id).toBe("model:ford/transit");
     expect(earlier.hits[0]?.yearNote).toBe("No page for 2014. We have 2015–now.");

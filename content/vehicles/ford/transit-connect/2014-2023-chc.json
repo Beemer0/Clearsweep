@@ -1,0 +1,955 @@
+{
+  "schemaVersion": 3,
+  "id": "ford/transit-connect/2014-2023-chc",
+  "make": "ford",
+  "model": "transit-connect",
+  "generation": {
+    "label": "2014–2023 (vehicle code CHC; discontinued)",
+    "code": "CHC",
+    "yearStart": 2014,
+    "yearEnd": 2023
+  },
+  "bodyType": "cargo_van",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_owners_manual",
+      "title": "2013 Transit Connect Owner's Guide (First Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13trcom1e.pdf",
+      "reference": "Footer: 2013 Transit Connect (tst): a different vehicle code from the 2014 manual",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2014 Transit Connect Owner's Manual (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-Transit-Connect-Owners-Manual-version-2_om_EN-US_03_2014.pdf",
+      "reference": "Cover: 2014 Transit Connect, March 2014; footer: Transit Connect (CHC), edition 07/2013; Engine Specifications 1.6L and 2.5L, p. 236",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2018 Transit Connect Owner's Manual (First Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Transit-Connect-Owners-Manual-version-1_OM_EN-US_04_2017.pdf",
+      "reference": "Footer: 2018 Transit Connect (CHC), edition 201704",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Transit Connect Owner's Manual (First Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Transit-Connect-Owners-Manual-version-1_om_EN-US_07_2019.pdf",
+      "reference": "Footer: 2020 Transit Connect (CHC), edition 201903",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2022 Transit Connect Owner's Manual (online edition)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?variantid=9178&languageCode=en&countryCode=USA&Uid=G1608185&ProcUid=G1514341&vFilteringEnabled=False&buildtype=web&div=f",
+      "reference": "Online, no page numbers: title 2022 Transit Connect",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Transit Connect Owner's Manual (online edition)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?Variantid=9261&languageCode=EN&countryCode=USA&VIN=&userMarket=USA&div=f&buildtype=web",
+      "reference": "Online, no page numbers: title 2023 Transit Connect; Engine Specifications 2.0L GDI",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Part 573 Safety Recall Report 23V-502",
+      "publisher": "Ford Motor Company",
+      "url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V502-4549.PDF",
+      "reference": "PDF p. 1: 2014-2016 Ford Transit Connect; recalled part introduced into production on 08/09/2013",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Transit Connect page (ford.ca)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.ford.ca/trucks/transit-connect-passenger-van-wagon/",
+      "reference": "Accessed Dec. 29, 2026: Ford has phased out Transit Connect",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "tconn-underfloor-storage",
+      "title": "Under-floor storage behind the front passenger seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin floor",
+        "Behind the front passenger seat",
+        "Under-floor storage compartment"
+      ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "passenger",
+        "label": "Under-floor storage"
+      },
+      "brief": "In the floor, behind the front passenger seat.",
+      "summary": "An under-floor storage compartment is in the passenger compartment floor, behind the front passenger seat. The 2018 and later manuals cited here mark it 'if equipped'. How it opens is shown only in the manuals' drawing.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look for the compartment cover in the floor behind the front passenger seat.",
+        "Open the cover, light the compartment and look before reaching in.",
+        "Close the cover and check that it sits level with the floor."
+      ],
+      "anomalyIndicators": [
+        "Cover sits high or does not close flush",
+        "Non-factory fasteners, tape or adhesive around the opening"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Marked 'if equipped' in the 2018 and later manuals cited"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Transit Connect Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-Transit-Connect-Owners-Manual-version-2_om_EN-US_03_2014.pdf",
+        "reference": "Rear Under Floor Storage: Passenger Compartment Floor, p. 135",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Transit-Connect-Owners-Manual-version-1_OM_EN-US_04_2017.pdf",
+          "reference": "Rear Under Floor Storage: Passenger Compartment Floor (If Equipped), p. 153",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Transit-Connect-Owners-Manual-version-1_om_EN-US_07_2019.pdf",
+          "reference": "Rear Under Floor Storage: Passenger Compartment Floor (If Equipped), p. 229",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Transit Connect Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?Variantid=9261&languageCode=EN&countryCode=USA&VIN=&userMarket=USA&div=f&buildtype=web",
+          "reference": "Online, no page numbers: Rear Under Floor Storage: Passenger Compartment Floor (If Equipped)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tconn-jack-compartment",
+      "title": "Jack and tool compartment in the left rear sidewall",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Sidewall, left rear",
+        "Jack and tools behind a cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Jack and tools"
+      },
+      "brief": "Behind a cover in the sidewall at the left rear.",
+      "summary": "The jack and tools are behind a cover in the sidewall at the left rear of the cargo area; a wing nut holds the jack. The 2014 and 2018 manuals say a recovery hook, if the vehicle has one, is in the luggage compartment on the left-hand side. A vehicle without a spare wheel has a tire sealant and inflator kit, which the 2020 and 2023 manuals place in the left-hand side of the luggage compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the cover in the sidewall at the left rear of the cargo area.",
+        "Light the space and look before reaching in; check around and behind the jack and tools.",
+        "Refit the cover and check that it sits flush with the sidewall."
+      ],
+      "normalIndicators": [
+        "Jack held by its wing nut, tools in place"
+      ],
+      "anomalyIndicators": [
+        "Cover loose, or held by non-factory fasteners",
+        "Jack or tools missing, or moved to make room",
+        "Tape, adhesive or added panels inside the sidewall"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Transit Connect Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-Transit-Connect-Owners-Manual-version-2_om_EN-US_03_2014.pdf",
+        "reference": "Changing a Road Wheel, p. 232; Towing Points: Recovery Hook Storage, p. 151",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Transit-Connect-Owners-Manual-version-1_OM_EN-US_04_2017.pdf",
+          "reference": "Changing a Road Wheel, p. 250; Towing Points: Recovery Hook Storage, p. 167",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Transit-Connect-Owners-Manual-version-1_om_EN-US_07_2019.pdf",
+          "reference": "Changing a Road Wheel, p. 332; Tire Sealant and Inflator Kit, p. 306",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Transit Connect Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?Variantid=9261&languageCode=EN&countryCode=USA&VIN=&userMarket=USA&div=f&buildtype=web",
+          "reference": "Online, no page numbers: Changing a Road Wheel; Tire Sealant and Inflator Kit",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tconn-load-floor",
+      "title": "Adjustable load floor in the cargo area",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Floor",
+        "Adjustable load floor"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Adjustable load floor"
+      },
+      "brief": "If fitted, the floor sits in a high or a low position.",
+      "summary": "On vehicles so equipped, with the standard-size spare tire, the load floor has two positions. Its front rests on the ledges behind the rear seats (high) or below them (low); its rear rests on two small shelves on the liftgate trim. The 2014 manual also describes a cargo management system, if equipped, in the floor of the cargo area, opened by lifting its handle.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Note whether the load floor is in the high or the low position.",
+        "Lift the floor, light the space under it and look before reaching in.",
+        "Check that the floor rests on the ledges and the liftgate-trim shelves when it is put back."
+      ],
+      "anomalyIndicators": [
+        "Floor does not rest on its ledges or shelves",
+        "Non-factory panels, boxes or fasteners under the floor"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped, with the standard-size spare tire"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Transit Connect Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-Transit-Connect-Owners-Manual-version-2_om_EN-US_03_2014.pdf",
+        "reference": "Adjustable Load Floor (If Equipped), p. 135; Cargo Management System (If Equipped), p. 135",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Transit-Connect-Owners-Manual-version-1_OM_EN-US_04_2017.pdf",
+          "reference": "Adjustable Load Floor (If Equipped), p. 154",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Transit-Connect-Owners-Manual-version-1_om_EN-US_07_2019.pdf",
+          "reference": "Adjustable Load Floor (If Equipped), p. 230",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Transit Connect Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?Variantid=9261&languageCode=EN&countryCode=USA&VIN=&userMarket=USA&div=f&buildtype=web",
+          "reference": "Online, no page numbers: Rear Under Floor Storage: Adjustable Load Floor (If Equipped)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tconn-luggage-fuse-box",
+      "title": "Fuse box in the luggage compartment, right-hand side",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Right-hand side",
+        "Fuse box behind its cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "Rear fuse box"
+      },
+      "brief": "On the right-hand side, behind the fuse box cover.",
+      "summary": "The 2014, 2016 and 2018 manuals place a fuse box in the luggage compartment on the right-hand side. Removing the fuse box cover gives access to the fuses.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find the fuse box cover on the right-hand side of the luggage compartment.",
+        "Remove the cover, light the space and look; leave the fuses and wiring alone.",
+        "Refit the cover and check that it sits flush."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wires or taps at the fuse box",
+        "Cover loose or held by non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2014,
+          "end": 2018
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Transit Connect Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-Transit-Connect-Owners-Manual-version-2_om_EN-US_03_2014.pdf",
+        "reference": "Fuse Box Locations: Luggage Compartment Fuse Box, p. 166",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2016-Transit-Connect-Owners-Manual-version-1_om_EN-US_06_2015.pdf",
+          "reference": "Fuse Box Locations: Luggage Compartment Fuse Box, p. 181",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Transit-Connect-Owners-Manual-version-1_OM_EN-US_04_2017.pdf",
+          "reference": "Fuse Box Locations: Luggage Compartment Fuse Box, p. 185",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tconn-glove-box",
+      "title": "Glove box and the fuse box below it",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box",
+        "Fuse box below the glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box, fuse box"
+      },
+      "brief": "The fuel funnel is kept inside. A fuse box is below it.",
+      "summary": "The manuals keep the fuel filler funnel in the glove box; the 2018 manual says this of the van. The passenger compartment fuse box is below the glove box. The 2020 manual reaches it by folding back the carpet under the glove compartment and removing a cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box and light it before reaching in; look at its floor, sides and back wall.",
+        "Look at the carpet and the fuse box cover below the glove box.",
+        "Leave the fuses and wiring alone."
+      ],
+      "normalIndicators": [
+        "Plastic fuel funnel in the glove box"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose glove box walls",
+        "Non-factory wires or taps at the fuse box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Transit Connect Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-Transit-Connect-Owners-Manual-version-2_om_EN-US_03_2014.pdf",
+        "reference": "Fuel and Refueling, p. 114; Fuse Box Locations, p. 166",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Transit-Connect-Owners-Manual-version-1_OM_EN-US_04_2017.pdf",
+          "reference": "Fuel Filler Funnel Location - Van, p. 121; Fuse Box Locations, p. 185",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Transit-Connect-Owners-Manual-version-1_om_EN-US_07_2019.pdf",
+          "reference": "Fuel Filler Funnel Location, p. 159; Fuse Box Locations, p. 263; Changing a Fuse, p. 269",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Transit Connect Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?Variantid=9261&languageCode=EN&countryCode=USA&VIN=&userMarket=USA&div=f&buildtype=web",
+          "reference": "Online, no page numbers: Fuel Filler Funnel Location; Fuse Box Locations",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tconn-overhead-console",
+      "title": "Overhead console storage compartment",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead",
+        "Overhead console storage"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console"
+      },
+      "brief": "A storage compartment in the overhead console.",
+      "summary": "The manuals describe a storage compartment in the overhead console and warn against placing heavy objects in it. The 2016 and later manuals cited here also list a rear door storage compartment, if equipped. Both are shown only in drawings.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Safety Canopy curtain airbags are mounted to the roof side rails behind the headliner, above each row of seats. The manuals say not to place objects or mount equipment on or near the headliner at the siderail.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the overhead console and look before reaching in.",
+        "Use a mirror to see the back of the compartment.",
+        "Do not pry the headliner or its edge at the roof side rails: the curtain airbags are behind it."
+      ],
+      "anomalyIndicators": [
+        "Heavy or fixed objects in the compartment",
+        "Loose or non-factory headliner trim near the console"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Rear door storage compartment if equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Transit Connect Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-Transit-Connect-Owners-Manual-version-2_om_EN-US_03_2014.pdf",
+        "reference": "Overhead Console, p. 108; Safety Canopy, pp. 38–39",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2016-Transit-Connect-Owners-Manual-version-1_om_EN-US_06_2015.pdf",
+          "reference": "Overhead Console and Rear Door Storage Compartment (If Equipped), p. 114; Safety Canopy, p. 42",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Transit-Connect-Owners-Manual-version-1_om_EN-US_07_2019.pdf",
+          "reference": "Overhead Console and Rear Door Storage Compartment (If Equipped), p. 138; Safety Canopy, p. 49",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Transit Connect Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?Variantid=9261&languageCode=EN&countryCode=USA&VIN=&userMarket=USA&div=f&buildtype=web",
+          "reference": "Online, no page numbers: Overhead Console; Rear Door Storage Compartment (If Equipped); Safety Canopy",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tconn-center-console",
+      "title": "Center console storage compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Center console",
+        "Storage compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Storage with an audio input jack and a USB port inside.",
+      "summary": "The 2014, 2016 and 2018 manuals list a center console storage compartment with an auxiliary input jack and a USB port among the available console features. How it opens is shown only in the manuals' drawing.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the compartment and light it before reaching in.",
+        "Look at its floor, sides and the area around the jack and the USB port."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wires at the jack or the USB port",
+        "Loose, cut or re-glued compartment walls"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2014,
+          "end": 2018
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Transit Connect Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-Transit-Connect-Owners-Manual-version-2_om_EN-US_03_2014.pdf",
+        "reference": "Center Console, p. 108",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2016-Transit-Connect-Owners-Manual-version-1_om_EN-US_06_2015.pdf",
+          "reference": "Center Console, p. 114",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Transit-Connect-Owners-Manual-version-1_OM_EN-US_04_2017.pdf",
+          "reference": "Center Console, p. 115",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tconn-cluster-storage",
+      "title": "Storage compartment at the instrument panel cluster",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Instrument cluster",
+        "Storage compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Cluster storage"
+      },
+      "brief": "At the instrument cluster. It may hold a power point.",
+      "summary": "The 2016 and later manuals cited here name an instrument panel cluster storage compartment as one of the places a 12-volt power point may be. They do not describe how the compartment opens.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look for the compartment at the instrument cluster.",
+        "Light it and look before reaching in, including around the power point if one is fitted."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wires at the power point",
+        "Loose, cut or re-glued compartment walls"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2016,
+          "end": 2023
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Transit Connect Owner's Manual (First Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2016-Transit-Connect-Owners-Manual-version-1_om_EN-US_06_2015.pdf",
+        "reference": "Auxiliary Power Points: Locations, p. 113",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Transit-Connect-Owners-Manual-version-1_OM_EN-US_04_2017.pdf",
+          "reference": "Auxiliary Power Points, p. 113",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Transit-Connect-Owners-Manual-version-1_om_EN-US_07_2019.pdf",
+          "reference": "Auxiliary Power Points, p. 136",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Transit Connect Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?Variantid=9261&languageCode=EN&countryCode=USA&VIN=&userMarket=USA&div=f&buildtype=web",
+          "reference": "Online, no page numbers: Auxiliary Power Points",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tconn-underbody-spare",
+      "title": "Spare wheel under the rear of the vehicle",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear of the vehicle",
+        "Spare wheel on its winch cable"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare wheel, underneath"
+      },
+      "brief": "Under the rear of the vehicle, held by a winch cable.",
+      "summary": "The spare wheel is under the rear of the vehicle, raised on a winch cable until it is flat against the frame. A cap in the rear of the vehicle covers the guide hole for the lug wrench that lowers it. A vehicle without a spare wheel has a tire sealant and inflator kit.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "The manual says not to get under a vehicle that is supported by a jack, and not to raise the spare wheel carrier without the wheel attached.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its cable from the ground with a light.",
+        "Check that the cap in the rear of the vehicle is in place.",
+        "Check that the spare sits flat and tight against the frame."
+      ],
+      "normalIndicators": [
+        "Spare flat against the frame and fully tight"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier",
+        "Missing or damaged cap"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "trimNote": "Vehicles with a spare wheel"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Transit Connect Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-Transit-Connect-Owners-Manual-version-2_om_EN-US_03_2014.pdf",
+        "reference": "Changing a Road Wheel, p. 233; Stowing the Flat or Spare Tire, p. 234",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Transit-Connect-Owners-Manual-version-1_OM_EN-US_04_2017.pdf",
+          "reference": "Changing a Road Wheel, p. 251; Stowing the Flat or Spare Tire, p. 253",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Transit-Connect-Owners-Manual-version-1_om_EN-US_07_2019.pdf",
+          "reference": "Tire Sealant and Inflator Kit, p. 306; Changing a Road Wheel, p. 332; Stowing the Flat or Spare Tire, p. 334",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Transit Connect Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?Variantid=9261&languageCode=EN&countryCode=USA&VIN=&userMarket=USA&div=f&buildtype=web",
+          "reference": "Online, no page numbers: Changing a Road Wheel; Stowing the Flat or Spare Tire; Tire Sealant and Inflator Kit",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tconn-side-airbags",
+      "title": "Side airbags in the front seats and roof side rails (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both front seat backrests, outer side",
+        "Roof side rails, behind the headliner"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "overhead",
+        "side": "both",
+        "label": "Side airbags, seats and roof"
+      },
+      "brief": "In the outer side of the front seat backrests and behind the headliner above each row.",
+      "summary": "Side airbags are inside the driver and front passenger seat backrests, on the outer side. The Safety Canopy curtain airbag is mounted to the roof side-rail sheet metal, behind the headliner, above each row of seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to place objects or mount equipment on or near the headliner at the siderail. Do not pry or probe the backrests or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the outer side of each front seat backrest and the headliner edge above each row with a light.",
+        "Check for anything placed or mounted near the headliner at the siderail.",
+        "Do not pry or probe the backrests or the headliner."
+      ],
+      "normalIndicators": [
+        "Backrest covers and headliner edge even and undamaged"
+      ],
+      "anomalyIndicators": [
+        "Objects or equipment mounted near the headliner",
+        "Cut, re-stitched or re-glued backrest or headliner"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Transit Connect Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-Transit-Connect-Owners-Manual-version-2_om_EN-US_03_2014.pdf",
+        "reference": "Side Airbags, p. 38; Safety Canopy, pp. 38–39",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Transit-Connect-Owners-Manual-version-1_OM_EN-US_04_2017.pdf",
+          "reference": "Side Airbags, p. 42; Safety Canopy, p. 43",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Transit-Connect-Owners-Manual-version-1_om_EN-US_07_2019.pdf",
+          "reference": "Side Airbags, p. 48; Safety Canopy, p. 49",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Transit Connect Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?Variantid=9261&languageCode=EN&countryCode=USA&VIN=&userMarket=USA&div=f&buildtype=web",
+          "reference": "Online, no page numbers: Side Airbags; Safety Canopy",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tconn-driver-knee-airbag",
+      "title": "Driver's knee airbag under the instrument panel (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Driver position",
+        "Underside of the instrument panel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver knee airbag"
+      },
+      "brief": "Under the instrument panel, at the driver's knees.",
+      "summary": "The 2019, 2020 and 2023 manuals place a driver's knee airbag under the instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry or probe the panel over the airbag. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the underside of the instrument panel at the driver's position with a light.",
+        "Do not pry or probe the panel."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose lower panel",
+        "Objects or equipment mounted under the panel"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2023
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Transit Connect Owner's Manual (First Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Transit-Connect-Owners-Manual-version-1_om_EN-US_05_2018.pdf",
+        "reference": "Driver Knee Airbag, p. 46",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Transit-Connect-Owners-Manual-version-1_om_EN-US_07_2019.pdf",
+          "reference": "Driver Knee Airbag, p. 49",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Transit Connect Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?Variantid=9261&languageCode=EN&countryCode=USA&VIN=&userMarket=USA&div=f&buildtype=web",
+          "reference": "Online, no page numbers: Driver Knee Airbag",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tconn-12v-battery",
+      "title": "12-volt battery under the hood (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "12-volt battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12V battery, under hood"
+      },
+      "brief": "Under the hood. The manual's overview labels it.",
+      "summary": "The manuals' under-hood overviews label the 12-volt battery.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say not to work on a hot engine, and warn that batteries produce explosive gases and contain sulfuric acid. Look only: do not touch the battery or its cables.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the hood open, find the battery using the manual's under-hood overview for the engine fitted.",
+        "Look only: leave the battery and its cables alone.",
+        "Note any wiring or objects around the battery that look non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery",
+        "Objects packed around the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Transit Connect Owner's Manual (Second Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-Transit-Connect-Owners-Manual-version-2_om_EN-US_03_2014.pdf",
+        "reference": "Maintenance: General Information, p. 177; Under Hood Overview, pp. 179–180; Changing the 12V Battery, p. 185",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Transit Connect Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Transit-Connect-Owners-Manual-version-1_OM_EN-US_04_2017.pdf",
+          "reference": "Maintenance: General Information, p. 197; Under Hood Overview, p. 199; Changing the 12V Battery, pp. 206–207",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Transit Connect Owner's Manual (online edition)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Index?Variantid=9261&languageCode=EN&countryCode=USA&VIN=&userMarket=USA&div=f&buildtype=web",
+          "reference": "Online, no page numbers: Under Hood Overview; Changing the 12V Battery",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
