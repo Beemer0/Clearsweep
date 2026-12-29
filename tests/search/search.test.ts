@@ -7,6 +7,7 @@ import { buildSearchDataset } from "@/lib/search-dataset";
 
 const GRAND_CARAVAN = "vehicle:dodge/grand-caravan/2011-2020-gen5";
 const RAM_1500_DT = "vehicle:ram/1500/2019-present-dt";
+const RAM_1500_CLASSIC = "vehicle:ram/1500-classic/2019-2024-ds";
 const CRV_GEN6 = "vehicle:honda/cr-v/2023-2027-gen6";
 const WRANGLER_JL = "vehicle:jeep/wrangler/2018-present-jl";
 const MODEL_Y_GEN1 = "vehicle:tesla/model-y/2020-2024-gen1";
@@ -672,9 +673,9 @@ describe("vehicle profiles", () => {
   it("keeps the Ram 1500 Classic apart from the DT profile", () => {
     const response = catalog.search("ram 1500 classic");
 
-    expect(response.hits[0]?.doc.id).toBe("model:ram/1500-classic");
+    expect(response.hits[0]?.doc.id).toBe(RAM_1500_CLASSIC);
     expect(response.hits.map((hit) => hit.doc.id)).not.toContain(RAM_1500_DT);
-    expect(response.hasProfileMatch).toBe(false);
+    expect(topId("ram 1500")).toBe(RAM_1500_DT);
   });
 });
 

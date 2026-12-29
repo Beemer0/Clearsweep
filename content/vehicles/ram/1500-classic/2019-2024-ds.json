@@ -1,0 +1,821 @@
+{
+  "schemaVersion": 3,
+  "id": "ram/1500-classic/2019-2024-ds",
+  "make": "ram",
+  "model": "1500-classic",
+  "generation": {
+    "label": "DS, 2019–2024",
+    "code": "DS",
+    "yearStart": 2019,
+    "yearEnd": 2024
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Ram Truck Brands Its Legacy Half-ton with 'Classic' Badge for 2019 MY to Sell Alongside the All-new 2019 Ram 1500",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=19969",
+      "reference": "June 25, 2018: 2019 Ram 1500 Classic is the \"DS\" model; Regular, Quad and Crew Cab; 3.6-liter V-6, 5.7-liter V-8, later 3.0-liter EcoDiesel V-6",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Warren Truck Assembly Plant",
+      "publisher": "Stellantis Media",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=343",
+      "reference": "Updated Jan. 2026: renamed the Ram 1500 Classic in the 2019 model year; production concluded in Oct. 2024",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Part 573 Safety Recall Report 26V756",
+      "publisher": "FCA US LLC",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V756-7526.pdf",
+      "reference": "Nov. 19, 2026: 2022-2024 MY Ram 1500 Classic trucks, built through the end of model production on October 2, 2024, p. 1",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 Ram 1500 Owner's Manual (DS)",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/1500/9854.pdf",
+      "reference": "Cover: 2019 Ram 1500; back cover publication code 19DS-126-AC",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 Ram 1500 Classic Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_Classic/100000_24_DS_OM_EN_USC_DIGITAL.pdf",
+      "reference": "Cover: 2024 Ram 1500 Classic; back cover publication code 24_DS_OM_EN_USC",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "r15c-glove-compartments",
+      "title": "Upper and lower glove compartments",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Upper and lower glove compartments"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartments"
+      },
+      "brief": "Upper: push the release handle up, if it has a door. Lower: pull the handle.",
+      "summary": "The glove compartment on the passenger side of the instrument panel has an upper and a lower storage area. The upper door opens by pushing its release handle upward; some trucks have an open upper bin with no door. The lower compartment opens by pulling its release handle.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front airbag is mounted in the instrument panel above the glove compartment. The manuals say not to put anything on or around the airbag covers or try to open them.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the upper release handle upward to open the upper compartment, if it has a door.",
+        "Pull the lower release handle to open the lower compartment.",
+        "Light both spaces and look before reaching in.",
+        "Do not pry or probe the instrument panel above the compartments: the passenger airbag is there."
+      ],
+      "normalIndicators": [
+        "Upper area with a door, or an open bin on some trucks"
+      ],
+      "anomalyIndicators": [
+        "Compartment walls or floor that do not match the factory molding",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Classic Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_Classic/100000_24_DS_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Glove Compartment, p. 49; Front Air Bags, p. 180",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Ram 1500 Owner's Manual (DS)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/1500/9854.pdf",
+          "reference": "Glove Compartment, pp. 115–116; Front Air Bags, pp. 227, 229",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Ram 1500 Classic Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2021/1500_Classic/P135665_21_DS_OM_EN_USC_DIGITAL.pdf",
+          "reference": "Glove Compartment, p. 58; Front Air Bags, p. 202",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r15c-cabin-filter-space",
+      "title": "Cabin air filter space behind the glove compartment",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Lower glove compartment door removed",
+        "Cabin air filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Cabin filter, glove box"
+      },
+      "brief": "Behind the glove compartment door, under a cover with a finger tab at each end.",
+      "summary": "The cabin air filter sits in the fresh air inlet behind the glove compartment. The manuals empty the compartment, unclip its tension tether, push both sides inward past the travel stops and pull the door off its hinges. A filter cover with finger tabs on each end closes the opening.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front airbag is mounted in the instrument panel above the glove compartment. Do not probe or unplug anything behind the opening.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the ignition off, open the glove compartment and take out its contents.",
+        "Slide the tension tether's clip toward the face of the door and lift it out.",
+        "Push both sides of the compartment inward to clear the travel stops, then pull the door toward you off its hinges.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "Check that the filter cover is seated, then refit the door and its tether."
+      ],
+      "normalIndicators": [
+        "Filter cover held by a finger tab on each end"
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing or forced",
+        "Objects in the filter housing or behind the compartment"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Classic Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_Classic/100000_24_DS_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Cabin Air Filter Replacement, pp. 223–224; Front Air Bags, p. 180",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Ram 1500 Owner's Manual (DS)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/1500/9854.pdf",
+          "reference": "Cabin air filter replacement, pp. 440–441; Front Air Bags, p. 227",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Ram 1500 Classic Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2021/1500_Classic/P135665_21_DS_OM_EN_USC_DIGITAL.pdf",
+          "reference": "Cabin Filter Replacement, p. 258; Front Air Bags, p. 202",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r15c-center-storage",
+      "title": "Center storage compartment and armrest",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the driver and passenger seats",
+        "Center storage compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center storage"
+      },
+      "brief": "Pull the upper handle to raise the cover. Close it, then pull the lower handle.",
+      "summary": "Armrest between the driver and passenger seats with an upper and a lower storage area, each opened by its own handle. With the 40-20-40 front bench seat, on some models the back of the center portion folds down to form it. The center console also has a front bin beside the cupholders, which may have a sliding door.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "On a front bench seat, fold down the back of the center portion first.",
+        "Pull the upper handle on the front of the armrest to raise the cover and check the upper area.",
+        "Close the upper lid, then pull the lower handle to open the lower bin.",
+        "Slide open the door of the front storage bin, if fitted.",
+        "Light each space and look before reaching in."
+      ],
+      "normalIndicators": [
+        "USB power outlet in the upper storage area"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Non-factory fasteners, tape or fresh adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Classic Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_Classic/100000_24_DS_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Center Storage Compartment, pp. 49–50; 40-20-40 Front Bench Seat, p. 28",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Ram 1500 Owner's Manual (DS)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/1500/9854.pdf",
+          "reference": "Center Storage Compartment, pp. 117–119; 40-20-40 Front Bench Seat, p. 44; Front Seat Cupholders, p. 125",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Ram 1500 Classic Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2021/1500_Classic/P135665_21_DS_OM_EN_USC_DIGITAL.pdf",
+          "reference": "Center Storage Compartment, pp. 58–59",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r15c-second-row-floor-bins",
+      "title": "Second-row in-floor storage bins",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Floor in front of the second-row seats",
+        "In-floor storage bins"
+      ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "not_stated",
+        "label": "2nd-row floor bins"
+      },
+      "brief": "Lift the latch handle and open the lid. The front seat may need to move forward.",
+      "summary": "Lidded storage bins in the floor in front of the second-row seats. Each lid opens by lifting the handle of its latch, and the bins have removable liners.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Move the front seat forward if needed so the lid can open fully.",
+        "Lift the latch handle and open each lid.",
+        "Light the bin and look before reaching in.",
+        "Lift out the removable liner and check beneath it."
+      ],
+      "normalIndicators": [
+        "Removable liners in the bins"
+      ],
+      "anomalyIndicators": [
+        "Liner that will not lift out",
+        "One bin shallower than another",
+        "Non-factory fasteners or fresh adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Classic Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_Classic/100000_24_DS_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Second Row In-Floor Storage Bin, p. 51",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Ram 1500 Owner's Manual (DS)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/1500/9854.pdf",
+          "reference": "Second Row In-Floor Storage Bin, p. 120",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Ram 1500 Classic Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2021/1500_Classic/P135665_21_DS_OM_EN_USC_DIGITAL.pdf",
+          "reference": "Second Row In-Floor Storage Bin, pp. 59–60",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r15c-regular-cab-rear-bin",
+      "title": "Storage bin behind the seats (Regular Cab)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Behind the front seats",
+        "Storage bin"
+      ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "not_stated",
+        "label": "Bin behind the seats"
+      },
+      "brief": "Behind the front seats, running the length of the cab.",
+      "summary": "On Regular Cab trucks a storage bin sits behind the front seats and runs the length of the cab. With manual recline seats, the recliner handle lets the seatback swing forward to reach it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn not to stand or lean in front of the seat while working the recliner handle: the seatback may swing forward and hit you.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Keep a hand on the seatback, then work the recliner handle to swing it forward (manual recline seats).",
+        "Light the whole length of the bin and look before reaching in.",
+        "Compare the bin's depth and floor from one end to the other."
+      ],
+      "anomalyIndicators": [
+        "Bin floor or wall that changes depth along its length",
+        "Non-factory fasteners, panels or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Regular Cab only; if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Classic Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_Classic/100000_24_DS_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Storage Bin (Regular Cab), p. 51; Dump Feature (Manual Recline Seat Only), p. 27",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Ram 1500 Owner's Manual (DS)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/1500/9854.pdf",
+          "reference": "Storage Bin (Regular Cab), p. 121; Dump Feature (Manual Recline Seat Only), p. 44",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Ram 1500 Classic Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2021/1500_Classic/P135665_21_DS_OM_EN_USC_DIGITAL.pdf",
+          "reference": "Storage Bin (Regular Cab), p. 60; Dump Feature (Manual Recline Seat Only), p. 28",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r15c-under-rear-seat-storage",
+      "title": "Storage under the rear seat and load floor",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat cushion and fold-flat load floor"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat"
+      },
+      "brief": "Lift the seat cushion, unsnap the load floor and lift it up.",
+      "summary": "Crew Cab and Quad Cab trucks have storage under the rear seats. Lifting the 60/40 seat cushion shows the folding load floor; unsnapping the securing snap at either side lets the floor lift to reach the storage below it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the 60/40 seat cushion to its upward position.",
+        "Unsnap the securing snap at either side of the load floor.",
+        "Lift the load floor, light the storage below and look before reaching in.",
+        "Put the load floor back in its secured down position: the manuals warn not to drive with it up."
+      ],
+      "normalIndicators": [
+        "Load floor held down by its snaps",
+        "Crew Cab: folding legs with straps on the load floor"
+      ],
+      "anomalyIndicators": [
+        "Load floor that will not lie flat or snap down",
+        "Non-factory fasteners, panels or adhesive under the seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Crew Cab and Quad Cab; if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Classic Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_Classic/100000_24_DS_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Fold Flat Load Floor, pp. 51–52; Below Rear Seat Storage, p. 53",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Ram 1500 Owner's Manual (DS)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/1500/9854.pdf",
+          "reference": "Fold Flat Load Floor, pp. 121–124; Below Rear Seat Storage, p. 125",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Ram 1500 Classic Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2021/1500_Classic/P135665_21_DS_OM_EN_USC_DIGITAL.pdf",
+          "reference": "Fold Flat Load Floor, pp. 60–61; Below Rear Seat Storage, p. 62",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r15c-jack-under-passenger-seat",
+      "title": "Jack and tools under the front passenger seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Under the seat, behind a side access cover"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Jack, under passenger seat"
+      },
+      "brief": "Pull the front of the side cover toward you, then slide it forward.",
+      "summary": "The jack and jack tools are stored under the front passenger seat, held by a wing bolt. A plastic access cover on the side of the seat comes off first: its front edge pulls out to release a locking tab, then the cover slides forward.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals place a side airbag in the outboard side of each front seat. Do not probe the seat trim, and do not touch or unplug any wiring under the seat.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the front of the access cover toward you to release its tab, then slide it forward off the seat frame.",
+        "Light the space under the seat and look before reaching in.",
+        "Check that the jack and tool bag are in place, held by the wing bolt.",
+        "Refit the jack, wing bolt and cover as found."
+      ],
+      "normalIndicators": [
+        "Jack held to the floor by the wing bolt",
+        "Tool bag strapped to the jack"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing and the space filled",
+        "Access cover that will not seat on the seat frame",
+        "Non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Classic Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_Classic/100000_24_DS_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Jack Location; Removal Of Jack And Tools, p. 203; Supplemental Seat-Mounted Side Air Bags (SABs), p. 181",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Ram 1500 Owner's Manual (DS)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/1500/9854.pdf",
+          "reference": "Jack Location, pp. 394–395, 409; Supplemental Seat-Mounted Side Air Bags (SABs), p. 230",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Ram 1500 Classic Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2021/1500_Classic/P135665_21_DS_OM_EN_USC_DIGITAL.pdf",
+          "reference": "Jack Location, p. 232; Supplemental Seat-Mounted Side Air Bags (SABs), p. 203",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r15c-side-airbags",
+      "title": "Side airbags: front seats and above the side windows (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Outboard side of the front seats",
+        "Above the side windows"
+      ],
+      "pin": {
+        "area": "overhead",
+        "otherArea": "front_seats",
+        "side": "both",
+        "label": "Side airbags"
+      },
+      "brief": "In the outboard side of the front seats and above the side windows.",
+      "summary": "The manuals list two kinds of side airbag on this truck: seat-mounted ones in the outboard side of the front seats, and inflatable curtains above the side windows. Both spots carry an SRS AIRBAG or AIRBAG label. A curtain deploys downward, pushing the outside edge of the headliner out of the way.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say to keep the trim above the side windows free from obstructions, not to drill into the roof, and not to use accessory seat covers or place objects between an occupant and the side airbags.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look for the airbag label on the outboard side of each front seat and on the trim above the side windows.",
+        "Compare the headliner edge and the seat seams on both sides of the truck.",
+        "Do not pull, probe or press the headliner edge or the seat trim."
+      ],
+      "normalIndicators": [
+        "SRS AIRBAG or AIRBAG label at each spot"
+      ],
+      "anomalyIndicators": [
+        "Headliner edge or seat seam cut, glued or refitted",
+        "Accessory seat cover or gear blocking an airbag"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Classic Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_Classic/100000_24_DS_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Supplemental Seat-Mounted Side Air Bags (SABs), p. 181; Supplemental Side Air Bag Inflatable Curtains (SABICs), p. 182",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Ram 1500 Owner's Manual (DS)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/1500/9854.pdf",
+          "reference": "Supplemental Seat-Mounted Side Air Bags (SABs), pp. 230–231; Supplemental Side Air Bag Inflatable Curtains (SABICs), p. 231",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Ram 1500 Classic Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2021/1500_Classic/P135665_21_DS_OM_EN_USC_DIGITAL.pdf",
+          "reference": "Supplemental Seat-Mounted Side Air Bags (SABs), pp. 203–204; Supplemental Side Air Bag Inflatable Curtains (SABICs), p. 204",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r15c-rambox-bins",
+      "title": "RamBox bed-side storage bins",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Pickup box",
+        "Both sides of the box",
+        "RamBox storage bins"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "both",
+        "label": "RamBox bins, bed sides"
+      },
+      "brief": "Unlock with the key fob or key, push the lid button, then lift the lid.",
+      "summary": "Lockable, lit, watertight storage bins on both sides of the pickup box. With the RamBox unlocked, pushing the button on a lid lets it open. The bins have two removable drain plugs, a light switch at the rear, and a glow-in-the-dark release lever on the lid latch that opens the lid from inside.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock the RamBox with the key fob, or with the key in the lid's push button.",
+        "Push and release the button on the lid, then lift the lid fully.",
+        "Light the bin and look before reaching in.",
+        "Compare the two bins, and check the drain plugs and the latch."
+      ],
+      "normalIndicators": [
+        "Two removable drain plugs",
+        "Light switch at the rear of each bin",
+        "Glow-in-the-dark release lever on the lid latch"
+      ],
+      "anomalyIndicators": [
+        "One bin shallower than the other",
+        "Non-factory fasteners, sealant or panels in the bin"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2022
+        },
+        "trimNote": "If equipped (RamBox)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Ram 1500 Classic Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2022/1500_Classic/P136747_22_DS_OM_EN_USC_DIGITAL.pdf",
+        "reference": "RamBox, pp. 77–79",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Ram 1500 Owner's Manual (DS)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/1500/9854.pdf",
+          "reference": "RamBox, pp. 133–137",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r15c-underbody-spare",
+      "title": "Spare tire on the underbody winch",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear of the truck",
+        "Spare tire winch"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "A cable winch holds it up against the underside of the truck.",
+      "summary": "The spare tire hangs on a cable winch that draws it against the underside of the truck. The jack's extension tubes turn the winch through an access hole between the lower tailgate and the top of the rear bumper.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "The manuals say never to put any part of your body under a vehicle that is on a jack, and that the winch is for the jack extension tube only, not power tools.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "From the ground, light the spare and the winch cable under the truck.",
+        "Find the winch access hole between the lower tailgate and the rear bumper.",
+        "Check that the spare sits tight against the underside of the truck.",
+        "Lowering the spare uses the truck's own lug wrench and extension tubes, as the owner's manual describes."
+      ],
+      "normalIndicators": [
+        "Spare drawn tight against the underside of the truck"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low or loose",
+        "Non-factory straps, brackets or fasteners at the winch"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Classic Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_Classic/100000_24_DS_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Removing The Spare Tire, p. 204; To Stow The Flat Or Spare, p. 207; jacking warning, p. 202",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Ram 1500 Owner's Manual (DS)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/1500/9854.pdf",
+          "reference": "Removing The Spare Tire, pp. 397–399; To Stow The Flat Or Spare, p. 408; jacking warning, p. 394",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Ram 1500 Classic Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2021/1500_Classic/P135665_21_DS_OM_EN_USC_DIGITAL.pdf",
+          "reference": "Removing The Spare Tire, pp. 233–234",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "r15c-battery-fuse-center",
+      "title": "Battery and Power Distribution Center (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Front, behind the left headlight",
+        "Battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "driver",
+        "label": "Battery, fuse center"
+      },
+      "brief": "At the front of the engine compartment, behind the left headlight.",
+      "summary": "The battery is in the front of the engine compartment, behind the left headlight assembly. The Power Distribution Center, which holds fuses, relays and circuit breakers, is near the battery.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals warn that hot engine coolant or steam can burn badly, that the radiator fan can start any time the ignition is on, and that batteries contain sulfuric acid and generate explosive hydrogen gas. Look only: do not touch the battery posts, cables or fuse center.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the engine cool and the ignition off, open the hood and find the battery behind the left headlight.",
+        "Light the area around the battery and the Power Distribution Center and look only.",
+        "Note any wiring, objects or fasteners that do not look factory."
+      ],
+      "normalIndicators": [
+        "Protective cap over the positive battery post, if equipped",
+        "Power Distribution Center cover fully latched"
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery or fuse center",
+        "Objects packed around the battery"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Ram 1500 Classic Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2024/1500_Classic/100000_24_DS_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Preparations For Jump Start, p. 209; hot coolant warning, p. 210; Power Distribution Center, p. 233",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Ram 1500 Owner's Manual (DS)",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2019/1500/9854.pdf",
+          "reference": "Preparations For Jump Start, p. 411; Power Distribution Center, p. 382; hot coolant warning, p. 414",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Ram 1500 Classic Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Ram/2021/1500_Classic/P135665_21_DS_OM_EN_USC_DIGITAL.pdf",
+          "reference": "Preparations For Jump Start, p. 240; Power Distribution Center, p. 269",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
