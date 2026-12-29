@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 3,
+  "id": "volkswagen/tiguan/2025-present-gen3",
+  "make": "volkswagen",
+  "model": "tiguan",
+  "generation": {
+    "label": "3rd generation",
+    "yearStart": 2025,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Bold new 2025 Volkswagen Tiguan offers premium style and elevated experience (release)",
+      "publisher": "Volkswagen of America, Inc.",
+      "url": "https://media.vw.com/assets/applications/original/19769-my25-tiguan-long-release-final-v4.pdf",
+      "reference": "May 12, 2024, p. 1: third-generation Tiguan, redesigned for MY25",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2026 Volkswagen Tiguan elevates the compact SUV experience (release)",
+      "publisher": "Volkswagen of America, Inc.",
+      "url": "https://media.vw.com/assets/applications/original/19964-2026-tiguan-release-final-v2.pdf",
+      "reference": "Oct. 9, 2025, p. 2: entered its third generation as an all-new 2025 model",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Volkswagen Tiguan elevates the compact SUV experience (release)",
+      "publisher": "Volkswagen of America, Inc.",
+      "url": "https://media.vw.com/assets/applications/original/20067-2027-tiguan-release-final.pdf",
+      "reference": "Sept. 23, 2026: 2027 model, 2.0-liter turbo engine, p. 1; third-generation Tiguan, p. 3",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "tig3-center-storage-console",
+      "title": "Center storage console under the armrest",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center storage console",
+        "Under the center armrest"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center storage console"
+      },
+      "brief": "Storage in the center console, covered by the center armrest.",
+      "summary": "Volkswagen's 2025, 2026 and 2027 releases describe a center storage console with a capacity of up to 7.6 liters, covered with an extendable and height-adjustable center armrest.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Move the center armrest that covers the console clear of the storage space.",
+        "Light the space and look before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Floor of the storage space higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "Bold new 2025 Volkswagen Tiguan offers premium style and elevated experience (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/applications/original/19769-my25-tiguan-long-release-final-v4.pdf",
+        "reference": "Interior, p. 5",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2026 Volkswagen Tiguan elevates the compact SUV experience (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19964-2026-tiguan-release-final-v2.pdf",
+          "reference": "Interior, p. 5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Volkswagen Tiguan elevates the compact SUV experience (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/20067-2027-tiguan-release-final.pdf",
+          "reference": "Interior, p. 6",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tig3-cargo-floor-spare",
+      "title": "Folding cargo floor and spare tire",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Cargo floor",
+        "Spare tire"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Cargo floor and spare tire"
+      },
+      "brief": "Fold the cargo floor to get to the spare tire.",
+      "summary": "Volkswagen's 2025, 2026 and 2027 releases say the smart cargo floor can be folded for easier access to the spare tire.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Clear the cargo floor, then fold it as the owner's manual describes.",
+        "Light the spare tire and the space around it and look before reaching in.",
+        "Fold the floor back into place."
+      ],
+      "anomalyIndicators": [
+        "Packed material around the spare tire",
+        "Cargo floor or liner cut, re-glued or with tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "Bold new 2025 Volkswagen Tiguan offers premium style and elevated experience (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/applications/original/19769-my25-tiguan-long-release-final-v4.pdf",
+        "reference": "Interior, p. 6",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2026 Volkswagen Tiguan elevates the compact SUV experience (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19964-2026-tiguan-release-final-v2.pdf",
+          "reference": "Interior, p. 5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Volkswagen Tiguan elevates the compact SUV experience (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/20067-2027-tiguan-release-final.pdf",
+          "reference": "Interior, p. 6",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tig3-seatback-pocket",
+      "title": "Pocket in the rear of the front seat backrests (SE)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "First-row seats",
+        "Rear of the backrests"
+      ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "not_stated",
+        "label": "Seatback pocket"
+      },
+      "brief": "Pocket in the rear of the first-row seat backrests.",
+      "summary": "Volkswagen's 2025, 2026 and 2027 releases name a pocket in the rear of the first-row seat backrests on SE models.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the pocket and look in with a light before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Backrest cover loose, cut or re-sewn behind the pocket"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "SE, as the releases name it"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "Bold new 2025 Volkswagen Tiguan offers premium style and elevated experience (release)",
+        "publisher": "Volkswagen of America, Inc.",
+        "url": "https://media.vw.com/assets/applications/original/19769-my25-tiguan-long-release-final-v4.pdf",
+        "reference": "Interior, p. 5",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "2026 Volkswagen Tiguan elevates the compact SUV experience (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/19964-2026-tiguan-release-final-v2.pdf",
+          "reference": "Interior, p. 5",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2027 Volkswagen Tiguan elevates the compact SUV experience (release)",
+          "publisher": "Volkswagen of America, Inc.",
+          "url": "https://media.vw.com/assets/applications/original/20067-2027-tiguan-release-final.pdf",
+          "reference": "Interior, p. 6",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tig3-front-passenger-seat-sensing",
+      "title": "Front passenger seat: occupant detection wiring (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Occupant detection wiring in the seat"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Passenger seat, airbag parts"
+      },
+      "brief": "Airbag sensing parts in this seat. Recall on some 2025: until fixed, nobody sits here.",
+      "summary": "Volkswagen's recall report describes a passenger occupant detection system that can switch off the front passenger airbag, with its wiring harness in the front passenger seat.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Recall 25V-854 (certain 2025): a missing crimp could deactivate the front passenger airbag while the seat is occupied. Until repaired, the maker says not to let anyone sit in this seat. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the seat and under it with a light and mirror.",
+        "Do not press, probe or pull on the seat cushion, its cover or any wiring."
+      ],
+      "anomalyIndicators": [
+        "Seat cover cut, re-sewn or loose",
+        "Wiring at the seat loose, taped or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2025,
+          "end": 2025
+        },
+        "trimNote": "Vehicles covered by recall 25V-854"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "Part 573 Safety Recall Report 25V854",
+        "publisher": "Volkswagen Group of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V854-4144.pdf",
+        "reference": "2025 Tiguan; description of the defect, p. 1; cause and owner advice, p. 2; remedy, p. 3",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
