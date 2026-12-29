@@ -1,0 +1,1073 @@
+{
+  "schemaVersion": 3,
+  "id": "toyota/corolla-cross/2022-present-my2022",
+  "make": "toyota",
+  "model": "corolla-cross",
+  "generation": {
+    "label": "2022–present (gas; Hybrid from 2023)",
+    "yearStart": 2022,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2022 Toyota Corolla Cross Makes U.S. Debut and Expands Corolla Lineup",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2022-toyota-corolla-cross-makes-u-s-debut-and-expands-corolla-lineup/",
+      "reference": "June 2, 2021: all-new 2022 Corolla Cross, 2.0-liter gas engine; L, LE and XLE grades",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "REVEALED: First-Ever 2023 Toyota Corolla Cross Hybrid",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/revealed-first-ever-2023-toyota-corolla-cross-hybrid/",
+      "reference": "All-new 2023 Corolla Cross Hybrid joins the gas model launched in 2021",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 Toyota Corolla Cross Blends Capability, Utility and Style for the Just Right SUV",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2027-toyota-corolla-cross-blends-capability-utility-and-style-for-the-just-right-suv/",
+      "reference": "Oct. 2, 2026: 2027 Corolla Cross, gas or hybrid; features and specifications carry over from the prior model year",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "ccr-cargo-underfloor",
+      "title": "Cargo underfloor: auxiliary boxes, and spare tire or repair kit",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the deck mat",
+        "Auxiliary boxes, and spare tire or repair kit"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Lift the deck mat. Boxes, and a spare tire (gas) or a repair kit (Hybrid).",
+      "summary": "All the manuals describe auxiliary boxes under the deck mat. On gas models the spare tire is also there, under a tool tray and held by a center fastener, with the jack and tools. The Hybrid manuals say the car has no spare tire: an emergency tire puncture repair kit is kept in the tool tray under the deck mat.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the deck mat.",
+        "Light the auxiliary boxes and look before reaching in.",
+        "Gas models: lift out the tool tray and look under and around the spare tire and its center fastener.",
+        "Hybrid: check that the repair kit is in the tool tray, and look around it.",
+        "Lower the deck mat and check that it sits flat."
+      ],
+      "normalIndicators": [
+        "Gas: spare tire under its center fastener, with the tool tray above",
+        "Hybrid: repair kit in the tool tray"
+      ],
+      "anomalyIndicators": [
+        "Spare, tools or kit missing with the space filled",
+        "Non-factory fasteners, tape or adhesive under the deck mat"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2022 Corolla Cross Owner's Manual (OM0A010U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A010U/pdf/OM0A010U.pdf",
+        "reference": "Auxiliary boxes, p. 432; If you have a flat tire, pp. 519, 522",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Corolla Cross HV Owner's Manual (OM0A040U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A040U/pdf/OM0A040U.pdf",
+          "reference": "Auxiliary boxes, p. 314; If you have a flat tire, pp. 417, 427",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Corolla Cross Owner's Manual USA and Canada Only (OM0A072U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A072U/pdf/OM0A072U.pdf",
+          "reference": "Auxiliary boxes, p. 316; If you have a flat tire, pp. 415, 418",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A136U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A136U/pdf/OM0A136U.pdf",
+          "reference": "Auxiliary boxes, p. 324; If you have a flat tire, pp. 432, 443",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross Owner's Manual USA and Canada Only (OM0A034U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A034U/pdf/OM0A034U.pdf",
+          "reference": "Auxiliary boxes, p. 312; If you have a flat tire, pp. 417, 420",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A108U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A108U/pdf/OM0A108U.pdf",
+          "reference": "Auxiliary boxes, p. 318; If you have a flat tire, pp. 431, 441",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ccr-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull up the lever to open it.",
+      "summary": "Pull up the lever to open the glove box; the manuals list it among the storage features and describe no lock.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list an SRS front passenger airbag, and say not to attach anything to or lean anything against areas such as the dashboard and the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2022 Corolla Cross Owner's Manual (OM0A010U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A010U/pdf/OM0A010U.pdf",
+        "reference": "List of storage features, p. 428, item C; Glove box, p. 429; SRS airbags, p. 31; SRS airbag precautions, p. 38",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Corolla Cross HV Owner's Manual (OM0A040U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A040U/pdf/OM0A040U.pdf",
+          "reference": "List of storage features, p. 310, item C; Glove box, p. 311; SRS airbags, p. 29; SRS airbag precautions, p. 34",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Corolla Cross Owner's Manual USA and Canada Only (OM0A072U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A072U/pdf/OM0A072U.pdf",
+          "reference": "List of storage features, p. 312, item C; Glove box, p. 313; SRS airbags, p. 31; SRS airbag precautions, p. 36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A136U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A136U/pdf/OM0A136U.pdf",
+          "reference": "List of storage features, p. 320, item C; Glove box, p. 321; SRS airbags, p. 31; SRS airbag precautions, p. 36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross Owner's Manual USA and Canada Only (OM0A034U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A034U/pdf/OM0A034U.pdf",
+          "reference": "List of storage features, p. 308, item C; Glove box, p. 309; SRS airbags, p. 31; SRS airbag precautions, p. 36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A108U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A108U/pdf/OM0A108U.pdf",
+          "reference": "List of storage features, p. 314, item C; Glove box, p. 315; SRS airbags, p. 31; SRS airbag precautions, p. 36",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ccr-console-box",
+      "title": "Console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front console",
+        "Console box"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Console box"
+      },
+      "brief": "Lift the lid while pulling up the knob.",
+      "summary": "Lift the console box lid while pulling up the knob. The manuals list the console box among the storage features and say to keep it closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the knob and lift the lid.",
+        "Light the box and look at its floor and walls before reaching in.",
+        "Close the lid again."
+      ],
+      "normalIndicators": [
+        "Lid opens on its knob and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2022 Corolla Cross Owner's Manual (OM0A010U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A010U/pdf/OM0A010U.pdf",
+        "reference": "List of storage features, p. 428; Console box, p. 430",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Corolla Cross HV Owner's Manual (OM0A040U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A040U/pdf/OM0A040U.pdf",
+          "reference": "List of storage features, p. 310; Console box, p. 312",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Corolla Cross Owner's Manual USA and Canada Only (OM0A072U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A072U/pdf/OM0A072U.pdf",
+          "reference": "List of storage features, p. 312; Console box, p. 314",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A136U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A136U/pdf/OM0A136U.pdf",
+          "reference": "List of storage features, p. 320; Console box, p. 322",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross Owner's Manual USA and Canada Only (OM0A034U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A034U/pdf/OM0A034U.pdf",
+          "reference": "List of storage features, p. 308; Console box, p. 310",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A108U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A108U/pdf/OM0A108U.pdf",
+          "reference": "List of storage features, p. 314; Console box, p. 316",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ccr-air-conditioning-filter",
+      "title": "Air conditioning filter, reached through the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box, pulled out",
+        "Air conditioning filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Air conditioning filter"
+      },
+      "brief": "Open the glove box, push in its outer side and pull it out to reach the cover.",
+      "summary": "The manuals reach the air conditioning filter through the glove box: open it, slide off the damper, push the box in on the vehicle's outer side to free its claws, then pull it out and free the lower claws. The filter sits in a filter case behind a filter cover held by claws.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list an SRS front passenger airbag, and say not to attach anything to or lean anything against areas such as the dashboard and the lower portion of the instrument panel. Do not pry the dashboard or reach past the filter cover.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box and slide off the damper.",
+        "Push the glove box in on the vehicle's outer side to free the claws, then pull it out and free the lower claws.",
+        "Light the opening and look before reaching in.",
+        "Unlock the filter cover and pull it out of its claws without excessive force.",
+        "Leave the filter installed: the manuals say one must always be fitted."
+      ],
+      "normalIndicators": [
+        "Filter cover latched, with its claws intact",
+        "Filter case and one filter inside"
+      ],
+      "anomalyIndicators": [
+        "Broken claws or a cover that does not latch",
+        "Anything other than the filter behind the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2022 Corolla Cross Owner's Manual (OM0A010U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A010U/pdf/OM0A010U.pdf",
+        "reference": "Air conditioning filter, pp. 482–483; List of storage features, p. 428, item C (glove box); SRS airbags, p. 31; SRS airbag precautions, p. 38",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Corolla Cross HV Owner's Manual (OM0A040U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A040U/pdf/OM0A040U.pdf",
+          "reference": "Air conditioning filter, pp. 378–379; List of storage features, p. 310, item C (glove box); SRS airbags, p. 29; SRS airbag precautions, p. 34",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Corolla Cross Owner's Manual USA and Canada Only (OM0A072U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A072U/pdf/OM0A072U.pdf",
+          "reference": "Air conditioning filter, pp. 375–376; List of storage features, p. 312, item C (glove box); SRS airbags, p. 31; SRS airbag precautions, p. 36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A136U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A136U/pdf/OM0A136U.pdf",
+          "reference": "Air conditioning filter, pp. 391–392; List of storage features, p. 320, item C (glove box); SRS airbags, p. 31; SRS airbag precautions, p. 36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross Owner's Manual USA and Canada Only (OM0A034U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A034U/pdf/OM0A034U.pdf",
+          "reference": "Air conditioning filter, pp. 376–377; List of storage features, p. 308, item C (glove box); SRS airbags, p. 31; SRS airbag precautions, p. 36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A108U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A108U/pdf/OM0A108U.pdf",
+          "reference": "Air conditioning filter, pp. 388–389; List of storage features, p. 314, item C (glove box); SRS airbags, p. 31; SRS airbag precautions, p. 36",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ccr-dash-fuse-box",
+      "title": "Fuse box under the driver's side instrument panel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Driver's side, underneath",
+        "Fuse box lid"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse box"
+      },
+      "brief": "Under the driver's side of the instrument panel, behind a lid.",
+      "summary": "The manuals place a fuse box under the driver's side instrument panel, behind a lid held by a claw.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list an SRS knee airbag for the driver, and say not to attach anything to or lean anything against the lower portion of the instrument panel. Do not pry or probe the lower instrument panel, and leave the fuses in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the underside of the instrument panel on the driver's side and find the lid.",
+        "Push the claw and remove the lid, as the manuals describe.",
+        "Look at the fuses and wiring without moving them, then refit the lid."
+      ],
+      "normalIndicators": [
+        "Lid held by its claw"
+      ],
+      "anomalyIndicators": [
+        "Added or spliced wiring near the fuses",
+        "Lid missing, broken or with tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2022 Corolla Cross Owner's Manual (OM0A010U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A010U/pdf/OM0A010U.pdf",
+        "reference": "Checking and replacing fuses, p. 486; SRS airbags, p. 31; SRS airbag precautions, p. 38",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Corolla Cross HV Owner's Manual (OM0A040U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A040U/pdf/OM0A040U.pdf",
+          "reference": "Checking and replacing fuses, p. 384; SRS airbags, p. 29; SRS airbag precautions, p. 34",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Corolla Cross Owner's Manual USA and Canada Only (OM0A072U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A072U/pdf/OM0A072U.pdf",
+          "reference": "Checking and replacing fuses, p. 380; SRS airbags, p. 31; SRS airbag precautions, p. 36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A136U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A136U/pdf/OM0A136U.pdf",
+          "reference": "Checking and replacing fuses, p. 398; SRS airbags, p. 31; SRS airbag precautions, p. 36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross Owner's Manual USA and Canada Only (OM0A034U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A034U/pdf/OM0A034U.pdf",
+          "reference": "Checking and replacing fuses, p. 381; SRS airbags, p. 31; SRS airbag precautions, p. 36",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A108U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A108U/pdf/OM0A108U.pdf",
+          "reference": "Checking and replacing fuses, p. 394; SRS airbags, p. 31; SRS airbag precautions, p. 36",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ccr-hybrid-battery-rear-seat",
+      "title": "Hybrid battery and air intake vent under the rear seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Underneath, hybrid battery and air intake vent"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Under the rear seats, with an air intake vent that cools it.",
+      "summary": "On the Corolla Cross Hybrid the manuals place the hybrid battery (traction battery) under the rear seats, cooled through an air intake vent under the left side of the rear seat. They say not to block the vent, and never to try to open the service plug access hole under the right side of the rear seat. Toyota's rescue sheet draws the battery pack at the rear seat.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. Toyota's rescue sheet says never to breach or remove the battery assembly cover. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the rear seat of every Corolla Cross Hybrid as high voltage.",
+        "Light the air intake vent on the left side and look only: do not put a hand, tool or probe into it.",
+        "Note anything blocking or packed against the vent.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vent unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside the vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Corolla Cross HV Owner's Manual (OM0A040U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A040U/pdf/OM0A040U.pdf",
+        "reference": "Hybrid system: features, p. 70; Hybrid system precautions, p. 72; Hybrid battery air intake vent, p. 74",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A136U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A136U/pdf/OM0A136U.pdf",
+          "reference": "Hybrid system: features, p. 72; Hybrid system precautions, p. 75; Hybrid battery air intake vent, p. 77",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A108U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A108U/pdf/OM0A108U.pdf",
+          "reference": "Hybrid system: features, p. 64; Hybrid system precautions, p. 67; Hybrid battery air intake vent, p. 69",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Corolla Cross Hybrid MY: 2023 - Present Rescue Sheet (COROLLACROSSHV10)",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-Corolla-Cross-HV-2023-2026.pdf",
+          "reference": "Drawing (MY: 2023 - Present), p. 1; 5. Stored energy, p. 4",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ccr-hybrid-12-volt-battery",
+      "title": "Hybrid 12-volt battery and fuses, right side of the cargo area",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Right-hand side, under the deck mat",
+        "12-volt battery cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "12V battery, cargo area"
+      },
+      "brief": "On the right-hand side, under the deck mat and the battery cover.",
+      "summary": "On the Hybrid the manuals place the 12-volt battery in the right-hand side of the luggage compartment, under the deck mat and a 12-volt battery cover. They also show luggage compartment fuses there, reached by opening the same cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the 12-volt battery contains poisonous and corrosive sulfuric acid, and that it produces flammable and explosive hydrogen gas when recharging. Do not touch the terminals, cables or fuses.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the deck mat and find the 12-volt battery cover on the right-hand side.",
+        "Remove the cover as the manuals describe, and light the space before reaching in.",
+        "Look around the battery and the fuses without touching the terminals or cables.",
+        "Refit the cover and lower the deck mat."
+      ],
+      "normalIndicators": [
+        "Battery cover in place, with nothing packed around the battery"
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring or devices at the battery or fuses",
+        "Objects packed beside the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Corolla Cross HV Owner's Manual (OM0A040U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A040U/pdf/OM0A040U.pdf",
+        "reference": "12-volt battery, pp. 356–357; Checking and replacing fuses, p. 385",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A136U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A136U/pdf/OM0A136U.pdf",
+          "reference": "12-volt battery, pp. 367–368; Checking and replacing fuses, p. 398",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A108U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A108U/pdf/OM0A108U.pdf",
+          "reference": "12-volt battery, pp. 361–362; Checking and replacing fuses, p. 395",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ccr-hybrid-engine-compartment",
+      "title": "Engine compartment: high-voltage parts (Hybrid; look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Power control unit, orange cables"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "Power control unit and orange high-voltage cables.",
+      "summary": "The Corolla Cross Hybrid manuals list the power control unit's coolant reservoir in the engine compartment and name the power control unit among the parts there that may be hot. They give the high-voltage cables as orange. Toyota's rescue sheet draws high-voltage components in the engine compartment, with a high-voltage power cable running back to the battery.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manuals give the system as about 600 V at maximum and say never to touch high-voltage parts, cables or connectors. The engine, power control unit, radiator and exhaust manifold may be hot right after driving. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from above with a light. Do not touch orange cables, their connectors or labeled high-voltage parts.",
+        "Keep hands clear of parts that may be hot.",
+        "Note anything attached to, or packed against, the orange cables or labeled covers.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "High-voltage warning labels in place",
+        "Orange cables undisturbed"
+      ],
+      "anomalyIndicators": [
+        "Missing or disturbed high-voltage warning labels",
+        "Objects or added wiring attached to orange cables"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2023 Corolla Cross HV Owner's Manual (OM0A040U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A040U/pdf/OM0A040U.pdf",
+        "reference": "Hybrid system precautions, pp. 71–72; Engine compartment, pp. 347, 350",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A136U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A136U/pdf/OM0A136U.pdf",
+          "reference": "Hybrid system precautions, pp. 74–75; Engine compartment, pp. 357, 360",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A108U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A108U/pdf/OM0A108U.pdf",
+          "reference": "Hybrid system precautions, pp. 66–67; Engine compartment, pp. 351, 354",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Corolla Cross Hybrid MY: 2023 - Present Rescue Sheet (COROLLACROSSHV10)",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-Corolla-Cross-HV-2023-2026.pdf",
+          "reference": "Drawing (MY: 2023 - Present), p. 1",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ccr-hybrid-underbody-cables",
+      "title": "Underbody: orange high-voltage cables (Hybrid; look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Between the engine compartment and the rear",
+        "High-voltage power cables"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "otherArea": "under_rear",
+        "side": "not_stated",
+        "label": "High-voltage cables"
+      },
+      "brief": "Orange cables run from the engine compartment to the battery at the rear seat.",
+      "summary": "Toyota's rescue sheet draws a high-voltage power cable running low along the cabin from the engine compartment to the battery at the rear seat, and on to a high-voltage component at the rear, with the fuel tank just behind the battery. The manuals give the cables as orange and list a rear electric motor.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "fuel_lines"
+      ],
+      "safetyNote": "Toyota's rescue sheet says not to place cribbing or air lifting bags under the exhaust system, fuel system or high-voltage power cables: fuel leaks, fire or electric shock may result. The manuals say never to touch high-voltage parts, cables or connectors. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "View the underside from beside the vehicle with a light and an inspection mirror.",
+        "Do not touch orange cables or connectors.",
+        "Note anything attached to, or packed against, the cables or their covers.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [],
+      "anomalyIndicators": [
+        "Objects or added wiring attached along the cables",
+        "Damaged or disturbed cable covers"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Toyota Corolla Cross Hybrid MY: 2023 - Present Rescue Sheet (COROLLACROSSHV10)",
+        "publisher": "Toyota Motor Sales, USA",
+        "url": "https://static.nhtsa.gov/erg/TOYOTA/RescueSheet-Toyota-Corolla-Cross-HV-2023-2026.pdf",
+        "reference": "Drawing (MY: 2023 - Present), p. 1; 2. Immobilisation / Stabilisation / Lifting, p. 2",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Corolla Cross HV Owner's Manual (OM0A040U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A040U/pdf/OM0A040U.pdf",
+          "reference": "Hybrid system precautions, pp. 71–72",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A136U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A136U/pdf/OM0A136U.pdf",
+          "reference": "Hybrid system precautions, pp. 74–75",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A108U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A108U/pdf/OM0A108U.pdf",
+          "reference": "Hybrid system precautions, pp. 66–67",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ccr-gas-battery-engine-compartment",
+      "title": "Battery in the engine compartment (gas models; look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Battery and fuse boxes"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery, engine bay"
+      },
+      "brief": "In the engine compartment on gas models, with the fuse boxes.",
+      "summary": "On gas models the manuals list the battery and the fuse boxes among the engine compartment components.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say not to touch the engine, radiator or exhaust manifold right after driving, as they may be hot. The battery contains poisonous and corrosive sulfuric acid, and produces flammable and explosive hydrogen gas when recharging.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from above with a light, clear of parts that may be hot.",
+        "Look around the battery and the fuse boxes for items packed against them or added wiring.",
+        "Do not touch the battery terminals."
+      ],
+      "normalIndicators": [
+        "Battery held in place, with nothing packed around it"
+      ],
+      "anomalyIndicators": [
+        "Items packed around the battery",
+        "Non-factory wiring at the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2022 Corolla Cross Owner's Manual (OM0A010U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A010U/pdf/OM0A010U.pdf",
+        "reference": "Engine compartment, pp. 458, 461; Battery, p. 466",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Corolla Cross Owner's Manual USA and Canada Only (OM0A072U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A072U/pdf/OM0A072U.pdf",
+          "reference": "Engine compartment, pp. 349, 352; Battery, p. 358",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross Owner's Manual USA and Canada Only (OM0A034U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A034U/pdf/OM0A034U.pdf",
+          "reference": "Engine compartment, pp. 345, 348; Battery, p. 354",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ccr-curtain-airbags",
+      "title": "Pillars and roof side rails: curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags, pillars"
+      },
+      "brief": "Behind the pillar and roof side rail garnishes.",
+      "summary": "The manuals list SRS curtain shield airbags and place them behind the garnishes (padding) of the front pillars, rear pillars or roof side rails. The 2022 gas manual and the Hybrid manuals say not to attach anything to areas such as the doors, windshield, pillars, roof side rails and assist grips.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to strike or apply significant force to the SRS airbag components or the front doors. Do not pry door trim, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side rails and door trim with a light.",
+        "Check for anything attached to these areas or the assist grips.",
+        "Note any scratched, cracked or damaged garnish: the manuals call for a dealer inspection.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Garnishes even, undamaged and fully clipped"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or grips",
+        "Scratched, cracked, gapped or re-glued garnishes"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2022 Corolla Cross Owner's Manual (OM0A010U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A010U/pdf/OM0A010U.pdf",
+        "reference": "SRS airbags, pp. 32, 36; SRS airbag precautions, pp. 38–39",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Corolla Cross HV Owner's Manual (OM0A040U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A040U/pdf/OM0A040U.pdf",
+          "reference": "SRS airbags, pp. 29, 32; SRS airbag precautions, p. 35",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Corolla Cross Owner's Manual USA and Canada Only (OM0A072U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A072U/pdf/OM0A072U.pdf",
+          "reference": "SRS airbags, pp. 31, 34; SRS airbag precautions, p. 37",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A136U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A136U/pdf/OM0A136U.pdf",
+          "reference": "SRS airbags, pp. 31, 34; SRS airbag precautions, p. 37",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross Owner's Manual USA and Canada Only (OM0A034U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A034U/pdf/OM0A034U.pdf",
+          "reference": "SRS airbags, pp. 31, 34; SRS airbag precautions, p. 37",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A108U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A108U/pdf/OM0A108U.pdf",
+          "reference": "SRS airbags, pp. 31, 34; SRS airbag precautions, p. 37",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "ccr-seat-airbags",
+      "title": "Seats: side airbags, and the space under the front seats (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats and rear outer seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "rear_seat",
+        "side": "both",
+        "label": "Seat airbags"
+      },
+      "brief": "Side airbags for the front and rear outer seats. Nothing belongs under the front seats.",
+      "summary": "The manuals list SRS side airbags for the occupants of the front seats and the rear outer seats. They say not to place anything under the front seats, where objects may become jammed in the seat tracks.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to use seat accessories that cover the parts from which the airbags deploy, and not to strike or apply significant force to the SRS airbag components. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the front seats and the rear outer seats with a light.",
+        "Look under the front seats from the footwell before reaching in: the manuals say to place nothing there.",
+        "Do not strike, probe or open the seat covers."
+      ],
+      "normalIndicators": [
+        "Seat surfaces undamaged, with no accessory over an airbag area",
+        "Nothing under the front seats"
+      ],
+      "anomalyIndicators": [
+        "Scratched, cracked or re-stitched seat surface",
+        "Objects placed under the front seats"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2022 Corolla Cross Owner's Manual (OM0A010U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A010U/pdf/OM0A010U.pdf",
+        "reference": "SRS airbags, p. 31; For safe driving, p. 26; SRS airbag precautions, p. 39",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2023 Corolla Cross HV Owner's Manual (OM0A040U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A040U/pdf/OM0A040U.pdf",
+          "reference": "SRS airbags, p. 29; For safe driving, p. 24; SRS airbag precautions, p. 35",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Corolla Cross Owner's Manual USA and Canada Only (OM0A072U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A072U/pdf/OM0A072U.pdf",
+          "reference": "SRS airbags, p. 31; For safe driving, p. 26; SRS airbag precautions, p. 37",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2025 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A136U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A136U/pdf/OM0A136U.pdf",
+          "reference": "SRS airbags, p. 31; For safe driving, p. 26; SRS airbag precautions, p. 37",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross Owner's Manual USA and Canada Only (OM0A034U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A034U/pdf/OM0A034U.pdf",
+          "reference": "SRS airbags, p. 31; For safe driving, p. 26; SRS airbag precautions, p. 37",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Corolla Cross HV Owner's Manual USA and Canada Only (OM0A108U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0A108U/pdf/OM0A108U.pdf",
+          "reference": "SRS airbags, p. 31; For safe driving, p. 26; SRS airbag precautions, p. 37",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
