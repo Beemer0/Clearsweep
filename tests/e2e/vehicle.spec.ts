@@ -301,6 +301,8 @@ test.describe("when the guide's script does not load", () => {
       await expect(page.locator(`article[id="${id}"]`)).toBeVisible();
       await expect(cards(page)).toHaveCount(1);
       await expect(page).toHaveURL(new RegExp(`#${id}$`));
+      // A script still being fetched when the test ends would fail the run.
+      await page.unrouteAll({ behavior: "wait" });
     });
   }
 });
