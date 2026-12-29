@@ -12,6 +12,7 @@ const CRV_GEN6 = "vehicle:honda/cr-v/2023-2027-gen6";
 const CRV_GEN5 = "vehicle:honda/cr-v/2017-2022-gen5";
 const WRANGLER_JL = "vehicle:jeep/wrangler/2018-present-jl";
 const MODEL_Y_GEN1 = "vehicle:tesla/model-y/2020-2024-gen1";
+const MODEL_Y_2025 = "vehicle:tesla/model-y/2025-present-2025-plus";
 const MODEL_3_GEN1 = "vehicle:tesla/model-3/2017-2023-gen1";
 const MODEL_3_2024 = "vehicle:tesla/model-3/2024-present-2024-plus";
 const CHARGER_GEN7 = "vehicle:dodge/charger/2011-2023-gen7";
@@ -164,7 +165,7 @@ describe("alias search", () => {
     ["model3", MODEL_3_2024],
     ["models", "model:tesla/model-s"],
     ["modelx", "model:tesla/model-x"],
-    ["modely", MODEL_Y_GEN1],
+    ["modely", MODEL_Y_2025],
     ["escalade esv", ESCALADE_GEN5],
     ["prius prime", PRIUS_2023],
     ["grand cherokee l", GRAND_CHEROKEE_GEN5],
@@ -355,11 +356,12 @@ describe("vehicle profiles", () => {
     expect(response.hasProfileMatch).toBe(true);
   });
 
-  it("resolves a Model Y year to the 2020–2024 profile and explains a later year", () => {
+  it("resolves a Model Y year to the profile that covers it and explains an earlier year", () => {
     expect(topId("2022 tesla model y")).toBe(MODEL_Y_GEN1);
-    const later = catalog.search("2025 model y");
-    expect(later.hits[0]?.doc.id).toBe("model:tesla/model-y");
-    expect(later.hits[0]?.yearNote).toBe("No page for 2025. We have 2020–2024.");
+    expect(topId("2025 model y")).toBe(MODEL_Y_2025);
+    const earlier = catalog.search("2019 model y");
+    expect(earlier.hits[0]?.doc.id).toBe("model:tesla/model-y");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2019. We have 2020–2024, 2025–now.");
   });
 
   it("resolves a Model 3 year to the profile that covers it and explains an earlier year", () => {

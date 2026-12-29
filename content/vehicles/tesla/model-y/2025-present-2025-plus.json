@@ -1,0 +1,755 @@
+{
+  "schemaVersion": 3,
+  "make": "tesla",
+  "powertrains": [
+    "EV"
+  ],
+  "lastReviewed": "2026-12-29",
+  "id": "tesla/model-y/2025-present-2025-plus",
+  "model": "model-y",
+  "generation": {
+    "label": "Model Y 2025+",
+    "yearStart": 2025,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "identitySources": [
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Model Y 2025+ Emergency Response Guide, version 001",
+      "publisher": "Tesla, Inc.",
+      "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+      "reference": "Cover: 'Model Y 2025+'; rescue sheet: 'From 2025 - Present', 'SUV'; Identification p. 2 (2025 Model Y variant); Battery Pack p. 23 (PDF pp. 1, 3, 4, 25)",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Tesla Model Y From 2025 - Present rescue sheet, TESLA-2025MY-002, version 03",
+      "publisher": "Tesla, Inc.",
+      "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Rescue-Sheet.pdf",
+      "reference": "Page 1: 'From 2025 - Present', '5 doors / 5 seats / SUV'",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Model Y 2025+ Service Manual: Vehicle Identification Number (VIN)",
+      "publisher": "Tesla, Inc.",
+      "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-BB4CE449-3F8E-4905-AF4A-96DFA87535B5.html",
+      "reference": "Digit 10, Model Year (Giga Texas and Fremont built vehicles): 2025, 2026, 2027; digit 11: Austin, Fremont",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "my25-front-trunk",
+      "title": "Front trunk (frunk)",
+      "zone": "engine_bay_firewall",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Front trunk"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Front trunk (frunk)"
+      },
+      "brief": "Under the hood. Opens from the touchscreen or the key fob.",
+      "summary": "Storage space under the hood, where an engine would normally be. Tesla calls it the front trunk or frunk; the service manual lists the tub as the underhood storage unit. The hood opens from the touchscreen or with a double-click on the key fob.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The emergency response guide lists a front drive unit between the front wheels (Dual Motor only) and an air conditioning compressor as high-voltage components. Treat every orange cable as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the vehicle in Park and no one near the hood, open the front trunk from the touchscreen or key fob and raise the hood.",
+        "Light the whole compartment and look before reaching in.",
+        "Check that the tub and the panels around it are seated. Leave them in place.",
+        "Close the hood and check that it is latched."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model Y 2025+ Emergency Response Guide, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+        "reference": "Keys p. 4; First Responder Loop p. 9; Opening the Hood with Power p. 18; High Voltage Components p. 22; Drive Units p. 24 (PDF pp. 6, 11, 20, 24, 26)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Underhood Storage Unit (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-8A49FC8A-21C0-45E5-8276-18782501C011.html",
+          "reference": "Torque Specifications; Remove",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "my25-low-voltage-battery",
+      "title": "Low-voltage battery under the access panel",
+      "zone": "engine_bay_firewall",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Under the hood",
+        "Next to the windshield",
+        "Under the clipped access panel"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Low-voltage battery"
+      },
+      "brief": "Under the hood, beneath the clipped access panel next to the windshield.",
+      "summary": "A 16 V low-voltage battery sits under the hood, beneath a plastic access panel next to the windshield. Clips hold the panel. The service manual lists a rear underhood apron, also held by clips, that goes back on after battery work. The guide places the primary first responder loop under the hood on the passenger side.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The guide says the first responder loop feeds the airbag circuit and the high-voltage contactors. Do not touch or cut the loop, the battery or any cable: treat everything here as live. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the front trunk (see the front trunk card).",
+        "Find the access panel next to the windshield and check that its clips are seated.",
+        "Look around the panel's edges with a light. Leave the panel, battery, loop and wiring alone."
+      ],
+      "normalIndicators": [
+        "Access panel clipped in place"
+      ],
+      "anomalyIndicators": [
+        "Panel loose or with missing clips",
+        "Cut, spliced or re-routed wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model Y 2025+ Emergency Response Guide, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+        "reference": "Access p. 7; First Responder Loop p. 9; Access to Low Voltage Battery p. 10; Low Voltage Battery Pack p. 25 (PDF pp. 9, 11, 12, 27)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: LV Battery (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-1BADBDE7-D07E-4315-B7FE-87541D273AEC.html",
+          "reference": "Install",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Underhood Apron - Rear (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-8AF33510-7154-4A73-8109-B1682351F7A7.html",
+          "reference": "Remove; Install",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "my25-center-console",
+      "title": "Center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "A sliding bin lid and an armrest that lifts.",
+      "summary": "The service manual lists a sliding bin lid on the center console and an armrest that lifts up. For the Model Y Standard it lists a console with separate front and rear floor bins.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The emergency response guide puts the high-voltage battery below the floor pan and says never to push on the floor pan. Leave the console's base and the floor around it alone.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Slide the bin lid open and light the bin before reaching in.",
+        "Lift the armrest and look at the space under it.",
+        "On the Model Y Standard, look into the front and rear floor bins.",
+        "Use a mirror for the back walls. Leave the console and its trim in place."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Non-factory screws, tape or wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Floor bins: Model Y Standard"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Model Y 2025+ Service Manual: Center Console - Sliding Bin Lid (Remove and Replace)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-C4B4938A-0C84-4ABF-921B-491E4AE85DB7.html",
+        "reference": "Torque Specifications; Remove",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Armrest - Outer - Center Console (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-12D3486A-612E-409C-AC53-725BA465A5EC.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Front Floor Bin - Center Console (Model Y Standard) (Remove and Install)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-6EAEE1C2-B0E7-4BE3-ABF8-363551591B1F.html",
+          "reference": "Procedure; page list (Rear Floor Bin)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model Y 2025+ Emergency Response Guide, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+          "reference": "High Voltage Battery Pack, Pushing on the Floor Pan p. 23 (PDF p. 25)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "my25-glovebox",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Tap Controls, then Glovebox, on the touchscreen.",
+      "summary": "The glove box is in the passenger side of the instrument panel and opens from the touchscreen: Controls, then Glovebox. The passenger footwell duct is clipped to it and a USB cable runs to it. North American vehicles have a knee airbag bolted to the instrument panel on this side.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Tesla lists a passenger airbag and a knee airbag in the dash, and removes the passenger knee airbag before the glove box on North American vehicles. Leave the panels around the glove box in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box from the touchscreen: Controls, then Glovebox.",
+        "Light the interior and look before reaching in; check the back wall and the USB cable.",
+        "Leave the instrument panel and footwell trim around it closed.",
+        "Close the glove box until it latches."
+      ],
+      "anomalyIndicators": [
+        "Liner or back wall not seated",
+        "Non-factory screws, tape or wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Model Y 2025+ Service Manual: Glove Box (Remove and Replace)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-FDCAD886-230E-48D1-B53F-8B404077225F.html",
+        "reference": "Torque Specifications; Remove",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Knee Airbag - RH (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-9C143B90-C493-477F-8E29-CC52317F3F1D.html",
+          "reference": "Remove; note on North American vehicles",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Airbag and Supplementary Restraint System (SRS) Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-CD84BD50-CFA8-4194-A448-3CF8427F174F.html",
+          "reference": "Components located near the SRS: Dash",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model Y 2025+ Emergency Response Guide, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+          "reference": "Airbags p. 12 (PDF p. 14)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "my25-trunk-underfloor",
+      "title": "Under the rear trunk floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear trunk",
+        "Rear and front trunk load floors",
+        "Trunk tub"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
+      "brief": "Under the trunk floor, which lifts out by a pull tab at its rear edge.",
+      "summary": "The rear trunk floor is in two pieces, a rear and a front load floor. The rear piece lifts out with a pull tab at its rear edge, then the front piece comes out. Below them are the trunk tub and the lower trunk assembly.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The emergency response guide puts the rear drive unit between the rear wheels and lists it with the high-voltage components. Leave the tub and the trim around it in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the vehicle in Park, open the trunk from the touchscreen or the switch under its exterior handle.",
+        "Lift out the rear load floor by the pull tab at its rear edge, then the front load floor.",
+        "Light the tub and look before reaching in; check its floor and side walls.",
+        "Refit both load floors."
+      ],
+      "anomalyIndicators": [
+        "Tub floor higher or shallower than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Model Y 2025+ Service Manual: Trunk Load Floor - Rear (Remove and Replace)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-740EDDF9-BD81-47C7-8DA5-CEBE7DAC2D50.html",
+        "reference": "Remove",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Trunk Load Floor - Front (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-B620A995-DD92-4EA5-A5F8-944725C02099.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Trunk Tub (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-C17E5DBF-46EE-41A0-91CF-24125CF550AD.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Lower Trunk (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-F18EDB98-AF6A-45CF-8A2E-754552351632.html",
+          "reference": "Torque Specifications; Remove",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model Y 2025+ Emergency Response Guide, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+          "reference": "Opening the Trunk p. 17; High Voltage Components p. 22; Drive Units p. 24 (PDF pp. 19, 24, 26)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "my25-left-trunk-side-trim",
+      "title": "Left trunk side trim (charge cable release)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Rear trunk",
+        "Left side trim",
+        "Hole in the rear upper corner"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Left trunk side trim"
+      },
+      "brief": "Left wall of the trunk, with a small opening in its rear upper corner.",
+      "summary": "The left side trim of the trunk has a hole in its rear upper corner that shows the charge port's manual release cable. Clips, location pins and tabs hold the trim to the body, and the service manual also lists a pocket bracket on this side.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The emergency response guide lists the charge port and its busbars as high-voltage components and warns of electric shock if the release cable is misused. Do not pull the cable or open the trim.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the trunk and light the left side trim.",
+        "Look into the hole in the rear upper corner with a light or mirror; the release cable should be visible.",
+        "Do not reach in, pull the cable or open the trim."
+      ],
+      "normalIndicators": [
+        "Release cable visible, with nothing attached"
+      ],
+      "anomalyIndicators": [
+        "Trim loose or with non-factory fasteners",
+        "Exposed orange cables: stop and keep clear"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Model Y 2025+ Service Manual: Charge Port - Manual Release of Cable (Maintenance)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-D666FD14-737B-42B6-B570-E82968561A7B.html",
+        "reference": "Procedure",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Trunk Side Trim LH - Rear Under Body (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-C8236740-0F2B-4421-A0F4-D088CD2CD58F.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Pocket Bracket - LH (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-312341A7-6B01-4B42-93B5-D71C34563B92.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model Y 2025+ Emergency Response Guide, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+          "reference": "Manually Release Charging Cable p. 11; High Voltage Components p. 22 (PDF pp. 13, 24)",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "my25-rear-door-pockets",
+      "title": "Rear door pockets and release cover",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear doors",
+        "Bottom of the door pocket",
+        "Release cover"
+      ],
+      "pin": {
+        "area": "rear_doors",
+        "side": "both",
+        "label": "Rear door pockets"
+      },
+      "brief": "At the bottom of each rear door pocket: a slot and a small cover.",
+      "summary": "At the bottom of each rear door pocket, a slot sits in front of a cover. The cover comes off with a finger in the slot. Behind it is the mechanical release cable for opening the door without power.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Pulling the release cable opens the door. Look only.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the rear door pocket and look before reaching in.",
+        "Slide a finger into the slot at the bottom and take the cover off.",
+        "Look behind the cover with a light. Do not pull the cable.",
+        "Refit the cover and compare the left and right doors."
+      ],
+      "anomalyIndicators": [
+        "Cover missing, loose or with non-factory fasteners",
+        "Left and right pockets of different depth"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model Y 2025+ Emergency Response Guide, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+        "reference": "Opening Rear Doors from Inside without Power p. 16 (PDF p. 18)",
+        "accessedDate": "2026-12-29"
+      },
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "my25-b-pillars",
+      "title": "B-pillars (seat belt pre-tensioners)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both B-pillars",
+        "Top and bottom of the pillar trim"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "B-pillars"
+      },
+      "brief": "Top and bottom of the B-pillars. Pyrotechnic belt parts: look, do not touch.",
+      "summary": "The emergency response guide puts seat belt pre-tensioners at the bottom and top of the B-pillars, and more of them outboard of the second-row seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Seat belt pre-tensioners are part of the airbag system. Do not open the pillar trim or disturb the belts' anchors; follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the trim of both B-pillars, top to bottom, with a light.",
+        "Compare the left and right sides for gaps or loose trim.",
+        "Leave the trim closed."
+      ],
+      "anomalyIndicators": [
+        "Pillar trim loose, gapped or re-glued",
+        "Non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model Y 2025+ Emergency Response Guide, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+        "reference": "Seat Belt Pre-Tensioners p. 13 (PDF p. 15)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Airbag and Supplementary Restraint System (SRS) Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-CD84BD50-CFA8-4194-A448-3CF8427F174F.html",
+          "reference": "Components located near the SRS: Interior trim",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "my25-headliner-edges",
+      "title": "Headliner edges and roof rails (airbags)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Edge of the headliner",
+        "Side rail above the doors"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Curtain airbags"
+      },
+      "brief": "Along the headliner edges. Airbags sit behind them: look, do not touch.",
+      "summary": "Curtain airbags are clipped to the body's side rail behind the headliner. The emergency response guide also puts stored gas inflators near the roof, towards the rear of the vehicle.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Curtain airbags and gas inflators are here. The guide warns never to cut or crush an inflation cylinder. Do not lift the headliner or open trim; follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner's edges with a light, front to rear.",
+        "Compare the left and right sides for gaps, sagging or loose trim.",
+        "Leave the headliner and trim closed."
+      ],
+      "anomalyIndicators": [
+        "Headliner edge loose, sagging or re-glued",
+        "Non-factory fasteners in the trim"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model Y 2025+ Emergency Response Guide, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+        "reference": "Airbags p. 12; Stored Gas Inflators p. 13 (PDF pp. 14, 15)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Curtain Airbag - LH (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-6C464FCD-553F-479F-86C3-2BE2F0E1C506.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "my25-front-tow-eye-cover",
+      "title": "Front tow eye cover",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Front bumper fascia",
+        "Tow eye cover",
+        "Tow eye opening"
+      ],
+      "pin": {
+        "area": "under_front",
+        "side": "not_stated",
+        "label": "Front tow eye cover"
+      },
+      "brief": "Front bumper: press the cover's top right edge and it pivots inward.",
+      "summary": "A cover closes the tow eye opening in the front bumper fascia; the service manual calls it the front tow hook cover. Pressing on the top right of its edge pivots it inward so the raised part can be pulled out. Two 12 V jumper wires connect to the cover; the emergency response guide uses them to release the hood latches when there is no power.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Leave the two wires in place: do not pull them out, cut them or connect anything to them.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the top right edge of the cover until it pivots inward, then ease the raised part out.",
+        "Hold the cover close and look into the opening with a light. Leave the wires on the cover.",
+        "Seat the cover back so its tabs engage."
+      ],
+      "normalIndicators": [
+        "Two wire terminals seated on the back of the cover"
+      ],
+      "anomalyIndicators": [
+        "Cover missing, loose or not snapping in",
+        "Non-factory items or tape in the opening"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model Y 2025+ Emergency Response Guide, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+        "reference": "Opening the Hood using an External Low Voltage Power Supply p. 19 (PDF p. 21)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Cover - Tow Hook - Front Fascia (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-C845CA64-232B-4FF3-ADAA-22A2376E8016.html",
+          "reference": "Remove; Install",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "my25-underbody-hv-battery",
+      "title": "Underbody high-voltage battery pack",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the floor pan",
+        "High-voltage battery pack"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Under the floor pan. It takes up a large part of the undercarriage.",
+      "summary": "A floor-mounted 400 V lithium-ion battery takes up a large section of the undercarriage. Orange high-voltage cables and busbars run the length of the pack along its bottom side, inside a protective extrusion. The rear drive unit is between the rear wheels; Dual Motor cars have another between the front wheels.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Tesla: do not lift or stabilize the vehicle on the battery, push on the floor pan, or open or cut the pack, and treat every orange cable and the pack as live. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from the ground with a light and mirror.",
+        "Look along the pack's underside for damage, leaks (Tesla's coolant is blue or orange) or attached items, without touching it.",
+        "Leave the pack, its shields and all orange cables alone.",
+        "If you see damage, a leak or smoke, stop and keep clear."
+      ],
+      "normalIndicators": [
+        "Cables enclosed in the extrusion along the pack's bottom side"
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or attached items",
+        "Coolant leak or pack damage: keep clear"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model Y 2025+ Emergency Response Guide, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2025-Model-Y-Emergency-Response-Guide.pdf",
+        "reference": "Lifting p. 6; Access p. 7; First Responder Loop p. 9; Battery Pack p. 23; Power Cable, Drive Units p. 24 (PDF pp. 8, 9, 11, 25, 26)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Model Y 2025+ Service Manual: Aero Shield - Rear (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelY/ServiceManual/2025/en-us/GUID-6818D8D7-8A2E-4CA4-BA81-C2CA742CA5D5.html",
+          "reference": "Install",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ]
+}
