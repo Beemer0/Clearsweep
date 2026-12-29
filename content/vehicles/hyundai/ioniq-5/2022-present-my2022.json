@@ -294,7 +294,368 @@
       ],
       "verificationLevel": "oem_documented",
       "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "io5-fuse-panel",
+      "title": "Fuse panel in the driver's side panel bolster",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Dash",
+        "Driver side",
+        "Side panel bolster",
+        "Fuse panel cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse panel, driver's side"
+      },
+      "brief": "In the driver's side panel bolster. A label inside its cover locates the fuses.",
+      "summary": "The manuals say the vehicle has two or three fuse panels, one of them in the driver's side panel bolster. Its cover opens, and a label on the inside of the cover locates the fuses. They place the other in what they call the vehicle compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that a screwdriver or other metal object in the fuse panel can cause a short circuit.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look at the fuse panel cover and the trim around it with a light.",
+        "Open the fuse panel cover and compare the fuses you can see with the label on its inside.",
+        "Look only: leave fuses and wiring in place, and put nothing metal into the panel.",
+        "Close the fuse panel cover."
+      ],
+      "anomalyIndicators": [
+        "Cover missing, loose or with tool marks",
+        "Added or spliced wiring behind the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Hyundai IONIQ 5 Owner's Manual (NE1)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2022/en_US",
+        "reference": "Fuses, p. 9-43; Instrument Panel Fuse Replacement, p. 9-44",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai IONIQ 5 Owner's Manual (NE1)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2023/en_US",
+          "reference": "Fuses, p. 8-43; Instrument Panel Fuse Replacement, p. 8-44",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai IONIQ 5 Owner's Manual (NE1a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2025/en_US",
+          "reference": "Fuses; Instrument Panel Fuse Replacement, p. 9-38",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai IONIQ 5 Owner's Manual (NE1a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2026/en_US",
+          "reference": "Fuses, p. 766; Instrument panel fuse replacement, p. 767",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "io5-front-trunk-battery-filter",
+      "title": "12-volt battery and cabin air filter at the front trunk (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Front trunk",
+        "Battery cover and air filter cover"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and air filter"
+      },
+      "brief": "Battery cover inside the front trunk. Cabin air filter behind the front trunk.",
+      "summary": "The manuals put the 12-volt battery cover inside the front trunk and the cabin air filter behind the front trunk, under a cover of its own. The 2022 emergency response guide places the 12-volt battery in the left side of the electric motor room. High-voltage parts share this compartment.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2025 and 2026 manuals say never to touch the high-voltage cut-off switch inside the motor compartment. Follow the OEM emergency response guide; if unknown, treat orange cables and labeled parts as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the hood open, look at the front trunk and the covers around it with a light.",
+        "Check that the battery cover inside the front trunk sits flush.",
+        "Leave the front trunk, the battery cover and the air filter cover in place, and touch no orange cable or labeled part."
+      ],
+      "anomalyIndicators": [
+        "Battery cover or front trunk trim loose, cracked or tool-marked",
+        "Added wiring running into the front trunk or behind it"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Hyundai IONIQ 5 Owner's Manual (NE1)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2022/en_US",
+        "reference": "Jump starting procedure, p. 8-6; Cabin air filter, pp. 5-136, 9-17 to 9-18",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai IONIQ 5 Owner's Manual (NE1)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2023/en_US",
+          "reference": "Jump starting procedure, p. 7-6; Cabin air filter, pp. 4-136, 8-17 to 8-18",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai IONIQ 5 Owner's Manual (NE1a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2025/en_US",
+          "reference": "Jump starting, p. 8-5; Cabin air filter, p. 5-111; High voltage cut-off switch, p. 1-13",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai IONIQ 5 Owner's Manual (NE1a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2026/en_US",
+          "reference": "High voltage cut-off switch, p. 15; Cabin air filter, pp. 354, 741–742; Jump starting, p. 698",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Hyundai IONIQ 5 Emergency Response Guide (NHTSA listing: MY 2022)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/erg/HYUNDAI/EmergencyResponseGuide_Hyuandai-IONIQ_5-2022.pdf",
+          "reference": "12V auxiliary battery, p. 14",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "io5-seat-airbags",
+      "title": "Front seats: side airbags and the space underneath (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Seat sides and underneath"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "rear_seat",
+        "side": "both",
+        "label": "Side airbags, seats"
+      },
+      "brief": "A side airbag in each front seat. Airbag sensing parts and wiring underneath.",
+      "summary": "The manuals put a side airbag in each front seat, and the 2025 and 2026 manuals also list rear side airbags. They say not to place items under the front seats because that could interfere with airbag sensing parts and wiring harnesses, and that the seat mechanism has sharp edges.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "sharp_sheet_metal",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that the sharp edges of the seat mechanism can cut your hands. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look under each front seat from the front and the rear footwell with a light and mirror.",
+        "Keep hands out of the seat tracks and off the wiring.",
+        "Look at the sides of the seats for cut, re-sewn or loose covers. Do not press or probe them.",
+        "Note any object lodged under a seat."
+      ],
+      "anomalyIndicators": [
+        "Seat cover cut, re-sewn or loose near a side airbag label",
+        "Wiring under the seat loose, taped or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Hyundai IONIQ 5 Owner's Manual (NE1)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2022/en_US",
+        "reference": "Side air bags (if equipped), p. 3-58; Additional Safety Precautions, p. 3-79; front seat warnings, p. 3-8",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai IONIQ 5 Owner's Manual (NE1)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2023/en_US",
+          "reference": "Side air bags, p. 2-59; Additional Safety Precautions, p. 2-80; front seat warnings, p. 2-8",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai IONIQ 5 Owner's Manual (NE1a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2025/en_US",
+          "reference": "Air bag list, p. 3-40; Side air bags, p. 3-44; Additional safety precautions, p. 3-60; front seat warnings, p. 3-7",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai IONIQ 5 Owner's Manual (NE1a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2026/en_US",
+          "reference": "Air bag list, p. 144; Side air bags, p. 149; Additional safety precautions, p. 169; front seat warnings, p. 98",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "io5-roof-rail-airbags",
+      "title": "Curtain airbags along the roof rails (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Roof rails on both sides",
+        "Above the front and rear doors"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Curtain airbags"
+      },
+      "brief": "Along both roof rails, above the front and rear doors.",
+      "summary": "The manuals place curtain airbags along both sides of the roof rails, above the front and rear doors.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say to leave work on the roof rails to an authorized dealer. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner edge above the doors on both sides with a light.",
+        "Compare the fit of the trim from side to side. Do not pull or probe it.",
+        "If trim is loose or damaged, treat the airbags as live and follow the OEM emergency response guide."
+      ],
+      "anomalyIndicators": [
+        "Headliner edge or pillar trim loose, bowed or tool-marked",
+        "Trim fit differs from one side to the other"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Hyundai IONIQ 5 Owner's Manual (NE1)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2022/en_US",
+        "reference": "Curtain air bags, p. 3-60; SRS Care, p. 3-79",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai IONIQ 5 Owner's Manual (NE1)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2023/en_US",
+          "reference": "Curtain air bags, p. 2-61; SRS Care, p. 2-80",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai IONIQ 5 Owner's Manual (NE1a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2025/en_US",
+          "reference": "Curtain air bags, p. 3-45; SRS Care, p. 3-59",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai IONIQ 5 Owner's Manual (NE1a)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1a/2026/en_US",
+          "reference": "Curtain air bags, p. 151; SRS Care, p. 168",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "io5-tool-case",
+      "title": "Tool case with the towing hook (2022–2023)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Liftgate open",
+        "Tool case"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Tool case"
+      },
+      "brief": "Open the liftgate. The tool case holds the removable towing hook.",
+      "summary": "The 2022 and 2023 manuals say to open the liftgate and take the removable towing hook from the tool case. They do not say where behind the liftgate the case sits.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and find the tool case with a light.",
+        "Look into the case before reaching in.",
+        "Check that the towing hook is there, then put everything back."
+      ],
+      "anomalyIndicators": [
+        "Towing hook missing from the case",
+        "Items in the case that do not belong with the tools"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2023
+        }
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Hyundai IONIQ 5 Owner's Manual (NE1)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2022/en_US",
+        "reference": "Removable Towing Hook, p. 8-25",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Hyundai IONIQ 5 Owner's Manual (NE1)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/NE1/2023/en_US",
+          "reference": "Removable Towing Hook, p. 7-25",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-09"
+  "lastReviewed": "2026-12-29"
 }
