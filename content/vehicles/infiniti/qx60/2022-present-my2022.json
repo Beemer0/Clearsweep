@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 3,
+  "id": "infiniti/qx60/2022-present-my2022",
+  "make": "infiniti",
+  "model": "qx60",
+  "generation": {
+    "label": "2022–present (all-new for 2022; refreshed for 2026)",
+    "yearStart": 2022,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Conquer Life in Style: All-new 2022 INFINITI QX60 arrives",
+      "publisher": "Nissan North America, Inc. (INFINITI News)",
+      "url": "https://usa.infinitinews.com/en-US/releases/release-cdcf837fe6aa0298d661a6e5ea00150f-conquer-life-in-style-all-new-2022-infiniti-qx60-arrives-release",
+      "reference": "June 23, 2021: all-new 2022 QX60 SUV, compared with its predecessor",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2022 INFINITI QX60 Press Kit",
+      "publisher": "Nissan North America, Inc. (INFINITI News)",
+      "url": "https://usa.infinitinews.com/en-US/releases/2022-infiniti-qx60-press-kit",
+      "reference": "June 23, 2021: 3.5-liter V-6 in every 2022 QX60",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "New 2026 INFINITI QX60 is here—on sale from $51,200",
+      "publisher": "Nissan North America, Inc. (INFINITI News)",
+      "url": "https://usa.infinitinews.com/en-US/releases/release-6a11c143b6bc57f003adcd88ac0054b8-new-2026-infiniti-qx60-is-hereon-sale-from-51200",
+      "reference": "June 26, 2025: refreshed 2026 QX60 on sale",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2027 INFINITI QX60 Press Kit",
+      "publisher": "Nissan North America, Inc. (INFINITI News)",
+      "url": "https://usa.infinitinews.com/en-US/releases/release-5ce65f148dabdd0ab2e5db044c004ec1",
+      "reference": "May 6, 2026: 2027 QX60, three-row SUV, redesigned for the 2026 model year; VC-Turbo engine",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 INFINITI QX60 Owner's Manual and Maintenance Information",
+      "publisher": "Nissan North America, Inc.",
+      "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2027/2027-infiniti-qx60-owner-manual.pdf",
+      "reference": "Back cover L51-D, as on the 2022 and 2025 manuals",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "qx60-cargo-storage-bin",
+      "title": "Cargo area storage bin under the luggage board",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the luggage board",
+        "Floor storage area"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Cargo storage bin"
+      },
+      "brief": "Pull up on the strap to lift the luggage board.",
+      "summary": "A floor storage area sits under the luggage board; pull up on the strap to lift the board. INFINITI's 2022 release gives the underfloor storage as 54.1 liters.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and pull up on the strap to lift the luggage board.",
+        "Light the bin and look at its floor and walls before reaching in.",
+        "Set the board back flat."
+      ],
+      "normalIndicators": [
+        "Luggage board lifts on its strap and sits flat when closed"
+      ],
+      "anomalyIndicators": [
+        "Bin shallower than expected",
+        "Non-factory fasteners, adhesive or cut lining"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 INFINITI QX60 Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2022/2022-infiniti-qx60-owner-manual.pdf",
+        "reference": "Cargo area storage bin, p. 2-106",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2025/2025-infiniti-qx60-owner-manual.pdf",
+          "reference": "Cargo area storage bin, p. 192",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2027/2027-infiniti-qx60-owner-manual.pdf",
+          "reference": "Cargo area storage bin, pp. 148 to 149",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Conquer Life in Style: All-new 2022 INFINITI QX60 arrives",
+          "publisher": "Nissan North America, Inc. (INFINITI News)",
+          "url": "https://usa.infinitinews.com/en-US/releases/release-cdcf837fe6aa0298d661a6e5ea00150f-conquer-life-in-style-all-new-2022-infiniti-qx60-arrives-release",
+          "reference": "June 23, 2021: 54.1 liters of underfloor storage",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "qx60-jack-tool-kit",
+      "title": "Jack and tool kit under the luggage board",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the luggage board",
+        "Jack and tool kit cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Jack and tool kit"
+      },
+      "brief": "Lift the luggage board, then lift the cover by its handles.",
+      "summary": "The jack and tool kit are under their own cover below the luggage board; lift the cover by its handles. The lowering mechanism for the spare tire is on the passenger side of the cargo area, under a separate cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and lift the luggage board with the strap.",
+        "Lift the jack and tool kit cover by its handles.",
+        "Light the space around the jack and tool kit before reaching in.",
+        "Look at the cover of the spare tire lowering mechanism on the passenger side of the cargo area."
+      ],
+      "normalIndicators": [
+        "Jack held by its fastener and tool kit held by its straps"
+      ],
+      "anomalyIndicators": [
+        "Items packed around the jack or tool kit",
+        "Covers loose or with tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 INFINITI QX60 Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2022/2022-infiniti-qx60-owner-manual.pdf",
+        "reference": "Getting the spare tire and tools, pp. 6-5 to 6-6",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2025/2025-infiniti-qx60-owner-manual.pdf",
+          "reference": "Getting the spare tire and tools, pp. 491 to 492",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2027/2027-infiniti-qx60-owner-manual.pdf",
+          "reference": "Getting the spare tire and tools, pp. 394 to 395",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "qx60-underbody-spare",
+      "title": "Spare tire under the vehicle, on a cable",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Spare tire on its lowering cable"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "Held under the vehicle by a cable and winch.",
+      "summary": "The spare tire is carried under the vehicle on a cable and winch, lowered from inside the cargo area. The 2027 manual says to refit it with the tire stem facing the ground and the safety cable coiled above it.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its cable from behind the vehicle with a light.",
+        "A correctly stowed spare sits tight and does not move when pushed.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight under the vehicle, tire stem facing the ground"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the cable"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 INFINITI QX60 Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2022/2022-infiniti-qx60-owner-manual.pdf",
+        "reference": "Getting the spare tire and tools, p. 6-6",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2025/2025-infiniti-qx60-owner-manual.pdf",
+          "reference": "Getting the spare tire and tools, p. 492",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2027/2027-infiniti-qx60-owner-manual.pdf",
+          "reference": "Getting the spare tire and tools, pp. 395 to 396",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "qx60-console-box",
+      "title": "Center console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front center console",
+        "Console box"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
+      "brief": "Press down on the latch to open the lid.",
+      "summary": "To open the console box, press down on the latch; to close, push the lid down until the lock latches.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "If equipped, the front central air bag is in the inside of the driver's seatback. The manuals say no object should be placed between the seat cushion and the center console.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press down on the latch and raise the lid.",
+        "Light the box and look at its floor and walls before reaching in.",
+        "Push the lid down until it latches."
+      ],
+      "normalIndicators": [
+        "Lid opens on its latch and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 INFINITI QX60 Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2022/2022-infiniti-qx60-owner-manual.pdf",
+        "reference": "Console box, p. 2-102; front center console, p. 2-87; front central air bag, p. 1-69; precautions, p. 1-62",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2025/2025-infiniti-qx60-owner-manual.pdf",
+          "reference": "Console box, p. 188; front central air bag, p. 78; precautions, p. 72",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2027/2027-infiniti-qx60-owner-manual.pdf",
+          "reference": "Console box, p. 145; front center console, p. 132; front central air bag, p. 64; precautions, p. 58",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "qx60-glove-box",
+      "title": "Glove box (key lock)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Dashboard",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle to open it. The master key locks and unlocks it.",
+      "summary": "Open the glove box by pulling the handle. The master key locks and unlocks it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger air bag is mounted in the dashboard above the glove box, and knee air bags are in the knee bolster on the driver's and passenger's sides.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box; if it is locked, use the master key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the knee bolster."
+      ],
+      "normalIndicators": [
+        "Lid opens on its handle and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 INFINITI QX60 Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2022/2022-infiniti-qx60-owner-manual.pdf",
+        "reference": "Glove box, p. 2-102; front air bags, p. 1-62; knee air bags, p. 1-71",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2025/2025-infiniti-qx60-owner-manual.pdf",
+          "reference": "Glove box, p. 188; front air bags, p. 72; knee air bags, p. 80",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2027/2027-infiniti-qx60-owner-manual.pdf",
+          "reference": "Glove box, p. 145; front air bags, p. 58; knee air bags, p. 66",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "qx60-second-row-console",
+      "title": "Second-row center console (if equipped)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Second row, with captain's chairs",
+        "Center console"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "center",
+        "label": "Second-row console"
+      },
+      "brief": "Take off the front panel, then pull up the lever. Fixed with ProPILOT Assist 2.1.",
+      "summary": "The second-row center console is removable: its front panel comes off, then a lever releases it and it lifts out. The 2027 manual says the console is fixed on vehicles with ProPILOT Assist 2.1, holds that system's backup battery, and should not be removed except to service it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Check whether the vehicle has ProPILOT Assist 2.1. If it does, look only and leave the console in place.",
+        "Otherwise find the opening at the front of the console and remove the front panel.",
+        "Light the space behind the panel before reaching in.",
+        "Pull up on the lever and lift the console out; look at its underside and the floor below."
+      ],
+      "normalIndicators": [
+        "Front panel seated and console held firmly by its lever"
+      ],
+      "anomalyIndicators": [
+        "Items or non-factory wiring behind the front panel or under the console",
+        "Panel or floor covering cut or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped, with second-row captain's chairs"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 INFINITI QX60 Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2022/2022-infiniti-qx60-owner-manual.pdf",
+        "reference": "Second row console (if so equipped), p. 2-103",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2025/2025-infiniti-qx60-owner-manual.pdf",
+          "reference": "Second row console (if so equipped), p. 189",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2027/2027-infiniti-qx60-owner-manual.pdf",
+          "reference": "Removable and fixed second row console (if so equipped), p. 146",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2022 INFINITI QX60 Press Kit",
+          "publisher": "Nissan North America, Inc. (INFINITI News)",
+          "url": "https://usa.infinitinews.com/en-US/releases/2022-infiniti-qx60-press-kit",
+          "reference": "June 23, 2021: removable second-row console with second-row captain's chairs on the AUTOGRAPH grade",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "qx60-overhead-sunglasses",
+      "title": "Overhead sunglasses storage",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead",
+        "Sunglasses holder"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Sunglasses holder"
+      },
+      "brief": "Push and release to open it.",
+      "summary": "Push and release the overhead sunglasses holder to open it. The manuals say to store only one pair of sunglasses in it and to keep it closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push and release the holder to open it.",
+        "Light the holder and look before reaching in.",
+        "Close it again."
+      ],
+      "normalIndicators": [
+        "Holder opens on a push and closes flush"
+      ],
+      "anomalyIndicators": [
+        "Holder loose, or with tool marks around it"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 INFINITI QX60 Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2022/2022-infiniti-qx60-owner-manual.pdf",
+        "reference": "Overhead sunglasses storage, p. 2-104",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2025/2025-infiniti-qx60-owner-manual.pdf",
+          "reference": "Overhead sunglasses storage, p. 190",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 INFINITI QX60 Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.infinitiusa.com/content/dam/Infiniti/US/manuals_guides/qx60/2027/2027-infiniti-qx60-owner-manual.pdf",
+          "reference": "Overhead sunglasses storage, p. 147",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
