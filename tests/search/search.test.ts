@@ -308,12 +308,17 @@ describe("multi-word queries match every word", () => {
   });
 
   it.each([
-    ["civic lx 10th", CIVIC_GEN10],
-    ["honda civic lx 10th", CIVIC_GEN10],
-    ["accord touring 10th", ACCORD_GEN10],
-    ["camry se 8th", CAMRY_GEN8],
-  ])("%j: an unknown word never cancels the one that picks a generation", (query, id) => {
-    expect(ids(query)).toEqual([id]);
+    ["civic lx 10th", [CIVIC_GEN10, CIVIC_GEN11]],
+    ["honda civic lx 10th", [CIVIC_GEN10, CIVIC_GEN11]],
+    ["accord touring 10th", [ACCORD_GEN10, ACCORD_GEN11]],
+    ["camry se 8th", [CAMRY_GEN8, CAMRY_GEN9]],
+  ])("%j: an unknown word never cancels the one that puts a generation first", (query, expected) => {
+    expect(ids(query)).toEqual(expected);
+  });
+
+  it("keeps every generation when a word is in one label only: \"f150 crew cab\", \"camry hybrid se\"", () => {
+    expect(ids("f150 crew cab")).toEqual(expect.arrayContaining([F150_2021, F150_2015]));
+    expect(ids("camry hybrid se")).toEqual(expect.arrayContaining([CAMRY_GEN8, CAMRY_GEN9]));
   });
 
   it.each([

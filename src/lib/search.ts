@@ -104,13 +104,16 @@ function dropCoveredModels(hits: readonly SearchHit[]): SearchHit[] {
 
 /**
  * Best match first. Generations of one model that match the same words differ in score only by the
- * length of their labels, so they share the model's best score and the newest comes first.
+ * length of their labels, so they share the model's best score: first those the query's other words
+ * describe (`Found.described`), then the newest.
  */
-function bestFirst(hits: readonly SearchHit[]): SearchHit[] {
+function bestFirst(hits: readonly SearchHit[], described: ReadonlySet<string>): SearchHit[] {
   const vehicles = hits.filter((hit) => hit.doc.kind === "vehicle");
   const bestOfModel = mergeBest(vehicles.map((hit) => new Map([[hit.doc.keys, hit.score]])));
   const scoreOf = (hit: SearchHit) => (hit.doc.kind === "vehicle" ? (bestOfModel.get(hit.doc.keys) ?? hit.score) : hit.score);
-  return [...hits].sort((a, b) => scoreOf(b) - scoreOf(a) || (b.doc.yearStart ?? 0) - (a.doc.yearStart ?? 0));
+  const isDescribed = (hit: SearchHit) => Number(described.has(hit.doc.id));
+  return [...hits].sort((a, b) =>
+    scoreOf(b) - scoreOf(a) || isDescribed(b) - isDescribed(a) || (b.doc.yearStart ?? 0) - (a.doc.yearStart ?? 0));
 }
 
 /** Every word the catalog indexes, normalized as the index normalizes them. */
@@ -135,6 +138,14 @@ export function correctSwap(word: string, vocabulary: readonly string[]): string
 }
 
 type Scores = ReadonlyMap<string, number>;
+
+interface Found {
+  readonly scores: Scores;
+  /** Entries that the words beyond the model's name describe best; they come before its other generations. */
+  readonly described: ReadonlySet<string>;
+}
+
+const onlyScores = (scores: Scores): Found => ({ scores, described: new Set() });
 
 /** Each matched entry once, with its best score from any of the searches. */
 function bestScores(results: readonly SearchResult[]): Scores {
@@ -210,22 +221,22 @@ function makesNamed(catalog: Catalog, words: readonly string[]): readonly string
     .filter((key) => catalog.makeKeys.has(key));
 }
 
-/** Of each model's entries, those that match the most of the other words: "10th" picks one Civic. */
-function matchingMost(catalog: Catalog, entries: Scores, others: readonly string[], year: number | null): Scores {
+/** Of each model's entries, the ones that match the most of the other words: "10th" describes one Civic. */
+function describedBy(catalog: Catalog, entries: Scores, others: readonly string[], year: number | null): ReadonlySet<string> {
   const found = others.map((word) => strictMatches(catalog, [word], year));
   const countOf = (id: string) => found.filter((scores) => scores.has(id)).length;
   const modelOf = (id: string) => catalog.docsById.get(id)?.keys ?? id;
   const mostOfModel = mergeBest([...entries.keys()].map((id) => new Map([[modelOf(id), countOf(id)]])));
-  return new Map([...entries].filter(([id]) => countOf(id) === mostOfModel.get(modelOf(id))));
+  return new Set([...entries.keys()].filter((id) => countOf(id) === mostOfModel.get(modelOf(id))));
 }
 
 /**
  * When the whole query matches nothing but some of its words are a model's full name or alias
  * ("civic lx 10th"): what that name alone finds, within the makes the query names. The other words
- * only choose among a model's own entries; one that none of them has is passed over, so it never
- * brings in another model or hides the one named.
+ * only order a model's own entries, since a label need not say all that is true of a generation
+ * ("f150 crew cab"). They never bring in another model or hide a page of the one named.
  */
-function namedModelMatches(catalog: Catalog, words: readonly string[], year: number | null): Scores {
+function namedModelMatches(catalog: Catalog, words: readonly string[], year: number | null): Found {
   const makes = makesNamed(catalog, words);
   const isOfMake = (doc: SearchDoc) => makes.length === 0 || makes.some((make) => hasKey(doc.makeKeys, make));
   const models = [...catalog.docsById.values()].filter((doc) => doc.kind === "model" && isOfMake(doc));
@@ -234,15 +245,18 @@ function namedModelMatches(catalog: Catalog, words: readonly string[], year: num
     return doc !== undefined && isOfMake(doc);
   };
   for (let length = words.length; length >= 1; length -= 1) {
-    const matched = runStarts(words, length).flatMap((start): Scores[] => {
+    const matched = runStarts(words, length).flatMap((start): Found[] => {
       const run = words.slice(start, start + length);
       if (!models.some((doc) => hasKey(doc.keys, run.join("")))) return [];
-      const entries = new Map([...strictMatches(catalog, run, year)].filter(([id]) => isOfMakeById(id)));
-      return [matchingMost(catalog, entries, words.filter((_, index) => index < start || index >= start + length), year)];
+      const scores = new Map([...strictMatches(catalog, run, year)].filter(([id]) => isOfMakeById(id)));
+      const others = words.filter((_, index) => index < start || index >= start + length);
+      return [{ scores, described: describedBy(catalog, scores, others, year) }];
     });
-    if (matched.length > 0) return mergeBest(matched);
+    if (matched.length > 0) {
+      return { scores: mergeBest(matched.map(({ scores }) => scores)), described: new Set(matched.flatMap(({ described }) => [...described])) };
+    }
   }
-  return new Map();
+  return onlyScores(new Map());
 }
 
 /**
@@ -261,13 +275,13 @@ function partialMatches(catalog: Catalog, words: readonly string[], year: number
 }
 
 /** Every word; failing that, the model named; then the longest matching runs; then the make or guide only. */
-function findMatches(catalog: Catalog, words: readonly string[], year: number | null): Scores {
+function findMatches(catalog: Catalog, words: readonly string[], year: number | null): Found {
   const strict = strictMatches(catalog, words, year);
-  if (strict.size > 0 || words.length === 1) return strict;
+  if (strict.size > 0 || words.length === 1) return onlyScores(strict);
   const named = namedModelMatches(catalog, words, year);
-  if (named.size > 0) return named;
+  if (named.scores.size > 0) return named;
   const partial = partialMatches(catalog, words, year);
-  return partial.size > 0 ? partial : fallbackMatches(catalog, words);
+  return onlyScores(partial.size > 0 ? partial : fallbackMatches(catalog, words));
 }
 
 /** A multi-word query naming a model the catalog lacks ("dodge dart"): its make or guide only. */
@@ -299,11 +313,12 @@ export function createCatalogSearch(dataset: SearchDataset): CatalogSearch {
       const query = parseQuery(raw);
       if (query.tokens.length === 0) return { query, hits: [], hasProfileMatch: false };
       const words = query.tokens.map((word) => correctSwap(word, vocabulary));
-      const hits = [...findMatches(catalog, words, query.year)].flatMap(([id, matchScore]): SearchHit[] => {
+      const { scores, described } = findMatches(catalog, words, query.year);
+      const hits = [...scores].flatMap(([id, matchScore]): SearchHit[] => {
         const doc = catalog.docsById.get(id);
         return doc === undefined ? [] : [{ doc, score: rank(doc, matchScore, query.year), yearNote: yearNoteFor(doc, query.year) }];
       });
-      const ordered = bestFirst(dropCoveredModels(hits)).slice(0, limit);
+      const ordered = bestFirst(dropCoveredModels(hits), described).slice(0, limit);
       return { query, hits: ordered, hasProfileMatch: ordered.some((hit) => hit.doc.kind === "vehicle") };
     },
   };
