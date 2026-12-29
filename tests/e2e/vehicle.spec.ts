@@ -9,6 +9,8 @@ const MIN_TARGET_PX = 44;
 const REFLOW_WIDTH_PX = 320;
 /** About as wide as system fonts get: Verdana on Windows and macOS, its near twin DejaVu Sans on Linux. */
 const WIDE_FONT = 'Verdana, "DejaVu Sans"';
+/** Text set a quarter larger, as a phone's or browser's text size setting does. */
+const LARGER_TEXT = "125%";
 /** A spot every hybrid Maverick has, and no gas one. */
 const HYBRID_SPOT = "mav-hybrid-hv-battery-underbody";
 
@@ -250,6 +252,22 @@ test("the header and the drawing fit a 320 px wide screen even when the system f
     for (const control of await page.getByRole("banner").locator("a, button").all()) {
       const box = await control.boundingBox();
       expect(Math.min(box?.width ?? 0, box?.height ?? 0), `${await control.getAttribute("aria-label")} on ${path}`).toBeGreaterThanOrEqual(MIN_TARGET_PX);
+    }
+  }
+});
+
+test("Steps and source stays clear of the card's buttons at 320 px wide, in a wide font and with larger text", async ({ page }) => {
+  await page.setViewportSize({ width: REFLOW_WIDTH_PX, height: 700 });
+  for (const path of [VEHICLE_PATH, GUIDE_PATH]) {
+    await page.goto(path);
+    await page.evaluate((font) => document.body.style.setProperty("font-family", font), WIDE_FONT);
+    for (const textSize of ["100%", LARGER_TEXT]) {
+      await page.evaluate((size) => document.documentElement.style.setProperty("font-size", size), textSize);
+      const words = await cards(page).getByText("Steps and source").boundingBox();
+      const copy = await cards(page).getByRole("button", { name: "Copy link" }).boundingBox();
+      if (words === null || copy === null) throw new Error(`the card on ${path} has no "Steps and source" or no Copy link button`);
+
+      expect(words.x + words.width, `${path} at ${textSize}`).toBeLessThanOrEqual(copy.x);
     }
   }
 });

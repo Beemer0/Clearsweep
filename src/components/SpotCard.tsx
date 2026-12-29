@@ -82,7 +82,7 @@ function Chips({ chips }: { readonly chips: readonly string[] }) {
   );
 }
 
-/** At the right of "Steps and source": copy a link to this spot, and go to the one before or after it. */
+/** At the right of "Steps and source", which keeps room for them: copy a link to this spot, and go to the one before or after it. */
 function CardButtons({ entry, onStep, copyOutcome, onCopyLink }: Pick<SpotCardProps, "entry" | "onStep" | "copyOutcome" | "onCopyLink">) {
   return (
     <div className="no-print absolute right-2 top-0.5 flex">
@@ -124,7 +124,11 @@ export function SpotCard({ entry, number, selected, powertrains, onStep, copyOut
       </div>
       <div className="relative border-t border-line print:border-0">
         <details className="print-open group/more">
-          <summary className="flex min-h-12 cursor-pointer list-none items-center px-5 font-semibold text-accent lg:px-6 [&::-webkit-details-marker]:hidden">
+          <summary
+            className={`flex min-h-12 cursor-pointer list-none items-center pl-5 font-semibold text-accent lg:pl-6 print:pr-0 [&::-webkit-details-marker]:hidden ${
+              onStep === undefined ? "pr-14" : "pr-[9.5rem]"
+            }`}
+          >
             <span className="group-open/more:hidden">Steps and source</span>
             <span className="hidden group-open/more:inline">Less</span>
           </summary>
