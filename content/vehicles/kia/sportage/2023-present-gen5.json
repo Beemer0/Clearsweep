@@ -347,7 +347,492 @@
       ],
       "verificationLevel": "oem_documented",
       "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "spo-cabin-air-filter-access",
+      "title": "Climate control air filter reached through the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Dash",
+        "Passenger side",
+        "Through the open glove box",
+        "Climate control air filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Air filter, glove box"
+      },
+      "brief": "Open the glove box, remove the stopper and pull the support strap.",
+      "summary": "The manuals reach the climate control air filter through the glove box: open the glove box, remove the stopper, pull the support strap, then remove the filter cover by pulling out both sides of it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals put the passenger's front airbag in the panel above the glove box. Do not probe upward or move wiring behind the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open and empty the glove box, then remove the stopper.",
+        "With the glove box open, pull the support strap.",
+        "Light the space behind it and look before reaching in. Do not touch wiring.",
+        "Pull out both sides of the filter cover to see the filter.",
+        "Refit everything in reverse order."
+      ],
+      "normalIndicators": [
+        "Filter cover seated on both sides"
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing, loose or tool-marked",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00677.html",
+        "reference": "Climate control air filter: Filter inspection (web topic)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00066.html",
+          "reference": "SRS components and functions (web topic)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Kia Sportage Owner's Manual (NQ5)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/NQ5/2026/en_US",
+          "reference": "Climate control air filter, p. 8-21; Driver's and passenger's front air bag, p. 3-47",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00740.html",
+          "reference": "Climate control air filter: Filter inspection (web topic)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/NQ5KH/2027/en_US",
+          "reference": "Climate control air filter, p. 673; Driver's and passenger's front air bag, p. 235",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "spo-fuse-panel",
+      "title": "Fuse panel in the driver's side panel bolster",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Dash",
+        "Driver side",
+        "Side panel bolster",
+        "Fuse panel cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse panel, driver's side"
+      },
+      "brief": "In the driver's side panel bolster, behind a cover.",
+      "summary": "The manuals say the vehicle has two or three fuse panels, one of them in the driver's side panel bolster and the other in the engine compartment. The inner panel is behind a cover that opens.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that a screwdriver or other metal object in the fuse panel can cause a short circuit.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look at the fuse panel cover and the trim around it with a light.",
+        "Open the fuse panel cover and look at the fuses.",
+        "Look only: leave fuses and wiring in place, and put nothing metal into the panel.",
+        "Close the fuse panel cover."
+      ],
+      "anomalyIndicators": [
+        "Cover missing, loose or with tool marks",
+        "Added or spliced wiring behind the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00703.html",
+        "reference": "Fuses (web topic)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00704.html",
+          "reference": "Inner panel fuse replacement (web topic)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Kia Sportage Owner's Manual (NQ5)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/NQ5/2026/en_US",
+          "reference": "Fuses, p. 8-41; Driver's side fuse panel, p. 8-45",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00768.html",
+          "reference": "Fuses (web topic)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/NQ5KH/2027/en_US",
+          "reference": "Fuses, pp. 700–701; Inner panel fuse replacement, p. 702",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "spo-seat-airbags",
+      "title": "Front seats: side airbags and the space underneath (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Seat sides and underneath"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "rear_seat",
+        "side": "both",
+        "label": "Side airbags, seats"
+      },
+      "brief": "A side airbag in each front seat. Airbag sensing parts and wiring underneath.",
+      "summary": "The 2023 manuals put a side airbag in each front seat; the 2026 gas and 2027 hybrid manuals say each front and rear seat. They say not to place items under the front seats because that could interfere with airbag sensing parts and wiring, and that the seat mechanism has sharp edges. The 2023 manual puts the Plug-in Hybrid's high-voltage battery under the 1st-row seats.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "srs_airbag_wiring",
+        "sharp_sheet_metal",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that the sharp edges of the seat mechanism can cut your hands, and never to touch orange high-voltage parts. Follow the OEM emergency response guide; if unknown, treat airbags and orange cables as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look under each front seat from the front and the rear footwell with a light and mirror.",
+        "Keep hands out of the seat tracks and off the wiring.",
+        "Look at the sides of the seats for cut, re-sewn or loose covers. Do not press or probe them.",
+        "Note any object lodged under a seat."
+      ],
+      "anomalyIndicators": [
+        "Seat cover cut, re-sewn or loose near a side airbag label",
+        "Wiring under the seat loose, taped or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00069.html",
+        "reference": "Side air bag (web topic)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00076.html",
+          "reference": "Additional safety precautions (web topic)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00017.html",
+          "reference": "Seat (web topic): small objects under the seats",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Kia Sportage Owner's Manual (NQ5)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/NQ5/2026/en_US",
+          "reference": "Seat, p. 3-7; Side air bag, p. 3-47; Additional safety precautions, p. 3-54",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00048.html",
+          "reference": "Plug-in hybrid vehicle components (web topic)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00124.html",
+          "reference": "Side air bag (web topic)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/NQ5KH/2027/en_US",
+          "reference": "Seat, p. 187; Side air bag, p. 237; Additional safety precautions, p. 244; high voltage components, p. 292",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "spo-roof-rail-airbags",
+      "title": "Curtain airbags along the roof rails (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Roof rails on both sides",
+        "Above the front and rear doors"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Curtain airbags"
+      },
+      "brief": "Along both roof rails, above the front and rear doors.",
+      "summary": "The manuals place curtain airbags along both sides of the roof rails, above the front and rear doors.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say never to open or repair any part of the side and curtain airbag system. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner edge above the doors on both sides with a light.",
+        "Compare the fit of the trim from side to side. Do not pull or probe it.",
+        "If trim is loose or damaged, treat the airbags as live and follow the OEM emergency response guide."
+      ],
+      "anomalyIndicators": [
+        "Headliner edge or pillar trim loose, bowed or tool-marked",
+        "Trim fit differs from one side to the other"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00070.html",
+        "reference": "Curtain air bag (web topic)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Kia Sportage Owner's Manual (NQ5)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/NQ5/2026/en_US",
+          "reference": "Curtain air bag, p. 3-49",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00125.html",
+          "reference": "Curtain air bag (web topic)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/NQ5KH/2027/en_US",
+          "reference": "Curtain air bag, p. 238",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "spo-gas-engine-battery-fuse-box",
+      "title": "Battery and fuse box in the engine compartment (gas, look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Engine compartment",
+        "Battery and fuse box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse box"
+      },
+      "brief": "Gas models: under the hood, with a fuse panel near the battery.",
+      "summary": "The gas manuals put a fuse panel in the engine compartment near the battery, and their engine compartment overview labels the fuse box and both battery terminals.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say not to touch metal parts while the vehicle is operating or hot.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the hood with the engine off and cool.",
+        "Find the battery and the fuse box with a light and look at the gaps around them.",
+        "Look only: leave the fuse box cover, the battery and its cables in place."
+      ],
+      "anomalyIndicators": [
+        "Fuse box cover loose or not latched",
+        "Added cables at the battery that do not match the factory wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00703.html",
+        "reference": "Fuses (web topic)",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00014.html",
+          "reference": "Engine compartment (web topic)",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Owner's Manual (web edition, NQ5)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5/2023/en_US/topics/t00634.html",
+          "reference": "Maintenance services (web topic): touching metal parts",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Kia Sportage Owner's Manual (NQ5)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/NQ5/2026/en_US",
+          "reference": "Engine compartment, p. 8-4; Owner maintenance, p. 8-6; Fuses, p. 8-41",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "spo-hybrid-engine-bay-hv",
+      "title": "Hybrid power control unit under the hood (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Engine compartment",
+        "Hybrid power control unit"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "High-voltage parts"
+      },
+      "brief": "Hybrids: the high-voltage power control unit is in the engine compartment.",
+      "summary": "On the Hybrid and Plug-in Hybrid, the 2023 manual places the hybrid power control unit (HPCU) in the engine compartment. The 2027 manual says never to touch it while working at the fuses there, because it carries high voltage, and puts the service interlock connector in the motor compartment, near the fuse box.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch the HPCU, orange parts or parts with a high-voltage label, and to avoid contact with the service interlock connector. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the hood with the vehicle off and the engine cool.",
+        "Look from outside the compartment with a light. Keep hands, tools and mirrors away from orange cables and labeled parts.",
+        "Note damaged orange cables or covers and leave them to trained personnel."
+      ],
+      "anomalyIndicators": [
+        "Orange cable or cover cut, taped or damaged",
+        "High-voltage warning label missing or painted over"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00050.html",
+        "reference": "Hybrid vehicle components: high voltage battery system (web topic)",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (web edition, NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/NQ5KH/2023/en_US/topics/t00048.html",
+          "reference": "Plug-in hybrid vehicle components (web topic)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Kia Sportage Hybrid / Plug-in Hybrid Owner's Manual (NQ5KH)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_pdf/NQ5KH/2027/en_US",
+          "reference": "Components of the hybrid/plug-in hybrid vehicle, pp. 292, 294; Service interlock connector, pp. 296–297",
+          "accessedDate": "2026-12-22"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-09"
+  "lastReviewed": "2026-12-29"
 }
