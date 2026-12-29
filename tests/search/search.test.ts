@@ -54,6 +54,7 @@ const ROGUE_GEN3 = "vehicle:nissan/rogue/2021-present-gen3";
 const SIENNA_GEN4 = "vehicle:toyota/sienna/2021-present-gen4";
 const ODYSSEY_GEN5 = "vehicle:honda/odyssey/2018-present-gen5";
 const TACOMA_GEN3 = "vehicle:toyota/tacoma/2016-2023-gen3";
+const TACOMA_GEN4 = "vehicle:toyota/tacoma/2024-present-gen4";
 const FOURRUNNER_GEN5 = "vehicle:toyota/4runner/2010-2024-gen5";
 const GLADIATOR_2020 = "vehicle:jeep/gladiator/2020-present-my2020";
 const DURANGO_GEN3 = "vehicle:dodge/durango/2011-present-gen3";
@@ -480,12 +481,13 @@ describe("vehicle profiles", () => {
   });
 
 
-  it("resolves Tacoma years to the third-generation profile and notes later years", () => {
-    expect(topId("toyota tacoma")).toBe(TACOMA_GEN3);
+  it("resolves Tacoma years to the third or fourth generation and notes earlier years", () => {
+    expect(topId("toyota tacoma")).toBe(TACOMA_GEN4);
+    expect(topId("2024 tacoma")).toBe(TACOMA_GEN4);
     expect(topId("2019 tacoma double cab")).toBe(TACOMA_GEN3);
-    const later = catalog.search("2024 tacoma");
-    expect(later.hits[0]?.doc.id).toBe("model:toyota/tacoma");
-    expect(later.hits[0]?.yearNote).toBe("No page for 2024. We have 2016–2023.");
+    const earlier = catalog.search("2015 tacoma");
+    expect(earlier.hits[0]?.doc.id).toBe("model:toyota/tacoma");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2015. We have 2016–2023, 2024–now.");
   });
 
 

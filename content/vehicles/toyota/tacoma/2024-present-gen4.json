@@ -1,0 +1,1052 @@
+{
+  "schemaVersion": 3,
+  "id": "toyota/tacoma/2024-present-gen4",
+  "make": "toyota",
+  "model": "tacoma",
+  "generation": {
+    "label": "4th generation, 2024–present (XtraCab and Double Cab; gas and i-FORCE MAX hybrid)",
+    "yearStart": 2024,
+    "yearEnd": null
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2024 Toyota Tacoma is the Ultimate Adventure Machine",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2024-toyota-tacoma-is-the-ultimate-adventure-machine/",
+      "reference": "May 18, 2023: Tacoma entirely new for 2024, its fourth generation; gas i-FORCE and i-FORCE MAX hybrid; Double Cab and XtraCab",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "The 2027 Toyota Tacoma: Legendary Off-Road Prowess Enhanced by Streamlined Technology",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/the-2027-toyota-tacoma-legendary-off-road-prowess-enhanced-by-streamlined-technology/",
+      "reference": "Nov. 25, 2026: the 2027 Tacoma lineup, with i-FORCE and i-FORCE MAX; Double Cab and XtraCab",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Toyota Tacoma rescue sheet (T-ERG-102-D)",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-102-D/pdf/T-ERG-102-D.pdf?sisuffix=ff&locale=en",
+      "reference": "p. 1: Toyota Tacoma, Double Cab, MY: 2024 – Present",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Toyota Tacoma HV rescue sheet (T-ERG-106-D)",
+      "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+      "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-106-D/pdf/T-ERG-106-D.pdf?sisuffix=ff&locale=en",
+      "reference": "p. 1: Toyota Tacoma HV, Double Cab, MY: 2024 – Present",
+      "accessedDate": "2026-12-29"
+    }
+  ],
+  "voids": [
+    {
+      "id": "tac4-under-rear-seat-box",
+      "title": "Storage box under the rear seat cushions (gas models)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the bottom cushions"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under the rear seat"
+      },
+      "brief": "Stow the belt buckles, raise the bottom cushion and secure its strap.",
+      "summary": "The gas manuals list a storage box (if equipped) that opens by raising the rear bottom cushions; each cushion may be raised separately. They say not to let anyone sit on the storage box while driving. Toyota's 2023 release says gas models have more storage space under the rear seat than the previous truck. On the Tacoma HV, the manuals put the hybrid battery under the rear seats.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Stop on level ground, set the parking brake and shift to P (automatic) or N (manual), as the manual requires before raising the cushion.",
+        "Confirm that the truck is a gas model: on the Tacoma HV this space is a high-voltage area.",
+        "Move the front seats forward, stow the rear seat belt buckles, raise each cushion and secure its strap button to the seat back.",
+        "Light the storage box and look before reaching in.",
+        "Lower the cushion by hand and check that the seat belts are not caught."
+      ],
+      "normalIndicators": [
+        "Cushion held up by its strap button"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Non-factory fasteners, tape or adhesive at the box"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "Double Cab; storage box if equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Tacoma Owner's Manual USA and Canada Only (OM04041U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04041U/pdf/OM04041U.pdf",
+        "reference": "Raising the bottom cushions, pp. 157–158; List of storage features, p. 460; Storage box, Type A, p. 465",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma Owner's Manual USA and Canada Only (OM04051U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04051U/pdf/OM04051U.pdf",
+          "reference": "Raising the bottom cushions, pp. 156–157; List of storage features, p. 463; Storage box, Type A, p. 468",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma Owner's Manual USA and Canada Only (OM04057U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04057U/pdf/OM04057U.pdf",
+          "reference": "Raising the bottom cushions, pp. 156–157; List of storage features, p. 465; Storage box, Type A, p. 470",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2024 Toyota Tacoma is the Ultimate Adventure Machine",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/2024-toyota-tacoma-is-the-ultimate-adventure-machine/",
+          "reference": "May 18, 2023: gas models have more storage space under the rear seat than the previous truck",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tac4-hybrid-hv-battery-rear-seat",
+      "title": "Hybrid battery and air intake vents under the rear seat (Hybrid; look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Underneath: hybrid battery and vents"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Under the rear seats, with air intake vents that cool it.",
+      "summary": "On the Tacoma HV the manuals place the hybrid battery (traction battery) under the rear seats. Air intake vents under the rear seat, on the side of its lower part, cool the battery, and the service plug access hole is under the right side of the rear seat. Toyota's release and rescue sheet describe a nickel-metal hydride battery. The HV manuals describe no storage box under the cushions.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch, disassemble, remove or replace the high-voltage parts, cables or their connectors, and never to try to open the service plug access hole. Toyota's rescue sheet says never to breach or remove the battery assembly cover, and that lack of engine noise does not mean the vehicle is off. Follow the OEM emergency response guide; if unknown, treat as live. Do not put a hand or leg in the air intake vents.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the space under the rear seat of every Tacoma HV as high voltage.",
+        "Light the air intake vents at the lower part of the rear seat and look only: no hand, tool or probe inside.",
+        "Do not raise, pry or probe the seat base, and do not touch orange cables or connectors.",
+        "Note anything blocking the vents, such as a seat cover, plastic cover or luggage.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vents in place and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside a vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Tacoma HV Owner's Manual USA and Canada Only (OM04042U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04042U/pdf/OM04042U.pdf",
+        "reference": "Hybrid system, pp. 74, 76, 78; Cleaning the air intake vents, p. 520",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma HV Owner's Manual USA and Canada Only (OM04052U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04052U/pdf/OM04052U.pdf",
+          "reference": "Hybrid system, pp. 74, 77, 79; Cleaning the air intake vents, p. 533",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma HV Owner's Manual USA and Canada Only (OM04058U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04058U/pdf/OM04058U.pdf",
+          "reference": "Hybrid system, pp. 76, 79, 81; Cleaning the air intake vents, p. 537",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Tacoma HV rescue sheet (T-ERG-106-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-106-D/pdf/T-ERG-106-D.pdf?sisuffix=ff&locale=en",
+          "reference": "MY 2024 – Present, p. 1 drawing: battery pack, high-voltage; p. 2: nickel metal hydride battery, silent vehicle; p. 4: never breach the battery assembly cover",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2024 Toyota Tacoma is the Ultimate Adventure Machine",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/2024-toyota-tacoma-is-the-ultimate-adventure-machine/",
+          "reference": "May 18, 2023: i-FORCE MAX hybrid with a 1.87-kWh NiMH battery pack",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tac4-hybrid-12v-battery-rear-seat",
+      "title": "12-volt battery under the left-hand side of the rear seat (Hybrid; look only)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Rear seat, left-hand side",
+        "Underneath: 12-volt battery"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "driver",
+        "label": "12V battery, rear seat"
+      },
+      "brief": "Under the left-hand side of the rear seat, near the hybrid battery.",
+      "summary": "The Tacoma HV manuals state that the 12-volt battery is in the left-hand side, under the rear seat. The hybrid battery (traction battery) is under the rear seats too.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say never to touch, disassemble, remove or replace the high-voltage parts, cables or their connectors, and never to try to open the service plug access hole. Toyota's rescue sheet says never to breach or remove the battery assembly cover, and that lack of engine noise does not mean the vehicle is off. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the space under the rear seat of every Tacoma HV as high voltage.",
+        "Light the left-hand side of the rear seat base from the footwell and look only.",
+        "Note any wiring or object that does not look factory.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery area",
+        "Tool marks or fresh adhesive at the seat base"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Tacoma HV Owner's Manual USA and Canada Only (OM04042U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04042U/pdf/OM04042U.pdf",
+        "reference": "12-volt battery: Location, p. 500; Hybrid system, pp. 74, 76",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma HV Owner's Manual USA and Canada Only (OM04052U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04052U/pdf/OM04052U.pdf",
+          "reference": "12-volt battery: Location, p. 512; Hybrid system, pp. 74, 77",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma HV Owner's Manual USA and Canada Only (OM04058U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04058U/pdf/OM04058U.pdf",
+          "reference": "12-volt battery: Location, p. 516; Hybrid system, pp. 76, 79",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Toyota Tacoma HV rescue sheet (T-ERG-106-D)",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-106-D/pdf/T-ERG-106-D.pdf?sisuffix=ff&locale=en",
+          "reference": "MY 2024 – Present, p. 1 drawing: battery low voltage; pp. 2, 4: silent vehicle; never breach the battery assembly cover",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tac4-behind-rear-seatback",
+      "title": "Jack, tool bag and Type B auxiliary box behind the rear seatback",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Behind the folded seatback"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Jack and tool bag"
+      },
+      "brief": "Fold the head restraint, pull the strap and fold the rear seatback down.",
+      "summary": "On trucks with rear seats, the manuals take out the jack and tool bag by folding the head restraint, pulling the strap and folding the seatback down. The jack is then loosened, and a tightening strap holds the tool bag. A Type B auxiliary box (if equipped) is also reached by folding down the rear seatbacks.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "On the Tacoma HV the hybrid battery is under the rear seats. Stay behind the seatback, and follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Fold the head restraint, pull the strap and fold the rear seatback down, as the manual describes.",
+        "Light the jack and tool bag area and any auxiliary box, and look before reaching in.",
+        "Check that the jack is in its place and that the strap holds only the tool bag.",
+        "Raise the seatback until it locks; the red mark on the lock release strap must not show."
+      ],
+      "normalIndicators": [
+        "Jack in place, tool bag held by its tightening strap"
+      ],
+      "anomalyIndicators": [
+        "Jack or tool bag missing with the space filled",
+        "Non-factory fasteners, tape or adhesive behind the seatback"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Trucks with rear seats (Double Cab); auxiliary box if equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Tacoma Owner's Manual USA and Canada Only (OM04041U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04041U/pdf/OM04041U.pdf",
+        "reference": "Rear seats, pp. 155–156; Auxiliary boxes, Type B, p. 464; Location of the jack and tools, p. 586; Taking out the jack and tool bag, p. 588",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Tacoma HV Owner's Manual USA and Canada Only (OM04042U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04042U/pdf/OM04042U.pdf",
+          "reference": "Rear seats, pp. 147–148; Auxiliary boxes, Type B, p. 437; Taking out the jack and tool bag, pp. 558–559; Hybrid system, p. 74",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma Owner's Manual USA and Canada Only (OM04051U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04051U/pdf/OM04051U.pdf",
+          "reference": "Auxiliary boxes, Type B, p. 467; Location of the jack and tools, p. 592; Taking out the jack and tool bag, p. 594",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma HV Owner's Manual USA and Canada Only (OM04052U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04052U/pdf/OM04052U.pdf",
+          "reference": "Auxiliary boxes, Type B, p. 442; Taking out the jack and tool bag, p. 573; Hybrid system, p. 74",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma Owner's Manual USA and Canada Only (OM04057U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04057U/pdf/OM04057U.pdf",
+          "reference": "Auxiliary boxes, Type B, p. 469; Location of the jack and tools, p. 594; Taking out the jack and tool bag, p. 596",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma HV Owner's Manual USA and Canada Only (OM04058U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04058U/pdf/OM04058U.pdf",
+          "reference": "Auxiliary boxes, Type B, p. 447; Taking out the jack and tool bag, p. 576; Hybrid system, p. 76",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tac4-xtracab-rear-storage",
+      "title": "XtraCab: lockable storage boxes, jack and tool bag behind the front seats",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Behind the front seats",
+        "Storage boxes on the rear floor and back panel"
+      ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "not_stated",
+        "label": "XtraCab storage boxes"
+      },
+      "brief": "Lever, handle or knob, by box. The jack and tool bag are under the knob lid.",
+      "summary": "The two-seat XtraCab has no rear seat. Toyota's 2023 release describes lockable storage on the rear floor and on the back panel. The gas manuals list storage boxes that open with a lever that locks with the mechanical key (Type B), a handle (Type C), or a knob and lid (Type D). On trucks without rear seats, the jack and tool bag are strapped under a lid opened by turning a knob.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open each box by its own lever, handle or knob; a locked lever box unlocks with the mechanical key.",
+        "Light each box and look at its floor, sides and back before reaching in.",
+        "Check that the jack and tool bag are held by their tightening straps.",
+        "Do not force or pry an upper box lid."
+      ],
+      "normalIndicators": [
+        "Lids open and close by hand on their own latches",
+        "Jack and tool bag held by tightening straps"
+      ],
+      "anomalyIndicators": [
+        "Box floor or back wall closer than expected",
+        "Jack or tool bag missing with the space filled",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "XtraCab (trucks without rear seats)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Tacoma Owner's Manual USA and Canada Only (OM04041U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04041U/pdf/OM04041U.pdf",
+        "reference": "Storage box, Types B–D, pp. 465–466; Location of the jack and tools, p. 585; Taking out the jack and tool bag, pp. 587–588",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma Owner's Manual USA and Canada Only (OM04051U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04051U/pdf/OM04051U.pdf",
+          "reference": "Storage box, Types B–D, pp. 468–469; Location of the jack and tools, p. 591; Taking out the jack and tool bag, pp. 593–594",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma Owner's Manual USA and Canada Only (OM04057U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04057U/pdf/OM04057U.pdf",
+          "reference": "Storage box, Types B–D, pp. 470–471; Location of the jack and tools, p. 593; Taking out the jack and tool bag, pp. 595–596",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2024 Toyota Tacoma is the Ultimate Adventure Machine",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/2024-toyota-tacoma-is-the-ultimate-adventure-machine/",
+          "reference": "May 18, 2023: XtraCab with seating for two, no rear seat, lockable storage on the rear floor and on the back panel",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "The 2027 Toyota Tacoma: Legendary Off-Road Prowess Enhanced by Streamlined Technology",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/the-2027-toyota-tacoma-legendary-off-road-prowess-enhanced-by-streamlined-technology/",
+          "reference": "Nov. 25, 2026: the 2027 XtraCab is a two-seater with lockable rear compartments",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tac4-dash-side-pocket",
+      "title": "Dashboard side pocket behind a pull-out panel",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side",
+        "Storage box behind a pull-out panel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Dash side pocket"
+      },
+      "brief": "Small storage box at the dashboard. Its panel pulls out.",
+      "summary": "Toyota's 2023 release describes a side pocket on the driver's side dashboard. The manuals list a storage box that opens by pulling out its panel, drawn at the end of the dashboard by the front door, and give a low weight limit for its contents. An arrow on the back of the cover shows which way up it goes back in.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list SRS knee airbags and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the panel out by hand, as the manual shows.",
+        "Light the pocket and look before reaching in.",
+        "Refit the cover with the arrow on its back side pointing up.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Cover pulls out and refits by hand"
+      ],
+      "anomalyIndicators": [
+        "Pocket deeper than expected, or its walls cut",
+        "Tool marks around the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_press_material",
+        "title": "2024 Toyota Tacoma is the Ultimate Adventure Machine",
+        "publisher": "Toyota Motor North America",
+        "url": "https://pressroom.toyota.com/2024-toyota-tacoma-is-the-ultimate-adventure-machine/",
+        "reference": "May 18, 2023: a side pocket on the driver's side dashboard",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Tacoma Owner's Manual USA and Canada Only (OM04041U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04041U/pdf/OM04041U.pdf",
+          "reference": "Storage box, Type E, p. 466; SRS airbags, pp. 37, 42",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Tacoma HV Owner's Manual USA and Canada Only (OM04042U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04042U/pdf/OM04042U.pdf",
+          "reference": "Storage box, p. 438; SRS airbags, pp. 38, 42",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma Owner's Manual USA and Canada Only (OM04051U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04051U/pdf/OM04051U.pdf",
+          "reference": "Storage box, p. 469; SRS airbags, pp. 37, 43",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma HV Owner's Manual USA and Canada Only (OM04052U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04052U/pdf/OM04052U.pdf",
+          "reference": "Storage box, p. 443; SRS airbags, pp. 37, 42",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma Owner's Manual USA and Canada Only (OM04057U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04057U/pdf/OM04057U.pdf",
+          "reference": "Storage box, p. 471; SRS airbags, pp. 38, 44",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma HV Owner's Manual USA and Canada Only (OM04058U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04058U/pdf/OM04058U.pdf",
+          "reference": "Storage box, p. 447; SRS airbags, pp. 39, 44",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tac4-dash-shelf",
+      "title": "Open shelf in the instrument panel, for the passenger",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Open shelf"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Dash shelf"
+      },
+      "brief": "Open shelf for a phone or other small items.",
+      "summary": "Toyota's 2023 release describes a shelf integrated into the instrument panel for the passenger to put a phone or other small items. The manuals list it among the open trays and say not to store items that can easily shift or roll out.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag and a front passenger knee airbag, and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look along the shelf with a light.",
+        "Check its floor and back edge for loose or added panels.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Open molded shelf with nothing fixed to it"
+      ],
+      "anomalyIndicators": [
+        "Loose, cut or re-glued shelf floor",
+        "Objects attached to the dashboard"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_press_material",
+        "title": "2024 Toyota Tacoma is the Ultimate Adventure Machine",
+        "publisher": "Toyota Motor North America",
+        "url": "https://pressroom.toyota.com/2024-toyota-tacoma-is-the-ultimate-adventure-machine/",
+        "reference": "May 18, 2023: a shelf integrated into the instrument panel for the passenger",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Tacoma Owner's Manual USA and Canada Only (OM04041U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04041U/pdf/OM04041U.pdf",
+          "reference": "Open tray, Type B, p. 467; SRS airbags, pp. 37, 42, 44",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Tacoma HV Owner's Manual USA and Canada Only (OM04042U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04042U/pdf/OM04042U.pdf",
+          "reference": "Open tray, pp. 438–439; SRS airbags, pp. 38, 42, 45",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma Owner's Manual USA and Canada Only (OM04051U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04051U/pdf/OM04051U.pdf",
+          "reference": "Open tray, pp. 469–470; SRS airbags, pp. 37, 43, 45",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma HV Owner's Manual USA and Canada Only (OM04052U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04052U/pdf/OM04052U.pdf",
+          "reference": "Open tray, pp. 443–444; SRS airbags, pp. 37, 42, 45",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma Owner's Manual USA and Canada Only (OM04057U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04057U/pdf/OM04057U.pdf",
+          "reference": "Open tray, p. 472; SRS airbags, pp. 38, 44, 46",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma HV Owner's Manual USA and Canada Only (OM04058U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04058U/pdf/OM04058U.pdf",
+          "reference": "Open tray, pp. 447–448; SRS airbags, pp. 39, 44, 47",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tac4-console-box",
+      "title": "Console box and lockable console vault",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front console",
+        "Console box"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Console box"
+      },
+      "brief": "Pull up the lever and lift the lid. A vault, if fitted, takes a key or code.",
+      "summary": "The console box opens by lifting the lid while pulling up the lever. Some trucks have a console vault that locks with a key or a security code. The manuals say to keep the console box closed while driving.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever and lift the lid.",
+        "If the truck has a console vault, open it with its key or security code; do not force it.",
+        "Light the box and look at its floor and walls before reaching in."
+      ],
+      "normalIndicators": [
+        "Lid opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Console vault if equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Tacoma Owner's Manual USA and Canada Only (OM04041U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04041U/pdf/OM04041U.pdf",
+        "reference": "Console box and Console vault, pp. 462–464",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Tacoma HV Owner's Manual USA and Canada Only (OM04042U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04042U/pdf/OM04042U.pdf",
+          "reference": "Console box and Console vault, pp. 435–437",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma Owner's Manual USA and Canada Only (OM04051U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04051U/pdf/OM04051U.pdf",
+          "reference": "Console box and Console vault, pp. 465–467",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma HV Owner's Manual USA and Canada Only (OM04052U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04052U/pdf/OM04052U.pdf",
+          "reference": "Console box and Console vault, pp. 440–442",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma Owner's Manual USA and Canada Only (OM04057U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04057U/pdf/OM04057U.pdf",
+          "reference": "Console box and Console vault, pp. 467–469",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma HV Owner's Manual USA and Canada Only (OM04058U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04058U/pdf/OM04058U.pdf",
+          "reference": "Console box and Console vault, pp. 444–446",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tac4-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the lever. Locked? Use the mechanical key.",
+      "summary": "The glove box opens with a lever and locks and unlocks with the mechanical key. The manuals store the wheel lock key (if equipped) in the glove box and say to keep the glove box closed while driving.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag and a front passenger knee airbag, and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever; if it is locked, use the mechanical key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Lid opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Tacoma Owner's Manual USA and Canada Only (OM04041U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04041U/pdf/OM04041U.pdf",
+        "reference": "List of storage features, p. 460, item B; Glove box, p. 461; Wheel lock nut, p. 586; SRS airbags, pp. 37, 42, 44",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Tacoma HV Owner's Manual USA and Canada Only (OM04042U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04042U/pdf/OM04042U.pdf",
+          "reference": "List of storage features, p. 433, item E; Glove box, p. 434; Wheel lock nut, p. 557; SRS airbags, pp. 38, 42, 45",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma Owner's Manual USA and Canada Only (OM04051U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04051U/pdf/OM04051U.pdf",
+          "reference": "List of storage features, p. 463, item B; Glove box, p. 464; Wheel lock nut, p. 593; SRS airbags, pp. 37, 43, 45",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma HV Owner's Manual USA and Canada Only (OM04052U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04052U/pdf/OM04052U.pdf",
+          "reference": "List of storage features, p. 438, item E; Glove box, p. 439; Wheel lock nut, p. 572; SRS airbags, pp. 37, 42, 45",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma Owner's Manual USA and Canada Only (OM04057U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04057U/pdf/OM04057U.pdf",
+          "reference": "List of storage features, p. 465, item B; Glove box, p. 466; Wheel lock nut, p. 594; SRS airbags, pp. 38, 44, 46",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma HV Owner's Manual USA and Canada Only (OM04058U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04058U/pdf/OM04058U.pdf",
+          "reference": "List of storage features, p. 442, item E; Glove box, p. 443; Wheel lock nut, p. 575; SRS airbags, pp. 39, 44, 47",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tac4-underbody-spare",
+      "title": "Spare tire under the truck",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Spare tire carrier"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "Under the truck. Look from behind and beneath.",
+      "summary": "The spare tire is carried under the truck. The manuals lower it with the jack handle extension in the lowering screw, completely to the ground before removing it from under the vehicle, and then remove the holding bracket. After stowing, the tire is pushed, pulled and rotated to confirm that it is not loose, and checked so that it is not hung on surrounding parts.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its carrier from behind and beneath the truck with a light.",
+        "A correctly stowed spare is not loose and is not hung on surrounding parts.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight, holding bracket centered in the wheel hub"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Tacoma Owner's Manual USA and Canada Only (OM04041U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04041U/pdf/OM04041U.pdf",
+        "reference": "Taking out the spare tire, pp. 588–590; stowing check, p. 593",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Tacoma HV Owner's Manual USA and Canada Only (OM04042U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04042U/pdf/OM04042U.pdf",
+          "reference": "Taking out the spare tire, pp. 559, 561; stowing check, p. 564",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma Owner's Manual USA and Canada Only (OM04051U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04051U/pdf/OM04051U.pdf",
+          "reference": "Taking out the spare tire, pp. 595–596; stowing check, p. 599",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma HV Owner's Manual USA and Canada Only (OM04052U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04052U/pdf/OM04052U.pdf",
+          "reference": "Taking out the spare tire, pp. 574–575; stowing check, p. 578",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma Owner's Manual USA and Canada Only (OM04057U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04057U/pdf/OM04057U.pdf",
+          "reference": "Taking out the spare tire, pp. 597–598; stowing check, p. 601",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma HV Owner's Manual USA and Canada Only (OM04058U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04058U/pdf/OM04058U.pdf",
+          "reference": "Taking out the spare tire, pp. 577–578; stowing check, p. 581",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "tac4-curtain-airbags",
+      "title": "Pillars and roof side rails: curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags, pillars"
+      },
+      "brief": "Look along the pillars and roof side rails.",
+      "summary": "The manuals list left and right SRS curtain shield airbags, covered by the garnish (padding) of the front pillars, rear pillars or roof side rails. They also list SRS side airbags for the front seat occupants. They say not to attach anything to the doors, windshield, side windows, pillars or roof side rails, and not to strike or apply significant force to the SRS airbag components.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry pillar trim, door trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars and roof side rails with a light.",
+        "Check for anything attached to the pillars, the roof side rails, the doors or the windows.",
+        "Note any scratched, cracked or damaged garnish.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Garnishes even, undamaged and fully seated"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars or roof side rails",
+        "Scratched, cracked, gapped or re-glued garnishes"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Tacoma Owner's Manual USA and Canada Only (OM04041U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04041U/pdf/OM04041U.pdf",
+        "reference": "SRS airbags, pp. 37, 39–40; precautions, pp. 42–43",
+        "accessedDate": "2026-12-29"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Tacoma HV Owner's Manual USA and Canada Only (OM04042U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04042U/pdf/OM04042U.pdf",
+          "reference": "SRS airbags, pp. 37, 39–40; precautions, p. 43",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma Owner's Manual USA and Canada Only (OM04051U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04051U/pdf/OM04051U.pdf",
+          "reference": "SRS airbags, pp. 37, 39–40; precautions, p. 43",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2026 Tacoma HV Owner's Manual USA and Canada Only (OM04052U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04052U/pdf/OM04052U.pdf",
+          "reference": "SRS airbags, pp. 37, 39–40; precautions, p. 43",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma Owner's Manual USA and Canada Only (OM04057U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04057U/pdf/OM04057U.pdf",
+          "reference": "SRS airbags, pp. 38, 40–41; precautions, p. 44",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2027 Tacoma HV Owner's Manual USA and Canada Only (OM04058U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM04058U/pdf/OM04058U.pdf",
+          "reference": "SRS airbags, pp. 39, 41–42; precautions, p. 45",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    }
+  ],
+  "lastReviewed": "2026-12-29"
+}
