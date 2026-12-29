@@ -203,6 +203,14 @@
           "url": "https://pressroom.toyota.com/clear-cut-leader-the-2021-toyota-camry-adds-more-variants-while-advancing-safety/",
           "reference": "July 15, 2020, Toyota Hybrid System: Li-ion hybrid battery pack installed beneath the rear seat",
           "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Camry Hybrid Emergency Response Quick Reference, MY 2018–2024",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-051-D/pdf/T-ERG-051-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2018 - 2024): High Voltage Battery at the rear seat, High Voltage Components in the engine compartment",
+          "accessedDate": "2026-12-29"
         }
       ],
       "lastVerified": "2026-12-08"
@@ -410,6 +418,14 @@
           "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06123U/pdf/OM06123U.pdf",
           "reference": "12-volt battery: Location, p. 424",
           "accessedDate": "2026-12-09"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Camry Hybrid Emergency Response Quick Reference, MY 2018–2024",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-051-D/pdf/T-ERG-051-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2018 - 2024): 12V Battery in the trunk; p. 2, Access to 12V Battery",
+          "accessedDate": "2026-12-29"
         }
       ],
       "lastVerified": "2026-12-09"
@@ -477,7 +493,288 @@
         }
       ],
       "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "camry8-hybrid-engine-compartment",
+      "title": "Engine compartment: high-voltage parts and orange cables (Hybrid; look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Power control unit and orange high-voltage cables"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "Power control unit and orange high-voltage cables.",
+      "summary": "The Camry Hybrid manuals name the power control unit among the engine compartment parts that may be hot. Their system drawing also shows the electric motor and the air conditioning compressor there, and orange high-voltage cables running back to the hybrid battery.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manuals give the system as about 650 V at maximum and say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. The engine, power control unit, radiator and exhaust manifold may be hot right after driving. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from above with a light. Do not touch orange cables, their connectors or labeled high-voltage parts.",
+        "Keep hands clear of parts that may be hot.",
+        "Note anything attached to, or packed against, the orange cables or labeled covers.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "High-voltage warning labels in place",
+        "Orange cables undisturbed"
+      ],
+      "anomalyIndicators": [
+        "Missing or disturbed high-voltage warning labels",
+        "Objects or added wiring attached to orange cables"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2024 Camry HV Owner's Manual (OM06293U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06293U/pdf/OM06293U.pdf",
+        "reference": "Hybrid system precautions: components, p. 82; High voltage precautions, p. 85; engine compartment, pp. 428, 432",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Camry HV Owner's Manual (OM06123U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06123U/pdf/OM06123U.pdf",
+          "reference": "Hybrid system precautions: components, p. 77; High voltage precautions, p. 80; engine compartment, pp. 413, 416",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 Camry HV Owner's Manual (OM06188U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06188U/pdf/OM06188U.pdf",
+          "reference": "Hybrid system precautions: components, p. 83; High voltage precautions, p. 86; engine compartment, pp. 439, 447",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Camry Hybrid Emergency Response Quick Reference, MY 2018–2024",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-051-D/pdf/T-ERG-051-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2018 - 2024): High Voltage Components in the engine compartment",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "camry8-srs-doors-pillars",
+      "title": "Doors, pillars and roof side rails: curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags, pillars"
+      },
+      "brief": "Look along the pillars, roof side rails and door trim.",
+      "summary": "The manuals list SRS curtain shield airbags and place them inside the garnishes (padding) of the front pillars, rear pillars or roof side rails. They say not to attach anything to areas such as a door, the windshield, a pillar, a roof side rail or an assist grip, and not to strike or apply significant force to the SRS airbag components or the front doors.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry door trim, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side rails and door trim with a light.",
+        "Check for anything attached to these areas or the assist grips.",
+        "Note any scratched, cracked or damaged garnish: the manuals call for a dealer inspection.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Garnishes even, undamaged and fully clipped"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or grips",
+        "Scratched, cracked, gapped or re-glued garnishes"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2018 Camry Owner's Manual (OM06122U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+        "reference": "SRS curtain shield airbags, p. 33; precautions: front and rear pillars, front doors, pp. 38–39; damaged garnish, p. 44",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Camry HV Owner's Manual (OM06123U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06123U/pdf/OM06123U.pdf",
+          "reference": "SRS curtain shield airbags, p. 35; precautions: front and rear pillars, front doors, pp. 40–41; damaged garnish, p. 46",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 Camry Owner's Manual (OM06242U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06242U/pdf/OM06242U.pdf",
+          "reference": "SRS curtain shield airbags, p. 35; precautions: front and rear pillars, front doors, pp. 40–41; damaged garnish, p. 46",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 Camry HV Owner's Manual (OM06188U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06188U/pdf/OM06188U.pdf",
+          "reference": "SRS curtain shield airbags, p. 35; precautions: front and rear pillars, front doors, pp. 40–41; damaged garnish, p. 46",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Camry Owner's Manual (OM06291U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+          "reference": "SRS curtain shield airbags, p. 37; precautions: front and rear pillars, front doors, pp. 42–43; damaged garnish, p. 48",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Camry HV Owner's Manual (OM06293U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06293U/pdf/OM06293U.pdf",
+          "reference": "SRS curtain shield airbags, p. 35; precautions: front and rear pillars, front doors, pp. 40–41; damaged garnish, p. 46",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Camry Hybrid Emergency Response Quick Reference, MY 2018–2024",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-051-D/pdf/T-ERG-051-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (Hybrid, MY 2018 - 2024): Airbag and Inflator marks along both roof side rails",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "camry8-seats-side-airbags",
+      "title": "Front seats and rear outer seats: side airbags (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats and rear outer seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "rear_seat",
+        "side": "both",
+        "label": "Side airbags, seats"
+      },
+      "brief": "Side airbags at the front seats and the rear outer seats.",
+      "summary": "The manuals list SRS front side airbags for the front seat occupants and SRS rear side airbags for the rear outer seats, and refer to the surface of the seats with the side airbag. They also say not to place anything under the front seats, where objects may become jammed in the seat tracks.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to use seat accessories that cover the parts where the side airbags inflate, and not to strike or apply significant force to the SRS airbag components. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the surfaces of the front seats and the rear outer seats with a light.",
+        "Look under the front seats from the footwell before reaching in: the manuals say to place nothing there.",
+        "Note any scratched, cracked or damaged seat surface: the manuals call for a dealer inspection.",
+        "Do not strike, probe or open the seat covers."
+      ],
+      "normalIndicators": [
+        "Seat surfaces undamaged, with no accessory over an airbag area",
+        "Nothing under the front seats"
+      ],
+      "anomalyIndicators": [
+        "Scratched, cracked or re-stitched seat surface",
+        "Objects placed under the front seats"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2018 Camry Owner's Manual (OM06122U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06122U/pdf/OM06122U.pdf",
+        "reference": "SRS front and rear side airbags, p. 33; seat accessories, p. 39; damaged seat surface, p. 44; nothing under the front seats, p. 25",
+        "accessedDate": "2026-12-22"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Camry HV Owner's Manual (OM06123U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06123U/pdf/OM06123U.pdf",
+          "reference": "SRS front and rear side airbags, p. 35; seat accessories, p. 41; damaged seat surface, p. 46; nothing under the front seats, p. 27",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 Camry Owner's Manual (OM06242U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06242U/pdf/OM06242U.pdf",
+          "reference": "SRS front and rear side airbags, p. 35; seat accessories, p. 41; damaged seat surface, p. 46; nothing under the front seats, p. 27",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2021 Camry HV Owner's Manual (OM06188U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06188U/pdf/OM06188U.pdf",
+          "reference": "SRS front and rear side airbags, p. 35; seat accessories, p. 41; damaged seat surface, p. 46; nothing under the front seats, p. 27",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Camry Owner's Manual (OM06291U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06291U/pdf/OM06291U.pdf",
+          "reference": "SRS front and rear side airbags, p. 37; seat accessories, p. 43; damaged seat surface, p. 48; nothing under the front seats, p. 29",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2024 Camry HV Owner's Manual (OM06293U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM06293U/pdf/OM06293U.pdf",
+          "reference": "SRS front and rear side airbags, p. 35; seat accessories, p. 41; damaged seat surface, p. 46; nothing under the front seats, p. 27",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Camry Hybrid Emergency Response Quick Reference, MY 2018–2024",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-051-D/pdf/T-ERG-051-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (Hybrid, MY 2018 - 2024): Airbag marks at the front and rear seats",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-09"
+  "lastReviewed": "2026-12-29"
 }
