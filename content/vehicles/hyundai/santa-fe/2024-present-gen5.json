@@ -345,7 +345,7 @@
         "label": "High-voltage battery"
       },
       "brief": "Under the front seat. Its cooling duct is below the passenger seat.",
-      "summary": "Hyundai's 2024 through 2027 Santa Fe Hybrid manuals place the high-voltage battery system under the front seat and the hybrid battery cooling duct below the passenger seat, and describe the hybrid battery as under the floor.",
+      "summary": "Hyundai's 2024 through 2027 Santa Fe Hybrid manuals place the high-voltage battery system under the front seat and the hybrid battery cooling duct below the passenger seat, and describe the hybrid battery as under the floor. Hyundai's quick reference guide for the 2024+ Hybrid marks the battery and high-voltage cables on its drawing.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
@@ -400,11 +400,185 @@
           "url": "https://ownersmanual.hyundai.com/full_pdf/MX5aHEV/2027/en_US",
           "reference": "Hybrid vehicle components, p. 24; Hybrid battery cooling duct, pp. 27–28",
           "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference Guide: Santa Fe Hybrid / 2024+ (KMH-MX5HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/erqrg/2024/santa-fe-hybrid/Santa-Fe-hev-erqrg.pdf",
+          "reference": "Accessing Vehicle, p. 1: drawing labels High Voltage Battery, High voltage cable",
+          "accessedDate": "2026-12-29"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-22"
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "sfe-hybrid-engine-compartment-hv",
+      "title": "Hybrid engine compartment: high-voltage parts (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Engine compartment"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "The power control unit, drive motor and cut-off switch are in the engine compartment.",
+      "summary": "Hyundai's 2024 through 2027 Santa Fe Hybrid manuals place the HPCU (Hybrid Power Control Unit), the drive motor and the high-voltage cut-off switch in the engine compartment. Hyundai's quick reference guide for the 2024+ Hybrid marks a motor drive unit and high-voltage cables on its drawing.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch orange or high-voltage-labeled components, wires, cables or connections, the HPCU or the high-voltage cut-off switch. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the engine compartment of a Santa Fe Hybrid as high voltage.",
+        "With the hood open, look with a light only; do not touch orange cables, connectors, the HPCU or the cut-off switch.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Non-factory wiring, tape or containers in the engine compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 Hyundai Santa Fe Hybrid Owner's Manual (MX5aHEV)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/MX5aHEV/2025/en_US",
+        "reference": "Hybrid vehicle components, pp. 21, 23; High voltage cut-off switch, pp. 23-24",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Santa Fe Hybrid Owner's Manual (web edition, MX5aHEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_webhelp/MX5aHEV/2024/en_US/topic_cpz_qsz_rvb.html",
+          "reference": "Hybrid vehicle components; High voltage cut-off switch (web topic, no printed page)",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Santa Fe Hybrid Owner's Manual (MX5aHEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/MX5aHEV/2026/en_US",
+          "reference": "Hybrid vehicle components, pp. 24, 26; High voltage cut-off switch, p. 27",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Santa Fe Hybrid Owner's Manual (MX5aHEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/MX5aHEV/2027/en_US",
+          "reference": "Hybrid vehicle components, pp. 24, 26; High voltage cut-off switch, p. 27",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference Guide: Santa Fe Hybrid / 2024+ (KMH-MX5HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/erqrg/2024/santa-fe-hybrid/Santa-Fe-hev-erqrg.pdf",
+          "reference": "Accessing Vehicle, p. 1: drawing labels Motor Drive Unit, High voltage disconnect, High voltage cable",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
+    },
+    {
+      "id": "sfe-roof-rail-curtain-airbags",
+      "title": "Roof rails above the doors: curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin sides",
+        "Roof rails above the front and rear doors"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags"
+      },
+      "brief": "In the roof rails, above the front and rear doors.",
+      "summary": "The 2024 gas manual and the 2025 through 2027 Hybrid manuals place curtain airbags along both sides of the roof rails, above the front and rear doors. They say not to attach objects around the area where the airbag inflates, such as the door, side door glass, front and rear pillars and roof side rail. Hyundai's quick reference guide for the 2024+ Hybrid marks airbags and airbag gas inflators on its drawing.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry the headliner edge, pillar trim or door trim. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner edge, pillars and door trim on both sides with a light.",
+        "Check for anything attached to these areas.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Headliner edge and pillar trim seated evenly on both sides"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or door glass",
+        "Pried, gapped or re-glued trim seams"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Hyundai Santa Fe Owner's Manual (MX5a)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/MX5a/2024/en_US",
+        "reference": "Curtain airbags, p. 3-59; warning, p. 3-60",
+        "accessedDate": "2026-12-10"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Hyundai Santa Fe Hybrid Owner's Manual (MX5aHEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/MX5aHEV/2025/en_US",
+          "reference": "Curtain airbags, p. 103",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Santa Fe Hybrid Owner's Manual (MX5aHEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/MX5aHEV/2026/en_US",
+          "reference": "Curtain airbags, p. 115",
+          "accessedDate": "2026-12-10"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Hyundai Santa Fe Hybrid Owner's Manual (MX5aHEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/MX5aHEV/2027/en_US",
+          "reference": "Curtain airbags, p. 116",
+          "accessedDate": "2026-12-22"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference Guide: Santa Fe Hybrid / 2024+ (KMH-MX5HEV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://owners.hyundaiusa.com/content/dam/hyundai/us/myhyundai/manuals/erqrg/2024/santa-fe-hybrid/Santa-Fe-hev-erqrg.pdf",
+          "reference": "Accessing Vehicle, p. 1: drawing labels Airbag, Airbag Gas Inflators",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-10"
+  "lastReviewed": "2026-12-29"
 }
