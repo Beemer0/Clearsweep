@@ -237,12 +237,12 @@
         "side": "not_stated",
         "label": "High-voltage battery"
       },
-      "brief": "Fire recalls on some 2023-2025: until fixed, park outside, away from buildings.",
+      "brief": "Fire recalls on some 2023-2026. Until fixed, park 2023-2025s outside, away from buildings.",
       "summary": "Hyundai's emergency response guides say the high-voltage battery is located under the IONIQ 5 chassis, with orange cables running under the floor of the vehicle to the motor compartment. The 2026 manual refers to the lower part of the vehicle where the high-voltage battery is located.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "Fire risk (recalls 26V-432, certain 2023-2024; 25V-482, certain 2025). Until repaired, Hyundai says to park outdoors and away from structures and, for 26V-432, to limit charging to 80%. The guides say never to touch the chassis wires, cables, connectors or any electric components, and the manuals say not to touch the orange high-voltage wire. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "Fire risk (recalls 26V-432, certain 2023-2024; 25V-482, certain 2025; 26V-068, certain 2025-2026). Until repaired, Hyundai says to park cars under the first two outdoors and away from structures and, for 26V-432, to limit charging to 80%. The 26V-068 report gives no parking or charging advice. The guides say never to touch the chassis wires, cables, connectors or any electric components, and the manuals say not to touch the orange high-voltage wire. Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Treat the whole underbody as high voltage.",
@@ -305,6 +305,14 @@
           "publisher": "Hyundai Motor America",
           "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V482-0632.pdf",
           "reference": "2025 IONIQ 5 and fire risk, p. 1; outdoor parking advice, p. 3",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 26V068",
+          "publisher": "Hyundai Motor America",
+          "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V068-2387.pdf",
+          "reference": "Feb. 27, 2026 version: 2025-2026 IONIQ 5, p. 1; loose bus bar bolts and fire risk, p. 2; Park Outside box not ticked, p. 4",
           "accessedDate": "2026-12-29"
         }
       ],
