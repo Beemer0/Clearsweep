@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 3,
+  "id": "chrysler/300/2011-2023-lx",
+  "make": "chrysler",
+  "model": "300",
+  "generation": {
+    "label": "LX, 2011–2023 (new for 2011)",
+    "code": "LX",
+    "yearStart": 2011,
+    "yearEnd": 2023
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Chrysler Group LLC Form 10 registration statement (2011)",
+      "publisher": "Chrysler Group LLC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513153/000119312511047098/d1012g.htm",
+      "reference": "Production launch of the 2011 Chrysler 300 sedan; listed under New Vehicles in Production Launches in 2010",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Part 573 Safety Recall Report 14V-634",
+      "publisher": "Chrysler (FCA US LLC)",
+      "url": "https://static.nhtsa.gov/odi/rcl/2014/RCLRPT-14V634-1004.PDF",
+      "reference": "2011–2014 Chrysler 300, p. 1; LX platform, p. 3",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Collision Service Bulletin 31-001-24: Aluminum Body Panel Corrosion Repair",
+      "publisher": "FCA US LLC",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11005320-0001.pdf",
+      "reference": "Models: 2013–2023 (LX) Chrysler 300, p. 1",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Stellantis 2024 full year results news release",
+      "publisher": "Stellantis N.V.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "reference": "Chrysler 300 listed among discontinued models",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2011 300 Owner's Manual",
+      "publisher": "Chrysler Group LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/300/697.pdf",
+      "reference": "Cover: 2011 Owner's Manual, 300; 3.6L and 5.7L engines, Starting And Operating contents, p. 315",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Chrysler 300 Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2023/300/P5580851_23_LXLXC_OM_EN_USC_DIGITAL_V2.pdf",
+      "reference": "Cover: 2023 Chrysler 300 Owner's Manual; back cover code 23_LXLXC_OM_EN_USC; 3.6L, 5.7L and 6.4L engines, contents",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "c300-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
+      "brief": "Pull the release handle. Locked? Use the key fob's emergency key.",
+      "summary": "Glove compartment on the passenger side of the instrument panel, opened with its release handle. The 2011 manual says the key fob's emergency key is for locking it; the 2017 manual says for locking and unlocking it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment. The manuals say not to drill, cut or tamper with the knee bolsters in any way.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the release handle to open the compartment. If it is locked, it opens with the key fob's emergency key.",
+        "Light the compartment and look at its back wall and floor before reaching in.",
+        "Do not pry the instrument panel above the compartment: that is the passenger air bag area.",
+        "Close the compartment before the vehicle is driven."
+      ],
+      "normalIndicators": [
+        "Door opens and latches by hand"
+      ],
+      "anomalyIndicators": [
+        "Cut or re-glued compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chrysler 300 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2023/300/P5580851_23_LXLXC_OM_EN_USC_DIGITAL_V2.pdf",
+        "reference": "Storage: Glove Compartment, p. 50; Front Air Bags, p. 154; Knee Impact Bolsters, p. 155",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 300 Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/300/697.pdf",
+          "reference": "Key Fob (emergency key), p. 13; SRS – Air Bags, p. 56",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 300 Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/300/2026.pdf",
+          "reference": "Key Fob (emergency key), p. 10; Front Air Bags, p. 47; Storage: Glove Compartment, p. 189",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "c300-center-console",
+      "title": "Center console armrest storage and cubby bin",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Under the armrest, the upper tray slides to reach a larger space below.",
+      "summary": "Two storage compartments underneath the center console armrest: a removable upper tray that slides forward and rearward on rails, and a larger lower compartment with a 12V power outlet. A cubby bin with a push-push door is forward of the gear selector.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the armrest lid.",
+        "Slide the upper tray on its rails to reach the lower compartment; the tray is removable.",
+        "Light both compartments and look before reaching in.",
+        "Push the cubby bin door forward of the gear selector to open it; light it and look.",
+        "Close the lid before the vehicle is driven."
+      ],
+      "normalIndicators": [
+        "Upper tray slides freely on its rails"
+      ],
+      "anomalyIndicators": [
+        "Lower compartment floor higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chrysler 300 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2023/300/P5580851_23_LXLXC_OM_EN_USC_DIGITAL_V2.pdf",
+        "reference": "Storage: Cubby Bin, Console Features, pp. 50–51",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 300 Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/300/697.pdf",
+          "reference": "Storage: Console Features, p. 246",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 300 Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/300/2026.pdf",
+          "reference": "Storage: Console Features, pp. 189–190",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "c300-console-bin-park-release",
+      "title": "Console storage bin over the Manual Park Release",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Under the storage bin"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Bin over park release"
+      },
+      "brief": "Apply the parking brake, then lift out the console storage bin.",
+      "summary": "A removable storage bin in the center console. Taking it out gives access to the Manual Park Release lever in the console base.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual warns that activating the Manual Park Release lets the vehicle roll away unless it is secured by the parking brake or connected to a tow vehicle.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Make sure the parking brake is fully applied.",
+        "Lift out the console storage bin.",
+        "Light the space beneath and look before reaching in.",
+        "Do not touch the Manual Park Release lever or its tether strap.",
+        "Refit the bin."
+      ],
+      "normalIndicators": [
+        "Manual Park Release lever with its tether strap in the console base"
+      ],
+      "anomalyIndicators": [
+        "Bin that will not seat",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2017,
+          "end": 2023
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chrysler 300 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2023/300/P5580851_23_LXLXC_OM_EN_USC_DIGITAL_V2.pdf",
+        "reference": "In Case Of Emergency: Manual Park Release, p. 188",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 300 Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/300/2026.pdf",
+          "reference": "What To Do In Emergencies: Manual Park Release, pp. 392–393",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "c300-overhead-sunglasses-bin",
+      "title": "Overhead console sunglasses bin",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead console",
+        "Front of the console"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Sunglasses bin"
+      },
+      "brief": "Push the chrome pad on its door. Push again to close.",
+      "summary": "A compartment for a pair of sunglasses at the front of the overhead console, with a push/push door: push the chrome pad to open it and again to close it. The 2023 manual prints the same description without saying which console.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the chrome pad on the door to open the bin.",
+        "Light the bin and look before reaching in.",
+        "Push the chrome pad again to close it."
+      ],
+      "normalIndicators": [
+        "Door opens and closes with a push"
+      ],
+      "anomalyIndicators": [
+        "Door that will not close flush",
+        "Console trim loose, gapped or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chrysler 300 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2023/300/P5580851_23_LXLXC_OM_EN_USC_DIGITAL_V2.pdf",
+        "reference": "Sunglasses Bin Door, p. 51",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 300 Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/300/697.pdf",
+          "reference": "Overhead Console: Sunglass Bin Door, p. 222",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 300 Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/300/2026.pdf",
+          "reference": "Overhead Console: Sunglasses Bin Door, p. 172",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "c300-rear-armrest-storage",
+      "title": "Rear seat armrest storage",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Armrest"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Rear armrest storage"
+      },
+      "brief": "In the rear seat armrest. Lift the latch to open it.",
+      "summary": "A storage bin in the rear seat armrest, if equipped; lift the latch to open it. It is in the 2011 and 2017 manuals; the 2023 manual does not describe it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the latch on the armrest to open the compartment.",
+        "Light the bin and look before reaching in.",
+        "Check that the lid closes and latches."
+      ],
+      "normalIndicators": [
+        "Lid closes and latches"
+      ],
+      "anomalyIndicators": [
+        "Floor of the space higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2011,
+          "end": 2017
+        },
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 300 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/300/2026.pdf",
+        "reference": "Storage: Rear Seat Armrest Storage – If Equipped, p. 191",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 300 Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/300/697.pdf",
+          "reference": "Storage: Rear Seat Armrest Storage – If Equipped, p. 247",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "c300-rear-seatback-fold",
+      "title": "Rear seatback fold-down opening",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Behind the seatbacks"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Fold-down rear seatback"
+      },
+      "brief": "Pull the loop on the upper seatback, then fold it forward.",
+      "summary": "The rear seatbacks fold forward for more storage area. A loop on the upper seatback releases each one. The 2017 manual describes a 60/40 split seat that extends the load floor when folded.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2011 and 2017 manuals say to check that a raised seatback is latched by pulling strongly on its top.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the loop on the upper seatback and fold the seatback forward.",
+        "Light the space behind the seatbacks and look before reaching in.",
+        "Check the back of each seatback for fit and fasteners.",
+        "Raise each seatback and pull strongly on its top to confirm it has latched."
+      ],
+      "normalIndicators": [
+        "Each seatback latches firmly when raised"
+      ],
+      "anomalyIndicators": [
+        "Seatback that will not latch",
+        "Seatback rear panel loose or with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chrysler 300 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2023/300/P5580851_23_LXLXC_OM_EN_USC_DIGITAL_V2.pdf",
+        "reference": "Seats: Folding Rear Seat, p. 28",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 300 Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/300/697.pdf",
+          "reference": "Folding Rear Seat, p. 157",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 300 Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/300/2026.pdf",
+          "reference": "Folding Rear Seat, pp. 107–108; Cargo Area, p. 191",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "c300-trunk-underfloor",
+      "title": "Trunk under-floor: spare tire area and rear fuse center",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the access cover",
+        "Spare tire area"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
+      "brief": "Lift the trunk access cover with its pull strap.",
+      "summary": "The spare tire is stowed under an access cover in the trunk, with the jack beneath it. The fuel funnel is in the spare tire area, and a rear power distribution center (fuses and relays) is under the same panel. The 2023 manual also lists a tire service kit in the trunk.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that a loose tire or jack can be thrown forward in a collision or hard stop. The power distribution center is electrical equipment: leave its cover, fuses and relays in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk and lift the access cover with its pull strap.",
+        "Light the space and look before reaching in.",
+        "The jack is underneath the spare tire, held by its own fastener.",
+        "Look at the cover of the rear power distribution center; do not remove fuses or relays.",
+        "Restow the spare, jack and tools, then lower the cover."
+      ],
+      "normalIndicators": [
+        "Spare tire held by its fastener with the jack beneath it",
+        "Power distribution center cover fully latched"
+      ],
+      "anomalyIndicators": [
+        "Spare, jack or kit missing with the space filled",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chrysler 300 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2023/300/P5580851_23_LXLXC_OM_EN_USC_DIGITAL_V2.pdf",
+        "reference": "Refueling, p. 100; Jack Location/Spare Tire Stowage, pp. 173–174; Tire Service Kit Storage, p. 181; Rear Interior Fuses, p. 214",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 300 Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/300/697.pdf",
+          "reference": "Adding Fuel, p. 389; Jack Location/Spare Tire Stowage, p. 410; Rear Power Distribution Center, p. 470",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 300 Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/300/2026.pdf",
+          "reference": "Adding Fuel, p. 364; Jack Location/Spare Tire Stowage, pp. 381–382; Rear Power Distribution Center, p. 432",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "c300-trunk-battery",
+      "title": "12V battery under a trunk access cover",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Trunk",
+        "Access cover",
+        "12V battery"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "12V battery, trunk"
+      },
+      "brief": "Under an access cover. Leave it closed.",
+      "summary": "The battery is stored under an access cover in the trunk. The remote posts used for jump starting are in the engine compartment instead.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that batteries contain sulfuric acid and generate hydrogen gas, which is flammable and explosive: keep flames and sparks away. Look only.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the trunk and find the battery access cover.",
+        "Look only: do not open or force the cover.",
+        "Light the area around the cover and look for anything non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the access cover",
+        "Tool marks or fresh adhesive on the access cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chrysler 300 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2023/300/P5580851_23_LXLXC_OM_EN_USC_DIGITAL_V2.pdf",
+        "reference": "Preparations For Jump Start, pp. 185–186; battery location note, p. 200",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 300 Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/300/697.pdf",
+          "reference": "Preparations For Jump-Start, p. 419; Maintenance-Free Battery, p. 441",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 300 Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/300/2026.pdf",
+          "reference": "Preparations For Jump-Start, p. 388; Maintenance-Free Battery, p. 407",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "c300-fuel-door-release-cover",
+      "title": "Fuel door emergency release cover (trunk, left side)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Trunk",
+        "Left side inner trim panel",
+        "Access cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Fuel door release cover"
+      },
+      "brief": "In the trunk's left side panel. Take the cover off to see the release cable.",
+      "summary": "An access cover on the left side inner trim panel of the trunk hides the fuel filler door emergency release cable.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk and remove the access cover on the left side inner trim panel.",
+        "Light the opening and look before reaching in; leave the release cable in place.",
+        "Refit the access cover."
+      ],
+      "normalIndicators": [
+        "Release cable visible behind the access cover"
+      ],
+      "anomalyIndicators": [
+        "Access cover missing, loose or held with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chrysler 300 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2023/300/P5580851_23_LXLXC_OM_EN_USC_DIGITAL_V2.pdf",
+        "reference": "Emergency Fuel Filler Door Release, p. 100",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 300 Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/300/697.pdf",
+          "reference": "Emergency Fuel Filler Door Release, pp. 390–391",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 300 Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/300/2026.pdf",
+          "reference": "Emergency Fuel Filler Door Release, p. 365",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

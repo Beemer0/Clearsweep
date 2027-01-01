@@ -207,6 +207,8 @@ describe("queries that reach a vehicle page", () => {
     ["2019 jeep compass", "vehicle:jeep/compass/2017-present-mp"],
     ["challenger", "vehicle:dodge/challenger/2008-2023-lc-la"],
     ["2012 dodge challenger", "vehicle:dodge/challenger/2008-2023-lc-la"],
+    ["chrysler 300", "vehicle:chrysler/300/2011-2023-lx"],
+    ["2018 chrysler 300", "vehicle:chrysler/300/2011-2023-lx"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
@@ -225,7 +227,6 @@ describe("everyday queries", () => {
     ["kia sedona", "model:kia/sedona", "minivan"],
     ["nissan titan", "model:nissan/titan", "pickup"],
     ["subaru legacy", "model:subaru/legacy", "sedan"],
-    ["chrysler 300", "model:chrysler/300", "sedan"],
     ["chevy cruze", "model:chevrolet/cruze", "sedan"],
     ["nissan versa", "model:nissan/versa", "sedan"],
     ["kia soul", "model:kia/soul", "suv"],
