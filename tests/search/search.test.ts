@@ -241,6 +241,8 @@ describe("queries that reach a vehicle page", () => {
     ["2016 silverado", "vehicle:chevrolet/silverado/2014-2018-my2014"],
     ["2018 chevy silverado 1500", "vehicle:chevrolet/silverado/2014-2018-my2014"],
     ["2014 gmc sierra", "vehicle:gmc/sierra-1500/2014-2018-my2014"],
+    ["impala", "vehicle:chevrolet/impala/2014-2020-my2014"],
+    ["2017 chevy impala", "vehicle:chevrolet/impala/2014-2020-my2014"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
@@ -251,7 +253,6 @@ describe("everyday queries", () => {
     ["2019 elantra", "model:hyundai/elantra", "sedan"],
     ["promaster city", "model:ram/promaster-city", "cargo_van"],
     // Discontinued models still common on the road.
-    ["impala", "model:chevrolet/impala", "sedan"],
     ["crown vic", "model:ford/crown-victoria", "sedan"],
     ["ford taurus", "model:ford/taurus", "sedan"],
     ["kia sedona", "model:kia/sedona", "minivan"],

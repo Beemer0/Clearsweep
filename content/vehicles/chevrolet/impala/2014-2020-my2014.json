@@ -1,0 +1,826 @@
+{
+  "schemaVersion": 3,
+  "id": "chevrolet/impala/2014-2020-my2014",
+  "make": "chevrolet",
+  "model": "impala",
+  "generation": {
+    "label": "10th generation, 2014–2020 (not the Impala Limited); gas, and eAssist in 2014",
+    "yearStart": 2014,
+    "yearEnd": 2020
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_service_manual",
+      "title": "PI0915: Chevrolet Impala New Model Features and Service Guide",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10071562-5448.pdf",
+      "reference": "Feb. 2013, p. 1: completely redesigned 2014 Impala, all new 10th generation, Epsilon II platform; eAssist, 2.5L and 3.6L engines; eAssist described as Hybrid Propulsion-Electric, p. 2",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Service Bulletin 20-NA-157: Transport Mode On Message Displayed",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10180315-9999.pdf",
+      "reference": "Aug. 2020, p. 1: model table lists Impala 2014–2020 in a bulletin that runs to model year 2021",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Service Bulletin 21-NA-147: Fluid in Spark Plug Tubes",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10247524-0001.pdf",
+      "reference": "Dec. 2023 revision, p. 1: Impala ends at model year 2020 while other models run to 2024",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2014 Chevrolet Impala Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14impala3rdPrint-3569735199955275459.pdf",
+      "reference": "U.S. and Canada edition (Introduction, p. iii); eAssist high voltage battery, p. 10-27",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Chevrolet Impala Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CHEV_Impala_OM_en_US_U_84660601B_2019NOV19_2P.pdf",
+      "reference": "U.S. and Canada edition (Introduction, p. 2); 12-volt battery only, p. 216",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "imp-radio-display-storage",
+      "title": "Storage behind the radio display",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Behind the radio display"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Behind the radio display"
+      },
+      "brief": "Press and hold the storage button to open. Press and hold it again to close.",
+      "summary": "If equipped, there is storage behind the radio with a USB port inside. Pressing and holding the storage button opens it, and pressing and holding it again closes it. It cannot be opened while valet mode is on. GM's 2014 launch bulletin describes it as concealed, lit storage behind the 8-inch motorized touch-screen.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press and hold the storage button to open the display.",
+        "Look into the lit space before reaching in.",
+        "Press and hold the button again to close it. Do not move the display by hand."
+      ],
+      "normalIndicators": [
+        "Display opens and closes on its button"
+      ],
+      "anomalyIndicators": [
+        "Display that does not open on its button with valet mode off",
+        "Fresh adhesive, tape or non-factory fasteners behind the display"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Impala Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14impala3rdPrint-3569735199955275459.pdf",
+        "reference": "Instrument Panel Storage, pp. 4-1 to 4-2",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17impala2ndPrint.pdf",
+          "reference": "Instrument Panel Storage, pp. 100–101",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CHEV_Impala_OM_en_US_U_84660601B_2019NOV19_2P.pdf",
+          "reference": "Instrument Panel Storage, pp. 84–85",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "PI0915: Chevrolet Impala New Model Features and Service Guide",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10071562-5448.pdf",
+          "reference": "Vehicle Overview, p. 1; Uplevel Radio Features, p. 6",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "imp-driver-dash-bin",
+      "title": "Driver side dash bin, with the fuse block behind it",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side",
+        "Storage bin",
+        "Fuse block"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Dash bin, fuse block"
+      },
+      "brief": "Push on the cover and release to open. The fuse block is behind it.",
+      "summary": "The instrument panel fuse block is in the instrument panel on the driver side. Some vehicles have a storage bin in front of it: push on its cover and release to open. To reach the fuses, the bin is unlatched at its top edge, released at its sides and left hanging. Without the bin, a clipped cover comes off from its lower edge.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The driver knee airbag is below the steering column. Do not pry or probe the panel around it. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push on the cover and release it to open the bin.",
+        "Light the bin and look before reaching in.",
+        "To see behind it, push forward on its top edge, press in its sides and let it hang.",
+        "Look only: do not reach in among the fuses and wires.",
+        "Swing the bin up and push it in until it closes."
+      ],
+      "normalIndicators": [
+        "Bin or cover sits flush and latches"
+      ],
+      "anomalyIndicators": [
+        "Loose bin, broken clips or tool marks",
+        "Items or non-factory wiring around the fuse block"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Storage bin if equipped; fuse block on all"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Impala Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14impala3rdPrint-3569735199955275459.pdf",
+        "reference": "Instrument Panel Storage, p. 4-1; Instrument Panel Fuse Block, p. 10-40; Where Are the Airbags?, p. 3-23",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17impala2ndPrint.pdf",
+          "reference": "Instrument Panel Storage, p. 100; Instrument Panel Fuse Block, pp. 281–282; Where Are the Airbags?, p. 72",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CHEV_Impala_OM_en_US_U_84660601B_2019NOV19_2P.pdf",
+          "reference": "Instrument Panel Storage, p. 84; Instrument Panel Fuse Block, pp. 229–230; Where Are the Airbags?, p. 53",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "imp-glove-box",
+      "title": "Glove box (passenger knee airbag below it)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle up.",
+      "summary": "The glove box opens by pulling the handle up. The manuals place the front outboard passenger knee airbag below the glove box and the passenger frontal airbag in the passenger side instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger knee airbag is below the glove box and the frontal airbag is in the passenger side instrument panel. Do not pry or probe the panel around or below the glove box. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle up to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry or probe the panel around or below the glove box."
+      ],
+      "normalIndicators": [
+        "Door opens on its handle and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Tool marks on the panel below the glove box"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Impala Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14impala3rdPrint-3569735199955275459.pdf",
+        "reference": "Glove Box, p. 4-2; Where Are the Airbags?, pp. 3-22 to 3-23",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17impala2ndPrint.pdf",
+          "reference": "Glove Box, p. 101; Where Are the Airbags?, pp. 71–72",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CHEV_Impala_OM_en_US_U_84660601B_2019NOV19_2P.pdf",
+          "reference": "Glove Box, p. 85; Where Are the Airbags?, p. 53",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "imp-console-front-bin",
+      "title": "Covered bin at the front of the center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Covered bin at the front"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Front console bin"
+      },
+      "brief": "Push the cover down and release. Push it again and release to close.",
+      "summary": "The center console has a covered storage space that opens by pushing the cover down and releasing it. The 2014 and 2017 manuals put an accessory power outlet inside. The 2020 manual puts a wireless charger there, if equipped.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the cover down and release it.",
+        "Light the space and look before reaching in.",
+        "Push the cover again and release it to close."
+      ],
+      "normalIndicators": [
+        "Cover opens and closes on a push"
+      ],
+      "anomalyIndicators": [
+        "Cover that sticks or sits unevenly",
+        "Fresh adhesive, tape or non-factory fasteners inside"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Impala Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14impala3rdPrint-3569735199955275459.pdf",
+        "reference": "Center Console Storage, p. 4-2",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17impala2ndPrint.pdf",
+          "reference": "Center Console Storage, p. 101",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CHEV_Impala_OM_en_US_U_84660601B_2019NOV19_2P.pdf",
+          "reference": "Center Console Storage, p. 85",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "imp-center-console",
+      "title": "Center console bin under the armrest",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Bin under the armrest"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Press the button and lift. A removable tray sits on top of the bin.",
+      "summary": "Pressing the button and lifting opens the center console. A removable tray sits at the top, with an auxiliary input jack, USB port and power outlet inside. The rear of the console has its own storage area.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button and lift the armrest.",
+        "Lift out the removable tray.",
+        "Light the bin and look before reaching in.",
+        "Check the storage area at the rear of the console the same way."
+      ],
+      "normalIndicators": [
+        "Tray lifts out and drops back in place"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Impala Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14impala3rdPrint-3569735199955275459.pdf",
+        "reference": "Center Console Storage, p. 4-3",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17impala2ndPrint.pdf",
+          "reference": "Center Console Storage, p. 102",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CHEV_Impala_OM_en_US_U_84660601B_2019NOV19_2P.pdf",
+          "reference": "Center Console Storage, p. 86",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "PI0915: Chevrolet Impala New Model Features and Service Guide",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10071562-5448.pdf",
+          "reference": "USB Ports / SD Card Port, p. 9",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "imp-front-door-umbrella",
+      "title": "Umbrella storage in the front doors",
+      "zone": "doors_pillars_rockers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front doors",
+        "Driver and passenger doors",
+        "Umbrella opening"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "side": "both",
+        "label": "Umbrella slot, front doors"
+      },
+      "brief": "An opening in the driver and passenger doors that takes an umbrella.",
+      "summary": "The driver and passenger front doors each have an opening that an umbrella slides into.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find the umbrella opening in the front door.",
+        "Light it along its length and look before reaching in.",
+        "Check the other front door the same way."
+      ],
+      "normalIndicators": [
+        "Open, empty channel in the door trim"
+      ],
+      "anomalyIndicators": [
+        "Something wedged deep in the opening",
+        "Cut or re-glued door trim around the opening"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Impala Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14impala3rdPrint-3569735199955275459.pdf",
+        "reference": "Umbrella Storage, p. 4-3",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17impala2ndPrint.pdf",
+          "reference": "Umbrella Storage, p. 102",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CHEV_Impala_OM_en_US_U_84660601B_2019NOV19_2P.pdf",
+          "reference": "Umbrella Storage, p. 86",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "PI0915: Chevrolet Impala New Model Features and Service Guide",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10071562-5448.pdf",
+          "reference": "Vehicle Overview, p. 2: umbrella storage in the front doors",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "imp-trunk-floor-spare",
+      "title": "Under the trunk floor: small storage, spare tire, jack and tools",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the load floor",
+        "Spare tire and tools"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
+      "brief": "Pull the load floor handle. The jack and tools are below the spare tire.",
+      "summary": "There is storage for small items under the trunk load floor; pulling the load floor handle opens it. The spare tire is there under its cover, held by a retainer nut, with the jack and tools in a container below it. On 2014 eAssist models the manual tilts the spare tire out at an angle to clear the mounting stud and battery.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "2014 eAssist models also have a high voltage battery that GM leaves to trained technicians. Do not touch battery parts or orange cables. Follow the OEM emergency response guide; if unknown, treat the system as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk and pull the load floor handle.",
+        "Light the space and look before reaching in.",
+        "Take off the spare tire cover and check how the spare sits on its retainer nut.",
+        "Check the jack and tool container below the spare.",
+        "Put everything back and secure the load floor handle."
+      ],
+      "normalIndicators": [
+        "Spare tire on its retainer nut, tools in their container"
+      ],
+      "anomalyIndicators": [
+        "Tools missing with the space filled",
+        "Packages, tape or non-factory fasteners in the well"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Impala Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14impala3rdPrint-3569735199955275459.pdf",
+        "reference": "Cargo Management System, p. 4-3; Removing the Spare Tire and Tools, p. 10-65; Battery, p. 10-27; Engine Compartment Overview, p. 10-7",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17impala2ndPrint.pdf",
+          "reference": "Cargo Management System, p. 102; Removing the Spare Tire and Tools, p. 305",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CHEV_Impala_OM_en_US_U_84660601B_2019NOV19_2P.pdf",
+          "reference": "Cargo Management System, p. 86; Removing the Spare Tire and Tools, pp. 253–254",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "imp-trunk-auxiliary-battery",
+      "title": "Auxiliary battery behind a trunk access panel",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Trunk",
+        "Left rear",
+        "Behind the access panel"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Battery panel, trunk"
+      },
+      "brief": "Access panel in the left rear of the trunk, with a second battery behind it.",
+      "summary": "With the 2.5L engine and its stop/start system, a second, auxiliary battery sits behind the access panel in the left rear of the trunk. It manages the stop/start auxiliary loads. The main 12-volt battery is under the hood.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Find the access panel in the left rear of the trunk.",
+        "Check its edges for marks before opening it.",
+        "Light the space and look. Do not touch the battery posts or cables.",
+        "Refit the panel so it sits flush."
+      ],
+      "normalIndicators": [
+        "Panel sits flush over the auxiliary battery"
+      ],
+      "anomalyIndicators": [
+        "Tool marks or broken clips on the panel",
+        "Items or non-factory wiring beside the battery"
+      ],
+      "tools": [
+        "flashlight",
+        "trim_panel_tool"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2015,
+          "end": 2019
+        },
+        "trimNote": "2.5L engine with stop/start"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 Chevrolet Impala Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2015/2k15impala2ndPrint.pdf",
+        "reference": "Battery: Stop/Start System, p. 10-22",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17impala2ndPrint.pdf",
+          "reference": "Battery - North America: Stop/Start System, p. 269",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Chevrolet Impala Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Impala_OM_en_US_U_84136724C_2019MAY10_3P.pdf",
+          "reference": "Battery - North America: Stop/Start System, p. 241",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "imp-eassist-battery-intake",
+      "title": "eAssist high voltage battery: air intake behind the rear seat",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Behind the rear seat",
+        "Air intake on the filler panel"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Hybrid battery air intake"
+      },
+      "brief": "Look-only: air intake for the high voltage battery, on the panel behind the rear seat.",
+      "summary": "2014 eAssist models have a high voltage battery as well as the 12-volt one. It is cooled by air from the cabin, through an intake on the filler panel behind the rear seat. GM says not to cover the intake.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "GM says only a trained service technician with the proper knowledge and tools should inspect, test or replace the high voltage battery. Follow the OEM emergency response guide; if unknown, treat the system as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the intake grille behind the rear seat with a light. Do not remove it.",
+        "Check that nothing covers or blocks it.",
+        "Do not put tools, probes or hands into the intake."
+      ],
+      "normalIndicators": [
+        "Grille in place, flush and uncovered"
+      ],
+      "anomalyIndicators": [
+        "Grille loose, cut or covered",
+        "Objects visible behind the grille"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2014,
+          "end": 2014
+        },
+        "trimNote": "eAssist models"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Impala Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14impala3rdPrint-3569735199955275459.pdf",
+        "reference": "Battery, p. 10-27; Doing Your Own Service Work: eAssist Vehicles Only, p. 10-3",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "PI0915: Chevrolet Impala New Model Features and Service Guide",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10071562-5448.pdf",
+          "reference": "Hybrid Propulsion-Electric eAssist engine (RPO HP6), pp. 2 and 7",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "imp-eassist-orange-cable",
+      "title": "eAssist high voltage cable under the hood",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Orange high voltage cable"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Orange high-voltage cable"
+      },
+      "brief": "Look-only: the orange cable in the engine compartment is high voltage.",
+      "summary": "On the 2014 2.4L eAssist engine, the manual's engine compartment overview marks an orange high voltage cable.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "GM says never to do your own service on eAssist components. Do not touch, move or probe the orange cable. Follow the OEM emergency response guide; if unknown, treat the system as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the hood open, find the orange cable by sight.",
+        "Look along it with a light. Do not touch or move it."
+      ],
+      "normalIndicators": [
+        "Orange cable in its factory routing"
+      ],
+      "anomalyIndicators": [
+        "Cut, taped or re-routed orange cable",
+        "Objects resting on or tied to the cable"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2014,
+          "end": 2014
+        },
+        "trimNote": "2.4L eAssist engine"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Impala Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14impala3rdPrint-3569735199955275459.pdf",
+        "reference": "Engine Compartment Overview (2.4L L4 Engine), pp. 10-6 to 10-7; Doing Your Own Service Work: eAssist Vehicles Only, p. 10-3",
+        "accessedDate": "2026-12-31"
+      },
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "imp-cng-shutoff-valve",
+      "title": "Natural gas shutoff valve and filter under the rear (Bi-Fuel)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Driver side",
+        "In front of the rear tire"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "driver",
+        "label": "Natural gas valve"
+      },
+      "brief": "Look-only: driver side, in front of the rear tire. A label on the outside marks it.",
+      "summary": "Bi-Fuel models run on gasoline and compressed natural gas (CNG). The manual CNG shutoff valve is on the driver side in front of the rear tire, and a label on the outside of the vehicle is near it. The high pressure CNG fuel filter is under the rear of the vehicle.",
+      "safetyHazards": [
+        "fuel_lines"
+      ],
+      "safetyNote": "CNG is stored under high pressure and is flammable and highly explosive. GM says never to service the CNG system yourself and not to modify, tamper with or perforate the CNG tank shield. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Find the label on the outside of the vehicle, on the driver side.",
+        "From outside, look under the vehicle in front of the rear tire with a light and mirror.",
+        "Do not touch the valve, lines, filter or tank shield. If you smell gas or hear a hiss, stop and follow the OEM emergency response guide."
+      ],
+      "normalIndicators": [
+        "Label present, valve and lines undisturbed"
+      ],
+      "anomalyIndicators": [
+        "Missing label",
+        "Cut, bent or non-factory lines or brackets"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2015,
+          "end": 2016
+        },
+        "trimNote": "Bi-Fuel (gasoline/CNG) models"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 Chevrolet Impala Bi-Fuel (Gasoline/CNG) Supplement",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2015/2k15impalabifuel2ndPrint.pdf",
+        "reference": "Manual Shutoff Valve and High Pressure CNG Fuel Filter, p. 10-3; Doing Your Own Service Work, p. 10-1; Fuel System Components, p. 10-2; Fuel, p. 9-3; Filling the Tank (CNG), p. 9-4",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Chevrolet Impala Bi-Fuel (Gasoline/CNG) Supplemental Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16impalabifuel1stPrint.pdf",
+          "reference": "Manual Shutoff Valve and High Pressure CNG Fuel Filter, p. 18",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
