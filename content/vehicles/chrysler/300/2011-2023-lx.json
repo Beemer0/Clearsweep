@@ -658,7 +658,78 @@
         }
       ],
       "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "c300-side-curtain-airbags",
+      "title": "Side curtain airbags above the side windows (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Left and right sides",
+        "Above the side windows"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Side curtain airbags"
+      },
+      "brief": "Above the side windows, left and right. Recall: some 2018-2021 can burst.",
+      "summary": "The manuals place the side curtain airbags above the side windows. The recall report covers the right and left side curtain airbags of certain 2018-2021 cars.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Burst risk (recall 24V-198, certain 2018-2021): moisture that got into an inflator during manufacturing can corrode it until it ruptures and throws material into the cabin. The repair replaces both side curtain airbags. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner edge above the side windows on both sides with a light.",
+        "Compare the fit of the trim from side to side. Do not pull or probe it.",
+        "If trim is loose or damaged, treat the airbags as live and follow the OEM emergency response guide."
+      ],
+      "anomalyIndicators": [
+        "Headliner damaged from inside above the side windows",
+        "Headliner edge loose, cut or refitted on one side"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Chrysler 300 Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2023/300/P5580851_23_LXLXC_OM_EN_USC_DIGITAL_V2.pdf",
+        "reference": "Supplemental Side Air Bag Inflatable Curtains (SABICs), p. 156",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 300 Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2011/300/697.pdf",
+          "reference": "Side curtain air bags (SABIC), p. 57",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 300 Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2017/300/2026.pdf",
+          "reference": "Side curtain air bags (SABICs), p. 51",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 24V-198",
+          "publisher": "Chrysler (FCA US, LLC)",
+          "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V198-2281.PDF",
+          "reference": "2018-2021 Chrysler 300, p. 1; rupture, right and left side, pp. 2-3; cause, p. 3; repair, p. 4",
+          "accessedDate": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     }
   ],
-  "lastReviewed": "2026-12-31"
+  "lastReviewed": "2027-01-01"
 }
