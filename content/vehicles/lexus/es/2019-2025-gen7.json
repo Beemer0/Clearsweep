@@ -1,0 +1,894 @@
+{
+  "schemaVersion": 3,
+  "id": "lexus/es/2019-2025-gen7",
+  "make": "lexus",
+  "model": "es",
+  "generation": {
+    "label": "7th generation, 2019–2025",
+    "yearStart": 2019,
+    "yearEnd": 2025
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Pricing and EPA Mileage Figures Announced for All-New Seventh Generation Lexus ES Sedan",
+      "publisher": "Lexus (Toyota Motor North America)",
+      "url": "https://pressroom.lexus.com/pricing-epa-mileage-figures-announced-for-all-new-seventh-generation-lexus-es-sedan/",
+      "reference": "July 27, 2018: seventh generation, the all-new 2019 ES; ES 350 and ES 300h hybrid",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "A New Level of Performance and Sophistication - The Next Generation Lexus ES",
+      "publisher": "Lexus (Toyota Motor North America)",
+      "url": "https://pressroom.lexus.com/new-level-perfor-sophistication-next-generation-lexus-es/",
+      "reference": "June 7, 2018: the next-generation ES; hybrid battery moved under the back seat",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Back in Black: Lexus ES Black Line Special Edition Returns for 2025",
+      "publisher": "Lexus (Toyota Motor North America)",
+      "url": "https://pressroom.lexus.com/back-in-black-lexus-es-black-line-special-edition-returns-for-2025/",
+      "reference": "June 26, 2024: the 2025 ES; gas engines and a hybrid",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Reimagining the Luxury Sedan: The All-New 2026 Lexus ES",
+      "publisher": "Lexus (Toyota Motor North America)",
+      "url": "https://pressroom.lexus.com/reimagining-the-luxury-sedan-the-all-new-2026-lexus-es/",
+      "reference": "Apr. 2025: the all-new 2026 ES is the eighth generation",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "es7-trunk-underfloor",
+      "title": "Under the trunk mat: spare tire, jack and tools",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the luggage mat",
+        "Spare tire, jack and tools"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk mat"
+      },
+      "brief": "Pull the lever to lift the luggage mat. A center fastener holds the spare.",
+      "summary": "The 2022 ES 300h and 2025 ES 250/ES 350 manuals lift the luggage mat by its lever to reach the jack, and remove an auxiliary box to reach the spare tire, which a center fastener secures. The jack handle and wheel nut wrench are in the same drawing. If equipped, a wheel lock key is kept in the tray inside the luggage compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn not to catch fingers between the spare tire and the body when storing the spare.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk and pull the lever upward to lift the luggage mat.",
+        "Light the space and look before reaching in; check the jack, jack handle and wheel nut wrench.",
+        "Take out the auxiliary box to see the spare tire.",
+        "To look under the spare, loosen its center fastener and lift the tire out.",
+        "Put everything back and check that the mat sits flat."
+      ],
+      "normalIndicators": [
+        "Spare tire held by its center fastener",
+        "Jack, jack handle and wheel nut wrench present"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2025 ES250, ES350 Owner's Manual (OM06308U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06308U/pdf/OM06308U.pdf",
+        "reference": "Luggage mat, p. 271; Location of the spare tire, jack and tools, pp. 362–363; wheel lock key, Taking out the jack, p. 364; Taking out the spare tire, p. 365",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 ES300h Owner's Manual (OM06218U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06218U/pdf/OM06218U.pdf",
+          "reference": "Luggage mat, p. 288; Location of the spare tire, jack and tools, p. 380; wheel lock key, Taking out the jack, p. 381; Taking out the spare tire, p. 382",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "es7-trunk-storage-extension",
+      "title": "Trunk storage extension behind the rear armrest",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Fold-down armrest",
+        "Armrest door to the trunk"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Armrest door to trunk"
+      },
+      "brief": "Fold down the rear armrest, then open the door behind it. It can be locked.",
+      "summary": "For long objects, the manuals fold down the rear armrest and open a door into the trunk. The armrest door locks and unlocks with the mechanical key. The facts come from the 2022 ES 300h and 2025 ES 250/ES 350 manuals.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Fold down the rear armrest.",
+        "Unlock the armrest door with the mechanical key if needed, then fold down its handle and open it.",
+        "Light the opening and look into the trunk before reaching through.",
+        "Close the armrest door; the manuals say to keep it closed when not in use."
+      ],
+      "anomalyIndicators": [
+        "Opening blocked by a panel or added material",
+        "Door, frame or edges cut, re-glued or tool-marked"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2025 ES250, ES350 Owner's Manual (OM06308U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06308U/pdf/OM06308U.pdf",
+        "reference": "Trunk storage extension, p. 283",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 ES300h Owner's Manual (OM06218U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06218U/pdf/OM06218U.pdf",
+          "reference": "Trunk storage extension, p. 297",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "es7-console-box",
+      "title": "Console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console box"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
+      "brief": "Press a button to open it. It opens from either side.",
+      "summary": "The console box opens with a button, from either side. The manuals say not to force it further in the direction it was opened. The facts come from the 2022 ES 300h and 2025 ES 250/ES 350 manuals.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press a button to open the console box.",
+        "Light the box and look at its floor and walls before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2025 ES250, ES350 Owner's Manual (OM06308U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06308U/pdf/OM06308U.pdf",
+        "reference": "Console box, p. 269",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 ES300h Owner's Manual (OM06218U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06218U/pdf/OM06218U.pdf",
+          "reference": "Console box, p. 286",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "es7-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "Press the opener. Locked? Use the mechanical key.",
+      "summary": "The glove box opens with its opener and locks with the mechanical key. The manuals list the trunk opener main switch with it. The facts come from the 2022 ES 300h and 2025 ES 250/ES 350 manuals.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list a front passenger airbag and a front passenger knee airbag, and say not to attach anything to or lean anything against the dashboard or the lower portion of the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock with the mechanical key if needed, then press the opener.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2025 ES250, ES350 Owner's Manual (OM06308U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06308U/pdf/OM06308U.pdf",
+        "reference": "Glove box, p. 269; SRS airbags, p. 30; SRS airbag precautions, p. 36",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 ES300h Owner's Manual (OM06218U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06218U/pdf/OM06218U.pdf",
+          "reference": "Glove box, p. 286; SRS airbags, p. 28; SRS airbag precautions, p. 35",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "es7-knee-airbags",
+      "title": "Lower instrument panel: driver and front passenger knee airbags (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Lower portion, driver and front passenger sides",
+        "Knee airbags"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "both",
+        "label": "Knee airbags"
+      },
+      "brief": "Knee airbags for both the driver and the front passenger.",
+      "summary": "The manuals list SRS knee airbags that help protect the driver and the front passenger. They say not to attach anything to the lower portion of the instrument panel, and to remove any vinyl cover over the area where a knee airbag deploys. The facts come from the 2022 ES 300h and 2025 ES 250/ES 350 manuals.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry, strike or probe the lower instrument panel. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the lower instrument panel from both front footwells.",
+        "Look for anything attached to it, and for covers over it.",
+        "Compare panel gaps and fasteners from side to side. Do not pry or probe."
+      ],
+      "anomalyIndicators": [
+        "Objects, covers or brackets attached to the lower panel",
+        "Panel loose, gapped, cracked or tool-marked"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2025 ES250, ES350 Owner's Manual (OM06308U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06308U/pdf/OM06308U.pdf",
+        "reference": "SRS airbags, pp. 30–31; SRS airbag precautions, pp. 36–37",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 ES300h Owner's Manual (OM06218U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06218U/pdf/OM06218U.pdf",
+          "reference": "SRS airbags, pp. 28–29; SRS airbag precautions, p. 35",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "es7-cabin-air-filter",
+      "title": "Air conditioning filter reached through the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Through the open glove box",
+        "Panel and filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Air filter, glove box"
+      },
+      "brief": "Open the glove box and remove the panel. The filter cover is behind it.",
+      "summary": "The manuals reach the air conditioning filter by opening the glove box, removing a panel, then unlocking and removing the filter cover. The filter sits in a case. The facts come from the 2022 ES 300h and 2025 ES 250/ES 350 manuals.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals list front passenger and knee airbags. Do not probe upward or move wiring behind the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Empty the glove box and open it.",
+        "Remove the panel the manual shows.",
+        "Light the opening and look before reaching in. Do not touch wiring.",
+        "Unlock and remove the filter cover to see the filter case, without forcing its claws.",
+        "Refit the cover and the panel."
+      ],
+      "normalIndicators": [
+        "Filter cover held by its claws"
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing, loose or tool-marked",
+        "Objects in the filter housing or behind the panel"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2025 ES250, ES350 Owner's Manual (OM06308U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06308U/pdf/OM06308U.pdf",
+        "reference": "Air conditioning filter, p. 328; SRS airbags, p. 30",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 ES300h Owner's Manual (OM06218U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06218U/pdf/OM06218U.pdf",
+          "reference": "Air conditioning filter, pp. 342–343; SRS airbags, p. 28",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "es7-seats-side-airbags",
+      "title": "Front seats and rear outer seats: side airbags (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats and rear outer seats",
+        "Both sides"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "rear_seat",
+        "side": "both",
+        "label": "Side airbags, seats"
+      },
+      "brief": "Side airbags for the front seats and the rear outer seats.",
+      "summary": "The manuals list SRS front side airbags for the front seat occupants and SRS rear side airbags for the rear outer seats. They also say not to place anything under the front seats, where objects may become jammed in the seat tracks. The facts come from the 2022 ES 300h and 2025 ES 250/ES 350 manuals.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to use seat accessories that cover the parts where the side airbags inflate, and not to strike the area of the airbag components. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the front seats and the rear outer seats with a light.",
+        "Look under the front seats from the footwells without reaching in: the manuals say to place nothing there.",
+        "Do not strike, probe or open the seat covers."
+      ],
+      "normalIndicators": [
+        "Nothing under the front seats; no accessory over an airbag area"
+      ],
+      "anomalyIndicators": [
+        "Seat surface cut, cracked or re-stitched",
+        "Objects placed under the front seats"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2025 ES250, ES350 Owner's Manual (OM06308U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06308U/pdf/OM06308U.pdf",
+        "reference": "Correct driving posture, p. 25; SRS airbags, p. 30; SRS airbag precautions, p. 37",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 ES300h Owner's Manual (OM06218U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06218U/pdf/OM06218U.pdf",
+          "reference": "Correct driving posture, p. 23; SRS airbags, p. 28; SRS airbag precautions, p. 35",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "es7-srs-doors-pillars",
+      "title": "Doors, pillars and roof side rails: curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails",
+        "Both sides"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags, pillars"
+      },
+      "brief": "Look along the pillars, roof side rails and door trim.",
+      "summary": "The manuals list SRS curtain shield airbags for the outer seats. They say not to attach anything to areas such as a door, a front or rear pillar, the roof side rail or an assist grip, and to have damaged or cracked pillar garnishes replaced by a Lexus dealer. The facts come from the 2022 ES 300h and 2025 ES 250/ES 350 manuals.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry door trim, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side rails and door trim on both sides with a light.",
+        "Check for anything attached to these areas or the assist grips.",
+        "Note any damaged or cracked garnish.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Garnishes even, undamaged and fully clipped"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or grips",
+        "Cracked, gapped or re-glued garnishes"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2025 ES250, ES350 Owner's Manual (OM06308U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06308U/pdf/OM06308U.pdf",
+        "reference": "SRS airbags, pp. 30–31; SRS airbag precautions, p. 37",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 ES300h Owner's Manual (OM06218U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06218U/pdf/OM06218U.pdf",
+          "reference": "SRS airbags, p. 29; SRS airbag precautions, p. 35",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "es7-gas-engine-battery",
+      "title": "Battery and fuse boxes in the engine compartment (gas, look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Engine compartment",
+        "Battery and fuse boxes"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse boxes"
+      },
+      "brief": "Gas models: under the hood. The engine compartment drawing labels both.",
+      "summary": "The 2025 ES 250/ES 350 manual's engine compartment drawings label the battery and the fuse boxes for both engines.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manual says not to touch the engine, radiator or exhaust manifold right after driving, as they may be hot, and that battery fumes are flammable.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the hood with the engine off and cool.",
+        "Find the battery and the fuse boxes with a light and look at the gaps around them.",
+        "Look only: leave the fuse box covers, the battery and its cables in place."
+      ],
+      "anomalyIndicators": [
+        "Fuse box cover loose or not latched",
+        "Added cables or devices at the battery"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2025,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2025 ES250, ES350 Owner's Manual (OM06308U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06308U/pdf/OM06308U.pdf",
+        "reference": "Working on the engine compartment, p. 306; Engine compartment components: 2GR-FKS engine, p. 309; A25A-FKS engine, p. 310",
+        "accessedDate": "2026-12-31"
+      },
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "es7-hv-battery-rear-seat",
+      "title": "Under the rear seat: hybrid battery (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Beneath the rear seat"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "The hybrid battery is beneath the rear seat.",
+      "summary": "On the ES 300h the hybrid battery (traction battery) is beneath the rear seat; Lexus's 2018 release says it was moved there from the trunk. Lexus says the same of the 2025 model. It is part of the high-voltage system.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The 2022 manual gives the system as about 650 V at maximum and says never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the space beneath the rear seat of every ES 300h as high voltage.",
+        "Light the rear footwells and seat edges and inspect by looking only.",
+        "Do not lift, pry or probe beneath the rear seat, and do not touch orange cables or connectors.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Seat base loose, uneven or with tool marks",
+        "Added wiring at the edges of the rear seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2019,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "A New Level of Performance and Sophistication - The Next Generation Lexus ES",
+        "publisher": "Lexus (Toyota Motor North America)",
+        "url": "https://pressroom.lexus.com/new-level-perfor-sophistication-next-generation-lexus-es/",
+        "reference": "Hybrid battery moved from the trunk to underneath the back seat",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Lexus 2022 ES300h Owner's Manual (OM06218U)",
+          "publisher": "Lexus",
+          "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06218U/pdf/OM06218U.pdf",
+          "reference": "Hybrid system precautions, pp. 62–63",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Back in Black: Lexus ES Black Line Special Edition Returns for 2025",
+          "publisher": "Lexus (Toyota Motor North America)",
+          "url": "https://pressroom.lexus.com/back-in-black-lexus-es-black-line-special-edition-returns-for-2025/",
+          "reference": "2025 ES 300h: lithium-ion battery underneath the back seat",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "ES300h Emergency Response Quick Reference, MY 2019-",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/L-ERG-032-D/pdf/L-ERG-032-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2019-): High Voltage Battery at the rear seat",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "es7-hybrid-battery-air-intake",
+      "title": "Hybrid battery air intake vent, right side under the rear seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Under the rear seat, right side",
+        "Hybrid battery air intake vent"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "passenger",
+        "label": "HV battery air intake"
+      },
+      "brief": "Vent under the right side of the rear seat. It cools the hybrid battery.",
+      "summary": "The 2022 ES 300h manual puts an air intake vent under the rear seat, on the right side, to cool the hybrid battery (traction battery). It has a cover and a filter. The same manual puts the service plug access hole under the right side of the rear seat and says never to try to open it.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manual says the service plug is subject to high voltage. Look at the vent only from outside. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the vent and the area under the right side of the rear seat as high voltage.",
+        "Light the vent from outside and look only: no hand, tool or probe in it, and leave its cover on.",
+        "Note anything blocking the vent. The manual says not to block it with a seat cover, plastic cover or luggage.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vent cover in place and unobstructed"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside the vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2022
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2022 ES300h Owner's Manual (OM06218U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06218U/pdf/OM06218U.pdf",
+        "reference": "Service plug access hole, p. 63; Hybrid battery (traction battery) air intake vent, right side, pp. 64–65; cleaning the vent and filter, p. 343",
+        "accessedDate": "2026-12-31"
+      },
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "es7-hybrid-12v-battery-trunk",
+      "title": "12-volt battery, right side of the trunk (Hybrid; look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Trunk",
+        "Right-hand side",
+        "12-volt battery cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "12V battery, trunk"
+      },
+      "brief": "Under a cover on the right-hand side of the trunk. Leave it closed.",
+      "summary": "The 2022 ES 300h manual puts the 12-volt battery on the right-hand side of the trunk, under a cover that is reached with the luggage mat lifted. Lexus's emergency reference sheet for 2019 and later draws it in the same place.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual says the 12-volt battery holds corrosive sulfuric acid and may produce flammable, explosive hydrogen gas.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the trunk, lift the luggage mat and find the 12-volt battery cover on the right-hand side.",
+        "Look only: leave the cover, the battery and its cables in place.",
+        "Light the area around the cover and look for anything non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery area",
+        "Tool marks or fresh adhesive on the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2019,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2022 ES300h Owner's Manual (OM06218U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06218U/pdf/OM06218U.pdf",
+        "reference": "12-volt battery: Location, p. 328; Removing the 12-volt battery cover and battery warnings, p. 329",
+        "accessedDate": "2026-12-31"
+      },
+      "lastVerified": "2026-12-31",
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "ES300h Emergency Response Quick Reference, MY 2019-",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/L-ERG-032-D/pdf/L-ERG-032-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2019-): 12V Battery at the right rear",
+          "accessedDate": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "es7-hybrid-engine-compartment",
+      "title": "Engine compartment: high-voltage parts and orange cables (Hybrid; look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Engine compartment",
+        "Power control unit and orange high-voltage cables"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "Power control unit and orange high-voltage cables.",
+      "summary": "The 2022 ES 300h manual names the power control unit among the engine compartment parts that may be hot. Its system drawing also lists an electric motor, an air conditioning compressor and orange high-voltage cables. Lexus's emergency reference sheet for 2019 and later draws high-voltage parts here.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manual gives the system as about 650 V at maximum and says never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. The engine, power control unit, radiator and exhaust manifold may be hot right after driving. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from above with a light. Do not touch orange cables, their connectors or labeled high-voltage parts.",
+        "Keep hands clear of parts that may be hot.",
+        "Note anything attached to, or packed against, the orange cables or labeled covers.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "High-voltage warning labels in place",
+        "Orange cables undisturbed"
+      ],
+      "anomalyIndicators": [
+        "Missing or disturbed high-voltage warning labels",
+        "Objects or added wiring attached to orange cables"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2019,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Lexus 2022 ES300h Owner's Manual (OM06218U)",
+        "publisher": "Lexus",
+        "url": "https://assets.sia.toyota.com/publications/en/om-s/OM06218U/pdf/OM06218U.pdf",
+        "reference": "Hybrid system precautions: system components, pp. 62–63; Working on the engine compartment, p. 320; Engine compartment components, p. 323",
+        "accessedDate": "2026-12-31"
+      },
+      "lastVerified": "2026-12-31",
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "ES300h Emergency Response Quick Reference, MY 2019-",
+          "publisher": "Toyota Motor Sales, U.S.A., Inc.",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/L-ERG-032-D/pdf/L-ERG-032-D.pdf?sisuffix=ff&locale=en",
+          "reference": "p. 1 drawing (MY 2019-): High Voltage Components in the engine compartment",
+          "accessedDate": "2026-12-31"
+        }
+      ]
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
