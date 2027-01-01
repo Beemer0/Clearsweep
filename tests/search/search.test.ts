@@ -253,6 +253,8 @@ describe("queries that reach a vehicle page", () => {
     ["2025 trax", "vehicle:chevrolet/trax/2024-present-my2024"],
     ["gmc acadia", "vehicle:gmc/acadia/2024-present-my2024"],
     ["2025 acadia denali", "vehicle:gmc/acadia/2024-present-my2024"],
+    ["gmc terrain", "vehicle:gmc/terrain/2025-present-my2025"],
+    ["2026 terrain", "vehicle:gmc/terrain/2025-present-my2025"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });

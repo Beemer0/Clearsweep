@@ -1,0 +1,724 @@
+{
+  "schemaVersion": 3,
+  "id": "gmc/terrain/2025-present-my2025",
+  "make": "gmc",
+  "model": "terrain",
+  "generation": {
+    "label": "2025–present (next-generation for 2025)",
+    "yearStart": 2025,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Next-generation GMC Terrain: Elevating the compact SUV segment",
+      "publisher": "General Motors",
+      "url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2024/aug/0812-25terrain.html",
+      "reference": "Aug. 12, 2024: the next-generation 2025 GMC Terrain debuted; 1.5L turbocharged engine standard",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2025 GMC Terrain/Terrain Denali Owner's Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/gmc/terrain/25_GMC_Terrain_Terrain_Denali_OM_en_US_U_18552429B_2025FEB18_2P.pdf",
+      "reference": "Canadian Vehicle Owners (Introduction, p. 2); 1.5L L4 turbo engine (Engine Compartment Overview, p. 224)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 GMC Terrain/Terrain Denali Owner's Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/terrain/26_GMC_Terrain_Terrain_Denali_OM_en_US_U_19167359B_2025JUN20_2P.pdf",
+      "reference": "Canadian Vehicle Owners (Introduction, p. 2); 1.5L L4 turbo engine (Engine Compartment Overview, p. 218)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 GMC Terrain/Terrain Denali Owner's Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/terrain/27_GMC_Terrain_Terrain_Denali_OM_en_US_U_20284670B_2026AUG14_2P_20260825145208.pdf",
+      "reference": "Canadian Vehicle Owners (Introduction, p. 2); 1.5L L4 turbo engine (Engine Compartment Overview, p. 222)",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "ter-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "Lift up on the lever to open it.",
+      "summary": "The glove box opens by lifting up on its lever. The manuals place the front outboard passenger frontal airbag in the passenger side instrument panel. The air filter is reached behind the glove box (see the air filter card).",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger frontal airbag is in the passenger side instrument panel. Do not pry or probe the panel around the glove box. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift up on the lever to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry or probe the panel around the glove box."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Tool marks on the panel around the glove box"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 GMC Terrain/Terrain Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/gmc/terrain/25_GMC_Terrain_Terrain_Denali_OM_en_US_U_18552429B_2025FEB18_2P.pdf",
+        "reference": "Glove Box, p. 75; Where Are the Airbags?, p. 49",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/terrain/26_GMC_Terrain_Terrain_Denali_OM_en_US_U_19167359B_2025JUN20_2P.pdf",
+          "reference": "Glove Box, p. 74; Where Are the Airbags?, p. 48",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/terrain/27_GMC_Terrain_Terrain_Denali_OM_en_US_U_20284670B_2026AUG14_2P_20260825145208.pdf",
+          "reference": "Glove Box, p. 75; Where Are the Airbags?, p. 49",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ter-cabin-air-filter",
+      "title": "Air filter space behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Behind the glove box bin",
+        "Air filter service door"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Air filter, glove box"
+      },
+      "brief": "Open the glove box, squeeze both sides of the bin and lower it past its stops.",
+      "summary": "The passenger compartment air filter is behind a latched service door. The manuals reach it by opening the glove box and squeezing both sides of the bin inward to lower it beyond the stops. The 2025 manual first frees the glove box door damper by squeezing its pivot.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger frontal airbag is in the passenger side instrument panel. Do not probe or unplug anything behind the glove box bin. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Empty and open the glove box. If it has the door damper shown in the 2025 manual, squeeze the damper's pivot to free it.",
+        "Squeeze both sides of the bin inward and lower it beyond the stops.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "To see the filter, release the latches on the service door and open it.",
+        "Close the service door completely, then reverse the steps to refit the glove box."
+      ],
+      "normalIndicators": [
+        "Service door closed and latched",
+        "Filter seated behind the door"
+      ],
+      "anomalyIndicators": [
+        "Service door loose, or its latches broken",
+        "Items, tape or non-factory wiring behind the bin"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 GMC Terrain/Terrain Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/gmc/terrain/25_GMC_Terrain_Terrain_Denali_OM_en_US_U_18552429B_2025FEB18_2P.pdf",
+        "reference": "Passenger Compartment Air Filter, pp. 149–150; Where Are the Airbags?, p. 49",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/terrain/26_GMC_Terrain_Terrain_Denali_OM_en_US_U_19167359B_2025JUN20_2P.pdf",
+          "reference": "Passenger Compartment Air Filter, pp. 150–151; Where Are the Airbags?, p. 48",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/terrain/27_GMC_Terrain_Terrain_Denali_OM_en_US_U_20284670B_2026AUG14_2P_20260825145208.pdf",
+          "reference": "Passenger Compartment Air Filter, pp. 151–152; Where Are the Airbags?, p. 49",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ter-dash-fuse-block",
+      "title": "Fuse block under the instrument panel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Driver footwell",
+        "Under the instrument panel",
+        "Above the driver side footrest"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse block, footwell"
+      },
+      "brief": "Under the instrument panel, above the driver side footrest. Look only.",
+      "summary": "The instrument panel fuse block is under the instrument panel, above the driver side footrest.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the space under the instrument panel, above the driver side footrest.",
+        "Look at the fuse block and the wiring around it. Do not reach in among the fuses and wires."
+      ],
+      "normalIndicators": [
+        "Fuses seated in the block"
+      ],
+      "anomalyIndicators": [
+        "Items or tape around the fuse block",
+        "Non-factory wiring leading away from the fuse block"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 GMC Terrain/Terrain Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/gmc/terrain/25_GMC_Terrain_Terrain_Denali_OM_en_US_U_18552429B_2025FEB18_2P.pdf",
+        "reference": "Instrument Panel Fuse Block, p. 245",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/terrain/26_GMC_Terrain_Terrain_Denali_OM_en_US_U_19167359B_2025JUN20_2P.pdf",
+          "reference": "Instrument Panel Fuse Block, p. 239",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/terrain/27_GMC_Terrain_Terrain_Denali_OM_en_US_U_20284670B_2026AUG14_2P_20260825145208.pdf",
+          "reference": "Instrument Panel Fuse Block, p. 243",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ter-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Storage under the lid"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Lift the lever on the front. On the 2027, press the button and lift.",
+      "summary": "There is storage in the center console. The 2025 and 2026 manuals open it by lifting the lever on the front; the 2027 manual says to press the button and lift. Some vehicles have two USB ports for data and charging.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the lever on the front, or press the button, and lift the lid.",
+        "Light the storage space and look at its floor and sides before reaching in."
+      ],
+      "normalIndicators": [
+        "Lid latches closed"
+      ],
+      "anomalyIndicators": [
+        "Floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 GMC Terrain/Terrain Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/gmc/terrain/25_GMC_Terrain_Terrain_Denali_OM_en_US_U_18552429B_2025FEB18_2P.pdf",
+        "reference": "Center Console Storage, p. 76",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/terrain/26_GMC_Terrain_Terrain_Denali_OM_en_US_U_19167359B_2025JUN20_2P.pdf",
+          "reference": "Center Console Storage, p. 75",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/terrain/27_GMC_Terrain_Terrain_Denali_OM_en_US_U_20284670B_2026AUG14_2P_20260825145208.pdf",
+          "reference": "Center Console Storage, p. 76",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ter-console-front-bin",
+      "title": "Storage bin at the front of the floor console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Floor console",
+        "Storage bin at the front"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Front console bin"
+      },
+      "brief": "At the front of the floor console. Some have a wireless charging pad in it.",
+      "summary": "There is a storage bin at the front of the floor console. If equipped, the wireless charging pad is in this bin.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the bin and look before reaching in.",
+        "Check that the floor of the bin, or the charging pad, sits flat and firm."
+      ],
+      "normalIndicators": [
+        "Bin floor or charging pad sits flat"
+      ],
+      "anomalyIndicators": [
+        "Loose or raised pad or bin floor",
+        "Fresh adhesive, tape or non-factory wiring"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 GMC Terrain/Terrain Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/gmc/terrain/25_GMC_Terrain_Terrain_Denali_OM_en_US_U_18552429B_2025FEB18_2P.pdf",
+        "reference": "Wireless Charging, p. 83",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/terrain/26_GMC_Terrain_Terrain_Denali_OM_en_US_U_19167359B_2025JUN20_2P.pdf",
+          "reference": "Wireless Charging, p. 82",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/terrain/27_GMC_Terrain_Terrain_Denali_OM_en_US_U_20284670B_2026AUG14_2P_20260825145208.pdf",
+          "reference": "Wireless Charging, p. 83",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ter-overhead-sunglasses",
+      "title": "Sunglasses storage in the overhead console",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead console",
+        "Sunglasses storage"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Sunglasses storage"
+      },
+      "brief": "Press the button on the cover and let go. Not fitted to every vehicle.",
+      "summary": "If equipped, sunglasses storage is on the overhead console. Pressing and releasing the fixed button on the cover opens it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the fixed button on the cover and release it.",
+        "Light the compartment and look before reaching in.",
+        "Close the cover until it latches."
+      ],
+      "normalIndicators": [
+        "Cover opens with a press and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cover that will not open or latch",
+        "Loose trim or tool marks around the overhead console"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 GMC Terrain/Terrain Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/gmc/terrain/25_GMC_Terrain_Terrain_Denali_OM_en_US_U_18552429B_2025FEB18_2P.pdf",
+        "reference": "Sunglasses Storage, p. 75",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/terrain/26_GMC_Terrain_Terrain_Denali_OM_en_US_U_19167359B_2025JUN20_2P.pdf",
+          "reference": "Sunglasses Storage, p. 74",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/terrain/27_GMC_Terrain_Terrain_Denali_OM_en_US_U_20284670B_2026AUG14_2P_20260825145208.pdf",
+          "reference": "Sunglasses Storage, p. 75",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "appliesTo": {
+        "trimNote": "If equipped"
+      }
+    },
+    {
+      "id": "ter-rear-seatback",
+      "title": "Behind the folding rear seatbacks",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Behind the seatbacks"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "both",
+        "label": "Behind rear seatbacks"
+      },
+      "brief": "Either side folds: handle on top of the seatback.",
+      "summary": "Either side of the rear seatback folds for more cargo space. The handle is on top of the seatback. A red indicator near it shows when the seatback is unlocked and retracts when it locks.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unbuckle the rear seat belts and put each belt in its stowage clip.",
+        "Pull the handle on top of the seatback and fold the seatback forward.",
+        "Light the gap and the back of the seat and look before reaching in.",
+        "Repeat on the other side, then raise each seatback until it locks."
+      ],
+      "normalIndicators": [
+        "Red indicator shows only while the seatback is unlocked",
+        "Seatback locks upright"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose seatback covering",
+        "Items pushed between the seatback and the cargo area"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 GMC Terrain/Terrain Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/gmc/terrain/25_GMC_Terrain_Terrain_Denali_OM_en_US_U_18552429B_2025FEB18_2P.pdf",
+        "reference": "Folding the Seatback and Raising the Seatback, pp. 37–39",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/terrain/26_GMC_Terrain_Terrain_Denali_OM_en_US_U_19167359B_2025JUN20_2P.pdf",
+          "reference": "Folding the Seatback and Raising the Seatback, pp. 37–38",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/terrain/27_GMC_Terrain_Terrain_Denali_OM_en_US_U_20284670B_2026AUG14_2P_20260825145208.pdf",
+          "reference": "Folding the Seatback and Raising the Seatback, pp. 37–38",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ter-cargo-floor-storage",
+      "title": "Storage area under the load floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the load floor",
+        "Storage area"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the load floor"
+      },
+      "brief": "Lift the load floor. The storage area is below.",
+      "summary": "The load floor of the rear compartment lifts to give access to a storage area. The spare tire is reached from here too (see the spare tire card).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and lift the load floor.",
+        "Light the storage area and look before reaching in.",
+        "Check its floor and sides, then lower the load floor flat."
+      ],
+      "normalIndicators": [
+        "Load floor closes flat"
+      ],
+      "anomalyIndicators": [
+        "Load floor that sits high or rocks",
+        "Packages, tape or non-factory fasteners under the floor"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 GMC Terrain/Terrain Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/gmc/terrain/25_GMC_Terrain_Terrain_Denali_OM_en_US_U_18552429B_2025FEB18_2P.pdf",
+        "reference": "Rear Compartment/Storage Panel Cover, p. 76",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/terrain/26_GMC_Terrain_Terrain_Denali_OM_en_US_U_19167359B_2025JUN20_2P.pdf",
+          "reference": "Rear Compartment/Storage Panel Cover, p. 75",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/terrain/27_GMC_Terrain_Terrain_Denali_OM_en_US_U_20284670B_2026AUG14_2P_20260825145208.pdf",
+          "reference": "Rear Compartment/Storage Panel Cover, p. 76",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ter-spare-tire-well",
+      "title": "Spare tire well, with the jack and tools below the spare",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the load floor and spare tire cover",
+        "Spare tire well"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire well"
+      },
+      "brief": "Under the load floor and a cover. The jack and tools sit below the spare.",
+      "summary": "On vehicles with a compact spare tire, it is under the load floor and a spare tire cover, held by a retainer nut. The jack, wheel wrench and strap are in a container below the spare, with a tow eye if equipped.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate. Fold the rear part of the load floor to the front, pull it rearward to free its clips, then pull it upward and out.",
+        "Pull the spare tire cover forward and upward to remove it.",
+        "Light the well and look before reaching in.",
+        "Turn the retainer nut counterclockwise, lift out the spare and look at the tools in their container.",
+        "Put the tools, spare, cover and load floor back."
+      ],
+      "normalIndicators": [
+        "Spare held by its retainer nut",
+        "Jack, wheel wrench and strap in their container"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Packages, tape or non-factory fasteners in the well"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 GMC Terrain/Terrain Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/gmc/terrain/25_GMC_Terrain_Terrain_Denali_OM_en_US_U_18552429B_2025FEB18_2P.pdf",
+        "reference": "Removing the Spare Tire and Tools, p. 265; Compact Spare Tire, p. 270",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/terrain/26_GMC_Terrain_Terrain_Denali_OM_en_US_U_19167359B_2025JUN20_2P.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 260; Compact Spare Tire, p. 265",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/terrain/27_GMC_Terrain_Terrain_Denali_OM_en_US_U_20284670B_2026AUG14_2P_20260825145208.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 265; Compact Spare Tire, p. 270",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "appliesTo": {
+        "trimNote": "If equipped with a compact spare tire"
+      }
+    },
+    {
+      "id": "ter-underhood-fuse-block",
+      "title": "Engine compartment fuse block",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Fuse block",
+        "Under its clipped cover"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Underhood fuse block"
+      },
+      "brief": "In the engine compartment. Its cover has clips and lifts straight up.",
+      "summary": "The engine compartment fuse block has a cover held by clips that lifts straight up. The 2026 manual places it on the driver side; the 2025 and 2027 manuals show its place in a drawing. The 2026 and 2027 manuals say not to pull the lever on the fuse block, which is for service only.",
+      "safetyHazards": [
+        "hot_components",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say components under the hood can get hot from running the engine and not to touch them until they have cooled.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the hood as the manual describes, with the engine off, and let hot parts cool.",
+        "Look around the fuse block with a light before touching anything.",
+        "Squeeze or press the clips on the cover and lift it straight up. Do not pull the fuse block lever.",
+        "Look inside the cover and at the wiring, then put the cover back."
+      ],
+      "normalIndicators": [
+        "Cover clipped down"
+      ],
+      "anomalyIndicators": [
+        "Broken clips or a loose cover",
+        "Non-factory wiring leading away from the fuse block"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2025 GMC Terrain/Terrain Denali Owner's Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/gmc/terrain/25_GMC_Terrain_Terrain_Denali_OM_en_US_U_18552429B_2025FEB18_2P.pdf",
+        "reference": "Engine Compartment Fuse Block, p. 242; Engine Compartment Overview, pp. 224–225; Hood, p. 222",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/gmc/terrain/26_GMC_Terrain_Terrain_Denali_OM_en_US_U_19167359B_2025JUN20_2P.pdf",
+          "reference": "Engine Compartment Fuse Block, p. 236; Engine Compartment Overview, pp. 218–219; Hood, p. 216",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 GMC Terrain/Terrain Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/terrain/27_GMC_Terrain_Terrain_Denali_OM_en_US_U_20284670B_2026AUG14_2P_20260825145208.pdf",
+          "reference": "Engine Compartment Fuse Block, p. 240; Engine Compartment Overview, pp. 222–223; Hood, p. 220",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
