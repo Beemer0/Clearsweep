@@ -456,7 +456,7 @@
         "label": "Under the load floor"
       },
       "brief": "Lift the floor by its handle. A hook on the floor holds it up.",
-      "summary": "There is storage in the floor of the rear cargo area, opened by the handle on the load floor. A hook from a holder on the floor goes over the weatherstrip above and holds the floor up. The spare tire is below, with the jack, wheel wrench and strap held on top of it by a wing nut.",
+      "summary": "There is storage in the floor of the rear cargo area, opened by the handle on the load floor. A hook from a holder on the floor goes over the weatherstrip above and holds the floor up. The spare tire is below, with the jack, wheel wrench and strap held by a wing nut.",
       "safetyHazards": [
         "blind_reach_sharps"
       ],
@@ -469,7 +469,7 @@
         "Put the hook back in its holder and lower the floor flat."
       ],
       "normalIndicators": [
-        "Spare on its nut, with the jack and wrench held on top",
+        "Spare, jack and wrench held in place by their nuts",
         "Hook in its holder on the load floor"
       ],
       "anomalyIndicators": [
@@ -524,7 +524,7 @@
         "side": "driver",
         "label": "Rear fuse block cover"
       },
-      "brief": "Behind a trim cover. It comes off from its top edge.",
+      "brief": "The fuse block is behind a trim cover on the driver side.",
       "summary": "The rear compartment fuse block is behind a trim cover on the driver side of the rear storage compartment. The 2019 manual says the cover comes off at two notches along its top edge; later manuals say to remove it or visit the dealer.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -532,7 +532,7 @@
       "accessLevel": "trim_removal",
       "inspectionSteps": [
         "Find the trim cover on the driver side and check its edges for marks.",
-        "Use a plastic trim tool at the notches along the top edge and take the cover off.",
+        "Take the cover off with a plastic trim tool; the 2019 manual shows two notches along its top edge.",
         "Light the space and look only: do not reach in among the fuses and wires.",
         "Refit the cover so it sits flush."
       ],

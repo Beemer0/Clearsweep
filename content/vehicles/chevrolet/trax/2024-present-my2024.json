@@ -322,7 +322,7 @@
         "label": "Under the load floor"
       },
       "brief": "Lift the load floor. The spare tire and tools are below.",
-      "summary": "The load floor of the cargo area lifts, and it can be set at an angle to hold it while things are taken out. The spare tire, jack, wrench, strap and tow eye are under it, held by a wing nut. The 2025 and 2026 manuals say some vehicles have a subwoofer on the spare tire.",
+      "summary": "The load floor of the cargo area lifts, and it can be set at an angle to hold it while things are taken out. The spare tire is under it, held by a wing nut, with the jack, wrench, strap and tow eye. The 2025 and 2026 manuals say some vehicles have a subwoofer on the spare tire.",
       "safetyHazards": [
         "blind_reach_sharps"
       ],
@@ -331,11 +331,11 @@
         "Open the liftgate and lift the load floor by its handle.",
         "Set the floor at its angle so it stays up.",
         "Light the well and look before reaching in.",
-        "Check that the spare, jack and tools, and the subwoofer if fitted, sit under their wing nut.",
+        "Check that the spare, jack and tools, and the subwoofer if fitted, are in place.",
         "Put everything back and lower the floor flat."
       ],
       "normalIndicators": [
-        "Spare and tools held in place by the wing nut",
+        "Spare, jack and tools held in place",
         "Load floor closes flat"
       ],
       "anomalyIndicators": [
