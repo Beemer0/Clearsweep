@@ -4,7 +4,7 @@
   "powertrains": [
     "EV"
   ],
-  "lastReviewed": "2026-12-31",
+  "lastReviewed": "2027-01-01",
   "id": "tesla/model-x/2016-2020-gen1",
   "model": "model-x",
   "generation": {
@@ -94,9 +94,17 @@
           "url": "https://service.tesla.com/docs/ModelX/ServiceManual/en-us/GUID-874ACC0A-D1CF-4A11-A5DB-F390A332CB35.html",
           "reference": "Remove",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model X Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_X_Emergency_Response_Guide_en.pdf",
+          "reference": "High Voltage Components: front drive unit, A/C compressor, front junction box p. 23 (PDF p. 25); DC-DC Converter and Front Junction Box p. 26 (PDF p. 28)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "mx1-low-voltage-battery",
@@ -114,7 +122,7 @@
         "label": "12 V battery"
       },
       "brief": "Under the hood, in a battery cage. The maintenance panel comes off first.",
-      "summary": "A 12 V battery is under the hood. The owner's manual takes off a maintenance panel to get to the jump posts. In the service manual the battery sits in a cage fixed to a plastic support beam, and the HEPA filter comes out first. The manual opens the front trunk before any work on the battery and the first responder loop.",
+      "summary": "A 12 V battery is under the hood. The owner's manual takes off a maintenance panel to get to the jump posts. In the service manual the battery sits in a cage fixed to a plastic support beam, and the HEPA filter comes out first. The manual opens the front trunk before any work on the battery and the first responder loop. The emergency response guide places the battery next to the windshield and the loop on the passenger side.",
       "safetyHazards": [
         "ev_high_voltage",
         "blind_reach_sharps"
@@ -167,9 +175,17 @@
           "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252958-9999.pdf",
           "reference": "Jump Starting p. 303",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model X Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_X_Emergency_Response_Guide_en.pdf",
+          "reference": "Location only: First Responder Loop p. 8 (PDF p. 10); Battery Low-Voltage p. 9 (PDF p. 11)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "mx1-glovebox",
@@ -233,9 +249,17 @@
           "url": "https://service.tesla.com/docs/ModelX/ServiceManual/en-us/GUID-45D22638-4E17-4E53-8ADD-FB532370CC95.html",
           "reference": "Components located near the SRS: Dash",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model X Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_X_Emergency_Response_Guide_en.pdf",
+          "reference": "Airbags: passenger and knee airbags p. 10 (PDF p. 12)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "mx1-center-console",
@@ -254,8 +278,10 @@
       "brief": "The armrest slides back to show a front cup holder.",
       "summary": "The armrest slides back to show a front cup holder. Rear cup holders, if fitted, are behind a face plate at the back of the console. The service manual also lists a storage center compartment bin, held by clips, and front cup holder dividers with a rubber mat at the base of the console.",
       "safetyHazards": [
+        "srs_airbag_wiring",
         "blind_reach_sharps"
       ],
+      "safetyNote": "The emergency response guide draws the airbag control unit between the front seats. Leave the console trim in place. Follow the OEM emergency response guide.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "Slide the armrest back and light the space before reaching in.",
@@ -299,9 +325,62 @@
           "url": "https://service.tesla.com/docs/ModelX/ServiceManual/en-us/GUID-B4A99D32-F8D1-457D-9D02-9C69EA2C261F.html",
           "reference": "Removal",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model X Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_X_Emergency_Response_Guide_en.pdf",
+          "reference": "Drawing (PDF p. 3): SRS control unit between the front seats",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "mx1-seat-airbags",
+      "title": "Front and second-row seats: side airbags",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front and second-row seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "otherArea": "rear_seat",
+        "side": "both",
+        "label": "Seat airbags"
+      },
+      "brief": "In the outer side of the front and second-row seats. Look only.",
+      "summary": "Side airbags are mounted in the seats; the guide draws them in the outer side of both front seats and of the second row. Seat belt pre-tensioners are attached to the front seats and built into the second-row seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not cut, press or probe the seat covers, or touch wiring under the seats. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the sides of each seatback with a light.",
+        "Look under each seat from the footwell. Do not reach in.",
+        "Leave the seat covers and wiring alone."
+      ],
+      "anomalyIndicators": [
+        "Seat cover cut, re-stitched or loose at the side",
+        "Non-factory wiring under a seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model X Emergency Response Guide, 2016 to 2021, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_X_Emergency_Response_Guide_en.pdf",
+        "reference": "Airbags: seat-mounted side airbags (drawing) p. 10 (PDF p. 12); Seat Belt Pre-Tensioners p. 11 (PDF p. 13)",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "mx1-rear-trunk-lower",
@@ -360,6 +439,51 @@
       "lastVerified": "2026-12-31"
     },
     {
+      "id": "mx1-left-rear-quarter-hv",
+      "title": "Left rear quarter panel (high-voltage charger)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Rear of the vehicle",
+        "Left rear quarter panel",
+        "Charger and charge port"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "High-voltage charger"
+      },
+      "brief": "Inside the left rear quarter panel. A high-voltage part: look only.",
+      "summary": "The emergency response guide places the onboard charger inside the left rear quarter panel and draws the charge port beside it. The charger also feeds high voltage to the rear HVAC unit, if equipped.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The charger, the charge port and their cables are high-voltage parts. Leave the trim closed and treat every orange cable as live. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the trunk and light its left side.",
+        "Check that the trim is seated and compare it with the right side.",
+        "Leave the trim closed."
+      ],
+      "anomalyIndicators": [
+        "Trim loose or with non-factory fasteners",
+        "Exposed orange cables: stop and keep clear"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model X Emergency Response Guide, 2016 to 2021, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_X_Emergency_Response_Guide_en.pdf",
+        "reference": "High Voltage Components (drawing) p. 23 (PDF p. 25); Charger p. 26 (PDF p. 28)",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01"
+    },
+    {
       "id": "mx1-falcon-wing-door-trim",
       "title": "Falcon wing door trim (airbag)",
       "zone": "doors_pillars_rockers",
@@ -378,7 +502,7 @@
       "safetyHazards": [
         "srs_airbag_wiring"
       ],
-      "safetyNote": "Tesla mounts an airbag in the trim of each falcon wing door. Do not remove the trim or the speaker grille. Follow the OEM emergency response guide.",
+      "safetyNote": "Tesla mounts an airbag in the trim of each falcon wing door. Do not remove the trim or the speaker grille. Follow the OEM emergency response guide. These doors also hold stored gas inflators and have high-tension springs: never cut either.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Look over the inner trim and the speaker grille of each falcon wing door with a light.",
@@ -409,9 +533,17 @@
           "url": "https://service.tesla.com/docs/ModelX/ServiceManual/en-us/GUID-89A364DF-9F15-4036-8689-80F175608D0D.html",
           "reference": "Removal",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model X Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_X_Emergency_Response_Guide_en.pdf",
+          "reference": "Airbags p. 10 (PDF p. 12); Stored Gas Inflator p. 11 (PDF p. 13); High-Tension Springs p. 14 (PDF p. 16)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "mx1-headliner-edges",
@@ -429,7 +561,7 @@
         "label": "Curtain airbags"
       },
       "brief": "Along the headliner edges. Airbags sit behind them: look, do not touch.",
-      "summary": "A curtain airbag is in the front roof rail on each side. The service manual takes off the upper A-pillar and B-pillar trim and pulls down the headliner above the driver's headrest to get to the left one.",
+      "summary": "A curtain airbag is in the front roof rail on each side. The service manual takes off the upper A-pillar and B-pillar trim and pulls down the headliner above the driver's headrest to get to the left one. Stored gas inflators are in the A-pillars.",
       "safetyHazards": [
         "srs_airbag_wiring"
       ],
@@ -464,9 +596,116 @@
           "url": "https://service.tesla.com/docs/ModelX/ServiceManual/en-us/GUID-4BBFF453-7332-43D5-B4BA-031EC942464E.html",
           "reference": "Removal",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model X Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_X_Emergency_Response_Guide_en.pdf",
+          "reference": "Airbags: front curtain airbags p. 10 (PDF p. 12); Stored Gas Inflator p. 11 (PDF p. 13)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "mx1-door-sill-hv-cables",
+      "title": "Door sills (high-voltage cables inside)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin sides",
+        "Door sill",
+        "Right (passenger) side in the guide's drawing"
+      ],
+      "pin": {
+        "area": "rockers",
+        "side": "passenger",
+        "label": "Door sill cables"
+      },
+      "brief": "High-voltage cables run inside the door sill. Look only.",
+      "summary": "The emergency response guide runs high-voltage cables through the door sill. Its drawing shows them along the right (passenger) side.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Do not open, drill or press on the sill, and treat every orange cable as live. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the doors and look along the sill trim with a light.",
+        "Compare the left and right sides for gaps or marks.",
+        "Leave the sill trim closed."
+      ],
+      "anomalyIndicators": [
+        "Sill trim loose, gapped or re-glued",
+        "Non-factory fasteners or holes in the sill"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model X Emergency Response Guide, 2016 to 2021, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_X_Emergency_Response_Guide_en.pdf",
+        "reference": "High Voltage Components (drawing) p. 23 (PDF p. 25); High Voltage Power Cable p. 25 (PDF p. 27)",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "mx1-b-pillars",
+      "title": "B-pillars (seat belt pre-tensioners)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both B-pillars"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "B-pillars"
+      },
+      "brief": "Near the bottom of both B-pillars. Seat belt pre-tensioners: look, do not touch.",
+      "summary": "The emergency response guide puts seat belt pre-tensioners near the bottom of the B-pillars.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Seat belt pre-tensioners are part of the airbag system. Do not open the pillar trim or disturb the belts. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the trim of both B-pillars, top to bottom, with a light.",
+        "Compare the left and right sides for gaps or loose trim.",
+        "Leave the trim closed."
+      ],
+      "anomalyIndicators": [
+        "Pillar trim loose, gapped or re-glued",
+        "Non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model X Emergency Response Guide, 2016 to 2021, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_X_Emergency_Response_Guide_en.pdf",
+        "reference": "Seat Belt Pre-Tensioners p. 11 (PDF p. 13)",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01",
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2015-2020 Model X Service Manual: Air Bag and Supplementary Restraint System (SRS) Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/en-us/GUID-45D22638-4E17-4E53-8ADD-FB532370CC95.html",
+          "reference": "General Precautions: the SRS includes air bags and pre-tensioners",
+          "accessedDate": "2026-12-31"
+        }
+      ]
     },
     {
       "id": "mx1-underbody-hv-battery",
@@ -488,7 +727,7 @@
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "Tesla: never cut into the battery enclosure, do not drill down from inside the vehicle near it, and do not lift from under the battery or side rails. Follow the OEM emergency response guide.",
+      "safetyNote": "Tesla: never cut into the battery enclosure, do not drill down from inside the vehicle near it, and do not lift from under the battery or side rails. Follow the OEM emergency response guide. Never push on the floor pan inside the vehicle.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Look from the ground with a light and mirror.",
@@ -531,9 +770,61 @@
           "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10252958-9999.pdf",
           "reference": "High Voltage Components pp. 233-234; Jacking and Lifting pp. 270-271",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model X Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_X_Emergency_Response_Guide_en.pdf",
+          "reference": "Stabilization / Lifting Points p. 6 (PDF p. 8); High Voltage Battery Pack; Pushing on the Floor Pan p. 24 (PDF p. 26)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "mx1-rear-drive-unit",
+      "title": "Rear drive unit",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Between the rear wheels"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Rear drive unit"
+      },
+      "brief": "Between the rear wheels. A high-voltage part: look only.",
+      "summary": "The rear drive unit is between the rear wheels. The front drive unit is between the front wheels.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The drive unit is a high-voltage component. Do not touch it or any orange cable, and treat both as live. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from behind with a light. Do not go under a vehicle that is not properly supported.",
+        "Look for items or brackets that do not match the parts around them, without touching anything.",
+        "If an orange cable looks damaged, stop and keep clear."
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or attached items",
+        "Orange cable cut, spliced or re-routed"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model X Emergency Response Guide, 2016 to 2021, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_X_Emergency_Response_Guide_en.pdf",
+        "reference": "High Voltage Components p. 23 (PDF p. 25); Drive Units p. 25 (PDF p. 27)",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01"
     }
   ]
 }
