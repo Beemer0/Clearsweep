@@ -200,6 +200,8 @@ describe("queries that reach a vehicle page", () => {
     ["2016 model s", "vehicle:tesla/model-s/2012-2020-gen1"],
     ["model x", "vehicle:tesla/model-x/2021-2026-2021-plus"],
     ["2018 tesla model x", "vehicle:tesla/model-x/2016-2020-gen1"],
+    ["cybertruck", "vehicle:tesla/cybertruck/2024-present-my2024"],
+    ["2026 tesla cybertruck", "vehicle:tesla/cybertruck/2024-present-my2024"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
