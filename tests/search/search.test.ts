@@ -190,6 +190,15 @@ describe("alias search", () => {
   });
 });
 
+describe("queries that reach a vehicle page", () => {
+  it.each([
+    ["2016 ford escape", "vehicle:ford/escape/2013-2019-tm2"],
+    ["2019 escape", "vehicle:ford/escape/2013-2019-tm2"],
+  ])("%j opens %s", (query, id) => {
+    expect(topId(query)).toBe(id);
+  });
+});
+
 describe("everyday queries", () => {
   it.each([
     ["2019 elantra", "model:hyundai/elantra", "sedan"],

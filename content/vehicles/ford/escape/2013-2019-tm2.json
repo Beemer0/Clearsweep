@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 3,
+  "id": "ford/escape/2013-2019-tm2",
+  "make": "ford",
+  "model": "escape",
+  "generation": {
+    "label": "2013–2019 (gas engines)",
+    "code": "TM2",
+    "yearStart": 2013,
+    "yearEnd": 2019
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_owners_manual",
+      "title": "2012 Escape Owner's Guide (First Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12204og2e.pdf",
+      "reference": "Footer: 2012 Escape (204): a different vehicle code from the 2013 manual",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Ford Form 10-K for 2012",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799613000014/f12312012-10k.htm",
+      "reference": "Item 7, North America: Fusion and Escape model changeovers in 2012",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2013 Escape Owner's Manual (Fourth Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13204om4e.pdf",
+      "reference": "Footer: Escape (TM2); Engine Specifications, p. 273",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2014 Escape Owner's Manual (Third Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-Escape-Owner-Manual-version-3_OM_EN-US_11_2013.pdf",
+      "reference": "Footer: Escape (TM2)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2016 Escape Owner's Manual (First Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2016-Escape-Owners-Manual-version-1_om_EN-US_05_2015.pdf",
+      "reference": "Footer: Escape/Kuga (TM2)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2017 Escape Owner's Manual (Third Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Escape-Owners-Manual-version-3_om_EN-US_EN-CA_12_2016.pdf",
+      "reference": "Footer: Escape (TM2), edition 201601",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 Escape Owner's Manual (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Escape-Owners-Manual-version-2_OM_EN-US_03_2019.pdf",
+      "reference": "Footer: Escape (TM2), edition 201807; the 2020 manual shows a different code (CTC)",
+      "accessedDate": "2026-12-10"
+    }
+  ],
+  "voids": [
+    {
+      "id": "esc3-cargo-underfloor",
+      "title": "Cargo floor: storage, spare tire and jack",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the load floor",
+        "Storage, spare tire and jack"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Lift the carpeted cargo floor. Spare tire, jack and storage below.",
+      "summary": "Under the carpeted cargo floor are the spare tire, held by a wing nut, and the jack in a foam holder. The lug wrench is in the left side storage foam next to the spare, or with the jack (2013 manual). The fuel filler funnel is kept there too. Vehicles with the cargo management system have a storage space in the cargo floor that opens by lifting a handle; some have a load floor with two height positions.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the handle in the cargo floor, if fitted, then the carpeted floor.",
+        "Light the space and look before reaching in; check around and under the spare and in the storage foam.",
+        "Refit the floor and check that it sits level."
+      ],
+      "normalIndicators": [
+        "Spare tire held by a wing nut",
+        "Jack in a foam holder",
+        "Fuel filler funnel"
+      ],
+      "anomalyIndicators": [
+        "Load floor sits high or uneven",
+        "Foam cut, glued or not seated",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Cargo management system and adjustable load floor, if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Escape Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13204om4e.pdf",
+        "reference": "Fuel Filler Funnel, p. 144; Rear Under Floor Storage, p. 179; Changing a Road Wheel, p. 269",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Escape Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2016-Escape-Owners-Manual-version-1_om_EN-US_05_2015.pdf",
+          "reference": "Fuel Filler Funnel Location, p. 131",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Escape Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Escape-Owners-Manual-version-3_om_EN-US_EN-CA_12_2016.pdf",
+          "reference": "Rear Under Floor Storage, p. 197",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Escape Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Escape-Owners-Manual-version-2_OM_EN-US_03_2019.pdf",
+          "reference": "Rear Under Floor Storage, p. 204; Changing a Road Wheel, p. 297",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "esc3-passenger-floor-storage",
+      "title": "Under-floor storage behind the front passenger seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Passenger side",
+        "Floor behind the front passenger seat",
+        "Under-floor storage compartment"
+      ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "passenger",
+        "label": "Passenger floor storage"
+      },
+      "brief": "Storage in the floor behind the front passenger seat.",
+      "summary": "The 2013 and 2014 manuals show an under-floor storage compartment behind the front passenger seat. The 2017 and 2019 manuals do not list it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Move the front passenger seat forward and lift any floor mat.",
+        "Open the compartment, light it and look before reaching in.",
+        "Check that the lid closes flush with the floor."
+      ],
+      "normalIndicators": [
+        "Small factory bin with a lid in the floor"
+      ],
+      "anomalyIndicators": [
+        "Lid that sits high or does not close flush",
+        "Carpet cut or glued around the lid"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2013,
+          "end": 2014
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Escape Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13204om4e.pdf",
+        "reference": "Passenger Compartment Floor, p. 179",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Escape Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2014-Escape-Owner-Manual-version-3_OM_EN-US_11_2013.pdf",
+          "reference": "Passenger Compartment Floor, p. 167",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "esc3-luggage-fuse-panel",
+      "title": "Luggage compartment fuse panel (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Luggage compartment",
+        "Passenger side",
+        "Behind the wheel well"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "Luggage fuse panel"
+      },
+      "brief": "Fuse panel behind the passenger side wheel well. Look only.",
+      "summary": "A fuse panel is in the luggage compartment, behind the passenger side wheel well, under a fuse panel cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the trim behind the passenger side wheel well.",
+        "Check that the fuse panel cover is in place and sits flush."
+      ],
+      "normalIndicators": [
+        "Fuse panel cover flush with the trim"
+      ],
+      "anomalyIndicators": [
+        "Cover loose, missing or cut",
+        "Added wires or taped bundles"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Escape Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13204om4e.pdf",
+        "reference": "Luggage Compartment Fuse Panel, p. 216",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Escape Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Escape-Owners-Manual-version-3_om_EN-US_EN-CA_12_2016.pdf",
+          "reference": "Luggage Compartment Fuse Panel, p. 232",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Escape Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Escape-Owners-Manual-version-2_OM_EN-US_03_2019.pdf",
+          "reference": "Luggage Compartment Fuse Panel, p. 239",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "esc3-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Between the front seats",
+        "Center console",
+        "Storage compartments"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Storage compartment with a power point. The 2019 manual shows a front bin too.",
+      "summary": "The center console has a storage compartment with a power point or USB port. The 2019 manual lists two: a front storage compartment with a power point and USB port, and one with a storage tray.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open each console compartment.",
+        "Lift out the storage tray, if fitted, light the bin and look before reaching in.",
+        "Check that the liner and bin walls are firm and sit flush."
+      ],
+      "normalIndicators": [
+        "Power point, USB port or media hub",
+        "Removable tray"
+      ],
+      "anomalyIndicators": [
+        "Panel or trim sits high, loose or uneven",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Escape Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13204om4e.pdf",
+        "reference": "Center Console, p. 136",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Escape Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Escape-Owners-Manual-version-2_OM_EN-US_03_2019.pdf",
+          "reference": "Center Console, p. 133",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "esc3-glove-box",
+      "title": "Glove box, cabin air filter and fuse panel below",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box",
+        "Fuse panel below it on the right side"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Glove box, with the fuse panel below it on the right side.",
+      "summary": "The passenger compartment fuse panel is on the right side below the glove box. The cabin air filter is under the instrument panel in the passenger footwell (2013 and 2017 manuals) or behind the glove box (2019 manual).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box, light it and look before reaching in.",
+        "From the passenger footwell, light the area below the glove box and check the fuse panel and its surroundings by eye.",
+        "Check that the bin and lower panel sit square."
+      ],
+      "normalIndicators": [
+        "Glove box light",
+        "Owner's information portfolio",
+        "Fuse panel below the glove box"
+      ],
+      "anomalyIndicators": [
+        "Bin or lower panel loose, cut or refitted unevenly",
+        "Added wires or taped bundles at the fuse panel"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Escape Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13204om4e.pdf",
+        "reference": "Cabin Air Filter, p. 121; Passenger Compartment Fuse Panel, p. 213; Roadside Assistance, p. 199",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Escape Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Escape-Owners-Manual-version-3_om_EN-US_EN-CA_12_2016.pdf",
+          "reference": "Cabin Air Filter, p. 112; Passenger Compartment Fuse Panel, p. 229; Fuse chart, p. 230",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Escape Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Escape-Owners-Manual-version-2_OM_EN-US_03_2019.pdf",
+          "reference": "Cabin Air Filter, p. 116; Passenger Compartment Fuse Panel, p. 237",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "esc3-overhead-console",
+      "title": "Overhead console bin",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Headliner, at the front",
+        "Overhead console"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console"
+      },
+      "brief": "Press near the rear edge of the door to open it.",
+      "summary": "The overhead console has a door that opens by pressing near its rear edge.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press near the rear edge of the door and let it open.",
+        "Light the bin and look before reaching in.",
+        "Check that the console sits flush with the headliner."
+      ],
+      "normalIndicators": [
+        "Small bin with a hinged door"
+      ],
+      "anomalyIndicators": [
+        "Panel or trim sits high, loose or uneven",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Escape Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13204om4e.pdf",
+        "reference": "Overhead Console, p. 136",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Escape Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Escape-Owners-Manual-version-3_om_EN-US_EN-CA_12_2016.pdf",
+          "reference": "Overhead Console, p. 129",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Escape Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Escape-Owners-Manual-version-2_OM_EN-US_03_2019.pdf",
+          "reference": "Overhead Console, p. 133",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "esc3-driver-knee-airbag",
+      "title": "Driver knee airbag (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Driver side",
+        "Under the instrument panel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver knee airbag"
+      },
+      "brief": "Airbag under the instrument panel on the driver side. Look only.",
+      "summary": "The driver's knee airbag is under the instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The knee airbag deploys from under the instrument panel. Do not probe, press or remove panels there. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the lower panel from the open driver door.",
+        "Check that the panel is even, uncut and seated on all edges."
+      ],
+      "normalIndicators": [
+        "Smooth, unbroken panel"
+      ],
+      "anomalyIndicators": [
+        "Panel cut, loose or newer than the rest",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Escape Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13204om4e.pdf",
+        "reference": "Knee Airbag, p. 37",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Escape Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Escape-Owners-Manual-version-3_om_EN-US_EN-CA_12_2016.pdf",
+          "reference": "Driver Knee Airbag, p. 41",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Escape Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Escape-Owners-Manual-version-2_OM_EN-US_03_2019.pdf",
+          "reference": "Driver Knee Airbag, p. 47",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "esc3-side-airbags",
+      "title": "Front seat and roof-rail airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Outboard side of both front seatbacks",
+        "Roof side rails behind the headliner",
+        "Above each row of seats"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "not_stated",
+        "label": "Side and curtain airbags"
+      },
+      "brief": "Airbags in the front seatbacks and behind the headliner. Look only.",
+      "summary": "Side airbags are on the outboard side of the front seatbacks. The Safety Canopy is mounted to the roof side-rail sheet metal, behind the headliner, above each row of seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not probe seat bolsters, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the outboard side of each front seatback for cuts, new stitching or covers.",
+        "Look along the headliner edge and pillar trim on both sides."
+      ],
+      "normalIndicators": [
+        "Even stitching on the seat sides",
+        "Headliner edge tight to the rail"
+      ],
+      "anomalyIndicators": [
+        "Cut, restitched or covered seat side",
+        "Headliner edge or pillar trim loose or uneven"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Escape Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13204om4e.pdf",
+        "reference": "Side Airbags, p. 40; Safety Canopy, p. 41",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Escape Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Escape-Owners-Manual-version-3_om_EN-US_EN-CA_12_2016.pdf",
+          "reference": "Side Airbags, p. 40; Safety Canopy, p. 42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Escape Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Escape-Owners-Manual-version-2_OM_EN-US_03_2019.pdf",
+          "reference": "Side Airbags, p. 46; Safety Canopy, p. 47",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "esc3-12v-battery",
+      "title": "12-volt battery under the hood (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "12-volt battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12-volt battery"
+      },
+      "brief": "In the under-hood overview. Look only.",
+      "summary": "The under-hood overview lists the 12-volt battery with the engine compartment components.",
+      "safetyHazards": [
+        "hot_components",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to work on a hot engine, and warn that batteries produce explosive gases. Look only, with the engine off and cool; keep hands, tools and flames away from the battery.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the engine off and cool, look around the battery and its cover.",
+        "Check that nothing is packed between the battery and the parts beside it."
+      ],
+      "normalIndicators": [
+        "Battery with its cover in place"
+      ],
+      "anomalyIndicators": [
+        "Cover loose or missing",
+        "Objects, added wiring or tape around the battery"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Escape Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13204om4e.pdf",
+        "reference": "Under Hood Overview, p. 221; Precautions, p. 219",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Escape Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Escape-Owners-Manual-version-3_om_EN-US_EN-CA_12_2016.pdf",
+          "reference": "Changing the 12V Battery, p. 248",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Escape Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Escape-Owners-Manual-version-2_OM_EN-US_03_2019.pdf",
+          "reference": "Under Hood Overview, p. 246; General Information, p. 244",
+          "accessedDate": "2026-12-10"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
