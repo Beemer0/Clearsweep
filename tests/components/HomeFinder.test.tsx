@@ -1,13 +1,14 @@
 // @vitest-environment jsdom
 import { fireEvent, render, screen, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
+import { renderToString } from "react-dom/server";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { HomeFinder } from "@/components/HomeFinder";
 import type { BrowseData } from "@/lib/browse";
 import type { SearchDataset } from "@/lib/search-dataset";
 import "../support/dom";
 
-vi.mock("@/components/Omnibox", () => ({ Omnibox: ({ onMake }: { onMake: (name: string) => void }) => <button onClick={() => onMake("Example Make")}>Search result: Example Make</button> }));
+vi.mock("@/components/Omnibox", () => ({ Omnibox: ({ onMake }: { onMake: (name: string) => void }) => <><input type="search" aria-label="Search" /><button onClick={() => onMake("Example Make")}>Search result: Example Make</button></> }));
 vi.mock("next/navigation", () => ({ useRouter: () => ({ push: vi.fn() }) }));
 
 const DATA: BrowseData = {
@@ -31,6 +32,21 @@ const make = (name: string) => within(screen.getByRole("list", { name: "Makes" }
 const list = () => document.querySelector<HTMLElement>('section[aria-labelledby="list-heading"]') as HTMLElement;
 const listed = () => within(list()).queryAllByRole("link").map((link) => link.getAttribute("href"));
 
+/** What the browser says about this document: the address it was opened with, and whether anything on it was pressed. */
+function describeDocument(openedAt: string, isPressed: boolean): void {
+  vi.spyOn(performance, "getEntriesByType").mockReturnValue([{ name: new URL(openedAt, window.location.href).href } as PerformanceEntry]);
+  vi.stubGlobal("navigator", { ...window.navigator, userActivation: { hasBeenActive: isPressed, isActive: isPressed } });
+}
+
+/** The page's script starting on the exported HTML, after what the reader did there. */
+function startScript(before: () => void = () => {}): void {
+  const home = <HomeFinder dataset={EMPTY_DATASET} data={DATA} />;
+  const container = document.body.appendChild(document.createElement("div"));
+  container.innerHTML = renderToString(home);
+  before();
+  render(home, { container, hydrate: true });
+}
+
 /** Presses a link with Ctrl held. Returns whether the page took the press over; the browser's own part is stopped, so it cannot leak into the next test. */
 function pressWithCtrl(link: HTMLElement): boolean {
   let takenOver = false;
@@ -48,6 +64,8 @@ beforeEach(() => {
   Element.prototype.scrollIntoView = scrollIntoView;
 });
 afterEach(() => {
+  vi.restoreAllMocks();
+  vi.unstubAllGlobals();
   window.history.replaceState(null, "", "/");
 });
 
@@ -148,6 +166,64 @@ describe("HomeFinder", () => {
     window.history.replaceState(null, "", "#pickup");
     fireEvent(window, new HashChangeEvent("hashchange"));
     expect(within(list()).getByRole("heading", { level: 2 })).toHaveTextContent("Pickup");
+    expect(scrollIntoView).not.toHaveBeenCalled();
+  });
+
+  it("moves to the list of a choice pressed before the page's script ran", () => {
+    window.history.replaceState(null, "", "#suv");
+    describeDocument("/", true);
+
+    startScript();
+
+    expect(within(list()).getByRole("heading", { level: 2 })).toHaveTextContent("SUV");
+    expect(list()).not.toHaveClass("until-chosen");
+    expect(scrollIntoView).toHaveBeenCalledOnce();
+  });
+
+  it.each([
+    { after: "a shared link, a reload, or Back to a page that loads again", openedAt: "/#suv", isPressed: false },
+    { after: "the same from the offline copy in WebKit, which leaves out the part after #", openedAt: "/", isPressed: false },
+    { after: "a shared link with a press elsewhere on the page", openedAt: "/#suv", isPressed: true },
+    { after: "a press in a browser that does not name the page", openedAt: "about:blank", isPressed: true },
+  ])("does not move the page after $after", ({ openedAt, isPressed }) => {
+    window.history.replaceState(null, "", "#suv");
+    describeDocument(openedAt, isPressed);
+
+    startScript();
+
+    expect(within(list()).getByRole("heading", { level: 2 })).toHaveTextContent("SUV");
+    expect(scrollIntoView).not.toHaveBeenCalled();
+  });
+
+  it("does not move the page away from the search box, pressed before the page's script ran", () => {
+    window.history.replaceState(null, "", "#suv");
+    describeDocument("/", true);
+
+    startScript(() => screen.getByRole("searchbox").focus());
+
+    expect(screen.getByRole("searchbox")).toHaveFocus();
+    expect(scrollIntoView).not.toHaveBeenCalled();
+  });
+
+  it("does not move the page for a later address after an early press on another link, such as Skip to content", () => {
+    window.history.replaceState(null, "", "#main");
+    describeDocument("/", true);
+    startScript();
+
+    window.history.replaceState(null, "", "#suv");
+    fireEvent(window, new HashChangeEvent("hashchange"));
+
+    expect(within(list()).getByRole("heading", { level: 2 })).toHaveTextContent("SUV");
+    expect(scrollIntoView).not.toHaveBeenCalled();
+  });
+
+  it("does not move the page when Back shows it again without loading it", () => {
+    window.history.replaceState(null, "", "#suv");
+    describeDocument("/", true);
+
+    renderHome();
+
+    expect(within(list()).getByRole("heading", { level: 2 })).toHaveTextContent("SUV");
     expect(scrollIntoView).not.toHaveBeenCalled();
   });
 

@@ -76,6 +76,63 @@ test("a body type lists its vehicles, and Back from one returns to the same list
   await expect(vehicleLinks(page)).toHaveCount(count);
 });
 
+const scrolled = (page: Page) => page.evaluate(() => Math.round(window.scrollY));
+
+for (const { group, name, hash } of [
+  { group: "Body types", name: "SUV", hash: "#suv" },
+  { group: "Makes", name: "Toyota", hash: "#make-toyota" },
+]) {
+  test(`${name} pressed before the page's script runs moves to its list, like any other press`, async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    const press = () => page.getByRole("list", { name: group }).getByRole("link", { name, exact: true }).click();
+    let startScripts = () => {};
+    const held = new Promise<void>((resolve) => {
+      startScripts = resolve;
+    });
+    await page.route(/\/_next\/static\/.*\.js/, async (route) => {
+      await held;
+      await route.continue();
+    });
+    await page.goto("/", { waitUntil: "commit" });
+    await press();
+    await expect(page).toHaveURL(endsWith(hash));
+    await expect(list(page)).toBeHidden();
+
+    startScripts();
+    await expect(list(page).getByRole("heading", { level: 2 })).toHaveText(name);
+    await expect(list(page).getByRole("heading", { level: 2 })).toBeInViewport();
+    await expect.poll(() => scrolled(page)).toBeGreaterThan(0);
+    const place = await scrolled(page);
+
+    // The list shows, so the script runs: from here on a press is an ordinary one. The first closes the list.
+    await press();
+    await expect(list(page)).toBeHidden();
+    await press();
+    await expect(list(page).getByRole("heading", { level: 2 })).toHaveText(name);
+    await expect.poll(() => scrolled(page)).toBe(place);
+  });
+}
+
+test("Back from a vehicle keeps the reader's place in the list", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  await page.goto("/");
+  await page.getByRole("list", { name: "Body types" }).getByRole("link", { name: "SUV" }).click();
+  await expect(list(page).getByRole("heading", { level: 2 })).toHaveText("SUV");
+  await expect.poll(() => scrolled(page)).toBeGreaterThan(0);
+  const listPlace = await scrolled(page);
+  const last = vehicleLinks(page).last();
+  await last.scrollIntoViewIfNeeded();
+  const place = await scrolled(page);
+  expect(place).toBeGreaterThan(listPlace);
+
+  await last.click();
+  await expect(page.locator(".spot-explorer")).toBeVisible();
+  await page.goBack();
+
+  await expectHeading(page, HOME_HEADING);
+  await expect.poll(() => scrolled(page)).toBe(place);
+});
+
 test("a make lists its vehicles, and a model with no page says so and leads to its typical layout", async ({ page }) => {
   await page.goto("/");
   await page.getByRole("list", { name: "Makes" }).getByRole("link", { name: "Nissan", exact: true }).click();

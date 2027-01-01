@@ -42,6 +42,15 @@ test("searching, and choosing a spot, cause no violations", async ({ page }) => 
   expect(await violations()).toEqual([]);
 });
 
+/** Playwright's own checks and trace count as the reader's presses in WebKit, and a press can move the home page: reports real ones only. */
+async function countRealPressesOnly(page: Page): Promise<void> {
+  await page.addInitScript(() => {
+    let isPressed = false;
+    for (const press of ["pointerdown", "keydown"]) addEventListener(press, () => { isPressed = true; }, { capture: true });
+    Object.defineProperty(navigator, "userActivation", { value: { get hasBeenActive() { return isPressed; } } });
+  });
+}
+
 test("works offline after one visit, including pages never opened", async ({ page, context }) => {
   test.setTimeout(SAVING_TEST_TIMEOUT_MS);
   // A server of its own, stopped once the copy is saved: a real network failure in every engine.
@@ -79,6 +88,13 @@ test("works offline after one visit, including pages never opened", async ({ pag
     await page.goto(at("/about"));
     await expect(page).toHaveURL(at("/about/"));
     await expectHeading(page, ABOUT_HEADING);
+
+    // A link to a choice opens its list and leaves the page at the top, from the saved copy too.
+    await countRealPressesOnly(page);
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto(at("/#suv"));
+    await expect(page.locator("#list-heading")).toHaveText("SUV");
+    expect(await page.evaluate(() => window.scrollY)).toBe(0);
 
     await page.goto(at("/no-such-page/"));
     await expectHeading(page, "This page is not available offline");

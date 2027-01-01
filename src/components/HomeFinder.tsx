@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import { choiceFromHash, choiceHash, isSameChoice, makesOf, type BrowseData, type Choice } from "@/lib/browse";
 import type { SearchDataset } from "@/lib/search-dataset";
 import { Omnibox } from "./Omnibox";
@@ -14,13 +14,32 @@ function showList(list: HTMLElement | null, takesFocus: boolean): void {
 }
 
 /**
+ * A choice pressed before the page's script ran: the browser followed the link by itself, so the address
+ * is no longer the one this document was opened with. After Back, a reload or a shared link it still is.
+ * WebKit leaves out the part after # when the offline copy answered, so a press is looked for as well,
+ * and one in the search box is not a choice.
+ */
+function wasPressedEarly(): boolean {
+  if (navigator.userActivation?.hasBeenActive !== true || document.activeElement instanceof HTMLInputElement) return false;
+  const opened = performance.getEntriesByType("navigation")[0]?.name.split("#");
+  const now = window.location.href.split("#");
+  return opened !== undefined && opened[0] === now[0] && opened[1] !== now[1];
+}
+
+const neverChanges = () => () => {};
+
+/** True for the first render on the exported HTML, false where the page is shown without loading it, as after Back. */
+const useStartsOnExportedHtml = () => useRef(useSyncExternalStore(neverChanges, () => false, () => true));
+
+/**
  * The home page: search, or choose a body type or make. The choice is in the address, so Back from a
  * vehicle returns to the same list. Nothing is stored.
  */
 export function HomeFinder({ dataset, data }: { readonly dataset: SearchDataset; readonly data: BrowseData }) {
   const [chosen, setChosen] = useState<Choice | null>(null);
   const list = useRef<HTMLElement>(null);
-  /** Set by a choice made here, not by the address: only then does the page move to the list. */
+  const startsOnExportedHtml = useStartsOnExportedHtml();
+  /** Set by a choice pressed on this page, not by the address: only then does the page move to the list. */
   const goToList = useRef<"scroll" | "focus" | null>(null);
   const makes = useMemo(() => {
     const { withPages, others } = makesOf(data);
@@ -35,12 +54,14 @@ export function HomeFinder({ dataset, data }: { readonly dataset: SearchDataset;
       if (linked !== null || hash === "") setChosen(linked);
     };
     followHash();
+    const startsWithChoice = choiceFromHash(window.location.hash, makes) !== null;
+    if (startsWithChoice && startsOnExportedHtml.current && wasPressedEarly()) goToList.current = "scroll";
     window.addEventListener("hashchange", followHash);
     return () => window.removeEventListener("hashchange", followHash);
-  }, [makes]);
+  }, [makes, startsOnExportedHtml]);
 
   useEffect(() => {
-    if (goToList.current === null) return;
+    if (goToList.current === null || chosen === null) return;
     showList(list.current, goToList.current === "focus");
     goToList.current = null;
   }, [chosen]);

@@ -124,7 +124,7 @@ Each requirement lists its acceptance criteria (AC).
 - AC: Below the search box, six parked vehicles (Sedan, SUV, Pickup, Minivan, Van, Hybrid & EV) and every make in the registry. Pressing one lists its vehicles below, with their years, and moves to the list; pressing it again closes it. Every option ≥ 44 px, operable by keyboard and screen reader.
 - AC: A body type's list starts with its typical layout (FR-3). "Hybrid & EV" lists every vehicle sold with a hybrid or electric powertrain.
 - AC: A make's list ends with its registry models that have no profile, under "No page yet. Typical layout instead:".
-- AC: The choice is in the address (`/#suv`, `/#make-ford`) and nowhere else, so Back from a vehicle returns to the same list.
+- AC: The choice is in the address (`/#suv`, `/#make-ford`) and nowhere else, so Back from a vehicle returns to the same list. A choice pressed while the page is still loading moves to its list too.
 - AC: Every vehicle and guide link is in the exported HTML. Without scripting the whole list shows.
 
 ### FR-3 Universal Body-Type Guides
