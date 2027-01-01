@@ -1,5 +1,6 @@
 import { execSync } from "node:child_process";
 import type { NextConfig } from "next";
+import { codeBuildId } from "./src/lib/build/build-id";
 
 const BASE_PATH_PATTERN = /^(\/[A-Za-z0-9._~-]+)*$/;
 
@@ -34,6 +35,7 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   reactStrictMode: true,
   poweredByHeader: false,
+  generateBuildId: () => codeBuildId(process.cwd(), basePath),
   env: { NEXT_PUBLIC_DATA_VERSION: readDataVersion() },
   ...(basePath ? { basePath } : {}),
 };

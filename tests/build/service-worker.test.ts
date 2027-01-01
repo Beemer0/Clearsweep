@@ -2,6 +2,7 @@
  * Runs the real public/sw.js in a sandbox with a fake Cache Storage and network, so the
  * privacy rule (nothing is saved because it was viewed) and the offline behavior are tested.
  */
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
@@ -95,7 +96,7 @@ function loadWorker(options: WorkerOptions = {}) {
   };
   const manifest = options.manifest === undefined ? MANIFEST : options.manifest;
   const source = manifest === null ? SOURCE : injectPrecacheManifest(SOURCE, manifest);
-  vm.runInNewContext(source, { self, caches: storage, fetch, Response, URL, setTimeout, Date });
+  vm.runInNewContext(source, { self, caches: storage, fetch, Response, URL, setTimeout, Date, crypto, btoa });
 
   const dispatch = (type: string, event: unknown) => {
     const handler = handlers.get(type);
@@ -278,6 +279,85 @@ describe("service worker requests", () => {
     expect(worker.request(`${SCOPE}about/`, { method: "POST" })).toBeUndefined();
     expect(worker.request("https://example.com/other-app/")).toBeUndefined();
     expect(worker.request("https://example.org/clearsweep/")).toBeUndefined();
+  });
+});
+
+const integrityOf = (body: string) => `sha256-${createHash("sha256").update(body).digest("base64")}`;
+/** The files of an update, listed with the integrity of what the network serves for each. */
+const UPDATE: PrecacheManifest = {
+  revision: MANIFEST.revision,
+  files: ["", "about/", "styles.css"].map((url) => ({ url, integrity: integrityOf(networkBody(`${SCOPE}${url}`)) })),
+};
+const STYLES = `${SCOPE}styles.css`;
+
+describe("service worker install over an earlier copy", () => {
+  /** An update about to install, with `saved` in the caches of earlier builds: cache name → address → body. */
+  async function updateOver(saved: Readonly<Record<string, Readonly<Record<string, string | Response>>>>) {
+    const worker = loadWorker({ manifest: UPDATE, active: true });
+    for (const [name, files] of Object.entries(saved)) {
+      const cache = await worker.storage.open(name);
+      for (const [url, body] of Object.entries(files)) await cache.put(url, typeof body === "string" ? new Response(body) : body);
+    }
+    return worker;
+  }
+  const downloaded = (worker: ReturnType<typeof loadWorker>) => worker.fetch.mock.calls.map(([input]) => urlOf(input)).sort();
+
+  it("keeps a file whose bytes have not changed, and downloads the others, checked as on a first install", async () => {
+    const worker = await updateOver({ "clearsweep-old": { [SCOPE]: "the old home page", [STYLES]: networkBody(STYLES) } });
+
+    await worker.install();
+
+    expect(downloaded(worker)).toEqual([SCOPE, `${SCOPE}about/`]);
+    expect(worker.fetch).toHaveBeenCalledWith(SCOPE, { cache: "reload", integrity: UPDATE.files[0]?.integrity, redirect: "error" });
+    expect(await cachedUrls(worker)).toEqual([SCOPE, `${SCOPE}about/`, STYLES]);
+    const copy = await worker.storage.open(CACHE);
+    expect(await (await copy.match(STYLES))?.text()).toBe(networkBody(STYLES));
+    expect(await (await copy.match(SCOPE))?.text()).toBe(networkBody(SCOPE));
+  });
+
+  it("leaves the copy in use as it was, for the pages still open on it", async () => {
+    const worker = await updateOver({ "clearsweep-old": { [STYLES]: networkBody(STYLES) } });
+
+    await worker.install();
+
+    expect(await (await (await worker.storage.open("clearsweep-old")).match(STYLES))?.text()).toBe(networkBody(STYLES));
+  });
+
+  it("looks through every earlier copy, such as one an interrupted update left", async () => {
+    const worker = await updateOver({ "clearsweep-old": { [STYLES]: "old styles" }, "clearsweep-interrupted": { [STYLES]: networkBody(STYLES) } });
+
+    await worker.install();
+
+    expect(downloaded(worker)).not.toContain(STYLES);
+  });
+
+  it("downloads a file whose earlier copy cannot be read", async () => {
+    const damaged = new Response(networkBody(STYLES));
+    damaged.clone = () => ({ arrayBuffer: () => Promise.reject(new Error("damaged")), clone: damaged.clone }) as unknown as Response;
+    const worker = await updateOver({ "clearsweep-old": { [STYLES]: damaged } });
+
+    await worker.install();
+
+    expect(downloaded(worker)).toContain(STYLES);
+    expect(await cachedUrls(worker)).toHaveLength(3);
+  });
+
+  it("downloads everything when an earlier copy cannot be opened, rather than failing the update", async () => {
+    const worker = await updateOver({ "clearsweep-old": { [STYLES]: networkBody(STYLES) } });
+    const open = worker.storage.open.bind(worker.storage);
+    worker.storage.open = (name) => (name === "clearsweep-old" ? Promise.reject(new Error("damaged")) : open(name));
+
+    await worker.install();
+
+    expect(downloaded(worker)).toEqual([SCOPE, `${SCOPE}about/`, STYLES]);
+  });
+
+  it("does not look in the caches of other apps on the same address", async () => {
+    const worker = await updateOver({ "other-app": { [STYLES]: networkBody(STYLES) } });
+
+    await worker.install();
+
+    expect(downloaded(worker)).toContain(STYLES);
   });
 });
 

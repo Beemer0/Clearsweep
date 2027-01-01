@@ -5,6 +5,8 @@
  *   Each download must match its SHA-256 integrity and must not redirect, so a truncated, altered
  *   or other-version file fails the install instead of being kept. A failed install stops its
  *   downloads; the next visit's update check retries and keeps what was already saved.
+ * - An update copies the files that have not changed from the earlier build's copy, after checking
+ *   them against the same SHA-256, and downloads only the rest. The saved bytes are the same either way.
  * - It never saves anything because it was opened. The offline copy is the same on every device,
  *   so it records nothing about which vehicles were viewed (CLAUDE.md, non-negotiable 2).
  * - GET and HEAD requests are answered from this build's copy (one consistent version, instant on
@@ -59,10 +61,45 @@ const OFFLINE_HEADERS = {
   "X-Content-Type-Options": "nosniff",
 };
 
+/** The caches of earlier builds: the copy in use, and any an interrupted update left. None on a first install. */
+async function earlierCopies() {
+  try {
+    const keys = await caches.keys();
+    return await Promise.all(keys.filter((key) => key.startsWith(CACHE_PREFIX) && key !== CACHE).map((key) => caches.open(key)));
+  } catch {
+    // Without them everything is downloaded, as on a first install. A damaged copy must not block the update that replaces it.
+    return [];
+  }
+}
+
+/** The SHA-256 of a saved file, written as in the manifest. */
+async function integrityOf(response) {
+  const digest = await crypto.subtle.digest("SHA-256", await response.arrayBuffer());
+  return `sha256-${btoa(String.fromCharCode(...new Uint8Array(digest)))}`;
+}
+
+/** The file from an earlier build's copy, if it is byte for byte the one this build lists. */
+async function unchangedFile(earlier, url, integrity) {
+  for (const copy of earlier) {
+    try {
+      const saved = await copy.match(url, MATCH_OPTIONS);
+      if (saved && (await integrityOf(saved.clone())) === integrity) return saved;
+    } catch {
+      // A saved file that cannot be read is as good as none: it is downloaded.
+    }
+  }
+  return undefined;
+}
+
 /** Saves one file, unless an earlier, interrupted install of this revision already did. */
-async function precacheFile(cache, file) {
+async function precacheFile(cache, earlier, file) {
   const url = `${SCOPE}${file.url}`;
   if (await cache.match(url)) return;
+  const unchanged = await unchangedFile(earlier, url, file.integrity);
+  if (unchanged) {
+    await cache.put(url, unchanged);
+    return;
+  }
   const response = await fetch(url, { cache: "reload", integrity: file.integrity, redirect: "error" });
   if (!response.ok) throw new Error(`precache failed for ${url}: HTTP ${response.status}`);
   await cache.put(url, response);
@@ -71,6 +108,7 @@ async function precacheFile(cache, file) {
 async function precacheBuild() {
   if (!PRECACHE) throw new Error("sw.js has no precache manifest: deploy only the output of npm run build");
   const cache = await caches.open(CACHE);
+  const earlier = await earlierCopies();
   let next = 0;
   let failed = false;
   async function downloader() {
@@ -78,7 +116,7 @@ async function precacheBuild() {
       const file = PRECACHE.files[next];
       next += 1;
       try {
-        await precacheFile(cache, file);
+        await precacheFile(cache, earlier, file);
       } catch (error) {
         failed = true;
         throw error;

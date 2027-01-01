@@ -8,7 +8,8 @@ import { applyPrecacheManifest } from "@/lib/build/precache";
 /**
  * An earlier build of the site, made from the current export: the same pages under another data
  * version, with every hashed script and stylesheet under another name. That is what the host replaces
- * on a deploy, and what a returning visitor still has saved.
+ * on a deploy, and what a returning visitor still has saved. With `sameCode` the scripts and
+ * stylesheets keep their names, as on a deploy of new content only.
  */
 export interface OlderExport {
   readonly root: string;
@@ -30,19 +31,20 @@ export function dataVersionOf(root: string): string {
   return version;
 }
 
-export function makeOlderExport(source: string): OlderExport {
+export function makeOlderExport(source: string, { sameCode = false }: { readonly sameCode?: boolean } = {}): OlderExport {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), "clearsweep-older-"));
   fs.cpSync(source, root, { recursive: true });
 
   const chunks = path.join(root, ...CHUNK_FOLDER.split("/"));
   const names = fs.readdirSync(chunks);
-  for (const name of names) fs.renameSync(path.join(chunks, name), path.join(chunks, olderName(name)));
+  const renamed = sameCode ? (name: string) => name : olderName;
+  for (const name of names) fs.renameSync(path.join(chunks, name), path.join(chunks, renamed(name)));
 
   const currentVersion = dataVersionOf(source);
   const anyChunk = new RegExp(names.map(escapeRegExp).join("|"), "g");
   for (const file of listFiles(root).filter((candidate) => REWRITTEN.test(candidate))) {
     const text = fs.readFileSync(file, "utf8");
-    fs.writeFileSync(file, text.replace(anyChunk, olderName).replaceAll(currentVersion, OLDER_DATA_VERSION));
+    fs.writeFileSync(file, text.replace(anyChunk, renamed).replaceAll(currentVersion, OLDER_DATA_VERSION));
   }
   applyContentSecurityPolicy(root);
   applyPrecacheManifest(root);

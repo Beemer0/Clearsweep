@@ -54,7 +54,7 @@ function send(response: http.ServerResponse, status: number, file: string, headO
     .pipe(response);
 }
 
-function handler(root: string) {
+function handler(root: string, onRequest: (urlPath: string) => void) {
   return (request: http.IncomingMessage, response: http.ServerResponse) => {
     if (request.method !== "GET" && request.method !== "HEAD") {
       response.writeHead(405, { Allow: "GET, HEAD" }).end();
@@ -68,6 +68,7 @@ function handler(root: string) {
       response.writeHead(400).end();
       return;
     }
+    onRequest(urlPath);
     const headOnly = request.method === "HEAD";
     const file = resolveFile(root, urlPath);
     if (file !== null && !urlPath.endsWith("/") && file.endsWith(`${path.sep}index.html`) && !urlPath.endsWith("index.html")) {
@@ -84,10 +85,13 @@ function handler(root: string) {
   };
 }
 
-/** Serves root on 127.0.0.1; port 0 picks a free port. Rejects when root is missing or the port is taken. */
-export function startExportServer(port: number, root: string = EXPORT_ROOT): Promise<ExportServer> {
+/**
+ * Serves root on 127.0.0.1; port 0 picks a free port. Rejects when root is missing or the port is taken.
+ * onRequest hears the path of each request, for tests of what a visit downloads.
+ */
+export function startExportServer(port: number, root: string = EXPORT_ROOT, onRequest: (urlPath: string) => void = () => undefined): Promise<ExportServer> {
   if (!fs.existsSync(root)) return Promise.reject(new Error(`${root} not found; run npm run build first`));
-  const server = http.createServer(handler(root));
+  const server = http.createServer(handler(root, onRequest));
   let closed: Promise<void> | null = null;
   const close = () => {
     closed ??= new Promise<void>((resolve) => {

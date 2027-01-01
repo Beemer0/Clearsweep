@@ -1,6 +1,9 @@
+import fs from "node:fs";
+import path from "node:path";
 import AxeBuilder from "@axe-core/playwright";
 import { expect, test, type Page } from "@playwright/test";
 import { EXPORT_ROOT, startExportServer, type ExportServer } from "../../scripts/export-server";
+import { SERVICE_WORKER_FILE, readPrecacheManifest } from "../../src/lib/build/precache";
 import { HOLD_LIMIT_MS } from "../../src/lib/take-update";
 import { dataVersionOf, makeOlderExport, type OlderExport } from "../support/older-export";
 import { SAVE_TIMEOUT_MS, SAVING_TEST_TIMEOUT_MS } from "./offline-copy";
@@ -28,10 +31,20 @@ const at = (path: string) => `${server.origin}${path}`;
 const footer = (page: Page) => page.getByRole("contentinfo");
 const reloadButton = (page: Page) => page.getByRole("button", { name: "Reload" });
 
-async function deployCurrentExport() {
+/** Another build on the same address, as after a deploy. */
+async function deploy(root: string, onRequest?: (urlPath: string) => void) {
   const port = Number(new URL(server.origin).port);
   await server.close();
-  server = await startExportServer(port);
+  server = await startExportServer(port, root, onRequest);
+}
+
+const deployCurrentExport = () => deploy(EXPORT_ROOT);
+
+/** The saved files of a build: address → integrity. */
+function savedFilesOf(root: string): ReadonlyMap<string, string> {
+  const manifest = readPrecacheManifest(fs.readFileSync(path.join(root, SERVICE_WORKER_FILE), "utf8"));
+  if (manifest === undefined) throw new Error(`no precache manifest in ${root}`);
+  return new Map(manifest.files.map(({ url, integrity }) => [url, integrity]));
 }
 
 async function saveOlderExport(page: Page) {
@@ -84,6 +97,34 @@ test("the update prompt is on screen at the top of a long page, and Reload bring
 
   await expect(footer(page)).toContainText(dataVersionOf(EXPORT_ROOT));
   await expect(reloadButton(page)).toHaveCount(0);
+});
+
+test("an update downloads the files that changed, and keeps the ones that did not", async ({ page }) => {
+  const sameCode = makeOlderExport(EXPORT_ROOT, { sameCode: true });
+  const before = savedFilesOf(sameCode.root);
+  const after = savedFilesOf(EXPORT_ROOT);
+  await deploy(sameCode.root);
+  await saveOlderExport(page);
+  sameCode.remove();
+  const urls = [...after.keys()];
+  const changed = urls.filter((url) => before.get(url) !== after.get(url));
+  // Not the icons: the browser asks for those itself, whatever the worker does.
+  const unchanged = urls.filter((url) => before.get(url) === after.get(url) && /^(?:_next|vehicles)\//.test(url));
+  expect(changed.length).toBeGreaterThan(0);
+  expect(unchanged.length).toBeGreaterThan(0);
+
+  const requested = new Set<string>();
+  await deploy(EXPORT_ROOT, (urlPath) => requested.add(urlPath.slice(1)));
+  await page.goto(at("/about/"));
+  await expect(reloadButton(page)).toBeAttached({ timeout: SAVE_TIMEOUT_MS });
+
+  expect(changed.filter((url) => !requested.has(url))).toEqual([]);
+  expect(unchanged.filter((url) => requested.has(url))).toEqual([]);
+  // The new copy is whole either way, and is the one in use after Reload.
+  await reloadButton(page).click();
+  await expect(footer(page)).toContainText(dataVersionOf(EXPORT_ROOT));
+  const copies = () => page.evaluate(async () => Promise.all((await caches.keys()).map(async (name) => (await (await caches.open(name)).keys()).length)));
+  await expect.poll(copies).toEqual([after.size]);
 });
 
 test("Reload works at once right after a jump down the page, and holds the page still meanwhile", async ({ page }) => {

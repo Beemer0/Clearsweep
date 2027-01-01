@@ -88,7 +88,7 @@ src/
   lib/hazards.ts, chips.ts, labels.ts   # hazard severity, warning line and printed caution copy; a card's short facts; user-facing labels
   lib/take-update.ts             # "Reload" on the update prompt: hold the page still, wait for a quiet worker, then switch
   lib/coverage.ts                # About page counts: profiles, voids by level, due for re-review
-  lib/build/                     # postbuild steps: flatten-segments, csp, precache
+  lib/build/                     # postbuild steps: flatten-segments, csp, precache; build-id (the same code gets the same Next.js build ID)
   lib/research/                  # dev-only citation tooling for scripts/ (download, quote checks); never imported by the app
   lib/sources/                   # check:sources only (never imported by the app): collect cited URLs, classify, fetch with an injected fetch, report
   lib/recalls/                   # check:recalls only (never imported by the app): NHTSA names per profile, questions, keyword sorting, report
