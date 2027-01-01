@@ -45,6 +45,7 @@ const TELLURIDE_2020 = "vehicle:kia/telluride/2020-2025-my2020";
 const IONIQ5_2022 = "vehicle:hyundai/ioniq-5/2022-present-my2022";
 const MACH_E_2021 = "vehicle:ford/mustang-mach-e/2021-present-my2021";
 const PRIUS_2023 = "vehicle:toyota/prius/2023-present-my2023";
+const GRAND_CHEROKEE_WK = "vehicle:jeep/grand-cherokee/2011-2020-wk";
 const GRAND_CHEROKEE_GEN5 = "vehicle:jeep/grand-cherokee/2021-present-gen5";
 const MAVERICK_2022 = "vehicle:ford/maverick/2022-present-my2022";
 const EXPLORER_2011 = "vehicle:ford/explorer/2011-2019-my2011";
@@ -668,14 +669,15 @@ describe("vehicle profiles", () => {
   });
 
 
-  it("resolves Grand Cherokee years to the fifth-generation profile and keeps the Cherokee apart", () => {
+  it("resolves Grand Cherokee years to the WK or the fifth generation and keeps the Cherokee apart", () => {
     expect(topId("jeep grand cherokee")).toBe(GRAND_CHEROKEE_GEN5);
     expect(topId("2023 grand cherokee 4xe")).toBe(GRAND_CHEROKEE_GEN5);
     expect(topId("jeep cherokee")).toBe("model:jeep/cherokee");
     expect(catalog.search("2019 jeep cherokee").hits[0]?.yearNote).toBe("No page yet.");
-    const earlier = catalog.search("2020 grand cherokee");
+    expect(topId("2020 grand cherokee")).toBe(GRAND_CHEROKEE_WK);
+    const earlier = catalog.search("2010 grand cherokee");
     expect(earlier.hits[0]?.doc.id).toBe("model:jeep/grand-cherokee");
-    expect(earlier.hits[0]?.yearNote).toBe("No page for 2020. We have 2021–now.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2010. We have 2011–2020, 2021–now.");
   });
 
 

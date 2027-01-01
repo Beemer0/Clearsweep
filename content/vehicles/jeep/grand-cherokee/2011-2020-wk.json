@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 3,
+  "id": "jeep/grand-cherokee/2011-2020-wk",
+  "make": "jeep",
+  "model": "grand-cherokee",
+  "generation": {
+    "label": "WK, 2011–2020 (new for 2011)",
+    "code": "WK",
+    "yearStart": 2011,
+    "yearEnd": 2020
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Chrysler Group LLC Form 10 registration statement (2011)",
+      "publisher": "Chrysler Group LLC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513153/000119312511047098/d1012g.htm",
+      "reference": "Production launches in 2010, New Vehicles: Jeep Grand Cherokee, Q2; 2011 Jeep Grand Cherokee available to customers beginning in June 2010",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Technical Service Bulletin 23-036-19",
+      "publisher": "FCA US LLC",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10170403-9999.pdf",
+      "reference": "Models: 2011–2014 (WK) Jeep Grand Cherokee, p. 1",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Collision Service Bulletin 31-001-23: Aluminum Body Panel Corrosion Repair",
+      "publisher": "FCA US LLC",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10247995-9999.pdf",
+      "reference": "Models: 2013–2022 (WK) Jeep Grand Cherokee, p. 1. The WK was also sold as model years 2021 and 2022",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2011 Grand Cherokee Owner's Manual",
+      "publisher": "Chrysler Group LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2011/Grand_Cherokee/710.pdf",
+      "reference": "Cover: 2011 Owner's Manual, Grand Cherokee; fuel and engine oil in Fluid Capacities, p. 533",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Grand Cherokee Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Grand_Cherokee/P136192_20_WK_OM_EN_USC_DIGITAL.pdf",
+      "reference": "Cover: 2020 Grand Cherokee Owner's Manual; back cover code 20_WK_OM_EN_USC; fuel in Fluid Capacities, p. 341",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "gcw-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
+      "brief": "Pull the latch or release handle. Some lock with the emergency key.",
+      "summary": "Glove compartment on the passenger side of the instrument panel (the 2011 and 2014 manuals say the right side). It opens with a latch (2011, 2014) or a release handle (2017, 2020). The 2011 and 2014 manuals say the key fob's emergency key also locks it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment. The manual says not to drill, cut or tamper with the knee impact bolsters in any way.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the compartment with its latch or release handle; on 2011 and 2014 models it may be locked with the emergency key.",
+        "Light the compartment and look at its back wall and floor before reaching in.",
+        "Do not pry the instrument panel above the compartment: that is the passenger air bag area.",
+        "Close the compartment before the vehicle is driven."
+      ],
+      "normalIndicators": [
+        "Door opens and latches by hand"
+      ],
+      "anomalyIndicators": [
+        "Cut or re-glued compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Grand Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Grand_Cherokee/P136192_20_WK_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Internal Equipment: Storage, Glove Compartment, pp. 75–76; Safety: Front Air Bags, p. 138; Knee Impact Bolsters, p. 140",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Cherokee Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2011/Grand_Cherokee/710.pdf",
+          "reference": "Storage: Glove Compartment, p. 229; Key Fob (emergency key), p. 15; Supplemental Restraint System (SRS) – Airbags, p. 68",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Grand_Cherokee/275.pdf",
+          "reference": "Storage: Glove Compartment, pp. 260–261; Key Fob (emergency key), p. 16; SRS – Air Bags, p. 67",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Grand_Cherokee/1990.pdf",
+          "reference": "Storage: Glove Compartment, pp. 118–119; Front Air Bags, p. 227",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "gcw-center-console",
+      "title": "Center console (upper and lower storage)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "The small latch opens the upper space. The larger latch opens the lower one.",
+      "summary": "The center console has an upper and a lower storage area. The small latch on the lid opens the upper compartment and the larger latch opens the lower one. In the 2020 manual, opening the console also shows the cover of the Manual Park Release.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2020 manual warns that activating the Manual Park Release lets the vehicle roll away if the parking brake is not applied. Leave its cover in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the small latch on the lid to open the upper compartment; light it and look before reaching in.",
+        "Lift the larger latch to open the lower compartment; light it and look before reaching in.",
+        "Compare the depth of both compartments with the outside of the console.",
+        "On models with a Manual Park Release, leave its cover alone.",
+        "Close the lid before the vehicle is driven."
+      ],
+      "normalIndicators": [
+        "Both compartments open on their own latches"
+      ],
+      "anomalyIndicators": [
+        "Floor of the space higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Grand Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Grand_Cherokee/P136192_20_WK_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Console Features, pp. 76–77; In Case Of Emergency: Manual Park Release, p. 280",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Cherokee Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2011/Grand_Cherokee/710.pdf",
+          "reference": "Storage: Center Console, pp. 230–231",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Grand_Cherokee/275.pdf",
+          "reference": "Storage: Center Console, p. 262",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Grand_Cherokee/1990.pdf",
+          "reference": "Storage: Console Features, pp. 120–121",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "gcw-overhead-sunglasses-bin",
+      "title": "Overhead console sunglasses bin",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead console",
+        "Front of the console"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Sunglasses bin"
+      },
+      "brief": "At the front of the overhead console. Push the chrome pad to open.",
+      "summary": "A compartment for a pair of sunglasses at the front of the overhead console. Its door is a push/push design: push the chrome pad to open it and again to close it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the chrome pad on the door to open the bin.",
+        "Light the bin and look before reaching in.",
+        "Push the chrome pad again to close it."
+      ],
+      "normalIndicators": [
+        "Door opens and closes with a push"
+      ],
+      "anomalyIndicators": [
+        "Door that will not close flush",
+        "Overhead console loose, gapped or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Grand Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Grand_Cherokee/P136192_20_WK_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Overhead Console, p. 77; Sunglasses Bin Door, p. 80",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Cherokee Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2011/Grand_Cherokee/710.pdf",
+          "reference": "Overhead Console: Sunglass Bin Door, p. 207",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Grand_Cherokee/275.pdf",
+          "reference": "Overhead Console: Sunglasses Bin Door, p. 236",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Grand_Cherokee/1990.pdf",
+          "reference": "Overhead Console: Sunglasses Bin Door, p. 122",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "gcw-12v-battery-passenger-seat",
+      "title": "12V battery under the front passenger seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Underneath the seat"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "12V battery, under seat"
+      },
+      "brief": "Under the front passenger seat. The jump-start terminals are under the hood.",
+      "summary": "The battery is located under the front passenger seat, with remote jump-start terminals under the hood. The seat also carries a side air bag in its outboard side.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Seat-mounted side air bags are in the outboard side of the front seats. The manuals warn that batteries contain sulfuric acid and generate explosive hydrogen gas. Do not disturb the battery, wiring or modules under the seat.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the front passenger seat from the footwells and look only.",
+        "Do not reach in, pry or loosen anything under the seat.",
+        "Note any wiring, objects or fasteners that look non-factory."
+      ],
+      "anomalyIndicators": [
+        "Objects lodged under the front passenger seat",
+        "Non-factory wiring or tape around the seat base"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Grand Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Grand_Cherokee/P136192_20_WK_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Jump Starting: Preparations For Jump Start, p. 277; Supplemental Side Air Bags, p. 140",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Cherokee Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2011/Grand_Cherokee/710.pdf",
+          "reference": "Preparations For Jump-Start, p. 472; Supplemental Side Airbags, p. 69",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Grand_Cherokee/275.pdf",
+          "reference": "Preparations For Jump-Start, p. 546; Supplemental Side Air Bags, p. 68",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Grand_Cherokee/1990.pdf",
+          "reference": "Preparations For Jump Start, p. 430; Supplemental Side Air Bags, p. 229",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "gcw-cargo-side-bins",
+      "title": "Removable storage bins, both sides of the cargo area",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Both sides",
+        "Removable storage bins"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "both",
+        "label": "Cargo side bins"
+      },
+      "brief": "One bin at each side of the cargo area. They lift out.",
+      "summary": "Two removable storage bins, located on either side of the cargo area. The 2017 and 2020 manuals say that with a rear subwoofer the bin on that side is not available; the 2014 manual says it is the passenger side cargo area.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light each bin and look before reaching in.",
+        "Lift out each bin that is removable by hand, then light the space behind it and look before reaching in.",
+        "If one side has a subwoofer instead of a bin, look at its trim only; do not pry it."
+      ],
+      "normalIndicators": [
+        "Bins lift out and sit flush when refitted"
+      ],
+      "anomalyIndicators": [
+        "Bin that will not seat flush",
+        "Non-factory fasteners, tape or wiring behind a bin"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Grand Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Grand_Cherokee/P136192_20_WK_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Cargo Area Features: Cargo Storage Bins, p. 69",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Cherokee Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2011/Grand_Cherokee/710.pdf",
+          "reference": "Cargo Area Features: Cargo Storage Bins, p. 233",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Grand_Cherokee/275.pdf",
+          "reference": "Cargo Area Features: Cargo Storage Bins, p. 265",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Grand_Cherokee/1990.pdf",
+          "reference": "Cargo Area Features: Cargo Storage Bins, p. 109",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "gcw-cargo-underfloor",
+      "title": "Under the load floor: storage bins, spare tire, jack and tools",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear cargo area",
+        "Load floor",
+        "Underneath the load floor"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Raise the load floor and hook its tether to the liftgate opening.",
+      "summary": "Two more removable storage bins sit under the load floor, which is held up by a tether attached to the liftgate opening. The scissor-type jack, the tire changing tools and the spare tire are there too; a wing nut holds the spare. From 2014 the manuals put the fuel funnel on top of the spare, and the 2017 and 2020 manuals say models without a spare keep it in the left bin under the floor.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Raise the load floor and attach its tether to the liftgate opening.",
+        "Light the whole space and look before reaching in.",
+        "Look in both lower bins and lift them out if they come out by hand.",
+        "Check the jack, the tools and the spare tire, and look around and behind the spare.",
+        "Refit everything and check that the load floor sits flat."
+      ],
+      "normalIndicators": [
+        "Jack, tire tools and spare tire in place (where fitted)",
+        "Fuel funnel on top of the spare tire (2014 and later manuals)"
+      ],
+      "anomalyIndicators": [
+        "Load floor sitting higher than normal",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Grand Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2020/Grand_Cherokee/P136192_20_WK_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Cargo Storage Bins, p. 70; Jacking And Tire Changing: Jack Location, p. 271; Spare Tire Stowage, p. 272",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Cherokee Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2011/Grand_Cherokee/710.pdf",
+          "reference": "Cargo Storage Bins, p. 233; Jack Location, Spare Tire Stowage, p. 464",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Grand_Cherokee/275.pdf",
+          "reference": "Cargo Storage Bins, p. 265; Jack Location, Spare Tire Stowage, p. 536",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Grand_Cherokee/1990.pdf",
+          "reference": "Cargo Storage Bins, p. 109; Jack Location, Spare Tire Stowage, p. 422",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "gcw-cargo-flashlight-mount",
+      "title": "Rechargeable flashlight mount, left side of the cargo area",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Left side trim",
+        "Flashlight bezel"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Flashlight mount"
+      },
+      "brief": "On the left side of the cargo area. The flashlight snaps out of its bezel.",
+      "summary": "A rechargeable flashlight is mounted on the left side of the cargo area and snaps out of its bezel. It is in the 2011, 2014 and 2017 manuals; the 2020 manual does not describe it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push in on the flashlight to release it from the bezel (2017 manual).",
+        "Light the empty bezel and look before reaching in.",
+        "Snap the flashlight back into place."
+      ],
+      "normalIndicators": [
+        "Flashlight snaps back into the bezel"
+      ],
+      "anomalyIndicators": [
+        "Bezel loose or with tool marks",
+        "Trim around the bezel gapped or re-glued"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2011,
+          "end": 2017
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Grand Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Grand_Cherokee/1990.pdf",
+        "reference": "Cargo Area Features: Rechargeable Flashlight, p. 108",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Grand Cherokee Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2011/Grand_Cherokee/710.pdf",
+          "reference": "Cargo Area Features: Rechargeable Flashlight, p. 231",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Grand Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Grand_Cherokee/275.pdf",
+          "reference": "Cargo Area Features: Rechargeable Flashlight, p. 264",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
