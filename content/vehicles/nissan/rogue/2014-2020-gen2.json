@@ -1,0 +1,986 @@
+{
+  "schemaVersion": 3,
+  "id": "nissan/rogue/2014-2020-gen2",
+  "make": "nissan",
+  "model": "rogue",
+  "generation": {
+    "label": "2nd generation, 2014–2020 (Hybrid 2017–2019)",
+    "yearStart": 2014,
+    "yearEnd": 2020
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2014 Nissan Rogue Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/release-f7fb5402f3a24e42a4a913ada90ef7e9-us-2014-nissan-rogue-press-kit",
+      "reference": "Sept. 10, 2013: complete second-generation redesign for 2014; 2.5-liter 4-cylinder; optional third row",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2020 Nissan Rogue Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/2020-nissan-rogue-press-kit",
+      "reference": "July 23, 2019: 2020 Rogue, all models with the 2.5-liter 4-cylinder",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Nissan Rogue Owner's Manual and Maintenance Information",
+      "publisher": "Nissan North America, Inc.",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2020/2020-nissan-rogue-owner-manual.pdf",
+      "reference": "Back cover T32-D, as on the 2014 manual",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Nissan announces U.S. pricing for new 2017 Rogue Hybrid",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/nissan-announces-u-s-pricing-for-new-2017-rogue-hybrid?la=1",
+      "reference": "Jan. 26, 2017: first-ever Rogue Hybrid, 2017 model year",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Nissan announces U.S. pricing for 2018 Rogue Hybrid",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/nissan-announces-u-s-pricing-for-2018-rogue-hybrid?lang=en-US",
+      "reference": "May 1, 2018: 2018 Rogue Hybrid, first introduced in the 2017 model year",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+      "publisher": "Nissan North America, Inc.",
+      "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/RogueHybrid/2019/2019-RogueHybrid-owner-manual.pdf",
+      "reference": "Cover: 2019 Rogue Hybrid",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "rog2-divide-n-hide-floor",
+      "title": "Divide-N-Hide adjustable cargo floor and the storage below it (if equipped)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Cargo floor",
+        "Below the adjustable floor"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Adjustable cargo floor"
+      },
+      "brief": "Lift the adjustable floor by its handle. In the upper position there is storage below.",
+      "summary": "The Divide-N-Hide floor can be set at several heights. Its upper position leaves extra storage below the floor. Nissan's 2014 press kit says it can form a large covered storage area, and that the floor board is easily removed.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the adjustable floor by its handle.",
+        "Light the space below and look before reaching in.",
+        "Look at the underside of the floor board and at the guide tracks.",
+        "Set the floor back in its track and check that it is secure."
+      ],
+      "normalIndicators": [
+        "Floor board sits secure in its guide track"
+      ],
+      "anomalyIndicators": [
+        "Space below shallower than the floor position suggests",
+        "Non-factory fasteners, tape or adhesive on the floor board"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Nissan Rogue Owner's Manual",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2014/2014-Nissan-Rogue-owner-manual.pdf",
+        "reference": "Divide-N-Hide adjustable floor, pp. 2-49 to 2-50",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/Rogue/2017/2017-Rogue-owner-manual.pdf",
+          "reference": "Divide-N-Hide adjustable floor, p. 2-58",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2019/2019-nissan-rogue-owner-manual.pdf",
+          "reference": "Divide-N-Hide adjustable floor, p. 2-67",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2020/2020-nissan-rogue-owner-manual.pdf",
+          "reference": "Divide-N-Hide adjustable floor, p. 2-67",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2014 Nissan Rogue Press Kit",
+          "publisher": "Nissan North America, Inc. (Nissan News)",
+          "url": "https://usa.nissannews.com/en-US/releases/release-f7fb5402f3a24e42a4a913ada90ef7e9-us-2014-nissan-rogue-press-kit",
+          "reference": "Sept. 10, 2013: Divide-N-Hide Cargo System (two-row models)",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rog2-cargo-storage-bin",
+      "title": "Cargo area storage bin under the luggage board (if equipped)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the luggage board",
+        "Floor storage area"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Cargo floor storage"
+      },
+      "brief": "Under the luggage board. Pull up its handle to reach the floor storage.",
+      "summary": "Where a cargo area storage bin is fitted, the floor storage area is reached by pulling up the handle of the luggage board. The 2017 manual says not to put a spare tire in it on vehicles with third-row seats.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the handle and lift the luggage board.",
+        "Light the bin and look at its floor and walls before reaching in.",
+        "Refit the board and check that it sits flat."
+      ],
+      "normalIndicators": [
+        "Luggage board sits flat over the bin"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Liner raised, cut or glued down"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2014,
+          "end": 2017
+        },
+        "trimNote": "If equipped (2014 and 2017 manuals)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Nissan Rogue Owner's Manual",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2014/2014-Nissan-Rogue-owner-manual.pdf",
+        "reference": "Cargo area storage bin, p. 2-48",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/Rogue/2017/2017-Rogue-owner-manual.pdf",
+          "reference": "Cargo area storage bin, p. 2-58",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rog2-spare-jack-storage",
+      "title": "Spare tire, jack and tools under the cargo floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the floorboard",
+        "Spare tire and storage compartment"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire and jack"
+      },
+      "brief": "Lift the floorboard. The jack and tools are in a compartment to the left.",
+      "summary": "With the adjustable floor out and the floorboard lifted, the jack and tool kit are in the storage compartment to the left, behind a storage door with two release tabs. The spare tire is under the cargo area floor, held by a bolt; with the Bose system a subwoofer sits with it. Vehicles with the 2014 third-row package came without a spare.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift out the adjustable floor if fitted, then lift the floorboard.",
+        "Press the two release tabs together and remove the storage door.",
+        "Light the compartment and the spare tire area and look before reaching in.",
+        "Refit the door and the floor."
+      ],
+      "normalIndicators": [
+        "Jack and tool kit held by their clip",
+        "Spare tire held by its bolt"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Storage door with broken tabs or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "trimNote": "Spare tire if equipped (not with the 2014 third-row package)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Nissan Rogue Owner's Manual",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2014/2014-Nissan-Rogue-owner-manual.pdf",
+        "reference": "Getting the spare tire and tools, pp. 6-5 to 6-6",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/Rogue/2017/2017-Rogue-owner-manual.pdf",
+          "reference": "Getting the spare tire and tools, p. 6-5",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2019/2019-nissan-rogue-owner-manual.pdf",
+          "reference": "Getting the spare tire and tools, p. 6-5",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2020/2020-nissan-rogue-owner-manual.pdf",
+          "reference": "Getting the spare tire and tools, pp. 6-5 to 6-7",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2014 Nissan Rogue Press Kit",
+          "publisher": "Nissan North America, Inc. (Nissan News)",
+          "url": "https://usa.nissannews.com/en-US/releases/release-f7fb5402f3a24e42a4a913ada90ef7e9-us-2014-nissan-rogue-press-kit",
+          "reference": "Sept. 10, 2013: third-row package deletes the spare tire",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2020 Nissan Rogue Press Kit",
+          "publisher": "Nissan North America, Inc. (Nissan News)",
+          "url": "https://usa.nissannews.com/en-US/releases/2020-nissan-rogue-press-kit",
+          "reference": "July 23, 2019: spare tire under the cargo area floor",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rog2-hybrid-cargo-storage",
+      "title": "Hybrid cargo storage bin and jack compartment, next to high-voltage parts",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the luggage board",
+        "Storage bin and jack compartment"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Cargo storage and jack"
+      },
+      "brief": "Under the luggage board. A door in this bin covers a high-voltage plug.",
+      "summary": "On the Hybrid, the floor storage area is reached by pulling up the handle of the luggage board. The jack and tool kit are in the storage compartment to the left, behind a storage door with two release tabs. Nissan's First Responder's Guide puts the high-voltage service plug inside the storage bin, behind an access door.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual says never to try to remove the service plug in the cargo area, and that touching it can cause severe burns or electric shock. Leave the access door in the bin closed. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the handle and lift the luggage board.",
+        "Light the bin before reaching in; leave the access door closed and look only.",
+        "Press the two release tabs of the jack compartment door, then look inside with a light.",
+        "Refit the door and the board."
+      ],
+      "normalIndicators": [
+        "Jack and tool kit in their compartment",
+        "Access door in the bin closed"
+      ],
+      "anomalyIndicators": [
+        "Access door open, missing or with tool marks",
+        "Jack or tools missing with the space filled"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2017,
+          "end": 2019
+        },
+        "trimNote": "Storage bin if equipped (2017 manual)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue_hybrid/2017/2017-Nissan-RogueHybrid-owner-manual.pdf",
+        "reference": "Cargo area storage bin, p. 2-53; Getting the spare tire and tools, p. 6-5; High-voltage cautions, p. HEV-3",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/RogueHybrid/2019/2019-RogueHybrid-owner-manual.pdf",
+          "reference": "Cargo area storage bin, p. 2-64; Getting the spare tire and tools, p. 6-5",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2019 Rogue HYBRID First Responder's Guide",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissan-techinfo.com/refgh0v/og/FRG/2019-NISSAN-ROGUE-HYBRID-FRG.pdf",
+          "reference": "High-voltage component locations (service plug), p. FRG-12",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rog2-console-box",
+      "title": "Center console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Console box"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
+      "brief": "2014: two halves, each with its own latch. 2017 on: press the lever, raise the lid.",
+      "summary": "In the 2014 manual the console box has two halves: the driver's side latch opens the upper half and the passenger's side latch opens the lower half. The 2017, 2019 and 2020 manuals show a single lid opened with a lever.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the lid; on a console with two latches, open the upper and the lower half in turn.",
+        "Light the box and look at its floor and walls before reaching in.",
+        "Close it until the lock latches."
+      ],
+      "normalIndicators": [
+        "Each lid opens on its own latch and locks closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Nissan Rogue Owner's Manual",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2014/2014-Nissan-Rogue-owner-manual.pdf",
+        "reference": "Console box, p. 2-47",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/Rogue/2017/2017-Rogue-owner-manual.pdf",
+          "reference": "Console box, p. 2-55",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2019/2019-nissan-rogue-owner-manual.pdf",
+          "reference": "Console box, p. 2-64",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2020/2020-nissan-rogue-owner-manual.pdf",
+          "reference": "Console box, p. 2-64",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue_hybrid/2017/2017-Nissan-RogueHybrid-owner-manual.pdf",
+          "reference": "Console box, p. 2-50",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/RogueHybrid/2019/2019-RogueHybrid-owner-manual.pdf",
+          "reference": "Console box, p. 2-61",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2014 Nissan Rogue Press Kit",
+          "publisher": "Nissan North America, Inc. (Nissan News)",
+          "url": "https://usa.nissannews.com/en-US/releases/release-f7fb5402f3a24e42a4a913ada90ef7e9-us-2014-nissan-rogue-press-kit",
+          "reference": "Sept. 10, 2013: large center console storage",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rog2-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Front passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle to open it. A passenger air bag is in the dashboard above.",
+      "summary": "Pull the handle to open the glove box. The 2014 manual's text about locking it is an error, corrected by the supplement at the front of that manual; the later manuals describe no lock.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the front passenger's front-impact air bag is mounted in the dashboard above the glove box. Do not pry the dashboard.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard above or around it."
+      ],
+      "normalIndicators": [
+        "Lid opens on its handle and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Compartment walls cut, loose or re-glued",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Nissan Rogue Owner's Manual",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2014/2014-Nissan-Rogue-owner-manual.pdf",
+        "reference": "Owner's Manual Supplement, Glove box; Glove box, p. 2-47; front air bags, p. 1-49",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/Rogue/2017/2017-Rogue-owner-manual.pdf",
+          "reference": "Glove box, p. 2-54; front air bags, p. 1-54",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2019/2019-nissan-rogue-owner-manual.pdf",
+          "reference": "Glove box, p. 2-64; front air bags, p. 1-54",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2020/2020-nissan-rogue-owner-manual.pdf",
+          "reference": "Glove box, p. 2-64; front air bags, p. 1-55",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue_hybrid/2017/2017-Nissan-RogueHybrid-owner-manual.pdf",
+          "reference": "Glove box, p. 2-50; front air bags, p. 1-50",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/RogueHybrid/2019/2019-RogueHybrid-owner-manual.pdf",
+          "reference": "Glove box, p. 2-61; front air bags, p. 1-53",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rog2-cabin-microfilter",
+      "title": "In-cabin microfilter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Behind the glove box",
+        "In-cabin microfilter"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Cabin filter"
+      },
+      "brief": "Behind the glove box. The manuals leave its replacement to a dealer.",
+      "summary": "The in-cabin microfilter is located behind the glove box. The manuals give no removal steps and send the owner to a Nissan dealer for replacement.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger's front-impact air bag is mounted in the dashboard above the glove box. Do not pry the dashboard.",
+      "accessLevel": "specialist",
+      "inspectionSteps": [
+        "Open the glove box and light its walls and edges.",
+        "Check that the glove box and the trim around it are complete and sit evenly.",
+        "Leave the filter to a dealer: the manuals give no removal steps."
+      ],
+      "anomalyIndicators": [
+        "Glove box or surrounding trim loose, cut or re-glued",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Nissan Rogue Owner's Manual",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2014/2014-Nissan-Rogue-owner-manual.pdf",
+        "reference": "In-cabin microfilter, p. 8-18; front air bags, p. 1-49",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/Rogue/2017/2017-Rogue-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 8-15; front air bags, p. 1-54",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2019/2019-nissan-rogue-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 8-19; front air bags, p. 1-54",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Nissan Rogue Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue/2020/2020-nissan-rogue-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 8-19; front air bags, p. 1-55",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue_hybrid/2017/2017-Nissan-RogueHybrid-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 8-15; front air bags, p. 1-50",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/RogueHybrid/2019/2019-RogueHybrid-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 8-16; front air bags, p. 1-53",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rog2-hybrid-hv-battery",
+      "title": "Hybrid high-voltage battery and service plug in the cargo area (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cargo area",
+        "Behind the second-row seat, under the cargo floor",
+        "High-voltage battery in a metal case"
+      ],
+      "pin": {
+        "area": "cargo_front",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Behind the second-row seat, in a metal case under the cargo floor.",
+      "summary": "Nissan's First Responder's Guide places the lithium-ion high-voltage battery behind the second-row seat, inside the cargo area, in a metal case. The service plug is at the right rear of the battery, inside the cargo storage bin behind an access door. An air vent on the right side of the cargo area cools the battery. Warning labels are on the battery and on the service plug cover.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch, disassemble, remove or replace high-voltage parts, and never to try to remove the service plug: touching it can cause severe burns or electric shock. High-voltage harnesses are orange. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the whole cargo floor of a Rogue Hybrid as high voltage.",
+        "Light the cargo floor, the warning labels and the air vent, and look only.",
+        "Leave the battery case, the access door and the service plug alone.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "High-voltage warning labels in place",
+        "Air vent clear"
+      ],
+      "anomalyIndicators": [
+        "Warning labels missing or moved",
+        "Case, cover or air vent with tool marks or non-factory fasteners",
+        "Anything pushed into or covering the air vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2017,
+          "end": 2019
+        }
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2019 Rogue HYBRID First Responder's Guide",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissan-techinfo.com/refgh0v/og/FRG/2019-NISSAN-ROGUE-HYBRID-FRG.pdf",
+        "reference": "About the Rogue HYBRID, p. FRG-5; High-voltage Battery, p. FRG-10; component locations, p. FRG-12; Warning Labels, p. FRG-14; Service plug, p. FRG-16",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue_hybrid/2017/2017-Nissan-RogueHybrid-owner-manual.pdf",
+          "reference": "High-voltage cautions, p. HEV-3; Li-ion battery air vent, p. HEV-14",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/RogueHybrid/2019/2019-RogueHybrid-owner-manual.pdf",
+          "reference": "High-voltage cautions, p. HEV-3; Li-ion battery air vent, p. HEV-14",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Nissan announces U.S. pricing for new 2017 Rogue Hybrid",
+          "publisher": "Nissan North America, Inc. (Nissan News)",
+          "url": "https://usa.nissannews.com/en-US/releases/nissan-announces-u-s-pricing-for-new-2017-rogue-hybrid?la=1",
+          "reference": "Jan. 26, 2017: lithium-ion battery under the rear cargo area",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rog2-hybrid-12v-battery",
+      "title": "Hybrid 12-volt battery, left side of the cargo area (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Left side, behind the second-row seat",
+        "12-volt battery"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "12V battery, cargo area"
+      },
+      "brief": "Left side of the cargo area, behind the second-row seat. Look only.",
+      "summary": "On the Hybrid the 12-volt battery is in the rear of the vehicle, on the left side inside the cargo area and behind the second-row seat. Its cables are reached underneath the luggage board. The high-voltage battery is in the same area.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The high-voltage battery is also behind the second-row seat, and high-voltage harnesses are orange. Look only. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the left side of the cargo area and look only.",
+        "Do not touch the battery, its cables or anything orange.",
+        "Look for wiring or brackets that do not match the factory parts."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery",
+        "Trim or luggage board with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2017,
+          "end": 2019
+        }
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2019 Rogue HYBRID First Responder's Guide",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissan-techinfo.com/refgh0v/og/FRG/2019-NISSAN-ROGUE-HYBRID-FRG.pdf",
+        "reference": "About the Rogue HYBRID, p. FRG-5; 12-Volt Battery, p. FRG-10; component locations, p. FRG-12",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue_hybrid/2017/2017-Nissan-RogueHybrid-owner-manual.pdf",
+          "reference": "Engine compartment check locations (note), p. 8-3; High-voltage cautions, p. HEV-3",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/RogueHybrid/2019/2019-RogueHybrid-owner-manual.pdf",
+          "reference": "Engine compartment check locations (note), p. 8-3",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rog2-hybrid-engine-bay-hv",
+      "title": "Hybrid high-voltage inverter and motor in the engine compartment (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Front, driver's side",
+        "Traction motor inverter"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "driver",
+        "label": "High-voltage inverter"
+      },
+      "brief": "At the front of the engine compartment, driver's side. Look only.",
+      "summary": "Nissan's First Responder's Guide places the traction motor inverter in the engine compartment, at the front on the driver's side. The traction motor is also in the engine compartment, built into the transmission, and the electric air conditioner compressor is under the hood. Orange high-voltage harnesses run to them.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manuals warn of both the high voltage and the high temperature during and after starting, and say never to touch high-voltage parts, harnesses or connectors. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the engine compartment from arm's length with a light.",
+        "Find the warning label on the inverter and the orange harnesses; do not touch them.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "High-voltage warning label on the inverter"
+      ],
+      "anomalyIndicators": [
+        "Orange harness cut, re-routed or spliced",
+        "Warning label missing or cover with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2017,
+          "end": 2019
+        }
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2019 Rogue HYBRID First Responder's Guide",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissan-techinfo.com/refgh0v/og/FRG/2019-NISSAN-ROGUE-HYBRID-FRG.pdf",
+        "reference": "High-voltage component locations, p. FRG-12; Warning Labels, p. FRG-13",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue_hybrid/2017/2017-Nissan-RogueHybrid-owner-manual.pdf",
+          "reference": "High-voltage components and their locations, p. HEV-12; High-voltage cautions, p. HEV-3",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/RogueHybrid/2019/2019-RogueHybrid-owner-manual.pdf",
+          "reference": "High-voltage components and their locations, p. HEV-13; High-voltage cautions, p. HEV-3",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rog2-hybrid-underfloor-hv-cables",
+      "title": "Hybrid orange high-voltage harness under the floor (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the floor",
+        "Orange high-voltage harness"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage cables"
+      },
+      "brief": "Under the floor. High-voltage power cables are orange.",
+      "summary": "Nissan's First Responder's Guide lists the high-voltage harness at the cargo area floor (on the high-voltage battery), under the floor and in the engine compartment. Its power cables are orange.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say never to touch high-voltage parts, harnesses or connectors. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the underbody of a Rogue Hybrid as high voltage.",
+        "Look at the underside from a distance with a light; do not touch orange cables, connectors or covers.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Underbody covers with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2017,
+          "end": 2019
+        }
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2019 Rogue HYBRID First Responder's Guide",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissan-techinfo.com/refgh0v/og/FRG/2019-NISSAN-ROGUE-HYBRID-FRG.pdf",
+        "reference": "High-voltage component locations, p. FRG-12; High-voltage Safety Measures, p. FRG-13",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/rogue_hybrid/2017/2017-Nissan-RogueHybrid-owner-manual.pdf",
+          "reference": "High-voltage cautions, p. HEV-3; High-voltage components and their locations, p. HEV-12",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Nissan Rogue Hybrid Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://owners.nissanusa.com/content/techpub/ManualsAndGuides/RogueHybrid/2019/2019-RogueHybrid-owner-manual.pdf",
+          "reference": "High-voltage cautions, p. HEV-3; High-voltage components and their locations, p. HEV-13",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

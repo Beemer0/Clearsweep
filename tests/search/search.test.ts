@@ -55,6 +55,7 @@ const ACCORD_GEN10 = "vehicle:honda/accord/2018-2022-gen10";
 const ACCORD_GEN11 = "vehicle:honda/accord/2023-present-gen11";
 const HIGHLANDER_GEN3 = "vehicle:toyota/highlander/2014-2019-gen3";
 const HIGHLANDER_GEN4 = "vehicle:toyota/highlander/2020-2026-gen4";
+const ROGUE_GEN2 = "vehicle:nissan/rogue/2014-2020-gen2";
 const ROGUE_GEN3 = "vehicle:nissan/rogue/2021-present-gen3";
 const SIENNA_GEN3 = "vehicle:toyota/sienna/2011-2020-gen3";
 const SIENNA_GEN4 = "vehicle:toyota/sienna/2021-present-gen4";
@@ -561,12 +562,13 @@ describe("vehicle profiles", () => {
   });
 
 
-  it("resolves Rogue years to the third-generation profile", () => {
+  it("resolves Rogue years to the 2nd or 3rd generation", () => {
     expect(topId("nissan rogue")).toBe(ROGUE_GEN3);
     expect(topId("2023 rogue")).toBe(ROGUE_GEN3);
-    const earlier = catalog.search("2020 rogue");
+    expect(topId("2018 rogue hybrid")).toBe(ROGUE_GEN2);
+    const earlier = catalog.search("2013 rogue");
     expect(earlier.hits[0]?.doc.id).toBe("model:nissan/rogue");
-    expect(earlier.hits[0]?.yearNote).toBe("No page for 2020. We have 2021–now.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2013. We have 2014–2020, 2021–now.");
   });
 
 
