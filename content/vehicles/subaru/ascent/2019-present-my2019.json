@@ -854,7 +854,59 @@
         }
       ],
       "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "asc-heater-ground-wiring",
+      "title": "Under the driver's side of the instrument panel: heater wiring (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Driver's side",
+        "Under the panel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Heater wiring, recall"
+      },
+      "brief": "Under the driver's side of the panel. Fire recall: until fixed, park outside.",
+      "summary": "Subaru's recall report describes an electric heater whose ground terminal can melt, with a burning smell or smoke from under the driver's side of the instrument panel.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "Fire risk (recall 22V-907, certain 2019-2022): an improperly fastened ground bolt can let the heater's ground terminal and the parts around it melt while the heater runs. Until repaired, Subaru says to park away from any garage or other structure and never to leave the vehicle unattended with the engine running.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look under the driver's side of the instrument panel from the footwell with a light.",
+        "Look for melted or discolored parts. Do not pull or probe the wiring.",
+        "If there is smoke or a burning smell, switch the ignition off and do not operate the vehicle."
+      ],
+      "anomalyIndicators": [
+        "Melted or discolored plastic or wiring under the panel",
+        "Burning smell in the footwell"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2022
+        },
+        "trimNote": "Vehicles covered by recall 22V-907"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "Part 573 Safety Recall Report 22V-907",
+        "publisher": "Subaru of America, Inc.",
+        "url": "https://static.nhtsa.gov/odi/rcl/2022/RCLRPT-22V907-5845.PDF",
+        "reference": "2019-2022 Ascent, ground bolt and melting, p. 1; smell or smoke under the driver's side of the panel, p. 2; parking and engine-running advice, p. 3",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01"
     }
   ],
-  "lastReviewed": "2026-12-31"
+  "lastReviewed": "2027-01-01"
 }
