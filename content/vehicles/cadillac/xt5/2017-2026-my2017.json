@@ -1,0 +1,663 @@
+{
+  "schemaVersion": 3,
+  "id": "cadillac/xt5/2017-2026-my2017",
+  "make": "cadillac",
+  "model": "xt5",
+  "generation": {
+    "label": "2017–2026 (completely new for 2017; years with a GM owner's manual)",
+    "yearStart": 2017,
+    "yearEnd": 2026
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_service_manual",
+      "title": "Bulletin 16-NA-086: 2017 Cadillac XT5 New Model Features",
+      "publisher": "General Motors (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10112808-9999.pdf",
+      "reference": "Mar. 2016, United States and Canada: gasoline 3.6L V6, PDF p. 1; completely new, replaces the SRX, PDF p. 3",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Cadillac Manuals and Guides (owner support page)",
+      "publisher": "General Motors (Cadillac)",
+      "url": "https://www.cadillac.com/support/vehicle/manuals-and-guides",
+      "reference": "Page read on the access date: XT5 listed for 2017 to 2026; no XT5 in the 2016 or 2027 model lists",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2017 Cadillac XT5 Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17xt52ndPrint.pdf",
+      "reference": "2017 model; Storage, pp. 102–103",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Cadillac XT5 Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/cadillac/xt5/26_CAD_XT5_OM_en_US_U_86300481A_2025AUG05.pdf",
+      "reference": "2026 model; Engine Specifications (2.0L L4 and 3.6L V6), p. 338",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "xt5-cargo-floor-storage",
+      "title": "Storage in the cargo floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Load floor",
+        "Storage in the floor"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Lift the load floor by its handle.",
+      "summary": "The manuals describe storage in the floor of the rear cargo area, opened by lifting a handle. The 2020 and 2026 manuals add a hook that holds the load floor open from the weatherstrip above.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and lift the load floor by its handle.",
+        "If a load floor hook is fitted, hang it on the weatherstrip above to hold the floor open.",
+        "Light the space and look around its edges before reaching in.",
+        "Return the hook to its holder and lower the floor until it sits flat."
+      ],
+      "normalIndicators": [
+        "Load floor hook in its holder (2020 and 2026 manuals)",
+        "Fuse label on the foam under the cargo floor"
+      ],
+      "anomalyIndicators": [
+        "Foam cut, hollowed or re-glued",
+        "Load floor that will not sit flat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Cadillac XT5 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17xt52ndPrint.pdf",
+        "reference": "Rear Storage, p. 103; Rear Compartment Fuse Block (label location), p. 274",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CAD_XT5_OM_en_US_U_84290261B_2019OCT29_2P.pdf",
+          "reference": "Rear Storage, p. 93",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/cadillac/xt5/26_CAD_XT5_OM_en_US_U_86300481A_2025AUG05.pdf",
+          "reference": "Rear Storage, p. 80; Rear Compartment Fuse Block (label location), p. 287",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "xt5-spare-tire-tools",
+      "title": "Spare tire and tools, or tire sealant kit, under the load floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the load floor",
+        "Spare tire and tools, or sealant kit bag"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire or sealant kit"
+      },
+      "brief": "Under the load floor. A wing nut holds the jack and wheel wrench.",
+      "summary": "On vehicles with a spare tire, the spare and its tools are under the load floor. A wing nut holds the jack, wheel wrench and strap, and another nut holds the spare. The 2017 and 2020 manuals also describe a tire sealant and compressor kit, kept in a bag under the load floor and held by a retainer nut.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate. If a cargo divider is fitted, take it out first.",
+        "Pull up on the handle to lift the load floor.",
+        "Turn the wing nut counterclockwise and lift out the jack, wheel wrench and strap.",
+        "Remove the nut that holds the spare and lift the spare out.",
+        "Light the well and look before reaching around it.",
+        "Put the spare and tools back and tighten both nuts."
+      ],
+      "normalIndicators": [
+        "Jack, wheel wrench and strap held by one wing nut",
+        "Or a sealant kit in a bag under a retainer nut"
+      ],
+      "anomalyIndicators": [
+        "Items in the well that are not part of the tire equipment",
+        "Well floor with fresh paint, sealer or a raised panel",
+        "Spare tire unusually heavy for its size"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Spare tire or sealant kit, as equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Cadillac XT5 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17xt52ndPrint.pdf",
+        "reference": "Storing the Tire Sealant and Compressor Kit, p. 303; Removing the Spare Tire and Tools, pp. 303–304",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CAD_XT5_OM_en_US_U_84290261B_2019OCT29_2P.pdf",
+          "reference": "Storing the Tire Sealant and Compressor Kit, p. 310; Removing the Spare Tire and Tools, pp. 310–311",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/cadillac/xt5/26_CAD_XT5_OM_en_US_U_86300481A_2025AUG05.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 309",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "xt5-rear-fuse-block",
+      "title": "Rear fuse block behind the lower trim panel",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear cargo area",
+        "Driver side",
+        "Behind the lower trim panel"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Rear fuse block panel"
+      },
+      "brief": "Driver side. Turn the latch and fold the trim panel down.",
+      "summary": "The rear compartment fuse block is in the cargo area, on the driver side, behind the lower trim panel. The panel has a latch turned with a flat-bladed tool, and it folds down when pulled from its edges.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Check the trim panel and its latch for tool marks first.",
+        "Turn the latch with a flat-bladed tool and pull the panel from its edges to fold it down.",
+        "Light the space around the fuse block and look. Do not reach in among the fuses and wires.",
+        "Fold the panel back up and turn the latch."
+      ],
+      "normalIndicators": [
+        "One factory fuse block with its cover panel latched"
+      ],
+      "anomalyIndicators": [
+        "Latch worn or panel edges marked by repeated opening",
+        "Items or non-factory wiring beside the fuse block"
+      ],
+      "tools": [
+        "flashlight",
+        "screwdriver_set",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Cadillac XT5 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17xt52ndPrint.pdf",
+        "reference": "Rear Compartment Fuse Block, p. 274",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CAD_XT5_OM_en_US_U_84290261B_2019OCT29_2P.pdf",
+          "reference": "Rear Compartment Fuse Block, pp. 279–280",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/cadillac/xt5/26_CAD_XT5_OM_en_US_U_86300481A_2025AUG05.pdf",
+          "reference": "Rear Compartment Fuse Block, p. 287",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "xt5-console-fuse-block",
+      "title": "Instrument panel fuse block inside the center console",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Center console",
+        "Between the driver and passenger seats",
+        "Fuse panel door, reached from the passenger side"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console fuse door"
+      },
+      "brief": "Open the small fuse door from the passenger side of the console.",
+      "summary": "The instrument panel fuse block is in the center console between the driver and passenger seats. The manuals open the fuse panel door, or pull the panel out from the passenger side. The 2026 manual adds a clipped cover over the fuses on some vehicles.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "From the passenger side, open the fuse panel door or pull the panel out.",
+        "Light the opening and look around the fuse block. Do not reach in among the fuses and wires.",
+        "Push the door back into place."
+      ],
+      "normalIndicators": [
+        "Door sits flush; one fuse block behind it"
+      ],
+      "anomalyIndicators": [
+        "Door loose, scratched or missing",
+        "Items or non-factory wiring around the fuse block"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Cadillac XT5 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17xt52ndPrint.pdf",
+        "reference": "Instrument Panel Fuse Block, p. 272",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CAD_XT5_OM_en_US_U_84290261B_2019OCT29_2P.pdf",
+          "reference": "Instrument Panel Fuse Block, pp. 277–278",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/cadillac/xt5/26_CAD_XT5_OM_en_US_U_86300481A_2025AUG05.pdf",
+          "reference": "Instrument Panel Fuse Block, p. 285",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "xt5-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Under the armrest"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Press the button to open. 2017 has a second space in front of the armrest.",
+      "summary": "A button opens the storage area under the center console armrest; two USB ports are inside. The 2017 manual also describes a storage area in front of the armrest cover, opened by its own button. The 2018, 2019, 2020 and 2026 manuals list only the one under the armrest.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button and open the armrest cover.",
+        "On a 2017, also press the button for the space in front of the armrest.",
+        "Light each space and look before reaching in.",
+        "Check the floor and walls. Do not pry the console trim."
+      ],
+      "normalIndicators": [
+        "Two USB ports under the armrest"
+      ],
+      "anomalyIndicators": [
+        "Floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Cadillac XT5 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17xt52ndPrint.pdf",
+        "reference": "Center Console Storage, p. 103",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CAD_XT5_OM_U_en_US_23275408B_2017OCT03_2P.pdf",
+          "reference": "Center Console Storage, p. 108",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CAD_XT5_OM_en_US_84143954B_2018AUG03_2P.pdf",
+          "reference": "Center Console Storage, p. 107",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CAD_XT5_OM_en_US_U_84290261B_2019OCT29_2P.pdf",
+          "reference": "Center Console Storage, p. 94",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/cadillac/xt5/26_CAD_XT5_OM_en_US_U_86300481A_2025AUG05.pdf",
+          "reference": "Center Console Storage, p. 81",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "xt5-under-console-space",
+      "title": "Storage space beneath the center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Space beneath the console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Space under the console"
+      },
+      "brief": "Beneath the center console.",
+      "summary": "GM's launch bulletin says the electronic shifter of the 2017 XT5 leaves room for a storage space beneath the center console. The Storage chapters of the owner's manuals read do not list it, so it is shown here for 2017 only.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look under the console with a light before reaching in.",
+        "Use a mirror to see the underside of the console above the space."
+      ],
+      "anomalyIndicators": [
+        "Items taped or fixed to the underside of the console",
+        "Non-factory wiring or brackets"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2017,
+          "end": 2017
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Bulletin 16-NA-086: 2017 Cadillac XT5 New Model Features",
+        "publisher": "General Motors (NHTSA copy)",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10112808-9999.pdf",
+        "reference": "Mar. 2016, Overview, PDF p. 3: storage space beneath the center console",
+        "accessedDate": "2026-12-31"
+      },
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "xt5-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "Lift the handle. A key locks and unlocks it.",
+      "summary": "The glove box opens by lifting its handle and has a key lock: the vehicle key in the 2017 and 2020 manuals, the mechanical key in the remote key in the 2026 manual. The front outboard passenger frontal airbag is in the passenger side instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger frontal airbag is in the passenger side instrument panel. Do not pry the instrument panel or probe behind the glove box. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the handle. If it is locked, use the key. Do not pry it.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Close the door until it latches."
+      ],
+      "normalIndicators": [
+        "Door latches and locks with the key"
+      ],
+      "anomalyIndicators": [
+        "Pry marks around the door or lock",
+        "Cut, re-glued or loose compartment walls"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Cadillac XT5 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17xt52ndPrint.pdf",
+        "reference": "Glove Box, p. 102; Where Are the Airbags?, p. 75",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CAD_XT5_OM_en_US_U_84290261B_2019OCT29_2P.pdf",
+          "reference": "Glove Box, p. 92; Where Are the Airbags?, p. 63",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/cadillac/xt5/26_CAD_XT5_OM_en_US_U_86300481A_2025AUG05.pdf",
+          "reference": "Glove Box, p. 79; Where Are the Airbags?, p. 53",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "xt5-sunglasses-storage",
+      "title": "Sunglasses storage in the overhead console",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead console",
+        "Sunglasses storage"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Sunglasses storage"
+      },
+      "brief": "Press the button on the cover and release.",
+      "summary": "If equipped, sunglasses storage is in the overhead console. It opens by pressing and releasing the fixed button on its cover. The 2019, 2020 and 2026 manuals list it; the 2017 and 2018 manuals do not.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button on the cover and release it.",
+        "Light the holder and look before reaching in.",
+        "Close the cover until it latches."
+      ],
+      "anomalyIndicators": [
+        "Loose holder or gaps around the overhead console",
+        "Non-factory wiring behind the holder"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2026
+        },
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Cadillac XT5 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CAD_XT5_OM_en_US_84143954B_2018AUG03_2P.pdf",
+        "reference": "Sunglasses Storage, p. 107",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CAD_XT5_OM_en_US_U_84290261B_2019OCT29_2P.pdf",
+          "reference": "Sunglasses Storage, p. 93",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/cadillac/xt5/26_CAD_XT5_OM_en_US_U_86300481A_2025AUG05.pdf",
+          "reference": "Sunglasses Storage, p. 80",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "xt5-underhood-fuse-block",
+      "title": "Underhood fuse block",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Driver side",
+        "Underhood fuse block"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "driver",
+        "label": "Underhood fuse block"
+      },
+      "brief": "Driver side of the engine compartment, under a clipped cover.",
+      "summary": "The underhood fuse block is in the engine compartment, on the driver side. The 2017 and 2020 manuals take its cover off by pressing the clips and lifting it straight up. The 2020 manual warns not to pull the lever on the fuse block, which is for service only.",
+      "safetyHazards": [
+        "hot_components",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say components under the hood can get hot from running the engine and not to touch them until they have cooled.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Turn the vehicle off before opening the hood, and let hot parts cool.",
+        "Look around the fuse block with a light before touching anything.",
+        "Press the clips on the cover and lift it straight up. Do not pull the fuse block lever.",
+        "Look inside the cover and at the wiring, then put the cover back."
+      ],
+      "normalIndicators": [
+        "Cover clipped down on all sides"
+      ],
+      "anomalyIndicators": [
+        "Broken clips or a loose cover",
+        "Non-factory wiring leading away from the fuse block"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Cadillac XT5 Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2017/2k17xt52ndPrint.pdf",
+        "reference": "Engine Compartment Fuse Block, pp. 268–269",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CAD_XT5_OM_en_US_U_84290261B_2019OCT29_2P.pdf",
+          "reference": "Hood, p. 250; Engine Compartment Fuse Block, pp. 274–275",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Cadillac XT5 Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/cadillac/xt5/26_CAD_XT5_OM_en_US_U_86300481A_2025AUG05.pdf",
+          "reference": "Hood, p. 258; Engine Compartment Fuse Block, p. 280",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

@@ -228,6 +228,8 @@ describe("queries that reach a vehicle page", () => {
     ["2021 lexus es", "vehicle:lexus/es/2019-2025-gen7"],
     ["cadillac lyriq", "vehicle:cadillac/lyriq/2023-present-my2023"],
     ["2024 lyriq", "vehicle:cadillac/lyriq/2023-present-my2023"],
+    ["cadillac xt5", "vehicle:cadillac/xt5/2017-2026-my2017"],
+    ["2019 xt5", "vehicle:cadillac/xt5/2017-2026-my2017"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
