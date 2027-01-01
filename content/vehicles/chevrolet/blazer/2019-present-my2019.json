@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 3,
+  "id": "chevrolet/blazer/2019-present-my2019",
+  "make": "chevrolet",
+  "model": "blazer",
+  "generation": {
+    "label": "2019–present (all-new for 2019; the gas Blazer, not the Blazer EV)",
+    "yearStart": 2019,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_service_manual",
+      "title": "Service Bulletin 18-NA-373: 2019 Chevrolet Blazer New Model Features",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2018/MC-10154999-9999.pdf",
+      "reference": "December 2018, pp. 1 and 3: the all-new 2019 Blazer, United States and Canada; 2.5L and 3.6L gasoline engines",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 Chevrolet Blazer Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Blazer_OM_en_US_U_84163657B_2019MAR19_2P.pdf",
+      "reference": "U.S. and Canada edition (Introduction, p. 2)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Chevrolet Blazer Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/blazer/26_CHEV_Blazer_OM_en_US_U_86333000A_2025AUG05.pdf",
+      "reference": "U.S. and Canada edition (Introduction, p. 2)",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "blz-glove-box",
+      "title": "Glove box with a button on the panel",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "Press the button to open it. It closes by hand.",
+      "summary": "The glove box opens with a button and is closed by hand. The manuals place the front outboard passenger frontal airbag in the passenger side instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger frontal airbag is in the passenger side instrument panel. Do not pry or probe the panel around the glove box. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry or probe the panel around the glove box.",
+        "Close the glove box by hand."
+      ],
+      "normalIndicators": [
+        "Door opens with the button and closes by hand"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Tool marks on the panel around the glove box"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Blazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Blazer_OM_en_US_U_84163657B_2019MAR19_2P.pdf",
+        "reference": "Glove Box, p. 109; Where Are the Airbags?, p. 81",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2022/22_CHEV_Blazer_OM_en_US_U_84720406B_2022JAN10_2P.pdf",
+          "reference": "Glove Box, p. 79; Where Are the Airbags?, p. 53",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/blazer/26_CHEV_Blazer_OM_en_US_U_86333000A_2025AUG05.pdf",
+          "reference": "Glove Box, p. 81; Where Are the Airbags?, p. 55",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "blz-center-console",
+      "title": "Center console bin under the armrest",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Bin under the armrest"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Pull up the latch and lift the armrest.",
+      "summary": "The center console has storage under the armrest, opened by pulling up the latch and lifting. The console also has a forward bin.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the latch and lift the armrest.",
+        "Light the bin and look before reaching in.",
+        "Look at the forward bin as well."
+      ],
+      "normalIndicators": [
+        "Armrest latches closed over the bin"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Blazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Blazer_OM_en_US_U_84163657B_2019MAR19_2P.pdf",
+        "reference": "Center Console Storage, p. 110",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2022/22_CHEV_Blazer_OM_en_US_U_84720406B_2022JAN10_2P.pdf",
+          "reference": "Center Console Storage, p. 80",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/blazer/26_CHEV_Blazer_OM_en_US_U_86333000A_2025AUG05.pdf",
+          "reference": "Center Console Storage, p. 82",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "blz-console-rear-storage",
+      "title": "Storage in the back of the center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Back of the console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Back of the console"
+      },
+      "brief": "An open bin or a covered one. A covered one opens by its handle.",
+      "summary": "The center console has an open or a covered storage bin on its back, facing the rear seat. The 2022 and 2026 manuals show the covered one opening by pulling its handle.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "From the rear seat, look at the back of the center console.",
+        "If the bin is covered, pull the handle to open it.",
+        "Light the bin and look before reaching in."
+      ],
+      "normalIndicators": [
+        "Covered bin opens by its handle and closes flush"
+      ],
+      "anomalyIndicators": [
+        "Bin that will not open or close fully",
+        "Loose walls, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Blazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Blazer_OM_en_US_U_84163657B_2019MAR19_2P.pdf",
+        "reference": "Center Console Storage, p. 110",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2022/22_CHEV_Blazer_OM_en_US_U_84720406B_2022JAN10_2P.pdf",
+          "reference": "Center Console Storage, pp. 80–81",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/blazer/26_CHEV_Blazer_OM_en_US_U_86333000A_2025AUG05.pdf",
+          "reference": "Center Console Storage, pp. 82–83",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "blz-console-fuse-block",
+      "title": "Fuse block behind the door in the side of the console",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Passenger side of the vehicle",
+        "Fuse access door"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console fuse door"
+      },
+      "brief": "On the passenger side of the console. A slot in the door releases it.",
+      "summary": "The instrument panel fuse block is inside the center console on the passenger side of the vehicle. Its access door comes off with a coin or tool in the door's slot. The 2026 manual adds that some have a second cover over the fuses, held by clips.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Find the access door on the passenger side of the center console and check its edges for marks.",
+        "Put a coin or a plastic trim tool in the slot of the door and take the door off.",
+        "Light the space and look only: do not reach in among the fuses and wires.",
+        "Push the door back into place so it sits flush."
+      ],
+      "normalIndicators": [
+        "Door sits flush; fuses seated in the block"
+      ],
+      "anomalyIndicators": [
+        "Loose door, broken edges or fresh tool marks",
+        "Items or non-factory wiring around the fuse block"
+      ],
+      "tools": [
+        "flashlight",
+        "trim_panel_tool"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Blazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Blazer_OM_en_US_U_84163657B_2019MAR19_2P.pdf",
+        "reference": "Instrument Panel Fuse Block, p. 291",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2022/22_CHEV_Blazer_OM_en_US_U_84720406B_2022JAN10_2P.pdf",
+          "reference": "Instrument Panel Fuse Block, p. 284",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/blazer/26_CHEV_Blazer_OM_en_US_U_86333000A_2025AUG05.pdf",
+          "reference": "Instrument Panel Fuse Block, p. 273",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "blz-overhead-sunglasses",
+      "title": "Sunglasses storage in the overhead console",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead console",
+        "Sunglasses storage"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Sunglasses storage"
+      },
+      "brief": "Press the button on the cover and let go.",
+      "summary": "If equipped, sunglasses storage is in the overhead console. Pressing and releasing the button on its cover opens it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button on the cover and release it.",
+        "Light the compartment and look before reaching in.",
+        "Close the cover until it latches."
+      ],
+      "normalIndicators": [
+        "Cover opens with its button and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cover that will not open or latch",
+        "Loose trim or tool marks around the overhead console"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Blazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Blazer_OM_en_US_U_84163657B_2019MAR19_2P.pdf",
+        "reference": "Sunglasses Storage, p. 109",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2022/22_CHEV_Blazer_OM_en_US_U_84720406B_2022JAN10_2P.pdf",
+          "reference": "Sunglasses Storage, p. 79",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/blazer/26_CHEV_Blazer_OM_en_US_U_86333000A_2025AUG05.pdf",
+          "reference": "Sunglasses Storage, p. 81",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31",
+      "appliesTo": {
+        "trimNote": "If equipped"
+      }
+    },
+    {
+      "id": "blz-rear-seatback",
+      "title": "Behind the folding rear seatbacks",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Behind the seatbacks"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "both",
+        "label": "Behind rear seatbacks"
+      },
+      "brief": "Either side folds: handle beside the seat cushion, or levers in the cargo area.",
+      "summary": "Either side of the rear seatback folds forward for more cargo space. Each side has a handle on the side of the seat cushion, and levers on either side of the rear cargo area also fold the seatbacks.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unbuckle the rear seat belts and fold the head restraints, if equipped.",
+        "Pull the handle on the side of the seat cushion, or the lever in the cargo area, and fold the seatback forward.",
+        "Light the gap and the back of the seat and look before reaching in.",
+        "Repeat on the other side, then raise each seatback until it locks."
+      ],
+      "normalIndicators": [
+        "Seatback folds with its handle or lever and locks upright"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose seatback covering",
+        "Items pushed between the seatback and the cargo area"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Blazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Blazer_OM_en_US_U_84163657B_2019MAR19_2P.pdf",
+        "reference": "Folding the Seatback, pp. 69–70",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2022/22_CHEV_Blazer_OM_en_US_U_84720406B_2022JAN10_2P.pdf",
+          "reference": "Folding the Seatback, p. 43",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/blazer/26_CHEV_Blazer_OM_en_US_U_86333000A_2025AUG05.pdf",
+          "reference": "Folding the Seatback, pp. 43–44",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "blz-cargo-floor",
+      "title": "Under the load floor: cargo storage, spare tire and tools",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the load floor",
+        "Storage and spare tire"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the load floor"
+      },
+      "brief": "Lift the floor by its handle. A hook on the floor holds it up.",
+      "summary": "There is storage in the floor of the rear cargo area, opened by the handle on the load floor. A hook from a holder on the floor goes over the weatherstrip above and holds the floor up. The spare tire is below, with the jack, wheel wrench and strap held on top of it by a wing nut.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate, take out any cargo divider and lift the load floor by its handle.",
+        "Take the hook from its holder and hang it on the weatherstrip above.",
+        "Light the space around the spare and look before reaching in.",
+        "Check that the jack, wrench and strap sit under their wing nut and the spare under its nut.",
+        "Put the hook back in its holder and lower the floor flat."
+      ],
+      "normalIndicators": [
+        "Spare on its nut, with the jack and wrench held on top",
+        "Hook in its holder on the load floor"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Packages, tape or non-factory fasteners around the spare"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Blazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Blazer_OM_en_US_U_84163657B_2019MAR19_2P.pdf",
+        "reference": "Rear Storage, p. 110; Cargo Management System, pp. 111–112; Removing the Spare Tire and Tools, p. 326",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2022/22_CHEV_Blazer_OM_en_US_U_84720406B_2022JAN10_2P.pdf",
+          "reference": "Rear Storage, p. 80; Cargo Management System, p. 82; Removing the Spare Tire and Tools, p. 313",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/blazer/26_CHEV_Blazer_OM_en_US_U_86333000A_2025AUG05.pdf",
+          "reference": "Rear Storage, p. 82; Cargo Management System, p. 84; Removing the Spare Tire and Tools, pp. 297–298",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "blz-rear-fuse-block",
+      "title": "Fuse block behind the cargo area trim cover",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Driver side",
+        "Trim cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Rear fuse block cover"
+      },
+      "brief": "Behind a trim cover. It comes off from its top edge.",
+      "summary": "The rear compartment fuse block is behind a trim cover on the driver side of the rear storage compartment. The 2019 manual says the cover comes off at two notches along its top edge; later manuals say to remove it or visit the dealer.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Find the trim cover on the driver side and check its edges for marks.",
+        "Use a plastic trim tool at the notches along the top edge and take the cover off.",
+        "Light the space and look only: do not reach in among the fuses and wires.",
+        "Refit the cover so it sits flush."
+      ],
+      "normalIndicators": [
+        "Cover sits flush; fuses seated in the block"
+      ],
+      "anomalyIndicators": [
+        "Loose cover, broken clips or fresh tool marks",
+        "Items or non-factory wiring around the fuse block"
+      ],
+      "tools": [
+        "flashlight",
+        "trim_panel_tool"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Chevrolet Blazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2019/19_CHEV_Blazer_OM_en_US_U_84163657B_2019MAR19_2P.pdf",
+        "reference": "Rear Compartment Fuse Block, p. 293",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2022/22_CHEV_Blazer_OM_en_US_U_84720406B_2022JAN10_2P.pdf",
+          "reference": "Rear Compartment Fuse Block, p. 285",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Blazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/blazer/26_CHEV_Blazer_OM_en_US_U_86333000A_2025AUG05.pdf",
+          "reference": "Rear Compartment Fuse Block, p. 275",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
