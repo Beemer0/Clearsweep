@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 3,
+  "make": "tesla",
+  "powertrains": [
+    "EV"
+  ],
+  "lastReviewed": "2026-12-31",
+  "id": "tesla/model-x/2021-2026-2021-plus",
+  "model": "model-x",
+  "generation": {
+    "label": "Model X 2021+",
+    "yearStart": 2021,
+    "yearEnd": 2026
+  },
+  "bodyType": "suv",
+  "identitySources": [
+    {
+      "type": "oem_owners_manual",
+      "title": "Model X 2021+ Owner's Manual, North America, software version 2025.14",
+      "publisher": "Tesla, Inc.",
+      "url": "https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/Owners_Manual.pdf",
+      "reference": "Title page: 'MODEL X 2021+ OWNER'S MANUAL', North America",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "2021+ Model X Service Manual: Vehicle Identification Number (VIN)",
+      "publisher": "Tesla, Inc.",
+      "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-C79EB66B-D6DB-4439-BFC4-6AB53FB19E2C.html",
+      "reference": "Manual title: '2021+ Model X Service Manual'; model year digit: 2021 through 2026",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "2021+ Model X Service Manual: 2025 Vehicle Update",
+      "publisher": "Tesla, Inc.",
+      "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-F95246AE-1597-4EF0-A567-816C0CBF00E8.html",
+      "reference": "June 2025 update: new parts are marked '2025+' inside the same 2021+ manual",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Part 573 Safety Recall Report 25V-172",
+      "publisher": "Tesla, Inc.",
+      "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V172-1197.PDF",
+      "reference": "Model years 2021 - 2025 Model X (page 1)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Tesla Q2 2026 Update",
+      "publisher": "Tesla, Inc.",
+      "url": "https://assets-ir.tesla.com/tesla-contents/IR/TSLA-Q2-2026-Update.pdf",
+      "reference": "Model S and X production lines decommissioned (pages 3 and 6): basis for the 2026 end year",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "mx2-front-trunk",
+      "title": "Front trunk (underhood storage unit)",
+      "zone": "engine_bay_firewall",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Front trunk"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Front trunk"
+      },
+      "brief": "Under the hood, which opens from the touchscreen or the key fob.",
+      "summary": "Storage space under the hood. It opens from the touchscreen (Controls, then Frunk), with a double-click on the key fob or from the mobile app, and has an illuminated release button inside. Tesla's service manual calls the tub the underhood storage unit and lists an access panel in it.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Tesla's service manual shows an air conditioning compressor high-voltage harness by the storage unit, and the owner's manual lists a front drive unit among the high-voltage components. Treat every orange cable as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the vehicle in Park and no one near the hood, open the front trunk from the touchscreen or key fob and raise the hood.",
+        "Light the whole compartment and look before reaching in.",
+        "Check that the storage unit and the panels around it are seated. Leave them in place.",
+        "Close the hood and check that it is latched."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model X 2021+ Owner's Manual, North America, software version 2025.14",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/Owners_Manual.pdf",
+        "reference": "Front Trunk: Opening p. 40; Interior Emergency Release p. 41; High Voltage Components p. 185",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model X Service Manual: Underhood Storage Unit (Remove and Install)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-41763C0D-C101-4B7E-8755-6BA9B50AEF03.html",
+          "reference": "Remove: access panel; A/C compressor HV harness",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "mx2-low-voltage-battery",
+      "title": "Low-voltage battery under the hood",
+      "zone": "engine_bay_firewall",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Under the hood",
+        "Under the clipped maintenance panel",
+        "Low-voltage battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Low-voltage battery"
+      },
+      "brief": "Under the hood, beneath the clipped maintenance panel.",
+      "summary": "A 15 V lithium-ion low-voltage battery is under the hood, beneath a maintenance panel held by trim clips. The service manual bolts it to the air suspension reservoir and takes the underhood storage unit out before the battery. It takes the rear underhood apron off before any work on the battery connector and the first responder loop.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Tesla: the high-voltage system can be energized any time the 15 V battery and first responder loop are connected. Do not touch or cut the loop, the battery or any cable. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the front trunk (see the front trunk card).",
+        "Find the maintenance panel and check that its clips are seated.",
+        "Look around its edges with a light. Leave the panel, battery, loop and wiring alone."
+      ],
+      "normalIndicators": [
+        "Panel clipped in place"
+      ],
+      "anomalyIndicators": [
+        "Panel loose or with missing clips",
+        "Cut, spliced or re-routed wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model X 2021+ Owner's Manual, North America, software version 2025.14",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/Owners_Manual.pdf",
+        "reference": "Jump Starting p. 243",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model X Service Manual: Battery - LV (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-7CCA7945-F936-47B0-9878-FA85FCA1A10B.html",
+          "reference": "Remove: underhood storage unit, battery fixing",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model X Service Manual: LV Power (Disconnect and Connect)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-E480321D-BEA6-4A03-91D8-79F998013021.html",
+          "reference": "Rear underhood apron and first responder loop: location of the work only",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model X Service Manual: Electrical Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-83AE2B8A-5A19-48AD-A12B-75EFEF49D9F2.html",
+          "reference": "Voltages; 15V Battery",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "mx2-glovebox",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Tap Controls, then Glovebox, on the touchscreen.",
+      "summary": "The glove box is on the right (passenger) side of the instrument panel and opens from the touchscreen: Controls, then Glovebox. It locks when closed and the vehicle is locked. The service manual takes off the passenger footwell cover, right-hand trim and the front passenger knee airbag before the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Tesla lists front and knee airbags, and removes the front passenger knee airbag before the glove box. Leave the panels around it in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box from the touchscreen: Controls, then Glovebox.",
+        "Light the interior and look before reaching in; check the back wall and the wiring.",
+        "Leave the instrument panel and footwell trim around it closed.",
+        "Close the glove box until it latches."
+      ],
+      "anomalyIndicators": [
+        "Liner or back wall not seated",
+        "Non-factory screws, tape or wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model X 2021+ Owner's Manual, North America, software version 2025.14",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/Owners_Manual.pdf",
+        "reference": "Glovebox p. 42; Location of Airbags p. 60",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model X Service Manual: Glove Box (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-AB2E7197-09B6-498E-83A7-2F96513C048B.html",
+          "reference": "Remove: passenger footwell cover, RH trim, knee airbag",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model X Service Manual: Air Bag and Supplementary Restraint System (SRS) Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-7F2CC251-AD70-4B80-889C-491329775D1A.html",
+          "reference": "Components located near the SRS: Dash",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "mx2-center-console",
+      "title": "Center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Squeeze the latch under the front lip; the front cover slides forward.",
+      "summary": "The center console has two storage compartments, cup holders, chargers and a rear touchscreen. The main compartment opens with a latch under its front lip; the front compartment opens by sliding its cover forward. Two more cup holders slide out under the rear touchscreen. Vehicles updated in June 2025 have their own console assembly in the service manual.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The owner's manual describes a seat-mounted airbag on the inside portion of the driver's seat. Leave the seat's side and the console's panels alone.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Squeeze the latch under the front lip and open the main compartment.",
+        "Slide the front compartment's cover forward.",
+        "Light both spaces and look before reaching in; use a mirror for the back walls.",
+        "Slide out the cup holders under the rear touchscreen. Leave the console and its trim in place."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Non-factory screws, tape or wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Vehicles with the June 2025 update (2025+ in Tesla's manual) have a different console assembly"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model X 2021+ Owner's Manual, North America, software version 2025.14",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/Owners_Manual.pdf",
+        "reference": "Center Console p. 42; Types of Airbags p. 61",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model X Service Manual: Center Console Assembly (2025+) (Remove and Install)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-43997629-DC6C-4A30-96C5-EBC5F3B59B3E.html",
+          "reference": "Title: a separate procedure for 2025+",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model X Service Manual: 2025 Vehicle Update",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-F95246AE-1597-4EF0-A567-816C0CBF00E8.html",
+          "reference": "June 2025 update",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "mx2-rear-trunk-lower",
+      "title": "Rear trunk lower compartment",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear trunk",
+        "Rear, front and side trunk load floors",
+        "Lower compartment"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Lower trunk compartment"
+      },
+      "brief": "Below the cover that splits the trunk into an upper and a lower compartment.",
+      "summary": "The owner's manual splits the rear trunk into an upper compartment, above a cover, and a lower compartment. It puts heavy cargo in the upper one and limits the lower one to 88 lbs (40 kg). The service manual lists rear, front and side trunk load floors that come out; the rear one comes out before the front one.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the vehicle in Park, open the trunk from the touchscreen.",
+        "Push down on the ridged part of the cargo cover's handle, then pull the cover up.",
+        "Lift out the rear load floor, then the front and side load floors.",
+        "Light the compartment and look before reaching in. Refit the floors."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher or shallower than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model X 2021+ Owner's Manual, North America, software version 2025.14",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/Owners_Manual.pdf",
+        "reference": "Rear Trunk: Opening p. 37; Accessing the Cargo Area p. 38; Rear Trunk Load Limits p. 39",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model X Service Manual: Trunk Load Floor - Rear (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-DE3D530B-1139-4131-9070-D937CE2027CB.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model X Service Manual: Trunk Load Floor - Front (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-5A8A9FE9-24B7-4789-9568-4DA431ECA43F.html",
+          "reference": "Remove: rear load floor first, then front load floor",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model X Service Manual: Trunk Load Floor - Side (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-189315B4-B036-47C7-90B8-B95A4EE9D1B9.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "mx2-falcon-wing-door-trim",
+      "title": "Falcon wing door trim (airbag)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Falcon wing doors",
+        "Inner door trim, each side"
+      ],
+      "pin": {
+        "area": "rear_doors",
+        "side": "both",
+        "label": "Falcon wing door trim"
+      },
+      "brief": "Inner trim of both falcon wing doors. An airbag sits behind it: look only.",
+      "summary": "An airbag is mounted in the trim of the falcon wing door on each side. The service manual takes off the door trim panel to get to it; bolts and clips hold it to the door. The door's speaker grille covers a mechanical release cable.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Tesla mounts an airbag in the trim of each falcon wing door. Do not remove the trim or the speaker grille. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the inner trim and the speaker grille of each falcon wing door with a light.",
+        "Compare the left and right doors for gaps, loose trim or marks.",
+        "Leave the trim and the speaker grille in place."
+      ],
+      "anomalyIndicators": [
+        "Trim or speaker grille loose, re-glued or not seated",
+        "Non-factory fasteners in the trim"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model X 2021+ Owner's Manual, North America, software version 2025.14",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/Owners_Manual.pdf",
+        "reference": "Location of Airbags p. 60; Types of Airbags: door-mounted airbags p. 61; no-power rear door opening p. 245",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model X Service Manual: Curtain Airbag - 2nd Row - LH (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-484C8C97-3B3B-49D9-8F04-159F956A2114.html",
+          "reference": "Remove",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "mx2-headliner-edges",
+      "title": "Front roof rails (curtain airbags)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Edge of the headliner",
+        "Front roof rail, each side"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Curtain airbags"
+      },
+      "brief": "Along the headliner edges. Airbags sit behind them: look, do not touch.",
+      "summary": "A curtain airbag is in the front roof rail on each side of the vehicle, by the edge of the headliner.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Tesla warns not to attach or place objects on the headliner at the side of the vehicle. Curtain airbags are in the roof rails: do not lift the headliner or open trim. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner's edges with a light, front to rear.",
+        "Compare the left and right sides for gaps, sagging or loose trim.",
+        "Leave the headliner and the pillar trim closed."
+      ],
+      "anomalyIndicators": [
+        "Headliner edge loose, sagging or re-glued",
+        "Non-factory fasteners in the trim"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model X 2021+ Owner's Manual, North America, software version 2025.14",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/Owners_Manual.pdf",
+        "reference": "Location of Airbags p. 60; Types of Airbags: curtain airbags p. 61; airbag warnings p. 66",
+        "accessedDate": "2026-12-31"
+      },
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "mx2-front-tow-eye-cover",
+      "title": "Front tow eye cover",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Front of vehicle",
+        "Tow eye cover",
+        "Tow eye opening"
+      ],
+      "pin": {
+        "area": "under_front",
+        "side": "not_stated",
+        "label": "Front tow eye cover"
+      },
+      "brief": "Front of the vehicle: a snap-in cover with a slot at its top and bottom.",
+      "summary": "A snap-in cover closes the front tow eye opening. It has a slot at the top and the bottom for a small, flat screwdriver, which releases the snaps. Two wires sit in the opening behind it, and the cover is connected to the vehicle's negative terminal. The tow eye itself is kept in the front trunk.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Leave the two wires in place: do not pull them out, cut them or connect anything to them.",
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Release the snaps at the top and bottom slots and ease the cover toward you.",
+        "Hold the cover close and look into the opening with a light. Leave the wires alone.",
+        "Line the cover up and snap it back in place."
+      ],
+      "anomalyIndicators": [
+        "Cover missing, loose or not snapping in",
+        "Non-factory items or tape in the opening"
+      ],
+      "tools": [
+        "flashlight",
+        "screwdriver_set"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model X 2021+ Owner's Manual, North America, software version 2025.14",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/Owners_Manual.pdf",
+        "reference": "Instructions for Transporters: front tow eye cover p. 237; wires in the opening p. 242",
+        "accessedDate": "2026-12-31"
+      },
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "mx2-underbody-hv-battery",
+      "title": "Underbody high-voltage battery pack",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Below the cabin",
+        "High-voltage battery pack"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "On the underside of the vehicle, below the cabin.",
+      "summary": "The high-voltage battery is on the underside of the vehicle, below the cabin. Tesla's tech note checks the underside of the battery whenever the vehicle is raised. The service manual describes circuits of 400 V and more, and the owner's manual says high-voltage cables are typically orange.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Tesla: never cut into the battery enclosure, do not drill down from inside the vehicle near it, and do not lift from under the battery or side rails. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from the ground with a light and mirror.",
+        "Look along the pack's underside for damage, leaks or attached items, without touching it.",
+        "Leave the pack, its covers and all orange cables alone.",
+        "If you see damage, a leak or smoke, stop and keep clear."
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or attached items",
+        "Missing or non-factory fasteners in the covers",
+        "Leak or pack damage: keep clear"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Tech Note TN-21-16-001 R3: Inspect the Model S and Model X (2021+) HV Battery for Underside Damage",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/ServiceBulletins/External/TN/TN-21-16-001_Inspect_MSP2_and_MXP2_HV_Battery_for_Underside_Damage_R3.pdf",
+        "reference": "Pages 1 and 3: underside of the vehicle and of the HV battery",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model X Service Manual: Electrical Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelX/ServiceManual/Palladium/en-us/GUID-83AE2B8A-5A19-48AD-A12B-75EFEF49D9F2.html",
+          "reference": "Voltages; HV Battery",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model X 2021+ Owner's Manual, North America, software version 2025.14",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Public/OwnersManual/modelx/en_us/Owners_Manual.pdf",
+          "reference": "High Voltage Components p. 185; Jacking and Lifting p. 216",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ]
+}

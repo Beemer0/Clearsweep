@@ -179,7 +179,7 @@ describe("alias search", () => {
     ["promaster van", PROMASTER],
     ["model3", MODEL_3_2024],
     ["models", "vehicle:tesla/model-s/2021-2026-2021-plus"],
-    ["modelx", "model:tesla/model-x"],
+    ["modelx", "vehicle:tesla/model-x/2021-2026-2021-plus"],
     ["modely", MODEL_Y_2025],
     ["escalade esv", ESCALADE_GEN5],
     ["prius prime", PRIUS_2023],
@@ -198,6 +198,8 @@ describe("queries that reach a vehicle page", () => {
     ["2018 ford fusion hybrid", "vehicle:ford/fusion/2013-2020-cc7"],
     ["tesla model s", "vehicle:tesla/model-s/2021-2026-2021-plus"],
     ["2016 model s", "vehicle:tesla/model-s/2012-2020-gen1"],
+    ["model x", "vehicle:tesla/model-x/2021-2026-2021-plus"],
+    ["2018 tesla model x", "vehicle:tesla/model-x/2016-2020-gen1"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
