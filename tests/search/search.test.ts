@@ -57,6 +57,8 @@ const HIGHLANDER_GEN3 = "vehicle:toyota/highlander/2014-2019-gen3";
 const HIGHLANDER_GEN4 = "vehicle:toyota/highlander/2020-2026-gen4";
 const ROGUE_GEN2 = "vehicle:nissan/rogue/2014-2020-gen2";
 const ROGUE_GEN3 = "vehicle:nissan/rogue/2021-present-gen3";
+const KICKS_GEN1 = "vehicle:nissan/kicks/2018-2024-gen1";
+const KICKS_2025 = "vehicle:nissan/kicks/2025-present-my2025";
 const SIENNA_GEN3 = "vehicle:toyota/sienna/2011-2020-gen3";
 const SIENNA_GEN4 = "vehicle:toyota/sienna/2021-present-gen4";
 const ODYSSEY_GEN4 = "vehicle:honda/odyssey/2011-2017-gen4";
@@ -569,6 +571,16 @@ describe("vehicle profiles", () => {
     const earlier = catalog.search("2013 rogue");
     expect(earlier.hits[0]?.doc.id).toBe("model:nissan/rogue");
     expect(earlier.hits[0]?.yearNote).toBe("No page for 2013. We have 2014–2020, 2021–now.");
+  });
+
+
+  it("resolves Kicks years to the 1st generation or the all-new 2025 profile", () => {
+    expect(topId("nissan kicks")).toBe(KICKS_2025);
+    expect(topId("2025 kicks")).toBe(KICKS_2025);
+    expect(topId("2021 kicks")).toBe(KICKS_GEN1);
+    const earlier = catalog.search("2017 kicks");
+    expect(earlier.hits[0]?.doc.id).toBe("model:nissan/kicks");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2017. We have 2018–2024, 2025–now.");
   });
 
 

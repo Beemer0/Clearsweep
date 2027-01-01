@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 3,
+  "id": "nissan/kicks/2018-2024-gen1",
+  "make": "nissan",
+  "model": "kicks",
+  "generation": {
+    "label": "1st generation, 2018–2024 (also 2025 Kicks Play, Canada)",
+    "yearStart": 2018,
+    "yearEnd": 2024
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2018 Nissan Kicks Press Kit",
+      "publisher": "Nissan North America, Inc. (Nissan News)",
+      "url": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-kicks-press-kit",
+      "reference": "Nov. 29, 2017: all-new 2018 Kicks; standard 1.6-liter 4-cylinder",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Nissan Kicks Play Press Kit",
+      "publisher": "Nissan Canada Inc. (Nissan News)",
+      "url": "https://canada.nissannews.com/en-CA/releases/en-2025-nissan-kicks-press-kit",
+      "reference": "Oct. 28, 2024: First Gen Kicks; the 2024 Kicks carried over for 2025 in Canada as Kicks Play",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 Nissan Kicks Owner's Manual and Maintenance Information",
+      "publisher": "Nissan North America, Inc.",
+      "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2024/2024-nissan-kicks-owner-manual.pdf",
+      "reference": "Cover: 2024 Kicks",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "kic1-spare-jack-storage",
+      "title": "Spare tire, jack and tools under the cargo floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the cargo floor",
+        "Spare tire and storage cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire and jack"
+      },
+      "brief": "Under the cargo floor. The jack and tools sit in a cover over the spare tire.",
+      "summary": "The manuals reach the spare tire by lifting the flaps on the wheel cover and taking the cover out. The jacking rod, jack and wheel nut wrench sit in a storage cover, and the spare tire is under it, held by a bolt.",
+      "safetyHazards": [
+        "hot_components",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2022 and 2024 manuals say not to touch the floor metal directly, because it could burn you. Wear gloves and look before you reach in.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the flaps on the wheel cover and take the cover out without catching the side trim.",
+        "Light the storage cover and check that it holds only the jack, rod and wrench.",
+        "Lift the storage cover out and look around the spare tire; keep bare hands off the floor metal.",
+        "Refit the storage cover and the wheel cover."
+      ],
+      "normalIndicators": [
+        "Jack, jacking rod and wrench each in the storage cover",
+        "Spare tire held by its bolt"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Fresh sealant, paint or non-factory fasteners around the spare tire"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Nissan Kicks Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2018/2018-Nissan-Kicks-owner-manual.pdf",
+        "reference": "Getting the spare tire and tools, pp. 6-4 to 6-5",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Nissan Kicks Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2020/2020-nissan-kicks-owner-manual.pdf",
+          "reference": "Getting the spare tire and tools, p. 6-5",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Nissan Kicks Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2022/2022-nissan-kicks-owner-manual.pdf",
+          "reference": "Getting the spare tire and tools, pp. 6-5 to 6-6",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Kicks Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2024/2024-nissan-kicks-owner-manual.pdf",
+          "reference": "Getting the spare tire and tools, pp. 6-5 to 6-6",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2018 Nissan Kicks Press Kit",
+          "publisher": "Nissan North America, Inc. (Nissan News)",
+          "url": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-kicks-press-kit",
+          "reference": "Specifications: temporary spare tire, under the cargo area floor",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "kic1-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Front passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle to open it. A passenger air bag is in the dashboard above.",
+      "summary": "Pull the handle to open the glove box. The front passenger's front-impact air bag is mounted in the dashboard above it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the front passenger's front-impact air bag is mounted in the dashboard above the glove box. Do not pry the dashboard.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard above or around it."
+      ],
+      "normalIndicators": [
+        "Lid opens on its handle and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Compartment walls cut, loose or re-glued",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Nissan Kicks Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2018/2018-Nissan-Kicks-owner-manual.pdf",
+        "reference": "Glove box, p. 2-51; front air bags, p. 1-51",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Nissan Kicks Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2020/2020-nissan-kicks-owner-manual.pdf",
+          "reference": "Glove box, p. 2-61; front air bags, p. 1-49",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Nissan Kicks Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2022/2022-nissan-kicks-owner-manual.pdf",
+          "reference": "Glove box, p. 2-64; front air bags, p. 1-52",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Kicks Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2024/2024-nissan-kicks-owner-manual.pdf",
+          "reference": "Glove box, p. 2-68; front air bags, p. 1-50",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "kic1-console-box",
+      "title": "Console box (2022–2024, if equipped)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Console",
+        "Console box"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Console box"
+      },
+      "brief": "Pull the lever and raise the lid.",
+      "summary": "Pull the lever to open the console box and raise its lid. The 2022 and 2024 manuals describe it; the 2018 and 2020 manuals do not.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever and raise the lid.",
+        "Light the box and look at its floor and walls before reaching in.",
+        "Close the lid and check that it latches."
+      ],
+      "normalIndicators": [
+        "Lid opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2022,
+          "end": 2024
+        },
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Nissan Kicks Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2022/2022-nissan-kicks-owner-manual.pdf",
+        "reference": "Console box, p. 2-64",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Kicks Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2024/2024-nissan-kicks-owner-manual.pdf",
+          "reference": "Console box, p. 2-68",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "kic1-cabin-microfilter",
+      "title": "In-cabin microfilter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Behind the glove box",
+        "In-cabin microfilter"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Cabin filter"
+      },
+      "brief": "Behind the glove box. The manuals give no removal steps.",
+      "summary": "The 2018, 2020 and 2022 manuals place the in-cabin microfilter behind the glove box. The 2024 manual says only that it is within the instrument panel. None of them gives removal steps.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front passenger's front-impact air bag is mounted in the dashboard above the glove box. Do not pry the dashboard.",
+      "accessLevel": "specialist",
+      "inspectionSteps": [
+        "Open the glove box and light its walls and edges.",
+        "Check that the glove box and the trim around it are complete and sit evenly.",
+        "Leave the filter to a dealer: the manuals give no removal steps."
+      ],
+      "anomalyIndicators": [
+        "Glove box or surrounding trim loose, cut or re-glued",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Nissan Kicks Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2018/2018-Nissan-Kicks-owner-manual.pdf",
+        "reference": "In-cabin microfilter, p. 8-15; front air bags, p. 1-51",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Nissan Kicks Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2020/2020-nissan-kicks-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 8-16; front air bags, p. 1-49",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Nissan Kicks Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2022/2022-nissan-kicks-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 8-15; front air bags, p. 1-52",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Kicks Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2024/2024-nissan-kicks-owner-manual.pdf",
+          "reference": "In-cabin microfilter, p. 8-15; front air bags, p. 1-50",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "kic1-knee-airbags",
+      "title": "Knee bolsters: knee air bags (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Knee bolster",
+        "Knee air bags"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Knee air bags"
+      },
+      "brief": "In the knee bolster: 2018 driver's side only; 2020 and later manuals, both sides.",
+      "summary": "The 2018 manual places one knee air bag in the knee bolster, on the driver's side only. The 2020, 2022 and 2024 manuals place knee air bags in the knee bolster on the driver's and passenger's side.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry, strike or remove the lower dashboard panels. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the lower dashboard panels at knee height and look only.",
+        "Check that the panels are complete and sit evenly.",
+        "Do not pry or pull the panels."
+      ],
+      "anomalyIndicators": [
+        "Lower panel loose, cut or re-glued",
+        "Objects attached to the panel"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Nissan Kicks Owner's Manual and Maintenance Information",
+        "publisher": "Nissan North America, Inc.",
+        "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2018/2018-Nissan-Kicks-owner-manual.pdf",
+        "reference": "Knee air bag, p. 1-60",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Nissan Kicks Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2020/2020-nissan-kicks-owner-manual.pdf",
+          "reference": "Knee air bags, p. 1-58",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Nissan Kicks Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2022/2022-nissan-kicks-owner-manual.pdf",
+          "reference": "Knee air bags, p. 1-62",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Nissan Kicks Owner's Manual and Maintenance Information",
+          "publisher": "Nissan North America, Inc.",
+          "url": "https://www.nissanusa.com/content/dam/Nissan/us/manuals-and-guides/kicks/2024/2024-nissan-kicks-owner-manual.pdf",
+          "reference": "Knee air bags, p. 1-59",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
