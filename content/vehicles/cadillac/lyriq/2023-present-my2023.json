@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 3,
+  "id": "cadillac/lyriq/2023-present-my2023",
+  "make": "cadillac",
+  "model": "lyriq",
+  "generation": {
+    "label": "2023–present (launched in 2022)",
+    "yearStart": 2023,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "EV"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "General Motors 2022 Annual Report",
+      "publisher": "General Motors Company (SEC copy)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312523126294/d450809dars.pdf",
+      "reference": "Electric Vehicles, p. 5: the Cadillac LYRIQ launched in 2022",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Cadillac Manuals and Guides (owner support page)",
+      "publisher": "General Motors (Cadillac)",
+      "url": "https://www.cadillac.com/support/vehicle/manuals-and-guides",
+      "reference": "Page read on the access date: LYRIQ manuals for 2023 to 2027; no LYRIQ in the 2022 model list",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Service Bulletin PIT5832V (June 2025)",
+      "publisher": "General Motors (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11019872-0001.pdf",
+      "reference": "Model table, p. 1: LYRIQ 2023–2026 covered as one range",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Part 573 Safety Recall Report 26V-717",
+      "publisher": "General Motors, LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V717-3733.pdf",
+      "reference": "Oct. 29, 2026, p. 1: 2027 Cadillac LYRIQ, battery electric",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Cadillac LYRIQ Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CAD_LYRIQ_OM_en_US_U_15644413C_2024FEB28_3P.pdf",
+      "reference": "U.S. and Canada edition (Introduction, p. 2); high-voltage battery, p. 258",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Cadillac LYRIQ Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/lyriq/27_CAD_LYRIQ_OM_en_US_U_20272697C_2026NOV25_3P.pdf",
+      "reference": "2027 model; Underhood Compartment Overview, pp. 289–290",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "lyriq-cargo-underfloor",
+      "title": "Storage bin under the rear load floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the load floor",
+        "Cargo management system"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Press the handle and pull up the load floor.",
+      "summary": "The manuals describe storage under the load floor, opened by its handle, with a plastic lid on the bin if equipped. The cargo cover stores there when removed, and the 2023 manual keeps the portable charge cord there. The 2023 manual says the vehicle has no spare tire, no tire changing equipment and no place to store a tire.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate, press the handle and pull up the load floor.",
+        "Light the bin and look before reaching in.",
+        "If there is a plastic lid, check above and below it.",
+        "Lower the load floor until it sits flat."
+      ],
+      "normalIndicators": [
+        "Cargo cover or plastic lid in the bin",
+        "Portable charge cord in the bin (2023 manual)"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher or shallower than expected",
+        "Fresh adhesive, tape or non-factory fasteners in the bin"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Cadillac LYRIQ Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CAD_LYRIQ_OM_en_US_U_15644413C_2024FEB28_3P.pdf",
+        "reference": "Cargo Cover, p. 81; Cargo Management System, p. 82; Charge Cord, p. 238; If a Tire Goes Flat, p. 289",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/cadillac/lyriq/25_CAD_LYRIQ_OM_en_US_U_18163447C_2025MAR24_3P.pdf",
+          "reference": "Cargo Cover, p. 81; Cargo Management System, p. 82",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/lyriq/27_CAD_LYRIQ_OM_en_US_U_20272697C_2026NOV25_3P.pdf",
+          "reference": "Cargo Cover, p. 83; Cargo Management System, p. 84",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "lyriq-dash-drawer",
+      "title": "Sliding drawer in the center of the dash",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Center",
+        "Upper sliding drawer"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "center",
+        "label": "Dash drawer"
+      },
+      "brief": "Press the drawer to open it.",
+      "summary": "The manuals describe an upper sliding drawer in the center of the instrument panel, if equipped. It opens when pressed.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the drawer and let it slide open.",
+        "Light the drawer and the opening around it before reaching in.",
+        "Do not force the drawer or pry the trim around it."
+      ],
+      "normalIndicators": [
+        "Drawer slides freely and closes flush"
+      ],
+      "anomalyIndicators": [
+        "Drawer stops short or will not close flush",
+        "Loose trim, tool marks or non-factory wiring at the opening"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Cadillac LYRIQ Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CAD_LYRIQ_OM_en_US_U_15644413C_2024FEB28_3P.pdf",
+        "reference": "Instrument Panel Storage, p. 79",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/cadillac/lyriq/25_CAD_LYRIQ_OM_en_US_U_18163447C_2025MAR24_3P.pdf",
+          "reference": "Instrument Panel Storage, p. 79",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/lyriq/27_CAD_LYRIQ_OM_en_US_U_20272697C_2026NOV25_3P.pdf",
+          "reference": "Instrument Panel Storage, p. 81",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "lyriq-glove-box",
+      "title": "Glove box, opened from the infotainment screen",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Tap Glove Box Release on the screen. Stays shut if the 12-volt battery is dead.",
+      "summary": "The manuals open the glove box with the Glove Box Release button on the infotainment screen, under Controls, Doors & Windows. It can be opened with the vehicle off once the screen is awake. If the 12-volt battery is dead, it will not open. The front passenger knee airbag is below the glove box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals place the front outboard passenger knee airbag below the glove box and the passenger frontal airbag in the passenger side instrument panel. Do not pry, strike or probe the panel around or below the glove box. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Wake the infotainment screen and select Glove Box Release.",
+        "If the glove box does not open, do not pry it.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Push the glove box up until it latches."
+      ],
+      "normalIndicators": [
+        "Opens from the screen; latches when pushed up"
+      ],
+      "anomalyIndicators": [
+        "Pry marks around the door",
+        "Cut, re-glued or loose compartment walls"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Cadillac LYRIQ Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CAD_LYRIQ_OM_en_US_U_15644413C_2024FEB28_3P.pdf",
+        "reference": "Glove Box, p. 79; Where Are the Airbags?, pp. 53–54",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/cadillac/lyriq/25_CAD_LYRIQ_OM_en_US_U_18163447C_2025MAR24_3P.pdf",
+          "reference": "Glove Box, p. 79; Where Are the Airbags?, pp. 52–53",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/lyriq/27_CAD_LYRIQ_OM_en_US_U_20272697C_2026NOV25_3P.pdf",
+          "reference": "Glove Box, p. 81; Where Are the Airbags?, p. 55",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "lyriq-center-console",
+      "title": "Center console storage under the armrest",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Under the armrest"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Lift the armrest.",
+      "summary": "The storage area is under the center console armrest, which lifts up. The manuals list a USB port, an SD card reader and an auxiliary power outlet there.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the armrest.",
+        "Light the storage area and look before reaching in.",
+        "Check its floor and walls. Do not pry the console trim."
+      ],
+      "normalIndicators": [
+        "USB port, SD card reader and power outlet in place"
+      ],
+      "anomalyIndicators": [
+        "Floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Cadillac LYRIQ Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CAD_LYRIQ_OM_en_US_U_15644413C_2024FEB28_3P.pdf",
+        "reference": "Center Console Storage, p. 80",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/cadillac/lyriq/25_CAD_LYRIQ_OM_en_US_U_18163447C_2025MAR24_3P.pdf",
+          "reference": "Center Console Storage, p. 80",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/lyriq/27_CAD_LYRIQ_OM_en_US_U_20272697C_2026NOV25_3P.pdf",
+          "reference": "Center Console Storage, p. 82",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "lyriq-dash-fuse-block",
+      "title": "Instrument panel fuse block behind trim, right of the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Right of the glove box, behind the trim cover and front panel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Dash fuse block"
+      },
+      "brief": "Right of the glove box, behind an outer trim cover and a front panel.",
+      "summary": "The instrument panel fuse block is to the right of the glove box. The manuals release the clips of an outer trim cover with a flat-bladed plastic tool, pull that cover rearward, then take off the front panel from the top.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals place the front outboard passenger knee airbag below the glove box and the passenger frontal airbag in the passenger side instrument panel. Work only on the fuse block covers. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Check the trim cover and the front panel for tool marks and loose edges first.",
+        "Release the outer cover's clips with a plastic trim tool and pull it rearward, then take off the front panel from the top. See a dealer if it resists.",
+        "Light the space and look. Do not reach in among the fuses and wires.",
+        "Put the front panel and the cover back."
+      ],
+      "normalIndicators": [
+        "Cover and front panel sit flush on their clips"
+      ],
+      "anomalyIndicators": [
+        "Clips broken or cover edges marked by repeated removal",
+        "Items or non-factory wiring around the fuse block"
+      ],
+      "tools": [
+        "flashlight",
+        "trim_panel_tool"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Cadillac LYRIQ Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CAD_LYRIQ_OM_en_US_U_15644413C_2024FEB28_3P.pdf",
+        "reference": "Instrument Panel Fuse Block, pp. 270–271; Where Are the Airbags?, pp. 53–54",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/cadillac/lyriq/25_CAD_LYRIQ_OM_en_US_U_18163447C_2025MAR24_3P.pdf",
+          "reference": "Instrument Panel Fuse Block, pp. 283–284; Where Are the Airbags?, pp. 52–53",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/lyriq/27_CAD_LYRIQ_OM_en_US_U_20272697C_2026NOV25_3P.pdf",
+          "reference": "Instrument Panel Fuse Block, pp. 306–307; Where Are the Airbags?, p. 55",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "lyriq-underhood",
+      "title": "Under the hood: covers, fuse block and high-voltage coolant reservoir (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Underhood compartment",
+        "Below the covers, where fitted",
+        "Fuse block, 12-volt terminal, coolant reservoir"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Under the hood"
+      },
+      "brief": "Below covers on some vehicles. Orange cables are high voltage. Look only.",
+      "summary": "In the 2023 manual a lid covers the underhood compartment and the fuse block is under a further cover and side shield. The 2025 and 2027 overviews point out the 12-volt positive terminal, the fuse block, the negative grounding point and the high-voltage battery coolant reservoir. The 2027 manual says vehicles come with or without the covers. The 12-volt terminal and grounding point are on the driver side.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say high-voltage components carry labels and high-voltage cable has an orange covering. They say not to remove, open or take apart the components, nor probe, cut or tamper with the cable. Parts under the hood can get hot. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the hood as the owner's manual describes.",
+        "Note whether the covers are fitted, and look at their edges and clips.",
+        "Look with a light into the open gaps. Keep hands and tools away from orange cables and labeled components.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Covers fitted or absent, depending on the vehicle"
+      ],
+      "anomalyIndicators": [
+        "Loose covers or broken clips",
+        "Non-factory wiring, tape or items near the fuse block or orange cables"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Cadillac LYRIQ Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CAD_LYRIQ_OM_en_US_U_15644413C_2024FEB28_3P.pdf",
+        "reference": "Doing Your Own Service Work, p. 252; Hood, p. 252; Underhood Compartment Fuse Block, p. 266; Jump Starting, p. 291",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/cadillac/lyriq/25_CAD_LYRIQ_OM_en_US_U_18163447C_2025MAR24_3P.pdf",
+          "reference": "Doing Your Own Service Work, p. 264; Underhood Compartment Overview (drawing callouts), pp. 266–267; Jump Starting, p. 306",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/lyriq/27_CAD_LYRIQ_OM_en_US_U_20272697C_2026NOV25_3P.pdf",
+          "reference": "Doing Your Own Service Work, p. 287; Hood, p. 287; Underhood Compartment Overview (drawing callouts), pp. 289–290; Jump Starting, p. 331",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "lyriq-hv-cables-front-subframe",
+      "title": "High-voltage cables at the front subframe (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Right (passenger) side, front subframe",
+        "Orange high-voltage cables"
+      ],
+      "pin": {
+        "area": "under_front",
+        "side": "passenger",
+        "label": "High-voltage cables, front"
+      },
+      "brief": "Passenger side, where the front subframe meets the underbody. Look only.",
+      "summary": "A GM service update for the 2023 LYRIQ places orange high-voltage cables on the right side, where the front subframe bolts to the underbody. On certain 2023–2025 vehicles (recall 25V-232), a loose front stabilizer bar or bracket can damage the high-voltage cables or the battery coolant lines.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Recall 25V-232 covers certain 2023–2025 vehicles: dealers inspect the front stabilizer bar bracket bolts. Do not touch, move or probe orange cables, and treat a worn or damaged cable as live. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the front subframe area from outside with a light. Do not go under a vehicle that is not properly supported.",
+        "Note how the orange cables run. Do not touch or move them.",
+        "Note any loose bracket, worn cable covering or item attached near the cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "On some 2023 vehicles, tape and a tie-wrap on the cable from a GM repair"
+      ],
+      "anomalyIndicators": [
+        "Orange cable cut, spliced or re-routed",
+        "Non-factory brackets or packages near the cables"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2023,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Service Update N222390690: High Voltage Harness Contacting Metal Edge",
+        "publisher": "General Motors (NHTSA copy)",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10236077-0001.pdf",
+        "reference": "May 2023, 2023 LYRIQ, p. 1: harness repair; p. 2: orange cables on the right side, where the front subframe bolts to the underbody",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 25V-232",
+          "publisher": "General Motors, LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V232-4582.PDF",
+          "reference": "2023–2025 LYRIQ, p. 1: loose stabilizer bar or bracket can damage high-voltage cables; p. 2: dealer inspection",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CAD_LYRIQ_OM_en_US_U_15644413C_2024FEB28_3P.pdf",
+          "reference": "Doing Your Own Service Work (orange covering, do not probe or cut), p. 252",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "lyriq-hv-battery",
+      "title": "High-voltage battery at the underbody (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Attached to the interior floor",
+        "High-voltage battery"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "At the underbody, bolted to the interior floor. Look only.",
+      "summary": "GM's July 2025 recall report 25V-483 describes the bolts that attach the high-voltage battery to the interior floor and lists them as battery-to-underbody bolts. On certain 2025 vehicles they may be missing or loose. The 2023 manual says only a trained service technician should inspect, test or replace the high-voltage battery.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "GM says damage to the high-voltage battery or system can create a risk of electric shock, overheating or fire. On certain 2025 vehicles with loose or missing battery bolts (recall 25V-483), the battery may be more likely to be damaged in a crash. Do not contact, pry or cut the battery, its covers or orange cables. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the underbody below the cabin floor as high voltage.",
+        "Look from a distance with a light. Do not touch or remove any shield, cover or orange cable.",
+        "Note any cover that is cut, loose or tool-marked, and anything attached to the battery.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, magnets or packages on the battery or its covers",
+        "Orange cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "Part 573 Safety Recall Report 25V-483",
+        "publisher": "General Motors, LLC (NHTSA copy)",
+        "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V483-5588.pdf",
+        "reference": "2025 LYRIQ, p. 1; bolts attach the battery to the interior floor, risk of shorting and fire, battery-to-underbody bolts, p. 2; dealer inspection, p. 3",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CAD_LYRIQ_OM_en_US_U_15644413C_2024FEB28_3P.pdf",
+          "reference": "Doing Your Own Service Work, pp. 251–252; Battery, pp. 258–259",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/cadillac/lyriq/25_CAD_LYRIQ_OM_en_US_U_18163447C_2025MAR24_3P.pdf",
+          "reference": "Doing Your Own Service Work, p. 264",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Cadillac LYRIQ Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/lyriq/27_CAD_LYRIQ_OM_en_US_U_20272697C_2026NOV25_3P.pdf",
+          "reference": "Doing Your Own Service Work, p. 287",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
