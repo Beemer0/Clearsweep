@@ -194,6 +194,8 @@ describe("queries that reach a vehicle page", () => {
   it.each([
     ["2016 ford escape", "vehicle:ford/escape/2013-2019-tm2"],
     ["2019 escape", "vehicle:ford/escape/2013-2019-tm2"],
+    ["fusion", "vehicle:ford/fusion/2013-2020-cc7"],
+    ["2018 ford fusion hybrid", "vehicle:ford/fusion/2013-2020-cc7"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
@@ -211,7 +213,6 @@ describe("everyday queries", () => {
     ["journey", "model:dodge/journey", "suv"],
     ["crown vic", "model:ford/crown-victoria", "sedan"],
     ["ford focus", "model:ford/focus", "sedan"],
-    ["fusion", "model:ford/fusion", "sedan"],
     ["ford taurus", "model:ford/taurus", "sedan"],
     ["kia sedona", "model:kia/sedona", "minivan"],
     ["nissan titan", "model:nissan/titan", "pickup"],

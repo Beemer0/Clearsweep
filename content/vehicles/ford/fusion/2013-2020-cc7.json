@@ -1,0 +1,944 @@
+{
+  "schemaVersion": 3,
+  "id": "ford/fusion/2013-2020-cc7",
+  "make": "ford",
+  "model": "fusion",
+  "generation": {
+    "label": "2013–2020 (gas, Hybrid and Energi plug-in hybrid)",
+    "code": "CC7",
+    "yearStart": 2013,
+    "yearEnd": 2020
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_owners_manual",
+      "title": "2012 Fusion Owner's Guide (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12fsnog2e.pdf",
+      "reference": "Footer: 2012 Fusion (fsn): a different vehicle code from the 2013 manual",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Ford Form 10-K for 2012",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799613000014/f12312012-10k.htm",
+      "reference": "Item 7, North America: Fusion and Escape model changeovers in 2012",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2013 Fusion Owner's Manual (Third Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fsnom3e.pdf",
+      "reference": "Footer: Fusion/Mondeo (CC7); gas engines in the under-hood overview, p. 243",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2013 Fusion Hybrid and Fusion Energi Owner's Manual (Third Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fhyom3e.pdf",
+      "reference": "Cover: 2013 Fusion Hybrid and Fusion Energi",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2017 Fusion Owner's Manual (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Fusion-Owner-Manual-version-2_OM_EN-US_4_2017.pdf",
+      "reference": "Footer: Fusion (CC7), edition 201602",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2017 Fusion Hybrid and Fusion Energi Owner's Manual (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Fusion-Hybrid-Energi-Owners-Manual-version-2_OM_EN-US_EN-CA_08_2016.pdf",
+      "reference": "Footer: Fusion Energi / Fusion Hybrid (CC7), edition 201602",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Fusion Owner's Manual (First Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Owners-Manual-version-1_om-EN-US_05_2019.pdf",
+      "reference": "Footer: Fusion (CC7), edition 201905",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Fusion Hybrid and Fusion Energi Owner's Manual (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Hybrid-Energi-Owners-Manual-version-2_om_EN-US_12_2019.pdf",
+      "reference": "Cover: 2020 Fusion Hybrid and Fusion Energi",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "2015-2019 Fusion/MKZ Hybrid Emergency Response Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide_FordFusionMKZ_2015-2019_HEV_1-28-19.pdf",
+      "reference": "Cover and footers: 2015-2019 Fusion/MKZ Hybrid; includes Fusion Energi",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Ford fourth quarter 2020 U.S. sales release",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799621000002/exhibit99q42020salespres.htm",
+      "reference": "Jan. 6, 2021: Fusion sales wind down in the fourth quarter of 2020",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "fus2-trunk-underfloor",
+      "title": "Trunk floor: spare tire or inflator kit",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the floor covering",
+        "Spare tire or inflator kit"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
+      "brief": "Lift the trunk floor covering. Spare tire or inflator kit below.",
+      "summary": "Under the carpeted trunk floor is the spare tire compartment, or the tire sealant and inflator kit, as equipped. The fuel filler funnel is under the same floor covering (2013 Hybrid manual and the 2017 and 2020 manuals); the 2013 gas manual keeps it behind the left-hand side rear seat, under the carpet. On the Energi the 120 volt charging cord is also under the trunk floor (2013 and 2020 manuals).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the trunk floor covering.",
+        "Light the compartment and look before reaching in; check around and under the spare or the kit.",
+        "On a 2013 gas car, fold the left-hand side rear seatback and check under the carpet behind it.",
+        "Lower the covering and check that it lies flat."
+      ],
+      "normalIndicators": [
+        "Spare tire or inflator kit",
+        "Fuel filler funnel",
+        "Charging cord (Energi)"
+      ],
+      "anomalyIndicators": [
+        "Floor covering sits high or uneven",
+        "Extra panels or boxes in the compartment",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Spare tire or inflator kit, as equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Fusion Owner's Manual (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fsnom3e.pdf",
+        "reference": "Fuel Filler Funnel, p. 156; Changing a Road Wheel, p. 290",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Fusion Hybrid and Fusion Energi Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fhyom3e.pdf",
+          "reference": "Fuel Filler Funnel, p. 150; Charging the High-Voltage Battery, p. 157",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Fusion Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Fusion-Owner-Manual-version-2_OM_EN-US_4_2017.pdf",
+          "reference": "Fuel Filler Funnel Location, p. 154; Tire Sealant and Inflator Kit, p. 287",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Owners-Manual-version-1_om-EN-US_05_2019.pdf",
+          "reference": "Fuel Filler Funnel Location, p. 153",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Hybrid and Fusion Energi Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Hybrid-Energi-Owners-Manual-version-2_om_EN-US_12_2019.pdf",
+          "reference": "Fuel Filler Funnel Location, p. 157; Charging the High Voltage Battery, p. 168",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "fus2-hybrid-hv-battery",
+      "title": "Hybrid high-voltage battery behind the rear seat (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Trunk, front end",
+        "Behind the rear seat",
+        "High-voltage battery pack"
+      ],
+      "pin": {
+        "area": "cargo_front",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "At the front of the trunk, behind the rear seat. Look only.",
+      "summary": "Ford's guides place the lithium high-voltage battery flat in the trunk area, behind the rear seat, and its service disconnect behind the rear seatback. The manuals say the pack is in the rear cargo area and is cooled by cabin air through vents in the package tray, which must stay clear.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Fire risk (recall 23V-440, 2019-2020 Energi): a failed battery cell can damage the battery control module and cause a localized fire around it; fires were reported in the trunk area. Ford's repair replaces the battery. Look only, from outside the vehicle or the open cargo area. Treat the high-voltage system and its orange cables as live, even with the vehicle off. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "From the open trunk, look at the battery cover and the panel behind the rear seat with a light.",
+        "Look at the package tray vents from the cabin and check that they are clear.",
+        "Note any cover that is cut, lifted or refitted; leave it in place."
+      ],
+      "normalIndicators": [
+        "Closed battery cover with warning labels",
+        "Open vents in the package tray"
+      ],
+      "anomalyIndicators": [
+        "Battery cover cut, lifted or with tool marks",
+        "Objects packed on or around the battery",
+        "Blocked vents"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "Fusion Hybrid and Fusion Energi (plug-in hybrid)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2013 Fusion/MKZ Hybrid Emergency Response Guide (Ver. 2)",
+        "publisher": "Ford Motor Company",
+        "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide-Fusion_Hybrid-MKZ_Hybrid-Fusion_Energi-2013.pdf",
+        "reference": "Component Location and Identification, pp. 7, 9; High-Voltage Warning Decals, p. 5",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2015-2019 Fusion/MKZ Hybrid Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide_FordFusionMKZ_2015-2019_HEV_1-28-19.pdf",
+          "reference": "Component Location and Identification, pp. 9, 11",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Fusion Hybrid and Fusion Energi Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fhyom3e.pdf",
+          "reference": "High Voltage Battery, p. 156",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Fusion Hybrid and Fusion Energi Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Fusion-Hybrid-Energi-Owners-Manual-version-2_OM_EN-US_EN-CA_08_2016.pdf",
+          "reference": "High Voltage Battery, p. 162",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Hybrid and Fusion Energi Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Hybrid-Energi-Owners-Manual-version-2_om_EN-US_12_2019.pdf",
+          "reference": "High Voltage Battery, p. 166",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 23V-440",
+          "publisher": "Ford Motor Company",
+          "url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V440-8382.PDF",
+          "reference": "2019-2020 Fusion Energi and fire risk, p. 1; fires in the trunk area, p. 2; cause, p. 1; repair, p. 3",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "fus2-hybrid-hv-cables",
+      "title": "Orange high-voltage cables along the floorpan (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Along the floorpan",
+        "From the battery to the engine compartment"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage cables"
+      },
+      "brief": "Orange cables along the floorpan to the engine compartment. Look only.",
+      "summary": "High-voltage wiring runs along the floorpan from the battery in the trunk to the transaxle and the electric A/C compressor in front of the engine. Ford's guides say all high-voltage wires are wrapped in orange insulation. On the Energi an electric heater, on the passenger side of the engine compartment, and the charging port on the driver side fender are on the same system.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Look only, from outside the vehicle. Treat the high-voltage system and its orange cables as live, even with the vehicle off. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the underside from a distance with a light or mirror.",
+        "Look for orange cables in the engine compartment without leaning on or moving them.",
+        "Note any cable or cover that is cut, re-routed or has tool marks."
+      ],
+      "normalIndicators": [
+        "Orange cables held in factory clips and covers"
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed, spliced or painted",
+        "Covers with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "Fusion Hybrid and Fusion Energi (plug-in hybrid)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2013 Fusion/MKZ Hybrid Emergency Response Guide (Ver. 2)",
+        "publisher": "Ford Motor Company",
+        "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide-Fusion_Hybrid-MKZ_Hybrid-Fusion_Energi-2013.pdf",
+        "reference": "Component Location and Identification, pp. 6–7, 9",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2015-2019 Fusion/MKZ Hybrid Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide_FordFusionMKZ_2015-2019_HEV_1-28-19.pdf",
+          "reference": "Component Location and Identification, pp. 9, 11–12",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Hybrid and Fusion Energi Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Hybrid-Energi-Owners-Manual-version-2_om_EN-US_12_2019.pdf",
+          "reference": "High Voltage Battery, p. 166",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "fus2-hybrid-12v-trunk",
+      "title": "Hybrid 12-volt battery in the trunk (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Trunk",
+        "Left-hand side (2017 and 2020 manuals)",
+        "Behind a door in the trim"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "12-volt battery, trunk"
+      },
+      "brief": "In the trunk, behind a door in the trim. Look only.",
+      "summary": "On the Hybrid and Energi the 12-volt battery is in the trunk, not under the hood. The 2017 and 2020 manuals place it in the left-hand side of the luggage compartment, behind a door. Two battery prongs under the hood are for jump starting.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that batteries produce explosive gases. Look only; keep hands, tools and flames away from the battery and its cables.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the left-hand side of the trunk and look at the battery door.",
+        "Check that the door is closed, sits flush and has no added wires running from it."
+      ],
+      "normalIndicators": [
+        "Door flush with the trunk trim"
+      ],
+      "anomalyIndicators": [
+        "Door missing, cut or loose",
+        "Added wires or taps near the battery"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "trimNote": "Fusion Hybrid and Fusion Energi (plug-in hybrid)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2013 Fusion/MKZ Hybrid Emergency Response Guide (Ver. 2)",
+        "publisher": "Ford Motor Company",
+        "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide-Fusion_Hybrid-MKZ_Hybrid-Fusion_Energi-2013.pdf",
+        "reference": "Component Location and Identification, p. 7",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2015-2019 Fusion/MKZ Hybrid Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide_FordFusionMKZ_2015-2019_HEV_1-28-19.pdf",
+          "reference": "Component Location and Identification, p. 9",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Fusion Hybrid and Fusion Energi Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Fusion-Hybrid-Energi-Owners-Manual-version-2_OM_EN-US_EN-CA_08_2016.pdf",
+          "reference": "Jump Starting, p. 228; Changing the 12V Battery, p. 261",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Fusion Hybrid and Fusion Energi Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fhyom3e.pdf",
+          "reference": "Changing the 12V Battery, p. 243",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Hybrid and Fusion Energi Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Hybrid-Energi-Owners-Manual-version-2_om_EN-US_12_2019.pdf",
+          "reference": "Changing the 12V Battery, p. 266",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "fus2-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Between the front seats",
+        "Center console",
+        "Storage compartments"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Storage compartment with a power point, and a front bin on some cars.",
+      "summary": "The center console has a storage compartment with a power point and, in the 2013 manual, a media hub. The 2017 and 2020 manuals also show a front storage compartment with USB ports. The key backup slot is inside the console (2013 manual).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open each console compartment.",
+        "Light it and look before reaching in.",
+        "Check that the liner and bin walls are firm and sit flush."
+      ],
+      "normalIndicators": [
+        "Power point, USB ports or media hub",
+        "Key backup slot"
+      ],
+      "anomalyIndicators": [
+        "Panel or trim sits high, loose or uneven",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Front storage compartment on consoles with the rotary control (2017 manual)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Fusion Owner's Manual (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fsnom3e.pdf",
+        "reference": "Center Console, p. 143; Programming a key, p. 57",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Fusion Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Fusion-Owner-Manual-version-2_OM_EN-US_4_2017.pdf",
+          "reference": "Center Console, p. 144",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Owners-Manual-version-1_om-EN-US_05_2019.pdf",
+          "reference": "Center Console, p. 144",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Hybrid and Fusion Energi Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Hybrid-Energi-Owners-Manual-version-2_om_EN-US_12_2019.pdf",
+          "reference": "Center Console, p. 142",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "fus2-glove-box",
+      "title": "Glove box and cabin air filter",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box",
+        "Cabin air filter behind it"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "The cabin air filter sits behind the glove box.",
+      "summary": "The glove box is in the instrument panel, with the cabin air filter behind it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals put a passenger knee airbag under or within the instrument panel. Do not probe the panel below the glove box. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box, light it and look before reaching in.",
+        "Check that the bin and its door sit square and close fully.",
+        "Look at the gap around the bin; leave the area behind it to a trained technician."
+      ],
+      "normalIndicators": [
+        "Glove box that closes flush"
+      ],
+      "anomalyIndicators": [
+        "Bin loose, cut or refitted unevenly",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Fusion Owner's Manual (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fsnom3e.pdf",
+        "reference": "Cabin Air Filter, p. 127; Knee Airbag, p. 35",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Fusion Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Fusion-Owner-Manual-version-2_OM_EN-US_4_2017.pdf",
+          "reference": "Cabin Air Filter, p. 125",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Owners-Manual-version-1_om-EN-US_05_2019.pdf",
+          "reference": "Cabin Air Filter, p. 126",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "fus2-overhead-console",
+      "title": "Overhead console bin",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Headliner, at the front",
+        "Overhead console"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console"
+      },
+      "brief": "Press near the rear edge of the door to open it.",
+      "summary": "The overhead console has a door that opens by pressing near its rear edge.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press near the rear edge of the door and let it open.",
+        "Light the bin and look before reaching in.",
+        "Check that the console sits flush with the headliner."
+      ],
+      "normalIndicators": [
+        "Small bin with a hinged door"
+      ],
+      "anomalyIndicators": [
+        "Panel or trim sits high, loose or uneven",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Fusion Owner's Manual (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fsnom3e.pdf",
+        "reference": "Overhead Console, p. 143",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Owners-Manual-version-1_om-EN-US_05_2019.pdf",
+          "reference": "Overhead Console, p. 144",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Hybrid and Fusion Energi Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Hybrid-Energi-Owners-Manual-version-2_om_EN-US_12_2019.pdf",
+          "reference": "Overhead Console, p. 142",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "fus2-knee-airbags",
+      "title": "Driver and passenger knee airbags (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Driver and passenger sides",
+        "Under or within the instrument panel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "both",
+        "label": "Knee airbags"
+      },
+      "brief": "Airbags low in the instrument panel, driver and passenger. Look only.",
+      "summary": "The driver and passenger knee airbags are under or within the instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not probe, press or remove the lower instrument panel on either side. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the lower panels from both open front doors.",
+        "Check that each panel is even, uncut and seated on all edges."
+      ],
+      "normalIndicators": [
+        "Smooth, unbroken lower panels"
+      ],
+      "anomalyIndicators": [
+        "Panel cut, loose or newer than the rest",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Fusion Owner's Manual (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fsnom3e.pdf",
+        "reference": "Knee Airbag, p. 35",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Fusion Hybrid and Fusion Energi Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fhyom3e.pdf",
+          "reference": "Knee Airbag, p. 35",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Fusion Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Fusion-Owner-Manual-version-2_OM_EN-US_4_2017.pdf",
+          "reference": "Driver and Passenger Knee Airbags, p. 44",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Owners-Manual-version-1_om-EN-US_05_2019.pdf",
+          "reference": "Driver and Passenger Knee Airbags, p. 46",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "fus2-side-airbags",
+      "title": "Front seat and roof-rail airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Outboard side of both front seatbacks",
+        "Roof side rails behind the headliner",
+        "Above each row of seats"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "not_stated",
+        "label": "Side and curtain airbags"
+      },
+      "brief": "Airbags in the front seatbacks and behind the headliner. Look only.",
+      "summary": "Side airbags are on the outboard side of the front seatbacks. Side curtain airbags (Safety Canopy) are mounted to the roof side-rail sheet metal, behind the headliner, above each row of seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not probe seat bolsters, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the outboard side of each front seatback for cuts, new stitching or covers.",
+        "Look along the headliner edge and pillar trim on both sides."
+      ],
+      "normalIndicators": [
+        "Even stitching on the seat sides",
+        "Headliner edge tight to the rail"
+      ],
+      "anomalyIndicators": [
+        "Cut, restitched or covered seat side",
+        "Headliner edge or pillar trim loose or uneven"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Fusion Owner's Manual (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fsnom3e.pdf",
+        "reference": "Side Airbags, p. 39; Side Curtain Airbags, p. 39",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Fusion Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Fusion-Owner-Manual-version-2_OM_EN-US_4_2017.pdf",
+          "reference": "Side Airbags, p. 43; Safety Canopy, p. 45",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Owners-Manual-version-1_om-EN-US_05_2019.pdf",
+          "reference": "Side Airbags, p. 46; Safety Canopy, p. 47",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "fus2-fuse-panel",
+      "title": "Passenger compartment fuse panel (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Driver footwell",
+        "Under the instrument panel",
+        "Left of the steering column"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse panel"
+      },
+      "brief": "Under the dash, left of the steering column. Look only.",
+      "summary": "The passenger compartment fuse panel is under the instrument panel, to the left of the steering column, behind a finish trim piece.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "A driver knee airbag is under or within the same panel. Do not probe or remove trim there. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "From the open driver door, light the area left of the steering column.",
+        "Check that the trim piece is in place and no added wires run from it."
+      ],
+      "normalIndicators": [
+        "Trim piece in place over the fuse panel"
+      ],
+      "anomalyIndicators": [
+        "Trim missing or loose",
+        "Added wires, splices or taped bundles"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Fusion Owner's Manual (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fsnom3e.pdf",
+        "reference": "Passenger Compartment Fuse Panel, p. 238",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Fusion Hybrid and Fusion Energi Owner's Manual (Third Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fhyom3e.pdf",
+          "reference": "Passenger Compartment Fuse Panel, p. 231",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Fusion Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Fusion-Owner-Manual-version-2_OM_EN-US_4_2017.pdf",
+          "reference": "Passenger Compartment Fuse Panel, p. 251",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Owners-Manual-version-1_om-EN-US_05_2019.pdf",
+          "reference": "Passenger Compartment Fuse Panel, p. 252",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Hybrid and Fusion Energi Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Hybrid-Energi-Owners-Manual-version-2_om_EN-US_12_2019.pdf",
+          "reference": "Passenger Compartment Fuse Panel, p. 251",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "fus2-gas-under-hood",
+      "title": "Gas models: 12-volt battery under the hood (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "12-volt battery (gas models)"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12-volt battery"
+      },
+      "brief": "Gas models: in the engine compartment. Look only.",
+      "summary": "On gas models the under-hood overview lists the 12-volt battery, the power distribution box and the air filter assembly.",
+      "safetyHazards": [
+        "hot_components",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to work on a hot engine, and warn that batteries produce explosive gases. Look only, with the engine off and cool; keep hands, tools and flames away from the battery.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the engine off and cool, look around the battery, the fuse box and the air filter housing.",
+        "Check that covers are closed and nothing is packed between the parts."
+      ],
+      "normalIndicators": [
+        "Battery, fuse box and air filter housing with covers in place"
+      ],
+      "anomalyIndicators": [
+        "Covers loose or missing",
+        "Objects, added wiring or tape between the parts"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Fusion Owner's Manual (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/13fsnom3e.pdf",
+        "reference": "Under Hood Overview, p. 243; General Information, p. 241",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Fusion Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2020-Ford-Fusion-Owners-Manual-version-1_om-EN-US_05_2019.pdf",
+          "reference": "Jump Starting, p. 235; General Information, p. 257; Under Hood Overview, p. 259",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
