@@ -1,0 +1,904 @@
+{
+  "schemaVersion": 3,
+  "id": "ford/focus/2012-2018-my2012",
+  "make": "ford",
+  "model": "focus",
+  "generation": {
+    "label": "2012–2018 (gas and Focus Electric)",
+    "yearStart": 2012,
+    "yearEnd": 2018
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE",
+    "EV"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "L.A. Auto Show: All-new Ford Focus Makes North American Debut With Projected 40 MPG",
+      "publisher": "Ford Motor Company",
+      "url": "https://web.archive.org/web/20111019230008/http://corporate.ford.com/news-center/press-releases-detail/pr-allnew-ford-focus-makes-north-33585",
+      "reference": "Nov. 17, 2010 (archived copy): the all-new 2012 Focus hatchback and sedan, on sale in early 2011",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Ford January 2011 U.S. sales release",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000115752311000514/a6594163ex_99.htm",
+      "reference": "Feb. 2011: the all-new Focus arrives in dealerships this spring",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Part 573 Safety Recall Report 18V-735",
+      "publisher": "Ford Motor Company",
+      "url": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V735-2126.PDF",
+      "reference": "p. 1: 2012-2018 Ford Focus",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Ford dealer bulletin for recall 23V-905",
+      "publisher": "Ford Motor Company",
+      "url": "https://static.nhtsa.gov/odi/rcl/2023/RCMN-23V905-7997.pdf",
+      "reference": "PDF p. 1: 2016-2018 Focus built at Michigan through May 4, 2018",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2012 Focus Owner's Guide (Third Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12focog3e.pdf",
+      "reference": "Footer: 2012 Focus (foc); 2.0L GDI engine, p. 365",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2015 Focus Owner's Manual (First Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Focus-Owners-Manual-version-1_om_EN-US_11_2014.pdf",
+      "reference": "Footer: Focus (CDH)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2018 Focus Owner's Manual (First Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Focus-Owner-Manual-version-1_om_EN-US_09_2017.pdf",
+      "reference": "Footer: 2018 Focus (CDH), edition 201706",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2012 Focus Electric Owner's Guide (First Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12fevog1e.pdf",
+      "reference": "Footer: 2012 Focus Electric Vehicle (fob)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2017 Focus Electric Owner's Manual (First Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Focus-Electric-Owners-Manual-version-1_EN-US_10_2016.pdf",
+      "reference": "Footer: Focus Electric (CDH) Battery Electric Vehicle",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "2015-2018 Focus Electric Emergency Response Guide",
+      "publisher": "Ford Motor Company",
+      "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide_FordFocus_2015-2018.pdf",
+      "reference": "Cover: 2015-2018 Focus Electric",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "foc3-cargo-underfloor",
+      "title": "Cargo floor: spare tire, or Focus Electric cord and kit",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk or cargo area",
+        "Under the carpeted floor panel",
+        "Spare tire well or storage compartment"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Lift the carpeted floor. Spare and jack, or the Electric's cord.",
+      "summary": "Gas models: the spare tire, jack and tools are in a spare tire compartment under a carpeted wheel cover. The fuel filler funnel is next to the spare (2012), in the spare wheel storage tray (2015) or in the glove compartment (2018). Focus Electric: a trunk storage compartment under the carpeted panel holds the 120 volt charging cord, and the tire inflator kit is in the floor of the cargo area (2012).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the carpeted floor cover.",
+        "Light the compartment and look before reaching in; check around and under the spare or the cord.",
+        "Lower the cover and check that it lies flat."
+      ],
+      "normalIndicators": [
+        "Spare tire with jack and tools (gas)",
+        "Charging cord and inflator kit (Focus Electric)"
+      ],
+      "anomalyIndicators": [
+        "Floor cover sits high or uneven",
+        "Extra panels or boxes in the compartment",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Gas models: spare tire and jack. Focus Electric: charging cord and inflator kit"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2012 Focus Owner's Guide (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12focog3e.pdf",
+        "reference": "Changing the tires, p. 308; Fuel filler funnel, p. 354",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Focus-Owners-Manual-version-1_om_EN-US_11_2014.pdf",
+          "reference": "Fuel Filler Funnel Location, p. 134; Stowing the Flat Tire, p. 259",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Focus-Owner-Manual-version-1_om_EN-US_09_2017.pdf",
+          "reference": "Fuel Filler Funnel Location, p. 131; Stowing the Flat Tire, p. 267",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2012 Focus Electric Owner's Guide (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12fevog1e.pdf",
+          "reference": "Temporary mobility kit, p. 289; Charging Equipment, p. 325",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Focus Electric Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Focus-Electric-Owners-Manual-version-1_EN-US_10_2016.pdf",
+          "reference": "Charging Equipment, p. 109",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "foc3-electric-hv-battery",
+      "title": "Focus Electric high-voltage battery packs (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cargo area, front end",
+        "Behind the rear seatback",
+        "A second pack under the vehicle below it"
+      ],
+      "pin": {
+        "area": "cargo_front",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Two packs: behind the rear seatback, and under the vehicle. Look only.",
+      "summary": "The Focus Electric has two lithium-ion packs. Ford's guides place one behind the rear seatback and the other under the vehicle, beneath the upper pack. Each pack has an orange service disconnect: one behind the rear seatback, one near the right-hand rear tire.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Ford's guides say the packs stay live and not to cut or penetrate them. Look only, from outside the vehicle or the open cargo area. Treat the high-voltage system and its orange cables as live, even with the vehicle off. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "From the open cargo area, look at the cover behind the rear seat with a light.",
+        "Look at the lower pack from outside, at the rear underbody.",
+        "Note any cover that is cut, lifted or refitted; leave it in place."
+      ],
+      "normalIndicators": [
+        "Closed covers with warning labels"
+      ],
+      "anomalyIndicators": [
+        "Cover cut, lifted or with tool marks",
+        "Objects packed on or around the battery"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ],
+        "trimNote": "Focus Electric"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2012 Focus Electric Emergency Response Guide",
+        "publisher": "Ford Motor Company",
+        "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide-Focus_ElectricVehicle_2012.pdf",
+        "reference": "Component Location and Identification, p. 8; High-Voltage Battery Packs, p. 13",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2015-2018 Focus Electric Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide_FordFocus_2015-2018.pdf",
+          "reference": "Component Location and Identification, p. 1-5; High Voltage Battery Packs, p. 1-6",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Focus Electric Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Focus-Electric-Owners-Manual-version-1_EN-US_10_2016.pdf",
+          "reference": "High Voltage Battery, p. 109",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "foc3-electric-hv-cables",
+      "title": "Focus Electric orange cables along the floorpan (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Along the floorpan",
+        "From the battery to the under-hood compartment"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage cables"
+      },
+      "brief": "Orange cables along the floorpan to the under-hood compartment. Look only.",
+      "summary": "High-voltage wiring runs along the floorpan from the battery packs to the under-hood compartment. All of it has orange insulation. On 2015-2018 cars the on-board charger is also under the vehicle, aft of the under-hood compartment.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Look only, from outside the vehicle. Treat the high-voltage system and its orange cables as live, even with the vehicle off. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the underside from a distance with a light or mirror.",
+        "Note any cable or cover that is cut, re-routed or has tool marks; do not move it."
+      ],
+      "normalIndicators": [
+        "Orange cables held in factory clips and covers"
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed, spliced or painted",
+        "Covers with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ],
+        "trimNote": "Focus Electric"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2012 Focus Electric Emergency Response Guide",
+        "publisher": "Ford Motor Company",
+        "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide-Focus_ElectricVehicle_2012.pdf",
+        "reference": "Component Location and Identification, pp. 7–8",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2015-2018 Focus Electric Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide_FordFocus_2015-2018.pdf",
+          "reference": "Component Location and Identification, pp. 1-4, 1-5",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Focus Electric Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Focus-Electric-Owners-Manual-version-1_EN-US_10_2016.pdf",
+          "reference": "High Voltage Battery, p. 109",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "foc3-electric-hv-under-hood",
+      "title": "Focus Electric high-voltage parts under the hood (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Motor, A/C compressor and DC/DC converter",
+        "Orange cables"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "High-voltage parts"
+      },
+      "brief": "Electric motor, converter and orange cables under the hood. Look only.",
+      "summary": "Under the hood are the electric motor in the center, the A/C compressor in front of it and the DC/DC converter on the passenger side, next to the washer fluid reservoir, with orange high-voltage wires. The 12-volt battery is on the driver side.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Look only, without leaning into the compartment. Treat the high-voltage system and its orange cables as live, even with the vehicle off. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the vehicle off, look over the compartment with a light.",
+        "Note orange cables or covers that are cut, re-routed or have tool marks; do not move them."
+      ],
+      "normalIndicators": [
+        "Orange cables with factory connectors",
+        "Warning labels on the covers"
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Objects packed between the parts"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ],
+        "trimNote": "Focus Electric"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2012 Focus Electric Emergency Response Guide",
+        "publisher": "Ford Motor Company",
+        "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide-Focus_ElectricVehicle_2012.pdf",
+        "reference": "Component Location and Identification, pp. 8–9",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "2015-2018 Focus Electric Emergency Response Guide",
+          "publisher": "Ford Motor Company",
+          "url": "https://static.nhtsa.gov/erg/FORD-MOTOR-COMPANY/EmergencyResponseGuide_FordFocus_2015-2018.pdf",
+          "reference": "Component Location and Identification, p. 1-5",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2012 Focus Electric Owner's Guide (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12fevog1e.pdf",
+          "reference": "Under hood compartment, p. 320",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "foc3-luggage-fuse-panel",
+      "title": "Luggage compartment fuse panel (look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Luggage compartment",
+        "Behind the left side wheel well (2012 guides)"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Luggage fuse panel"
+      },
+      "brief": "Fuse panel in the luggage compartment. Look only.",
+      "summary": "The 2012 guides place a fuse panel in the luggage compartment, behind the left side wheel well, under a cover. The 2015, 2017 Electric and 2018 manuals list a luggage compartment fuse box without saying where.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the trim behind the left side wheel well.",
+        "Check that the fuse panel cover is in place and sits flush."
+      ],
+      "normalIndicators": [
+        "Cover flush with the trim"
+      ],
+      "anomalyIndicators": [
+        "Cover loose, missing or cut",
+        "Added wires or taped bundles"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2012 Focus Owner's Guide (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12focog3e.pdf",
+        "reference": "Luggage Compartment Fuse Panel, p. 298",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2012 Focus Electric Owner's Guide (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12fevog1e.pdf",
+          "reference": "Luggage Compartment Fuse Panel, p. 279",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Focus-Owners-Manual-version-1_om_EN-US_11_2014.pdf",
+          "reference": "Fuses, p. 206",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Focus Electric Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Focus-Electric-Owners-Manual-version-1_EN-US_10_2016.pdf",
+          "reference": "Fuses, p. 161",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Focus-Owner-Manual-version-1_om_EN-US_09_2017.pdf",
+          "reference": "Fuses, p. 207",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "foc3-center-console",
+      "title": "Center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Between the front seats",
+        "Center console",
+        "Utility or storage compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Storage compartment with a power point or USB port inside.",
+      "summary": "The 2012 guide lists a utility compartment in the center console with the USB port and audio connections inside. The 2015 and 2018 manuals list a storage compartment with a power point and media hub. The 2018 manual places the cabin air filter behind the center console.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the console lid.",
+        "Light the bin and look before reaching in.",
+        "Check that the liner, the bin walls and the console sides are firm and sit flush."
+      ],
+      "normalIndicators": [
+        "Power point, USB port or media hub"
+      ],
+      "anomalyIndicators": [
+        "Panel or trim sits high, loose or uneven",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2012 Focus Owner's Guide (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12focog3e.pdf",
+        "reference": "Center console, p. 134",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Focus-Owners-Manual-version-1_om_EN-US_11_2014.pdf",
+          "reference": "Center Console, p. 121",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Focus-Owner-Manual-version-1_om_EN-US_09_2017.pdf",
+          "reference": "Cabin Air Filter, p. 110; Center Console, p. 119",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "foc3-glove-box",
+      "title": "Glove box and fuse panel below it",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box",
+        "Passenger footwell below it"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "Check the glove box, then look below it in the passenger footwell.",
+      "summary": "The 2012 guides place the passenger compartment fuse panel on the right side below the glove box, and the cabin air filter in the passenger footwell. The 2018 manual keeps the fuel filler funnel in the glove compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box, light it and look before reaching in.",
+        "From the passenger footwell, light the area below the glove box and check the panels by eye.",
+        "Check that the bin and lower panel sit square."
+      ],
+      "normalIndicators": [
+        "Fuel filler funnel (2018)",
+        "Fuse panel below the glove box (2012)"
+      ],
+      "anomalyIndicators": [
+        "Bin or lower panel loose, cut or refitted unevenly",
+        "Added wires or taped bundles at the fuse panel"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2012 Focus Owner's Guide (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12focog3e.pdf",
+        "reference": "Cabin air filter, p. 118; Passenger compartment fuse panel, p. 300",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2012 Focus Electric Owner's Guide (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12fevog1e.pdf",
+          "reference": "Cabin air filter, p. 127; Passenger Compartment Fuse Panel, p. 281",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Focus-Owner-Manual-version-1_om_EN-US_09_2017.pdf",
+          "reference": "Fuel Filler Funnel Location, p. 131",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "foc3-overhead-console",
+      "title": "Overhead console bin",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Headliner, at the front",
+        "Overhead console"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console"
+      },
+      "brief": "Press near the rear edge of the door to open it.",
+      "summary": "The 2015, 2017 Electric and 2018 manuals show an overhead console with a door that opens by pressing near its rear edge.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press near the rear edge of the door and let it open.",
+        "Light the bin and look before reaching in.",
+        "Check that the console sits flush with the headliner."
+      ],
+      "normalIndicators": [
+        "Small bin with a hinged door"
+      ],
+      "anomalyIndicators": [
+        "Panel or trim sits high, loose or uneven",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2015 Focus Owner's Manual (First Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Focus-Owners-Manual-version-1_om_EN-US_11_2014.pdf",
+        "reference": "Overhead Console, p. 121",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Focus Electric Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Focus-Electric-Owners-Manual-version-1_EN-US_10_2016.pdf",
+          "reference": "Overhead Console, p. 105",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Focus-Owner-Manual-version-1_om_EN-US_09_2017.pdf",
+          "reference": "Overhead Console, p. 119",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "foc3-driver-knee-airbag",
+      "title": "Driver knee airbag (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Driver side",
+        "Under the instrument panel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver knee airbag"
+      },
+      "brief": "Airbag under the instrument panel on the driver side. Look only.",
+      "summary": "The driver's knee airbag is under the instrument panel (2015 and 2018 manuals, and the 2012 and 2017 Focus Electric manuals). The 2012 gas guide does not list one.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not probe, press or remove the lower instrument panel. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the lower panel from the open driver door.",
+        "Check that the panel is even, uncut and seated on all edges."
+      ],
+      "normalIndicators": [
+        "Smooth, unbroken panel"
+      ],
+      "anomalyIndicators": [
+        "Panel cut, loose or newer than the rest",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped; not listed in the 2012 gas guide"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2012 Focus Electric Owner's Guide (First Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12fevog1e.pdf",
+        "reference": "Knee Airbag, p. 202",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Focus-Owners-Manual-version-1_om_EN-US_11_2014.pdf",
+          "reference": "Driver Knee Airbag, p. 46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Focus Electric Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2017-Ford-Focus-Electric-Owners-Manual-version-1_EN-US_10_2016.pdf",
+          "reference": "Driver Knee Airbag, p. 40",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Focus-Owner-Manual-version-1_om_EN-US_09_2017.pdf",
+          "reference": "Driver Knee Airbag, p. 44",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "foc3-side-airbags",
+      "title": "Front seat and roof-rail airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Outboard side of both front seatbacks",
+        "Roof side rails behind the headliner",
+        "Above each row of seats"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "not_stated",
+        "label": "Side and curtain airbags"
+      },
+      "brief": "Airbags in the front seatbacks and along the roof sides. Look only.",
+      "summary": "Side airbags are on the outboard side of the front seatbacks. Side curtain airbags are above both rows of seats; the 2015 and 2018 manuals place them on the roof side-rail sheet metal, behind the headliner.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not probe seat bolsters, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the outboard side of each front seatback for cuts, new stitching or covers.",
+        "Look along the headliner edge and pillar trim on both sides."
+      ],
+      "normalIndicators": [
+        "Even stitching on the seat sides",
+        "Headliner edge tight to the rail"
+      ],
+      "anomalyIndicators": [
+        "Cut, restitched or covered seat side",
+        "Headliner edge or pillar trim loose or uneven"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2012 Focus Owner's Guide (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12focog3e.pdf",
+        "reference": "Side airbags, p. 204; Side-curtain airbags, p. 207",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2012 Focus Electric Owner's Guide (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12fevog1e.pdf",
+          "reference": "Side airbags, p. 203",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Focus-Owners-Manual-version-1_om_EN-US_11_2014.pdf",
+          "reference": "Side Airbags, p. 46; Side Curtain Airbags, p. 47",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Focus-Owner-Manual-version-1_om_EN-US_09_2017.pdf",
+          "reference": "Side Airbags, p. 43; Safety Canopy, p. 44",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "foc3-gas-under-hood",
+      "title": "Gas models: 12-volt battery under the hood (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "12-volt battery (gas models)"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12-volt battery"
+      },
+      "brief": "Gas models: in the engine compartment. Look only.",
+      "summary": "On gas models the engine compartment overview lists the 12-volt battery and the power distribution box.",
+      "safetyHazards": [
+        "hot_components",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to work on a hot engine, and warn that batteries produce explosive gases. Look only, with the engine off and cool; keep hands, tools and flames away from the battery.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the engine off and cool, look around the battery and the fuse box.",
+        "Check that covers are closed and nothing is packed between the parts."
+      ],
+      "normalIndicators": [
+        "Battery and fuse box with covers in place"
+      ],
+      "anomalyIndicators": [
+        "Covers loose or missing",
+        "Objects, added wiring or tape between the parts"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2012 Focus Owner's Guide (Third Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12focog3e.pdf",
+        "reference": "Engine compartment, p. 334; Precautions, p. 332",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Focus-Owners-Manual-version-1_om_EN-US_11_2014.pdf",
+          "reference": "Changing the 12V Battery, p. 217",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Focus Owner's Manual (First Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2018-Ford-Focus-Owner-Manual-version-1_om_EN-US_09_2017.pdf",
+          "reference": "Under Hood Overview, p. 214; General Information, p. 212",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

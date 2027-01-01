@@ -213,6 +213,9 @@ describe("queries that reach a vehicle page", () => {
     ["2022 voyager", "vehicle:chrysler/voyager/2020-2026-ru"],
     ["journey", "vehicle:dodge/journey/2009-2020-jc"],
     ["2015 dodge journey", "vehicle:dodge/journey/2009-2020-jc"],
+    ["ford focus", "vehicle:ford/focus/2012-2018-my2012"],
+    ["2016 focus", "vehicle:ford/focus/2012-2018-my2012"],
+    ["focus electric", "vehicle:ford/focus/2012-2018-my2012"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
@@ -225,7 +228,6 @@ describe("everyday queries", () => {
     // Discontinued models still common on the road.
     ["impala", "model:chevrolet/impala", "sedan"],
     ["crown vic", "model:ford/crown-victoria", "sedan"],
-    ["ford focus", "model:ford/focus", "sedan"],
     ["ford taurus", "model:ford/taurus", "sedan"],
     ["kia sedona", "model:kia/sedona", "minivan"],
     ["nissan titan", "model:nissan/titan", "pickup"],
