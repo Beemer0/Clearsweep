@@ -1,0 +1,935 @@
+{
+  "schemaVersion": 3,
+  "id": "kia/soul/2020-2025-gen3",
+  "make": "kia",
+  "model": "soul",
+  "generation": {
+    "label": "3rd generation, 2020–2025 (gas; Soul EV in Canada, 2020–2023)",
+    "yearStart": 2020,
+    "yearEnd": 2025
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "EV"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "A New Way to Roll: Kicking Off a Celebration of the Kia Soul",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/media/pressreleases/23773/a-new-way-to-roll-kicking-off-a-celebration-of-the-kia-soul",
+      "reference": "Oct. 6, 2025: the third-and-final generation debuted in 2019 as a 2020 model; production expected to end in October",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2020 Kia Soul Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/soul/2020",
+      "reference": "Nov. 28, 2018: third generation; 2.0-liter and 1.6-liter turbocharged gas engines",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2025 Kia Soul Overview",
+      "publisher": "Kia America, Inc. (Kia Media)",
+      "url": "https://www.kiamedia.com/us/en/models/soul/2025",
+      "reference": "July 5, 2024: 2025 Soul",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "First Responder Guide (Kia Canada owners page)",
+      "publisher": "Kia Canada Inc.",
+      "url": "https://www.kia.ca/en/owners/kia-ownership/first-responder-guide",
+      "reference": "Kia Canada's list of first responder guides: 2020-2023 Soul EV",
+      "accessedDate": "2026-12-29"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "2020 Soul EV Emergency Response Guide (Kia Canada)",
+      "publisher": "Kia Canada Inc.",
+      "url": "https://www.kia.ca/content/dam/marketing/documents/en/first-responder-guide/ERG%20-%202020%20Soul%20EV.pdf",
+      "reference": "Section 1.1, p. 4: identifying a Soul EV",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "so3-luggage-board",
+      "title": "Luggage board in the cargo area (if equipped)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Luggage board",
+        "Space under the board"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Luggage board"
+      },
+      "brief": "Lift the board by the handle on top of its cover.",
+      "summary": "If equipped, the luggage board lifts by the handle on top of its cover. Its rear part folds forward, and the board drops to a lower position to increase cargo space.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the luggage board by the handle on top of its cover.",
+        "Light the space under the board and look before reaching in.",
+        "Lower the board and check that it sits flat."
+      ],
+      "anomalyIndicators": [
+        "Space under the board shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter4_29_5.html",
+        "reference": "Increase cargo space (if equipped) (web topic)",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter4_25_5.html",
+          "reference": "Increase cargo space (if equipped) (web topic)",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "so3-jack-spare",
+      "title": "Jack, tools and spare tire in the luggage compartment",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Luggage compartment",
+        "Jack, tools and spare tire"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Jack and spare tire"
+      },
+      "brief": "In the luggage compartment, behind a panel. A wing bolt holds the spare.",
+      "summary": "The jack and wheel lug nut wrench are stored in the luggage compartment, behind a panel the manuals show in a drawing. The spare tire is held by a hold-down wing bolt.",
+      "safetyHazards": [
+        "hot_components",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to touch the metal surface of the luggage room floor while the engine is operating or hot.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the engine off and cool, find the panel in the luggage compartment and remove it.",
+        "Light the space and look before reaching in; check the jack and wrench.",
+        "To look under the spare, turn its wing bolt counterclockwise and lift the tire out.",
+        "Put the spare, the tools and the panel back."
+      ],
+      "normalIndicators": [
+        "Jack and wrench in place; spare held by its wing bolt"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter6_7_1.html",
+        "reference": "Jack and tools (web topic)",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter6_7_2.html",
+          "reference": "Removing and storing the spare tire (web topic)",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter7_7_1.html",
+          "reference": "Jack and tools (web topic)",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter7_7_2.html",
+          "reference": "Removing and storing the spare tire (web topic)",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "so3-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Center console storage"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Pull up the lever to open it.",
+      "summary": "The center console storage opens by pulling up its lever.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever to open the storage.",
+        "Light the storage and look at its floor and walls before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter4_29_1.html",
+        "reference": "Center console storage (web topic)",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter4_25_1.html",
+          "reference": "Center console storage (web topic)",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "so3-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle. It opens by itself.",
+      "summary": "The glove box opens by itself once its handle is pulled. The passenger's front airbag is in the passenger's side front panel above it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals put the passenger's front airbag in the passenger's side front panel above the glove box. Do not pry or probe the panel above it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle and let the glove box open.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the panel above the glove box."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter4_29_2.html",
+        "reference": "Glove box (web topic)",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter3_5_6.html",
+          "reference": "Driver's and passenger's front air bag (web topic)",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter4_25_2.html",
+          "reference": "Glove box (web topic)",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter3_5_6.html",
+          "reference": "Driver's and passenger's front air bag (web topic)",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "so3-cabin-air-filter",
+      "title": "Climate control air filter reached through the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Through the open glove box",
+        "Climate control air filter"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Air filter, glove box"
+      },
+      "brief": "Open the glove box, pull its support strap and push in both sides.",
+      "summary": "The manuals reach the climate control air filter through the glove box: with the box open, pull its support strap and push in both sides of the box.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger's front airbag is in the panel above the glove box. Do not probe upward or move wiring behind the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Empty the glove box and open it.",
+        "Pull the support strap and push in both sides of the glove box.",
+        "Light the space behind it and look before reaching in. Do not touch wiring.",
+        "Refit everything in reverse order."
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing, loose or tool-marked",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter7_12_1.html",
+        "reference": "Climate control air filter (web topic)",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter3_5_6.html",
+          "reference": "Driver's and passenger's front air bag (web topic)",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter8_12_1.html",
+          "reference": "Climate control air filter (web topic)",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter3_5_6.html",
+          "reference": "Driver's and passenger's front air bag (web topic)",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "so3-fuse-panel",
+      "title": "Driver's side fuse panel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Dash",
+        "Driver side",
+        "Fuse panel cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse panel, driver's side"
+      },
+      "brief": "On the driver's side, behind a cover. A label inside the cover names the fuses.",
+      "summary": "The manuals call the inner fuse panel the driver's side fuse panel. It is behind a cover that opens, with a label on the inside naming the fuses. Spare fuses are in the engine compartment fuse panel.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look at the fuse panel cover and the trim around it with a light.",
+        "Open the cover and compare the fuses you can see with the label on its inside.",
+        "Look only: leave fuses and wiring in place.",
+        "Close the cover."
+      ],
+      "anomalyIndicators": [
+        "Cover missing, loose or with tool marks",
+        "Added or spliced wiring behind the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter7_16_1.html",
+        "reference": "Replacing inner panel fuse (web topic)",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter7_16_3.html",
+          "reference": "Fuse/relay panel description: Driver's side fuse panel (web topic)",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter8_16_1.html",
+          "reference": "Replacing inner panel fuse (web topic)",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter8_16_3.html",
+          "reference": "Fuse/relay panel description: Driver's side fuse panel (web topic)",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "so3-seat-airbags",
+      "title": "Front seats: side airbags (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Sides of the seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Side airbags, seats"
+      },
+      "brief": "A side airbag in each front seat.",
+      "summary": "The manuals put a side airbag in each front seat. They say not to install accessories, including seat covers, on the side of the seat or near the side airbag.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the sides of both front seats with a light.",
+        "Look for cut, re-sewn or loose covers, and for anything fitted near the side airbag. Do not press or probe them."
+      ],
+      "anomalyIndicators": [
+        "Seat cover cut, re-sewn or loose on the side of the seat",
+        "Accessory or seat cover fitted over the side of the seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter3_5_7.html",
+        "reference": "Side air bag (web topic)",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter3_5_7.html",
+          "reference": "Side air bag (web topic)",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "so3-roof-rail-airbags",
+      "title": "Curtain airbags along the roof rails (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Roof rails on both sides",
+        "Above the front and rear doors"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Curtain airbags"
+      },
+      "brief": "Along both roof rails, above the front and rear doors.",
+      "summary": "The manuals place curtain airbags along both sides of the roof rails, above the front and rear doors.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say never to open or repair any part of the side and curtain airbag system. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner edge above the doors on both sides with a light.",
+        "Compare the fit of the trim from side to side. Do not pull or probe it.",
+        "If trim is loose or damaged, treat the airbags as live and follow the OEM emergency response guide."
+      ],
+      "anomalyIndicators": [
+        "Headliner edge or pillar trim loose, bowed or tool-marked",
+        "Trim fit differs from one side to the other"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter3_5_8.html",
+        "reference": "Curtain air bag (web topic)",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter3_5_8.html",
+          "reference": "Curtain air bag (web topic)",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "so3-engine-battery-fuse-box",
+      "title": "Battery and fuse box in the engine compartment (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Engine compartment",
+        "Battery and fuse box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse box"
+      },
+      "brief": "Under the hood. The engine compartment drawing labels both.",
+      "summary": "The manuals' engine compartment drawing labels the fuse box and both battery terminals, and their fuse section keeps the spare fuses in the engine compartment fuse panel.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals warn of scalding hot coolant and steam when the engine is hot. Look only.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the hood with the engine off and cool.",
+        "Find the battery and the fuse box with a light and look at the gaps around them.",
+        "Look only: leave the fuse box cover, the battery and its cables in place."
+      ],
+      "anomalyIndicators": [
+        "Fuse box cover loose or not latched",
+        "Added cables or devices at the battery"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ],
+        "years": {
+          "start": 2022,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+        "publisher": "Kia America, Inc.",
+        "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter2_4.html",
+        "reference": "Engine compartment (web topic)",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter7_16_1.html",
+          "reference": "Replacing inner panel fuse (web topic)",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2022/en_US/topics/chapter7_3.html",
+          "reference": "Owner maintenance: Hot coolant (web topic)",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter2_4.html",
+          "reference": "Engine compartment (web topic)",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter8_16_1.html",
+          "reference": "Replacing inner panel fuse (web topic)",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Kia Soul Owner's Manual (web edition, SK3)",
+          "publisher": "Kia America, Inc.",
+          "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter8_7.html",
+          "reference": "Engine coolant: hot coolant warning (web topic)",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "so3-ev-hv-battery",
+      "title": "High-voltage battery under the chassis (Soul EV; look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the floor",
+        "High-voltage battery"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Under the chassis. Orange high-voltage cables run under the floor.",
+      "summary": "Kia Canada's emergency response guide says the high-voltage battery is under the Soul EV chassis, with orange cables running under the floor to high-voltage parts toward the front of the vehicle.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The guide says never to touch exposed wires, cables, connectors or electric components. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the whole underbody as high voltage.",
+        "Look at the underside from a distance with a light; do not touch or probe cables, shields or the battery case.",
+        "Note any orange cable that is cut, re-routed or spliced.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Battery case or shields with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ],
+        "years": {
+          "start": 2020,
+          "end": 2023
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2020 Soul EV Emergency Response Guide (Kia Canada)",
+        "publisher": "Kia Canada Inc.",
+        "url": "https://www.kia.ca/content/dam/marketing/documents/en/first-responder-guide/ERG%20-%202020%20Soul%20EV.pdf",
+        "reference": "Section 5.1, p. 17: battery under the chassis; Section 5.2, p. 18: orange cables under the floor, never touch",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "First Responder Guide (Kia Canada owners page)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/en/owners/kia-ownership/first-responder-guide",
+          "reference": "Kia Canada lists this guide for the 2020-2023 Soul EV",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "so3-ev-12v-battery",
+      "title": "12-volt battery in the electric motor room (Soul EV; look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Electric motor room, left side",
+        "12-volt auxiliary battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "driver",
+        "label": "12V battery, Soul EV"
+      },
+      "brief": "On the left side of the electric motor room, with orange cables under the same hood.",
+      "summary": "The guide puts the 12-volt auxiliary battery in the left side of the electric motor room. It also says orange high-voltage cables are present under the hood.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "High-voltage parts share this space. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the hood open, look at the battery and the gaps around it with a light.",
+        "Look only: keep hands and tools away from orange cables and labeled parts."
+      ],
+      "anomalyIndicators": [
+        "Added cables or devices at the battery",
+        "Orange cable or cover cut, taped or damaged"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ],
+        "years": {
+          "start": 2020,
+          "end": 2023
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2020 Soul EV Emergency Response Guide (Kia Canada)",
+        "publisher": "Kia Canada Inc.",
+        "url": "https://www.kia.ca/content/dam/marketing/documents/en/first-responder-guide/ERG%20-%202020%20Soul%20EV.pdf",
+        "reference": "Section 5.1, 12V Auxiliary Battery, p. 17; Section 5.2, orange cables under the hood, p. 18",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "First Responder Guide (Kia Canada owners page)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/en/owners/kia-ownership/first-responder-guide",
+          "reference": "Kia Canada lists this guide for the 2020-2023 Soul EV",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "so3-ev-charging-port",
+      "title": "Charging port on the front bumper (Soul EV; look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of the vehicle",
+        "Front left bumper",
+        "Charging port door"
+      ],
+      "pin": {
+        "area": "bumpers",
+        "side": "driver",
+        "label": "Charging port"
+      },
+      "brief": "On the front left bumper, behind a door on the driver's side.",
+      "summary": "The guide puts the charging port on the front left bumper, behind a door on the driver's side. The door opens by pressing it once the vehicle's doors are unlocked.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the charging port door and the bumper around it with a light.",
+        "If the door is open, look at the port without touching it.",
+        "Do not pry the door or put anything into the port."
+      ],
+      "anomalyIndicators": [
+        "Port door bent, gapped or tool-marked",
+        "Non-factory parts or wiring at the port"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ],
+        "years": {
+          "start": 2020,
+          "end": 2023
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "2020 Soul EV Emergency Response Guide (Kia Canada)",
+        "publisher": "Kia Canada Inc.",
+        "url": "https://www.kia.ca/content/dam/marketing/documents/en/first-responder-guide/ERG%20-%202020%20Soul%20EV.pdf",
+        "reference": "Section 1.1, Charging Port, p. 4",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "First Responder Guide (Kia Canada owners page)",
+          "publisher": "Kia Canada Inc.",
+          "url": "https://www.kia.ca/en/owners/kia-ownership/first-responder-guide",
+          "reference": "Kia Canada lists this guide for the 2020-2023 Soul EV",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

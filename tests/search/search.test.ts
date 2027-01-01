@@ -218,6 +218,8 @@ describe("queries that reach a vehicle page", () => {
     ["focus electric", "vehicle:ford/focus/2012-2018-my2012"],
     ["hyundai kona", "vehicle:hyundai/kona/2024-present-gen2"],
     ["2025 kona electric", "vehicle:hyundai/kona/2024-present-gen2"],
+    ["kia soul", "vehicle:kia/soul/2020-2025-gen3"],
+    ["2022 kia soul", "vehicle:kia/soul/2020-2025-gen3"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
@@ -236,7 +238,6 @@ describe("everyday queries", () => {
     ["subaru legacy", "model:subaru/legacy", "sedan"],
     ["chevy cruze", "model:chevrolet/cruze", "sedan"],
     ["nissan versa", "model:nissan/versa", "sedan"],
-    ["kia soul", "model:kia/soul", "suv"],
   ])("%j → %s and the %s guide, with no profile", (query, id, bodyType) => {
     const response = catalog.search(query);
 
