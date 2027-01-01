@@ -877,7 +877,7 @@
         "Charging port door"
       ],
       "pin": {
-        "area": "bumpers",
+        "area": "under_front",
         "side": "driver",
         "label": "Charging port"
       },

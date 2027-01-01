@@ -826,7 +826,7 @@
         "Charging port"
       ],
       "pin": {
-        "area": "bumpers",
+        "area": "under_front",
         "side": "not_stated",
         "label": "Charging port"
       },
