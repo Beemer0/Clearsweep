@@ -188,6 +188,15 @@ describe("Omnibox Clear button", () => {
   });
 });
 
+// WCAG 2.1.4: no key that types a character may be a shortcut on the whole page.
+it("leaves the / key to the browser: it does not jump to the search box", () => {
+  render(<Omnibox dataset={dataset()} onMake={onMake} />);
+
+  expect(fireEvent.keyDown(document.body, { key: "/" })).toBe(true);
+
+  expect(screen.getByRole("searchbox")).not.toHaveFocus();
+});
+
 describe("Omnibox keyboard navigation", () => {
   const box = () => screen.getByRole("searchbox");
   const activeLink = () => {

@@ -188,7 +188,7 @@ Each requirement lists its acceptance criteria (AC).
 - AC: No background sync, push notifications, or other permissions.
 
 ### FR-13 Accessibility and input
-- AC: Fully keyboard operable; visible focus rings; skip-to-content link; landmarks; reduced motion respected.
+- AC: Fully keyboard operable; visible focus rings; skip-to-content link; landmarks; reduced motion respected. No single-key shortcut works on the whole page (WCAG 2.1.4).
 - AC: Every interactive target ≥ 44×44 px. Works with gloves on touchscreen laptops; no hover-only interactions.
 
 ## 10. Non-functional requirements

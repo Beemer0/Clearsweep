@@ -55,10 +55,6 @@ function liveStatus(hitCount: number | null, waitingForEngine: boolean, active: 
 const RESULTS_ID = "omnibox-results";
 const optionId = (index: number) => `omnibox-option-${index}`;
 
-function isTypingTarget(target: EventTarget | null): boolean {
-  return target instanceof HTMLElement && (target.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName));
-}
-
 /** A registry model with no profile at all: it may still be a hybrid or an EV (docs/PRD.md §8). */
 const isUnprofiledModel = (hit: SearchHit) =>
   hit.doc.kind === "model" && hit.doc.bodyType !== null && hit.doc.profileRanges.length === 0;
@@ -248,19 +244,6 @@ function useResultKeys(hits: readonly SearchHit[], open: (hit: SearchHit) => voi
   return { navigable, index, onKeyDown, reset: () => setActive(null) };
 }
 
-/** Pressing "/" anywhere outside a text field focuses the search box. */
-function useSlashToFocus(inputRef: RefObject<HTMLInputElement | null>) {
-  useEffect(() => {
-    function onKeyDown(event: globalThis.KeyboardEvent) {
-      if (event.key !== "/" || event.metaKey || event.ctrlKey || event.altKey || isTypingTarget(event.target)) return;
-      event.preventDefault();
-      inputRef.current?.focus();
-    }
-    window.addEventListener("keydown", onKeyDown);
-    return () => window.removeEventListener("keydown", onKeyDown);
-  }, [inputRef]);
-}
-
 /**
  * Text typed before the page script hydrated the box: React keeps it in the box but not in state,
  * and the next render would write the empty state over it. WebKit often fires load before
@@ -274,7 +257,7 @@ function useTextTypedBeforeHydration(inputRef: RefObject<HTMLInputElement | null
   }, [inputRef]);
 }
 
-/** Instant search over the static catalog. Press "/" anywhere to focus it. `onMake` lists a make's vehicles. */
+/** Instant search over the static catalog. `onMake` lists a make's vehicles. */
 export function Omnibox({ dataset, onMake }: { readonly dataset: SearchDataset; readonly onMake: (name: string) => void }) {
   const { engine, load } = useSearchEngine(dataset);
   const router = useRouter();
@@ -299,7 +282,6 @@ export function Omnibox({ dataset, onMake }: { readonly dataset: SearchDataset; 
     change(next);
   };
 
-  useSlashToFocus(inputRef);
   useTextTypedBeforeHydration(inputRef, typeIn);
 
   return (
