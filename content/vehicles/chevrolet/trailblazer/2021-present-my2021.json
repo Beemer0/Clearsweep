@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 3,
+  "id": "chevrolet/trailblazer/2021-present-my2021",
+  "make": "chevrolet",
+  "model": "trailblazer",
+  "generation": {
+    "label": "2021–present (years verified from GM owner's manuals and bulletins)",
+    "yearStart": 2021,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_service_manual",
+      "title": "Service Bulletin 20-NA-121: Water Leak at Rear Roof Area",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10178276-9999.pdf",
+      "reference": "June 2020, p. 1: Trailblazer model year 2021 only, VIN range from start of production; North America",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Part 573 Safety Recall Report 21V-440",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V440-7992.PDF",
+      "reference": "p. 1: 2021-2022 Chevrolet Trailblazer, production from March 16, 2020",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Part 573 Safety Recall Report 26V-539",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V539-4446.pdf",
+      "reference": "Sept. 10, 2026, pp. 2–3: 2024, 2025 and 2026 Chevrolet Trailblazer",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2021 Chevrolet Trailblazer Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Trailblazer_OM_en_US_U_84401923A_2019NOV08.pdf",
+      "reference": "U.S. and Canada edition (Introduction, p. 1)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Chevrolet Trailblazer Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/trailblazer/26_CHEV_Trailblazer_OM_en_US_U_86539123B_2025JUN03_2P.pdf",
+      "reference": "U.S. and Canada edition (Introduction, p. 2)",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "tbz-driver-dash-storage",
+      "title": "Driver side dash compartment with the fuse block behind it",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side",
+        "Underside, next to the steering wheel",
+        "Storage compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver dash compartment"
+      },
+      "brief": "The compartment comes out. The fuse block is behind it.",
+      "summary": "A storage compartment sits in the driver side of the instrument panel, and the instrument panel fuse block is behind it. The compartment comes out of the panel: the 2021 manual says to open it and pull it out, and the 2026 manual says to pull it outward by the hole at its top. The manuals place the driver knee airbag below the steering column.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The driver knee airbag is below the steering column, near this compartment. Do not pry or probe the panel around or below the compartment. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the compartment, light it and look before reaching in.",
+        "Pull the compartment out of the panel as the manual for the year shows; mind fingers at the edges.",
+        "Light the space behind it and look only: do not reach in among the fuses and wires.",
+        "Refit the compartment so it sits flush."
+      ],
+      "normalIndicators": [
+        "Compartment sits flush and comes out as one piece",
+        "Fuses seated in the block behind it"
+      ],
+      "anomalyIndicators": [
+        "Loose compartment, broken clips or tool marks",
+        "Items or non-factory wiring around the fuse block"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Trailblazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Trailblazer_OM_en_US_U_84401923A_2019NOV08.pdf",
+        "reference": "Instrument Panel Storage, p. 78; Instrument Panel Fuse Block, p. 277; Where Are the Airbags?, p. 52",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Trailblazer_OM_en_US_U_84957026C_2025NOV21_3P.pdf",
+          "reference": "Instrument Panel Storage, p. 76; Instrument Panel Fuse Block, p. 236; Where Are the Airbags?, p. 50",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/trailblazer/26_CHEV_Trailblazer_OM_en_US_U_86539123B_2025JUN03_2P.pdf",
+          "reference": "Instrument Panel Storage, p. 77; Instrument Panel Fuse Block, p. 227; Where Are the Airbags?, p. 49",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "tbz-glove-box",
+      "title": "Glove box (passenger knee airbag below it)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Lift up on the lever to open it.",
+      "summary": "The glove box opens by lifting up on its lever. The manuals place the front outboard passenger knee airbag below the glove box and the passenger frontal airbag in the passenger side instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger knee airbag is below the glove box and the frontal airbag is in the passenger side instrument panel. Do not pry or probe the panel around or below the glove box. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift up on the lever to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry or probe the panel around or below the glove box."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Tool marks on the panel below the glove box"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Trailblazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Trailblazer_OM_en_US_U_84401923A_2019NOV08.pdf",
+        "reference": "Glove Box, p. 78; Where Are the Airbags?, p. 52",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Trailblazer_OM_en_US_U_84957026C_2025NOV21_3P.pdf",
+          "reference": "Glove Box, p. 76; Where Are the Airbags?, p. 50",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/trailblazer/26_CHEV_Trailblazer_OM_en_US_U_86539123B_2025JUN03_2P.pdf",
+          "reference": "Glove Box, p. 77; Where Are the Airbags?, p. 49",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "tbz-center-console",
+      "title": "Center console bin under the armrest",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Bin under the armrest"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Push the latch and lift the armrest. Some have a bin that lifts out.",
+      "summary": "The center console has storage under the armrest, and there may be a removable bin inside. The 2024 and 2026 manuals also show open storage in front of the shift lever and in front of the armrest, and say there may be a storage area at the back of the console for rear passengers.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the latch and lift the armrest.",
+        "Light the bin and look before reaching in.",
+        "If a removable bin is fitted, lift it out and look at the space under it.",
+        "If the console has other storage areas, look at them as well."
+      ],
+      "normalIndicators": [
+        "Armrest latches closed",
+        "Removable bin, if fitted, lifts out and sits level"
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Trailblazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Trailblazer_OM_en_US_U_84401923A_2019NOV08.pdf",
+        "reference": "Center Console Storage, p. 79",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Trailblazer_OM_en_US_U_84957026C_2025NOV21_3P.pdf",
+          "reference": "Center Console Storage, p. 77",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/trailblazer/26_CHEV_Trailblazer_OM_en_US_U_86539123B_2025JUN03_2P.pdf",
+          "reference": "Center Console Storage, p. 78",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "tbz-rear-seatback",
+      "title": "Behind the folding rear seatbacks",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Behind the seatbacks"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "both",
+        "label": "Behind rear seatbacks"
+      },
+      "brief": "Either side folds: lever on top of the seatback.",
+      "summary": "Either side of the rear seatback folds forward for more cargo space. The lever is on top of the seatback, and a red indicator near it shows when the seatback is unlocked. Where second row side airbags are fitted, they are in the sides of the seatback closest to the door.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "On vehicles with second row side airbags, they are in the sides of the seatback closest to the door. Do not pry or probe the seatback sides. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unbuckle the rear seat belts, fold the head restraint and put the belt in its retainer hook.",
+        "Pull the lever on top of the seatback and fold the seatback down.",
+        "Light the gap and the back of the seat and look before reaching in.",
+        "Repeat on the other side, then raise each seatback until it locks."
+      ],
+      "normalIndicators": [
+        "Red indicator shows only while the seatback is unlocked",
+        "Seatback locks upright"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose seatback covering",
+        "Items pushed between the seatback and the cargo area"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Trailblazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Trailblazer_OM_en_US_U_84401923A_2019NOV08.pdf",
+        "reference": "Folding the Seatback, pp. 42–43; Where Are the Airbags?, p. 53",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Trailblazer_OM_en_US_U_84957026C_2025NOV21_3P.pdf",
+          "reference": "Folding the Seatback, p. 39; Where Are the Airbags?, p. 51",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/trailblazer/26_CHEV_Trailblazer_OM_en_US_U_86539123B_2025JUN03_2P.pdf",
+          "reference": "Folding the Seatback, p. 38; Where Are the Airbags?, p. 50",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "tbz-cargo-floor",
+      "title": "Under the load floor: spare tire and tools",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the load floor",
+        "Spare tire well"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the load floor"
+      },
+      "brief": "Lift the load floor into its holding slots. The spare tire and tools are below.",
+      "summary": "The load floor lifts and stays up in holding slots. The spare tire, jack, wrench and tow eye are under it, and the manuals show one layout with a subwoofer and another without. The height of the floor can be adjusted, so its level alone is not a sign of change. The 2026 manual lists a tire sealant and compressor kit under the load floor too.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and check which height the load floor is set to.",
+        "Lift the load floor and place it in the holding slots.",
+        "Light the well and look before reaching in.",
+        "Check that the spare, jack and tools, or the sealant kit, are in place.",
+        "Put everything back and lower the floor flat."
+      ],
+      "normalIndicators": [
+        "Spare and tools, or the sealant kit, held in place under the floor"
+      ],
+      "anomalyIndicators": [
+        "Spare, kit or tools missing with the space filled",
+        "Packages, tape or non-factory fasteners in the well"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Trailblazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Trailblazer_OM_en_US_U_84401923A_2019NOV08.pdf",
+        "reference": "Cargo Management System, p. 80; Removing the Spare Tire and Tools, pp. 297–298",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Trailblazer_OM_en_US_U_84957026C_2025NOV21_3P.pdf",
+          "reference": "Cargo Management System, pp. 78–79; Removing the Spare Tire and Tools, pp. 258–259",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/trailblazer/26_CHEV_Trailblazer_OM_en_US_U_86539123B_2025JUN03_2P.pdf",
+          "reference": "Cargo Management System, pp. 79–80; Storing the Tire Sealant and Compressor Kit, p. 254; Removing the Spare Tire and Tools, pp. 254–255",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "tbz-quarter-lower-panels",
+      "title": "Behind the lower quarter storage panels",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Driver and passenger sides",
+        "Under the load floor",
+        "Quarter lower storage panel"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "both",
+        "label": "Lower quarter panels"
+      },
+      "brief": "One panel on each side, under the load floor. Each pulls out.",
+      "summary": "A quarter lower storage panel sits on the driver and the passenger side of the cargo area and comes off. The 2024 and 2026 manuals say to lift the load floor to reach it, then pull the panel.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the load floor.",
+        "Check the edges of each panel for marks before moving it.",
+        "Pull the panel out by hand, one side at a time.",
+        "Light the space behind and look before reaching in.",
+        "Refit both panels so they sit flush."
+      ],
+      "normalIndicators": [
+        "Both panels pull out by hand and sit flush when refitted"
+      ],
+      "anomalyIndicators": [
+        "Panel glued, taped or screwed in place",
+        "One side that looks different from the other"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Trailblazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Trailblazer_OM_en_US_U_84401923A_2019NOV08.pdf",
+        "reference": "Rear Compartment/Storage Panel Cover, p. 79",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Trailblazer_OM_en_US_U_84957026C_2025NOV21_3P.pdf",
+          "reference": "Rear Compartment/Storage Panel Cover, p. 78",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/trailblazer/26_CHEV_Trailblazer_OM_en_US_U_86539123B_2025JUN03_2P.pdf",
+          "reference": "Rear Compartment/Storage Panel Cover, p. 79",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "tbz-rear-fuse-block",
+      "title": "Fuse block behind the cargo area side cover",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Driver side wall",
+        "Fuse block cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Rear fuse block cover"
+      },
+      "brief": "Take the cover off. The rear fuse block is behind it.",
+      "summary": "The rear compartment fuse block is behind a cover on the driver side of the rear compartment. The cover comes off for access to the fuses.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Find the cover on the driver side wall and check its edges for marks.",
+        "Take the cover off.",
+        "Light the space and look only: do not reach in among the fuses and wires.",
+        "Refit the cover so it sits flush."
+      ],
+      "normalIndicators": [
+        "Cover sits flush; fuses seated in the block"
+      ],
+      "anomalyIndicators": [
+        "Loose cover, broken clips or tool marks",
+        "Items or non-factory wiring around the fuse block"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Chevrolet Trailblazer Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_CHEV_Trailblazer_OM_en_US_U_84401923A_2019NOV08.pdf",
+        "reference": "Rear Compartment Fuse Block, p. 278",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_CHEV_Trailblazer_OM_en_US_U_84957026C_2025NOV21_3P.pdf",
+          "reference": "Rear Compartment Fuse Block, pp. 238–239",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Chevrolet Trailblazer Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/chevrolet/trailblazer/26_CHEV_Trailblazer_OM_en_US_U_86539123B_2025JUN03_2P.pdf",
+          "reference": "Rear Compartment Fuse Block, p. 229",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
