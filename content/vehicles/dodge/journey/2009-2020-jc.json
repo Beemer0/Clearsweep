@@ -753,7 +753,66 @@
         }
       ],
       "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "jny-driver-airbag",
+      "title": "Steering wheel: driver front airbag (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Driver's side",
+        "Steering wheel",
+        "Center of the wheel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver airbag"
+      },
+      "brief": "Center of the steering wheel. Recall: on some 2011-2015 it can go off by itself.",
+      "summary": "The 2014 manual places the driver front airbag in the center of the steering wheel. The recall report describes its wiring inside the wheel, which can be trapped and rub through.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Recall 17V-432 (certain 2011-2015): trapped wiring in the steering wheel can short-circuit and set off the driver airbag unexpectedly. Signs may include the airbag warning light, wipers that move by themselves and dead steering wheel switches. Follow the OEM emergency response guide; if unknown, treat the airbag as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the steering wheel and its center cover with a light.",
+        "Check that the cover sits flat and is not cut or loose. Do not pull or probe it."
+      ],
+      "anomalyIndicators": [
+        "Center cover loose, cut or refitted"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2011,
+          "end": 2015
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Journey Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Journey/277.pdf",
+        "reference": "Advanced Front Air Bags, p. 64",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 17V-432",
+          "publisher": "Chrysler (FCA US LLC)",
+          "url": "https://static.nhtsa.gov/odi/rcl/2017/RCLRPT-17V432-5557.PDF",
+          "reference": "2011-2015 Journey, trapped wiring and airbag deployment, p. 1; warning signs, pp. 1-2",
+          "accessedDate": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     }
   ],
-  "lastReviewed": "2026-12-31"
+  "lastReviewed": "2027-01-01"
 }
