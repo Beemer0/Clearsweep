@@ -209,6 +209,8 @@ describe("queries that reach a vehicle page", () => {
     ["2012 dodge challenger", "vehicle:dodge/challenger/2008-2023-lc-la"],
     ["chrysler 300", "vehicle:chrysler/300/2011-2023-lx"],
     ["2018 chrysler 300", "vehicle:chrysler/300/2011-2023-lx"],
+    ["chrysler voyager", "vehicle:chrysler/voyager/2020-2026-ru"],
+    ["2022 voyager", "vehicle:chrysler/voyager/2020-2026-ru"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });

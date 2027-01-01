@@ -1,0 +1,628 @@
+{
+  "schemaVersion": 3,
+  "id": "chrysler/voyager/2020-2026-ru",
+  "make": "chrysler",
+  "model": "voyager",
+  "generation": {
+    "label": "RU, 2020–2026",
+    "code": "RU",
+    "yearStart": 2020,
+    "yearEnd": 2026
+  },
+  "bodyType": "minivan",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Part 573 Safety Recall Report 24V-793",
+      "publisher": "Chrysler (FCA US, LLC)",
+      "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V793-7545.PDF",
+      "reference": "2020–2023 Chrysler Voyager; suspect period from August 20, 2020, p. 1",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Recall 24V-793 dealer notice: Chrysler Voyager curtain air bag connector",
+      "publisher": "FCA US LLC",
+      "url": "https://static.nhtsa.gov/odi/rcl/2024/RCMN-24V793-6612.pdf",
+      "reference": "2020–2021 and 2023 model year (RU) Chrysler Voyager, p. 1",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Part 573 Safety Recall Report 26V189",
+      "publisher": "Chrysler (FCA US, LLC)",
+      "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V189-0948.pdf",
+      "reference": "2022–2026 Chrysler Voyager, p. 1",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Chrysler Redefined: 2027 Pacifica Leads With Modern New Aesthetic and Proven Family-friendly Features",
+      "publisher": "Stellantis North America",
+      "url": "https://media.stellantisnorthamerica.com/newsrelease.do?id=27612&mid=1",
+      "reference": "2027: \"New Pacifica LX, formerly the Voyager\"",
+      "accessedDate": "2026-12-22"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Pacifica and Voyager Quick Reference Guide",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2020/Pacifica/P112961_20_RU_QRG_EN_US_DIGITAL.pdf",
+      "reference": "Cover: 2020 Pacifica and Voyager",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2021 Voyager Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2021/Voyager/P137802_21_RUV_OM_EN_US_DIGITAL.pdf",
+      "reference": "Cover: 2021 Voyager Owner's Manual; 3.6L Engine, contents",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Chrysler Voyager Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2026/Voyager/106555_26_RUV_OM_EN_US_DIGITAL_E3.pdf",
+      "reference": "Cover: 2026 Chrysler Voyager Owner's Manual; 3.6L Engine, contents",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "voy-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
+      "brief": "Pull the handle. Locked? Use the key inside the fob.",
+      "summary": "Glove compartment on the passenger side of the instrument panel, opened with its release handle and lockable with the emergency key stored in the key fob. The cabin air filter sits in the fresh air inlet behind it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front air bag is in the instrument panel above the glove compartment, and a passenger knee air bag is below it. The manuals say not to drill, cut or tamper with the knee bolsters in any way.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the release handle to open the compartment; if it is locked, use the emergency key stored in the key fob.",
+        "Light the compartment and look at its back wall and floor before reaching in.",
+        "Do not pry the panel above or below the compartment: there are air bags at both places.",
+        "Close the compartment before the vehicle is driven."
+      ],
+      "normalIndicators": [
+        "Door opens and latches by hand"
+      ],
+      "anomalyIndicators": [
+        "Cut or re-glued compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Chrysler Voyager Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2026/Voyager/106555_26_RUV_OM_EN_US_DIGITAL_E3.pdf",
+        "reference": "Key Fob, p. 13; Front Air Bags, pp. 58–59; Knee Air Bags, p. 63; Glove Compartment, p. 97; Cabin Air Filter, p. 261",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Voyager Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2021/Voyager/P137802_21_RUV_OM_EN_US_DIGITAL.pdf",
+          "reference": "Key Fob, p. 12; Glove Compartment, p. 73; Front Air Bags, p. 222; Knee Air Bags, p. 229; Cabin Air Filter, p. 290",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "voy-storage-drawer",
+      "title": "Storage drawer (lower instrument panel or center console)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Lower center or center console",
+        "Storage drawer"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "otherArea": "front_console",
+        "side": "center",
+        "label": "Storage drawer"
+      },
+      "brief": "Push the button above it.",
+      "summary": "A storage drawer in the lower center of the instrument panel. The 2026 manual says it may instead be part of the center console. The access button above it releases the drawer, which is actuator assisted; it then pulls out to its fully open position.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the access button above the drawer to release it.",
+        "Pull the drawer out to its fully open position.",
+        "Light the drawer and look before reaching in.",
+        "Close it before the vehicle is driven."
+      ],
+      "normalIndicators": [
+        "Drawer releases with the button and slides fully open"
+      ],
+      "anomalyIndicators": [
+        "Floor of the space higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (2026 manual)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Chrysler Voyager Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2026/Voyager/106555_26_RUV_OM_EN_US_DIGITAL_E3.pdf",
+        "reference": "Storage Drawers – If Equipped, pp. 97–98",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Voyager Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2021/Voyager/P137802_21_RUV_OM_EN_US_DIGITAL.pdf",
+          "reference": "Instrument Panel Drawer, p. 74",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "voy-overhead-sunglass-storage",
+      "title": "Overhead sunglass storage",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front of the overhead console",
+        "Sunglass compartment"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead sunglass storage"
+      },
+      "brief": "At the front of the overhead console. Push its door to open it.",
+      "summary": "A compartment for one pair of sunglasses at the front of the overhead console. Pushing the indentation in its door releases it, and the door rotates slowly to fully open.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the indentation on the closed door and let it rotate fully open.",
+        "Light the compartment and look before reaching in.",
+        "Close the door."
+      ],
+      "normalIndicators": [
+        "Door rotates slowly to fully open"
+      ],
+      "anomalyIndicators": [
+        "Door that will not close flush",
+        "Overhead console loose, gapped or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Chrysler Voyager Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2026/Voyager/106555_26_RUV_OM_EN_US_DIGITAL_E3.pdf",
+        "reference": "Overhead Sunglass Storage, p. 97",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Voyager Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2021/Voyager/P137802_21_RUV_OM_EN_US_DIGITAL.pdf",
+          "reference": "Overhead Sunglass Storage, p. 74",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "voy-front-passenger-seat-underside",
+      "title": "Under the front passenger seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Underneath the seat"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Under passenger seat"
+      },
+      "brief": "Look only: a module of the air bag system is under this seat.",
+      "summary": "The Occupant Classification Module of the air bag system is located underneath the front passenger seat, and its sensor is beneath the seat cushion foam. Both front seats have side air bags in their outboard side.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The module helps decide how the passenger front air bag inflates. Do not touch modules, connectors or wiring under the seat, and do not cut the outboard seat trim.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the floor under the front passenger seat from the front and the rear and look only.",
+        "Note any object, wiring or fastener that looks non-factory.",
+        "Do not reach in, pry or loosen anything under the seat."
+      ],
+      "anomalyIndicators": [
+        "Objects lodged under the front passenger seat",
+        "Non-factory wiring or tape around the seat base"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Chrysler Voyager Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2026/Voyager/106555_26_RUV_OM_EN_US_DIGITAL_E3.pdf",
+        "reference": "Occupant Classification Module And Sensor, p. 60; Supplemental Side Air Bags, p. 63",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Voyager Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2021/Voyager/P137802_21_RUV_OM_EN_US_DIGITAL.pdf",
+          "reference": "Occupant Classification Module And Sensor, p. 225; Supplemental Side Air Bags, p. 229",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "voy-second-row-floor-bins",
+      "title": "2nd-row in-floor storage bins",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Floor in front of the 2nd-row seats",
+        "Storage bins"
+      ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "not_stated",
+        "label": "2nd-row floor bins"
+      },
+      "brief": "Unlock the lock rod, then pull the floor latch near the 2nd-row seat.",
+      "summary": "Storage areas below the load floor in front of the 2nd-row seats, some with removable storage bins. With Stow 'n Go seating the 2nd-row seats fold into the floor. Each cover opens with a latch near the 2nd-row seat once the lock rod lets the load floor fold up.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that a young child may not be able to get out of a closed bin: keep the covers closed and latched when nobody is at the vehicle. A glow-in-the-dark lever inside opens the cover from within.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lock rod outward to unlock it, so the load floor can fold up.",
+        "Pull the floor latch near the 2nd-row seat to open the floor panel.",
+        "Lift out the removable storage bin if fitted.",
+        "Light the space and look before reaching in.",
+        "Close the covers flat and latched."
+      ],
+      "normalIndicators": [
+        "Covers lie flat and latch",
+        "Glow-in-the-dark release lever on the cover latch"
+      ],
+      "anomalyIndicators": [
+        "Floor of the space higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Storage bins if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Chrysler Voyager Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2026/Voyager/106555_26_RUV_OM_EN_US_DIGITAL_E3.pdf",
+        "reference": "Stow 'n Go Seating, p. 43; Second Row Floor Storage Bins, pp. 98–99",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Pacifica and Voyager Quick Reference Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2020/Pacifica/P112961_20_RU_QRG_EN_US_DIGITAL.pdf",
+          "reference": "Stow 'n Go Seating – If Equipped, PDF p. 8",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Voyager Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2021/Voyager/P137802_21_RUV_OM_EN_US_DIGITAL.pdf",
+          "reference": "Stow 'n Go Seating, p. 38; Second Row Floor Storage Bins, pp. 75–77",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "voy-third-row-storage-well",
+      "title": "3rd-row seat storage well",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Behind the 3rd row",
+        "Seat storage well"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "3rd-row seat well"
+      },
+      "brief": "Raise the 3rd-row seats. The well is behind them.",
+      "summary": "A storage bin in the floor behind the 3rd row. The 3rd-row seats tumble rearward into it with pull straps; an assist strap lifts them back out.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that a seat not latched to its floor attachments can injure people in a collision: check that raised seats are fully latched.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate.",
+        "If the 3rd-row seats are stowed, pull up on the assist strap to lift them out and push them forward until the anchors latch.",
+        "Light the well and look before reaching in.",
+        "Check the floor and side walls of the well."
+      ],
+      "normalIndicators": [
+        "Raised seats latch to their floor anchors"
+      ],
+      "anomalyIndicators": [
+        "Floor of the space higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Chrysler Voyager Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2026/Voyager/106555_26_RUV_OM_EN_US_DIGITAL_E3.pdf",
+        "reference": "Manually Folding Third Row Seats, pp. 42–43",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Voyager Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2021/Voyager/P137802_21_RUV_OM_EN_US_DIGITAL.pdf",
+          "reference": "Third Row Seats, p. 38",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2020 Pacifica and Voyager Quick Reference Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2020/Pacifica/P112961_20_RU_QRG_EN_US_DIGITAL.pdf",
+          "reference": "Stow 'n Go Seating – If Equipped, PDF p. 8",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "voy-left-cargo-jack-compartment",
+      "title": "Left side compartment: jack, spare and tire equipment",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Left side",
+        "Behind the access panel"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Jack and spare, left side"
+      },
+      "brief": "Take off the access panel on the left side.",
+      "summary": "The jacking tools, spare tire and a portable air compressor or tire service kit (if equipped) are stowed behind an access panel on the left hand side. The inflatable spare is held by a wing nut, the wrench sits in a foam tray and the jack is behind the tire. Equipment varies by trim.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the access panel on the left side.",
+        "Light the compartment and look before reaching in.",
+        "Check that the spare, the foam tray, the jack and the compressor or kit sit in their stowed positions.",
+        "Refit the access panel."
+      ],
+      "normalIndicators": [
+        "Spare held by its wing nut with the jack behind it"
+      ],
+      "anomalyIndicators": [
+        "Equipment missing with the space filled",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Chrysler Voyager Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2026/Voyager/106555_26_RUV_OM_EN_US_DIGITAL_E3.pdf",
+        "reference": "Jack And Spare Tire Location, pp. 232–233; Portable Air Compressor, p. 236",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Voyager Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2021/Voyager/P137802_21_RUV_OM_EN_US_DIGITAL.pdf",
+          "reference": "Jack And Spare Tire Location, pp. 260–261; Tire Service Kit Storage, p. 267",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "voy-stow-n-vac",
+      "title": "Stow 'n Vac integrated vacuum compartments",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear interior trim",
+        "Driver's side",
+        "Vacuum compartments and debris bin"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Built-in vacuum"
+      },
+      "brief": "Two spots: behind the sliding door and behind the 3rd row.",
+      "summary": "If equipped, the integrated vacuum is in the rear trim panel behind the driver's side sliding door, with a nozzle storage location and an attachment compartment there. Its debris bin is behind an access panel behind the 3rd-row seat on the driver's side.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the attachment compartment behind the driver's side sliding door.",
+        "Behind the 3rd-row seat on the driver's side, pull the access panel's finger grip toward you, then downward.",
+        "Light each space and look before reaching in.",
+        "To see behind the debris bin, twist its release knob counterclockwise and pull the bin out; refit it afterward."
+      ],
+      "normalIndicators": [
+        "Debris bin with its filter in place"
+      ],
+      "anomalyIndicators": [
+        "Objects in place of the debris bin or filter",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2026,
+          "end": 2026
+        },
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Chrysler Voyager Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2026/Voyager/106555_26_RUV_OM_EN_US_DIGITAL_E3.pdf",
+        "reference": "Stow 'n Vac Integrated Vacuum – If Equipped, pp. 107, 109–110",
+        "accessedDate": "2026-12-31"
+      },
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "voy-engine-bay-battery",
+      "title": "12V battery area, engine compartment (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Driver's side (left)",
+        "12V battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "driver",
+        "label": "12V battery"
+      },
+      "brief": "On the driver's side of the engine compartment.",
+      "summary": "The battery is on the left (driver's) side of the engine compartment.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals warn that hot engine coolant or steam can burn badly, that the radiator cooling fan can start whenever the ignition is on, and that batteries contain sulfuric acid and generate explosive hydrogen gas. Look only: do not touch the battery posts or cables.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the engine cool and the ignition off, open the hood and find the battery on the driver's side.",
+        "Light the area around the battery and look only.",
+        "Note any wiring, objects or fasteners that do not look factory."
+      ],
+      "normalIndicators": [
+        "Protective cap over the positive battery post (may be fitted)"
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery",
+        "Objects packed around the battery"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2026 Chrysler Voyager Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2026/Voyager/106555_26_RUV_OM_EN_US_DIGITAL_E3.pdf",
+        "reference": "Preparations For Jump Start (Gas Models), pp. 241–242; hot coolant warning, p. 246",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2021 Voyager Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Chrysler/2021/Voyager/P137802_21_RUV_OM_EN_US_DIGITAL.pdf",
+          "reference": "Preparations For Jump Start, pp. 272–273; hot coolant warning, p. 276",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
