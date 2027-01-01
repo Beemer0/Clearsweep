@@ -243,6 +243,8 @@ describe("queries that reach a vehicle page", () => {
     ["2014 gmc sierra", "vehicle:gmc/sierra-1500/2014-2018-my2014"],
     ["impala", "vehicle:chevrolet/impala/2014-2020-my2014"],
     ["2017 chevy impala", "vehicle:chevrolet/impala/2014-2020-my2014"],
+    ["chevy cruze", "vehicle:chevrolet/cruze/2016-2019-my2016"],
+    ["2018 cruze", "vehicle:chevrolet/cruze/2016-2019-my2016"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
@@ -258,7 +260,6 @@ describe("everyday queries", () => {
     ["kia sedona", "model:kia/sedona", "minivan"],
     ["nissan titan", "model:nissan/titan", "pickup"],
     ["subaru legacy", "model:subaru/legacy", "sedan"],
-    ["chevy cruze", "model:chevrolet/cruze", "sedan"],
     ["nissan versa", "model:nissan/versa", "sedan"],
   ])("%j → %s and the %s guide, with no profile", (query, id, bodyType) => {
     const response = catalog.search(query);
