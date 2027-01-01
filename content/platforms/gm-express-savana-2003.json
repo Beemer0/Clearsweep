@@ -579,12 +579,12 @@
         "side": "driver",
         "label": "Fuse block, under hood"
       },
-      "brief": "Under the hood, on the driver side.",
+      "brief": "Under the hood, driver side. Fire recall, some 2021: until fixed, park outside.",
       "summary": "The manuals place this fuse block in the engine compartment on the driver side of the van.",
       "safetyHazards": [
         "hot_components"
       ],
-      "safetyNote": "Turn the engine off before opening the hood. The manuals say parts under the hood can get hot, and not to touch them until they have cooled.",
+      "safetyNote": "Fire risk (recall 21V-189, certain 2021 with the 6.6L gas engine): the battery cable can touch a fuse block post and short-circuit. Until repaired, GM says to park outside, not in a garage or other structure. Turn the engine off before opening the hood. The manuals say parts under the hood can get hot, and not to touch them until they have cooled.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "With the engine off and cool, open the hood and find the fuse block on the driver side.",
@@ -648,9 +648,17 @@
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/gmc/savana/27_GMC_Savana_OM_en_US_U_86403341B_2026NOV19_2P.pdf",
           "reference": "Hood, p. 154; Engine Compartment Fuse Block, p. 178",
           "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 21V-189",
+          "publisher": "General Motors, LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V189-5722.PDF",
+          "reference": "2021 vans with the 6.6L gas engine, p. 1; short circuit, fire risk and parking advice, p. 2",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "gmvan-engine-air-filter",
@@ -930,7 +938,7 @@
       "safetyHazards": [
         "fuel_lines"
       ],
-      "safetyNote": "The gas is stored under high pressure and is highly explosive. The supplement says not to modify, tamper with or perforate the tank shield. If you smell gas or hear hissing, keep heat, sparks and flame away.",
+      "safetyNote": "Gas leak risk (recall 14V-500, certain 2011-2014 natural gas vans): the high pressure regulator can leak, with a risk of fire or explosion. The gas is stored under high pressure and is highly explosive. The supplement says not to modify, tamper with or perforate the tank shield. If you smell gas or hear hissing, keep heat, sparks and flame away.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Look for the blue diamond-shaped CNG label on the right rear cargo door.",
@@ -980,10 +988,18 @@
           "url": "https://pressroom.chevrolet.com/gmbx/us/en/chevrolet/pressroom/vehicles.detail.html/content/Pages/vehicle/us/en/chevrolet/express-cargo-van/2016.html",
           "reference": "Compressed natural gas: three-tank (UFM) and four-tank (UFP) systems",
           "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 14V-500",
+          "publisher": "General Motors LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2014/RCLRPT-14V500-4405.PDF",
+          "reference": "2011-2014 natural gas vans, pp. 1-3; regulator leak and risk, p. 3",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2027-01-01"
     }
   ],
-  "lastReviewed": "2026-12-29"
+  "lastReviewed": "2027-01-01"
 }
