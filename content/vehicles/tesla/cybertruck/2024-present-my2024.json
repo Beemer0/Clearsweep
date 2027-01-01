@@ -4,7 +4,7 @@
   "powertrains": [
     "EV"
   ],
-  "lastReviewed": "2026-12-31",
+  "lastReviewed": "2027-01-01",
   "id": "tesla/cybertruck/2024-present-my2024",
   "model": "cybertruck",
   "generation": {
@@ -70,7 +70,7 @@
         "sharp_sheet_metal",
         "blind_reach_sharps"
       ],
-      "safetyNote": "Tesla says to use caution around Cybertruck's panel edges, including the powered frunk, and not to close it by hand. It lists a front drive unit and a heat pump assembly among the high-voltage components. Treat every orange cable as live.",
+      "safetyNote": "Tesla says to use caution around Cybertruck's panel edges, including the powered frunk, and not to close it by hand. It lists a front drive unit and a heat pump assembly among the high-voltage components. Treat every orange cable as live. Not every high-voltage component is labeled.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "With the vehicle in Park and no one near the hood, open the powered frunk from the touchscreen.",
@@ -105,9 +105,17 @@
           "url": "https://service.tesla.com/docs/Cybertruck/ServiceManual/en-us/GUID-69932C7B-2CBD-49EA-AA81-086408433D12.html",
           "reference": "Remove",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cybertruck 2023+ Emergency Response Guide, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/First-Responders-Cybertruck-Emergency-Response-Guide-EN.pdf",
+          "reference": "High-voltage components are not all labeled p. 8 (PDF p. 10); High Voltage Components: front drive unit, air conditioning compressor p. 23 (PDF p. 25)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ct-mid-voltage-battery",
@@ -125,7 +133,7 @@
         "label": "48 V battery"
       },
       "brief": "Under the hood. The rear apron and the frunk assembly come out before it.",
-      "summary": "Cybertruck's electronics run on a 48 V system that Tesla's service manual calls mid voltage. Its lithium-ion battery is under the hood: the clipped rear underhood apron and the frunk assembly come out before the battery. The manual also takes that apron off before any work on the first responder loop and the battery connector.",
+      "summary": "Cybertruck's electronics run on a 48 V system that Tesla's service manual calls mid voltage. Its lithium-ion battery is under the hood: the clipped rear underhood apron and the frunk assembly come out before the battery. The manual also takes that apron off before any work on the first responder loop and the battery connector. The emergency response guide places the battery under the access panel next to the windshield and the loop on the passenger side.",
       "safetyHazards": [
         "ev_high_voltage",
         "blind_reach_sharps"
@@ -189,9 +197,17 @@
           "url": "https://service.tesla.com/docs/Public/OwnersManual/cybertruck/en_us/Owners_Manual.pdf",
           "reference": "Jump Starting p. 245",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cybertruck 2023+ Emergency Response Guide, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/First-Responders-Cybertruck-Emergency-Response-Guide-EN.pdf",
+          "reference": "Location only: First Responder Loop p. 10 (PDF p. 12); Access to Low Voltage Battery p. 11 (PDF p. 13); Low Voltage Battery Pack p. 26 (PDF p. 28)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ct-center-console",
@@ -214,7 +230,7 @@
         "srs_airbag_wiring",
         "blind_reach_sharps"
       ],
-      "safetyNote": "Tesla's service manual calls the 120 V outlet in the console's front panel an HV outlet: leave that panel and the outlet alone. The driver's seat has an airbag on its inside portion.",
+      "safetyNote": "Tesla's service manual calls the 120 V outlet in the console's front panel an HV outlet: leave that panel and the outlet alone. The driver's seat has an airbag on its inside portion. The emergency response guide draws the airbag control unit between the front seats.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "Pivot the cover upward, hands away from the hinge.",
@@ -246,9 +262,61 @@
           "url": "https://service.tesla.com/docs/Cybertruck/ServiceManual/en-us/GUID-583518A9-ED30-48E1-AFCB-6112343020FB.html",
           "reference": "Remove: console front panel and HV outlet",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cybertruck 2023+ Emergency Response Guide, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/First-Responders-Cybertruck-Emergency-Response-Guide-EN.pdf",
+          "reference": "SRS control unit, drawing p. 1 (PDF p. 3); Airbags: inside airbag in the driver's seat p. 13 (PDF p. 15); High Voltage Components: cabin AC outlets p. 23 (PDF p. 25)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "ct-front-seat-airbags",
+      "title": "Front seats: side airbags",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both front seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Seat airbags"
+      },
+      "brief": "In both front seats; the driver's seat has one on its inner side too. Look only.",
+      "summary": "Side airbags are mounted in both front seats. The driver's seat has another on its inner side, with its own stored gas inflator.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not cut, press or probe the seat covers, or touch wiring under the seats. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the sides of each seatback with a light.",
+        "Look under each seat from the footwell. Do not reach in.",
+        "Leave the seat covers and wiring alone."
+      ],
+      "anomalyIndicators": [
+        "Seat cover cut, re-stitched or loose at the side",
+        "Non-factory wiring under a seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Cybertruck 2023+ Emergency Response Guide, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/First-Responders-Cybertruck-Emergency-Response-Guide-EN.pdf",
+        "reference": "Airbags: seat mounted side and inside airbags p. 13 (PDF p. 15); Stored Gas Inflators p. 14 (PDF p. 16)",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ct-glovebox",
@@ -319,9 +387,17 @@
           "url": "https://service.tesla.com/docs/Cybertruck/ServiceManual/en-us/GUID-63E04E81-D312-4785-8147-20953EF84C07.html",
           "reference": "Components located near the SRS: Dash",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cybertruck 2023+ Emergency Response Guide, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/First-Responders-Cybertruck-Emergency-Response-Guide-EN.pdf",
+          "reference": "Airbags: knee and passenger airbags p. 13 (PDF p. 15)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ct-rear-seat-storage",
@@ -344,7 +420,7 @@
         "ev_high_voltage",
         "blind_reach_sharps"
       ],
-      "safetyNote": "Tesla's service manual places a high-voltage harness cover underneath the left rear seat. Do not touch that cover or any orange cable.",
+      "safetyNote": "Tesla's service manual places a high-voltage harness cover underneath the left rear seat. Do not touch that cover or any orange cable. Never push on the floor: the high-voltage battery helps form it.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "Open the rear door. Check that the area around the seat is clear of hands and objects.",
@@ -377,9 +453,17 @@
           "url": "https://service.tesla.com/docs/Cybertruck/ServiceManual/en-us/GUID-D6F2FED3-46D3-4915-8D55-C47633D5739C.html",
           "reference": "HV harness bulkhead cover; location only",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cybertruck 2023+ Emergency Response Guide, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/First-Responders-Cybertruck-Emergency-Response-Guide-EN.pdf",
+          "reference": "High Voltage Battery Pack; Pushing on the Vehicle Floor p. 24 (PDF p. 26)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ct-rear-seat-hv-cover",
@@ -424,7 +508,17 @@
         "reference": "Interior HV harness bulkhead cover; location only",
         "accessedDate": "2026-12-31"
       },
-      "lastVerified": "2026-12-31"
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cybertruck 2023+ Emergency Response Guide, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/First-Responders-Cybertruck-Emergency-Response-Guide-EN.pdf",
+          "reference": "Assume all high-voltage components are energized p. 9 (PDF p. 11); treat every orange cable as live p. 10 (PDF p. 12)",
+          "accessedDate": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ct-under-bed-storage",
@@ -545,9 +639,62 @@
           "url": "https://service.tesla.com/docs/Cybertruck/ServiceManual/en-us/GUID-D6F2FED3-46D3-4915-8D55-C47633D5739C.html",
           "reference": "Ancillary access bench on the bed floor opening; location only",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cybertruck 2023+ Emergency Response Guide, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/First-Responders-Cybertruck-Emergency-Response-Guide-EN.pdf",
+          "reference": "High-voltage components are not all labeled p. 8 (PDF p. 10); assume all are energized p. 9 (PDF p. 11)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "ct-bed-left-side-hv",
+      "title": "Left side of the cargo bed (high-voltage busbars)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cargo bed",
+        "Left side",
+        "High-voltage busbars and charge port"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "High-voltage busbars"
+      },
+      "brief": "Left side of the bed. High-voltage busbars run to the charge port: look only.",
+      "summary": "The emergency response guide's drawing runs high-voltage busbars and cables along the left side of the cargo bed, to the charge port and the bed's AC outlet.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Busbars, charge port and bed outlet are high-voltage components. Leave the bed's side panels closed and treat every orange cable as live. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the tonneau cover and the tailgate.",
+        "Look along the left side of the bed with a light and compare it with the right.",
+        "Leave the side panels and the outlet in place."
+      ],
+      "anomalyIndicators": [
+        "Trim loose or with non-factory fasteners",
+        "Exposed orange cables: stop and keep clear"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Cybertruck 2023+ Emergency Response Guide, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/First-Responders-Cybertruck-Emergency-Response-Guide-EN.pdf",
+        "reference": "High Voltage Components: busbars and cables, charge port, cargo bed AC outlet (drawing) p. 23 (PDF p. 25)",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ct-bed-false-wall",
@@ -613,7 +760,7 @@
         "label": "Curtain airbags"
       },
       "brief": "Along the headliner edges. Airbags sit behind them: look, do not touch.",
-      "summary": "Curtain airbags are on both sides of the vehicle, along the edge of the headliner. The service manual takes off the A-pillar trims and the cantrail trim to get to the left one.",
+      "summary": "Curtain airbags are on both sides of the vehicle, along the edge of the headliner. The service manual takes off the A-pillar trims and the cantrail trim to get to the left one. Stored gas inflators are near the roof, toward the rear.",
       "safetyHazards": [
         "srs_airbag_wiring"
       ],
@@ -648,9 +795,71 @@
           "url": "https://service.tesla.com/docs/Cybertruck/ServiceManual/en-us/GUID-997BCFA1-73CD-4B88-B79C-454E226D6031.html",
           "reference": "Remove",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cybertruck 2023+ Emergency Response Guide, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/First-Responders-Cybertruck-Emergency-Response-Guide-EN.pdf",
+          "reference": "Airbags: curtain airbags p. 13 (PDF p. 15); Stored Gas Inflators p. 14 (PDF p. 16)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "ct-b-pillars",
+      "title": "B-pillars (seat belt pre-tensioners)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both B-pillars"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "B-pillars"
+      },
+      "brief": "Top and bottom of both B-pillars. Seat belt pre-tensioners: look, do not touch.",
+      "summary": "The emergency response guide puts seat belt pre-tensioners at the bottom and top of the B-pillars, and more of them at each second-row seat.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Seat belt pre-tensioners are part of the airbag system. Do not open the pillar trim or disturb the belts. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the trim of both B-pillars, top to bottom, with a light.",
+        "Compare the left and right sides for gaps or loose trim.",
+        "Leave the trim closed."
+      ],
+      "anomalyIndicators": [
+        "Pillar trim loose, gapped or re-glued",
+        "Non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Cybertruck 2023+ Emergency Response Guide, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/First-Responders-Cybertruck-Emergency-Response-Guide-EN.pdf",
+        "reference": "Seat Belt Pre-Tensioners p. 14 (PDF p. 16)",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01",
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "Cybertruck Service Manual: Airbag and Supplementary Restraint System (SRS) Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/Cybertruck/ServiceManual/en-us/GUID-63E04E81-D312-4785-8147-20953EF84C07.html",
+          "reference": "General Precautions: the SRS includes air bags and pre-tensioners",
+          "accessedDate": "2026-12-31"
+        }
+      ]
     },
     {
       "id": "ct-underbody-hv-battery",
@@ -668,11 +877,11 @@
         "label": "High-voltage battery"
       },
       "brief": "On the underside of the truck, below the cabin.",
-      "summary": "The high-voltage battery is on the underside of the truck, below the cabin. The service manual describes circuits of 400 V and more. The owner's manual marks the battery and the side rails as places never to put a jack, and says high-voltage cables are typically orange.",
+      "summary": "The high-voltage battery is on the underside of the truck, below the cabin. The service manual describes circuits of 400 V and more. The owner's manual marks the battery and the side rails as places never to put a jack, and says high-voltage cables are typically orange. The emergency response guide describes an 800 V battery that helps form the cabin floor, with cables along its bottom side.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "Tesla: never cut into the battery enclosure, do not drill down from inside the vehicle near it, and do not lift from under the battery or side rails. Follow the OEM emergency response guide.",
+      "safetyNote": "Tesla: never cut into the battery enclosure, do not drill down from inside the vehicle near it, and do not lift from under the battery or side rails. Follow the OEM emergency response guide. Never push on the floor inside the truck.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Look from the ground with a light and mirror.",
@@ -707,9 +916,61 @@
           "url": "https://service.tesla.com/docs/Public/OwnersManual/cybertruck/en_us/Owners_Manual.pdf",
           "reference": "High Voltage Components p. 177; Jacking and Lifting pp. 217-218",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cybertruck 2023+ Emergency Response Guide, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/First-Responders-Cybertruck-Emergency-Response-Guide-EN.pdf",
+          "reference": "Stabilization / Lifting Points p. 7 (PDF p. 9); High Voltage Battery Pack; Pushing on the Vehicle Floor p. 24 (PDF p. 26); High Voltage Power Cable p. 25 (PDF p. 27)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "ct-rear-drive-unit",
+      "title": "Rear drive unit",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Between the rear wheels"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Rear drive unit"
+      },
+      "brief": "Between the rear wheels. A high-voltage part: look only.",
+      "summary": "The rear drive unit is between the rear wheels. Some trucks have a second one there. Most also have a pressurized air tank under the cargo bed, for the air suspension.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The drive unit is a high-voltage component. Do not touch it or any orange cable, and treat them as live. The air tank is under pressure: do not touch it. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from behind with a light. Do not go under a vehicle that is not properly supported.",
+        "Look for items or brackets that do not match the parts around them, without touching anything.",
+        "If an orange cable looks damaged, stop and keep clear."
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or attached items",
+        "Orange cable cut, spliced or re-routed"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Cybertruck 2023+ Emergency Response Guide, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/First-Responders-Cybertruck-Emergency-Response-Guide-EN.pdf",
+        "reference": "Stored Gas Inflators: pressurized air tank p. 14 (PDF p. 16); High Voltage Components p. 23 (PDF p. 25); Drive Units p. 25 (PDF p. 27)",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01"
     }
   ]
 }
