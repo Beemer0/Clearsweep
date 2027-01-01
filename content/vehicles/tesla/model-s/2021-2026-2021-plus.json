@@ -4,7 +4,7 @@
   "powertrains": [
     "EV"
   ],
-  "lastReviewed": "2026-12-31",
+  "lastReviewed": "2027-01-01",
   "id": "tesla/model-s/2021-2026-2021-plus",
   "model": "model-s",
   "generation": {
@@ -77,7 +77,7 @@
         "ev_high_voltage",
         "blind_reach_sharps"
       ],
-      "safetyNote": "Tesla's service manual shows an air conditioning compressor high-voltage harness by the storage unit, and the owner's manual lists a front drive unit among the high-voltage components. Treat every orange cable as live.",
+      "safetyNote": "Tesla's service manual shows an air conditioning compressor high-voltage harness by the storage unit, and the owner's manual lists a front drive unit among the high-voltage components. Treat every orange cable as live. Not every high-voltage component is labeled. From 2022, Tesla's rescue sheet also marks a pedestrian protection system at the back of the hood, where fitted.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "With the vehicle in Park and no one near the hood, open the front trunk from the touchscreen or key fob and raise the hood.",
@@ -118,9 +118,25 @@
           "url": "https://service.tesla.com/docs/ModelS/ServiceManual/Palladium/en-us/GUID-52719C63-4D31-4850-9737-620AD6AC5A7D.html",
           "reference": "Remove",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2021 to present, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/model_s_emergency_response_guide.pdf",
+          "reference": "High-voltage components are not all labeled p. 7 (PDF p. 9); High Voltage Components: air conditioning compressor, front drive unit p. 20 (PDF p. 22)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Rescue Sheet, 2022 to present, TESLA-2022SA-001, version 03",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2022_model_s_rescue_sheet_en.pdf",
+          "reference": "p. 1 (drawing): pedestrian protection active system at the rear corners of the hood; not in all trims",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ms2-low-voltage-battery",
@@ -138,7 +154,7 @@
         "label": "Low-voltage battery"
       },
       "brief": "Under the hood, beneath the clipped maintenance panel.",
-      "summary": "A 15 V lithium-ion low-voltage battery is under the hood, beneath a maintenance panel held by trim clips. The service manual bolts it to the air suspension reservoir. It takes the clipped rear underhood apron off before any work on the battery connector and the first responder loop.",
+      "summary": "A 15 V lithium-ion low-voltage battery is under the hood, beneath a maintenance panel held by trim clips. The service manual bolts it to the air suspension reservoir. It takes the clipped rear underhood apron off before any work on the battery connector and the first responder loop. The emergency response guide places the battery next to the windshield and the main loop on the driver side.",
       "safetyHazards": [
         "ev_high_voltage",
         "blind_reach_sharps"
@@ -202,9 +218,17 @@
           "url": "https://service.tesla.com/docs/ModelS/ServiceManual/Palladium/en-us/GUID-83AE2B8A-5A19-48AD-A12B-75EFEF49D9F2.html",
           "reference": "Voltages; 15V Battery",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2021 to present, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/model_s_emergency_response_guide.pdf",
+          "reference": "Location only: First Responder Loop p. 8 (PDF p. 10); Battery Low-Voltage p. 9 (PDF p. 11)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ms2-glovebox",
@@ -268,9 +292,17 @@
           "url": "https://service.tesla.com/docs/ModelS/ServiceManual/Palladium/en-us/GUID-7F2CC251-AD70-4B80-889C-491329775D1A.html",
           "reference": "Components located near the SRS: Dash",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2021 to present, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/model_s_emergency_response_guide.pdf",
+          "reference": "Airbags: passenger front and knee airbags p. 10 (PDF p. 12)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ms2-center-console",
@@ -292,7 +324,7 @@
         "srs_airbag_wiring",
         "blind_reach_sharps"
       ],
-      "safetyNote": "The owner's manual describes a seat-mounted airbag on the inside portion of the driver's seat. Leave the seat's side and the console's panels alone.",
+      "safetyNote": "The owner's manual describes a seat-mounted airbag on the inside portion of the driver's seat. Leave the seat's side and the console's panels alone. Tesla's rescue sheet draws the airbag control unit between the front seats.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "Squeeze the latch under the front lip and open the main compartment.",
@@ -336,9 +368,71 @@
           "url": "https://service.tesla.com/docs/ModelS/ServiceManual/Palladium/en-us/GUID-F95246AE-1597-4EF0-A567-816C0CBF00E8.html",
           "reference": "June 2025 update",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Rescue Sheet, 2022 to present, TESLA-2022SA-001, version 03",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2022_model_s_rescue_sheet_en.pdf",
+          "reference": "p. 1 (drawing): SRS control unit between the front seats; airbag on the inner side of the driver's seat",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "ms2-front-seat-airbags",
+      "title": "Front seats: side airbags",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both front seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Seat airbags"
+      },
+      "brief": "In the outer side of both front seats. Look only.",
+      "summary": "The emergency response guide lists side airbags, which its drawings place in the outer side of both front seats. From 2022 the rescue sheet adds one on the inner side of the driver's seat, with a stored gas inflator.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not cut, press or probe the seat covers, or touch wiring under the seats. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the sides of each seatback with a light.",
+        "Look under each seat from the footwell. Do not reach in.",
+        "Leave the seat covers and wiring alone."
+      ],
+      "anomalyIndicators": [
+        "Seat cover cut, re-stitched or loose at the side",
+        "Non-factory wiring under a seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model S Emergency Response Guide, 2021 to present, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/model_s_emergency_response_guide.pdf",
+        "reference": "Airbags: side airbags (drawing) p. 10 (PDF p. 12)",
+        "accessedDate": "2027-01-01"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Rescue Sheet, 2022 to present, TESLA-2022SA-001, version 03",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2022_model_s_rescue_sheet_en.pdf",
+          "reference": "p. 1 (drawing): airbags on both sides of the driver's seat and the outer side of the passenger seat; stored gas inflator",
+          "accessedDate": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ms2-rear-console",
@@ -451,6 +545,114 @@
       "lastVerified": "2026-12-31"
     },
     {
+      "id": "ms2-left-rear-quarter-hv",
+      "title": "Left rear quarter (high-voltage busbars)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Rear of the car",
+        "Left rear quarter",
+        "High-voltage busbars and charge port"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "High-voltage busbars"
+      },
+      "brief": "Left rear quarter. High-voltage busbars run to the charge port: look only.",
+      "summary": "The emergency response guide's drawing runs high-voltage busbars along the left rear of the car to the charge port.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The busbars and the charge port are high-voltage components. Leave the trim closed and treat every orange cable as live. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the trunk and light its left side.",
+        "Check that the trim is seated and compare it with the right side.",
+        "Leave the trim closed."
+      ],
+      "anomalyIndicators": [
+        "Trim loose or with non-factory fasteners",
+        "Exposed orange cables: stop and keep clear"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model S Emergency Response Guide, 2021 to present, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/model_s_emergency_response_guide.pdf",
+        "reference": "High Voltage Components: busbars and charge port (drawing) p. 20 (PDF p. 22)",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "ms2-second-responder-loop",
+      "title": "Second first responder loop, right rear",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Rear of the car",
+        "Right rear quarter, behind the trim"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "passenger",
+        "label": "Second responder loop"
+      },
+      "brief": "Behind the trim at the right rear quarter. Leave the trim and the loop alone.",
+      "summary": "Tesla's rescue sheets place a second first responder loop on the right side, behind the trim at the rear quarter window.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "First responder loops feed the airbag and high-voltage systems. Do not open the trim, or touch or cut the loop. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the trim with a light.",
+        "Check that it sits flush and its clips are in place.",
+        "Leave the trim and the loop alone."
+      ],
+      "anomalyIndicators": [
+        "Trim loose or with non-factory fasteners",
+        "Cut, spliced or re-routed wiring"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model S 2021 Rescue Sheet, TESLA-2021SA-001, version 02",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2021_model_s_rescue_sheet_en.pdf",
+        "reference": "Location only: loop on the right side, p. 2",
+        "accessedDate": "2027-01-01"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Rescue Sheet, 2022 to present, TESLA-2022SA-001, version 03",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2022_model_s_rescue_sheet_en.pdf",
+          "reference": "Location only: right rear quarter window, behind the trim, p. 2; drawing p. 1",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2021 to present, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/model_s_emergency_response_guide.pdf",
+          "reference": "First Responder Loop: airbag circuit and high-voltage contactors p. 8 (PDF p. 10)",
+          "accessedDate": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
       "id": "ms2-rear-seat-hv",
       "title": "High-voltage connections at the rear seat",
       "zone": "cabin_seats_floor",
@@ -493,7 +695,17 @@
         "reference": "Remove: 2nd row lower seat cushion, 3-phase HV header, DC input HV header; location only",
         "accessedDate": "2026-12-31"
       },
-      "lastVerified": "2026-12-31"
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2021 to present, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/model_s_emergency_response_guide.pdf",
+          "reference": "Treat the battery and orange cables as live p. 8 (PDF p. 10); High Voltage Components: busbars (drawing) p. 20 (PDF p. 22)",
+          "accessedDate": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ms2-headliner-edges",
@@ -511,7 +723,7 @@
         "label": "Curtain airbags"
       },
       "brief": "Along the headliner edges. Airbags sit behind them: look, do not touch.",
-      "summary": "Curtain airbags are on both sides of the car, behind the edge of the headliner. The service manual takes off the upper A-pillar and B-pillar trims and loosens the C-pillar trim and the headliner to get to the left one.",
+      "summary": "Curtain airbags are on both sides of the car, behind the edge of the headliner. The service manual takes off the upper A-pillar and B-pillar trims and loosens the C-pillar trim and the headliner to get to the left one. Stored gas inflators are near the roof, toward the rear.",
       "safetyHazards": [
         "srs_airbag_wiring"
       ],
@@ -546,9 +758,71 @@
           "url": "https://service.tesla.com/docs/ModelS/ServiceManual/Palladium/en-us/GUID-CFCBF861-6888-41AA-BFA6-B91DC866EDD8.html",
           "reference": "Remove",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2021 to present, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/model_s_emergency_response_guide.pdf",
+          "reference": "Airbags: curtain airbags p. 10 (PDF p. 12); Stored Gas Inflators p. 11 (PDF p. 13)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "ms2-b-pillars",
+      "title": "B-pillars (seat belt pre-tensioners)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both B-pillars"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "B-pillars"
+      },
+      "brief": "Bottom of both B-pillars. Seat belt pre-tensioners: look, do not touch.",
+      "summary": "The emergency response guide puts seat belt pre-tensioners at the bottom of the B-pillars and outboard of the second-row seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Seat belt pre-tensioners are part of the airbag system. Do not open the pillar trim or disturb the belts. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the trim of both B-pillars, top to bottom, with a light.",
+        "Compare the left and right sides for gaps or loose trim.",
+        "Leave the trim closed."
+      ],
+      "anomalyIndicators": [
+        "Pillar trim loose, gapped or re-glued",
+        "Non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model S Emergency Response Guide, 2021 to present, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/model_s_emergency_response_guide.pdf",
+        "reference": "Seatbelt Pre-Tensioners p. 11 (PDF p. 13)",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01",
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2021+ Model S Service Manual: Air Bag and Supplementary Restraint System (SRS) Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/Palladium/en-us/GUID-7F2CC251-AD70-4B80-889C-491329775D1A.html",
+          "reference": "General Precautions: the SRS includes air bags and pre-tensioners",
+          "accessedDate": "2026-12-31"
+        }
+      ]
     },
     {
       "id": "ms2-front-tow-eye-cover",
@@ -611,11 +885,11 @@
         "label": "High-voltage battery"
       },
       "brief": "On the underside of the car, below the cabin.",
-      "summary": "The high-voltage battery is on the underside of the car, below the cabin. Tesla's tech note checks the underside of the battery whenever the car is raised. The service manual describes circuits of 400 V and more, and the owner's manual says high-voltage cables are typically orange.",
+      "summary": "The high-voltage battery is on the underside of the car, below the cabin. Tesla's tech note checks the underside of the battery whenever the car is raised. The service manual describes circuits of 400 V and more, and the owner's manual says high-voltage cables are typically orange. High-voltage cables run along its bottom side.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "Tesla: never cut into the battery enclosure, do not drill down from inside the vehicle near it, and do not lift from under the battery or side rails. Follow the OEM emergency response guide.",
+      "safetyNote": "Tesla: never cut into the battery enclosure, do not drill down from inside the vehicle near it, and do not lift from under the battery or side rails. Follow the OEM emergency response guide. Never push on the floor pan inside the car.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Look from the ground with a light and mirror.",
@@ -658,9 +932,61 @@
           "url": "https://service.tesla.com/docs/Public/OwnersManual/models/en_us/Owners_Manual.pdf",
           "reference": "High Voltage Components p. 168; Jacking and Lifting p. 198",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2021 to present, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/model_s_emergency_response_guide.pdf",
+          "reference": "Stabilization / Lifting Points p. 6 (PDF p. 8); High Voltage Battery Pack; Pushing on the Floor Pan p. 21 (PDF p. 23); High Voltage Power Cable p. 22 (PDF p. 24)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "ms2-rear-drive-unit",
+      "title": "Rear drive unit",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Between the rear wheels"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Rear drive unit"
+      },
+      "brief": "Between the rear wheels. A high-voltage part: look only.",
+      "summary": "The rear drive unit is between the rear wheels. The front drive unit is between the front wheels.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The drive unit is a high-voltage component. Do not touch it or any orange cable, and treat both as live. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from behind with a light. Do not go under a vehicle that is not properly supported.",
+        "Look for items or brackets that do not match the parts around them, without touching anything.",
+        "If an orange cable looks damaged, stop and keep clear."
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or attached items",
+        "Orange cable cut, spliced or re-routed"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model S Emergency Response Guide, 2021 to present, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/model_s_emergency_response_guide.pdf",
+        "reference": "High Voltage Components p. 20 (PDF p. 22); Drive Units p. 22 (PDF p. 24)",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01"
     }
   ]
 }
