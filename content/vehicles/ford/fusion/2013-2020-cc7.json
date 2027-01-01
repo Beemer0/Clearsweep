@@ -206,7 +206,7 @@
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "Fire risk (recall 23V-440, 2019-2020 Energi): a failed battery cell can damage the battery control module and cause a localized fire around it; fires were reported in the trunk area. Ford's repair replaces the battery. Look only, from outside the vehicle or the open cargo area. Treat the high-voltage system and its orange cables as live, even with the vehicle off. Follow the OEM emergency response guide.",
+      "safetyNote": "Fire risk (recall 23V-440, 2019-2020 Energi): a failed battery cell can damage the battery control module and cause a localized fire around it; fires were reported in the trunk area. Ford's repair replaces the battery. Shock risk (recall 19V-099, certain 2019 Energi): the pack misses the required level of protection against contact with high voltage; a thin probe could reach a fuse through a panel gap. Look only, from outside the vehicle or the open cargo area. Treat the high-voltage system and its orange cables as live, even with the vehicle off. Follow the OEM emergency response guide.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "From the open trunk, look at the battery cover and the panel behind the rear seat with a light.",
@@ -280,9 +280,17 @@
           "url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V440-8382.PDF",
           "reference": "2019-2020 Fusion Energi and fire risk, p. 1; fires in the trunk area, p. 2; cause, p. 1; repair, p. 3",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 19V-099",
+          "publisher": "Ford Motor Company",
+          "url": "https://static.nhtsa.gov/odi/rcl/2019/RCLRPT-19V099-9948.PDF",
+          "reference": "2019 Fusion Energi, high-voltage protection below the required level, p. 1; probe test, p. 2; added cover, p. 3",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "fus2-hybrid-hv-cables",
@@ -940,5 +948,5 @@
       "lastVerified": "2026-12-31"
     }
   ],
-  "lastReviewed": "2026-12-31"
+  "lastReviewed": "2027-01-01"
 }
