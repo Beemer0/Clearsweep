@@ -203,6 +203,8 @@ describe("queries that reach a vehicle page", () => {
     ["2018 tesla model x", "vehicle:tesla/model-x/2016-2020-gen1"],
     ["cybertruck", "vehicle:tesla/cybertruck/2024-present-my2024"],
     ["2026 tesla cybertruck", "vehicle:tesla/cybertruck/2024-present-my2024"],
+    ["jeep compass", "vehicle:jeep/compass/2017-present-mp"],
+    ["2019 jeep compass", "vehicle:jeep/compass/2017-present-mp"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
@@ -212,7 +214,6 @@ describe("everyday queries", () => {
   it.each([
     ["2019 elantra", "model:hyundai/elantra", "sedan"],
     ["promaster city", "model:ram/promaster-city", "cargo_van"],
-    ["jeep compass", "model:jeep/compass", "suv"],
     // Discontinued models still common on the road.
     ["impala", "model:chevrolet/impala", "sedan"],
     ["challenger", "model:dodge/challenger", "sedan"],
@@ -823,9 +824,9 @@ describe("year-to-generation matching", () => {
   });
 
   it("notes when a model has no profile at all", () => {
-    const hit = catalog.search("2019 jeep compass").hits[0];
+    const hit = catalog.search("2019 nissan titan").hits[0];
 
-    expect(hit?.doc.id).toBe("model:jeep/compass");
+    expect(hit?.doc.id).toBe("model:nissan/titan");
     expect(hit?.yearNote).toBe("No page yet.");
   });
 
