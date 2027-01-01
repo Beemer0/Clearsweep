@@ -1,0 +1,1000 @@
+{
+  "schemaVersion": 3,
+  "id": "toyota/sienna/2011-2020-gen3",
+  "make": "toyota",
+  "model": "sienna",
+  "generation": {
+    "label": "3rd generation, 2011–2020",
+    "yearStart": 2011,
+    "yearEnd": 2020
+  },
+  "bodyType": "minivan",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New Third-Generation Toyota Sienna Makes World Debut",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/all-new-third-generation-toyota-sienna-makes-world-debut/",
+      "reference": "Dec. 2, 2009: all-new third-generation Sienna; the 2011 Sienna; 3.5-liter V6 or 2.7-liter four-cylinder",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Toyota Marks 25th Anniversary of Sienna with Special Limited Edition",
+      "publisher": "Toyota Canada",
+      "url": "https://media.toyota.ca/en/releases/2022/toyota-marks-25th-anniversary-of-sienna-with-special-limited-edition.html",
+      "reference": "Third Generation: 2011–2020; the fourth generation debuted for the 2021 model year",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2020 Toyota Sienna - All-New Nightshade Edition Added",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2020-toyota-sienna-all-new-nightshade-edition-added/",
+      "reference": "2020 model year; 3.5-liter V6",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "sieg3-upper-glove-box",
+      "title": "Upper glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Upper glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Upper glove box"
+      },
+      "brief": "Push the button to open it.",
+      "summary": "The upper of the two glove boxes opens by pushing its button. In the 2011 manual it holds a separate tray that pulls out.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to attach anything to or lean anything against the dashboard, steering wheel pad or lower portion of the instrument panel, where the driver, front passenger and knee airbags deploy. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the button and open the lid.",
+        "Pull out the separate tray, if fitted.",
+        "Light the compartment and look before reaching in.",
+        "Do not pry the dashboard."
+      ],
+      "normalIndicators": [
+        "Lid opens on its button and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2011 Sienna Owners Manual (OM45466U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM45466U/pdf/OM45466U.pdf",
+        "reference": "Glove boxes: Upper glove box, pp. 532–533; SRS airbag precautions, p. 169",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 Sienna Owner's Manual (OM08001U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08001U/pdf/OM08001U.pdf",
+          "reference": "Glove boxes: Upper glove box, p. 423; SRS airbag precautions, p. 42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Sienna Owner's Manual (OM08019U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08019U/pdf/OM08019U.pdf",
+          "reference": "Glove boxes: Upper glove box, p. 351; SRS airbag precautions, p. 44",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Sienna Owner's Manual (OM08035U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08035U/pdf/OM08035U.pdf",
+          "reference": "Glove boxes: Upper glove box, p. 351; SRS airbag precautions, p. 44",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "sieg3-lower-glove-box",
+      "title": "Lower glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Lower glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Lower glove box"
+      },
+      "brief": "Pull the lever. Locked? Use the vehicle's key.",
+      "summary": "The lower glove box opens by pulling its lever. It locks and unlocks with the master key, or with the mechanical key on vehicles with a smart key system.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to attach anything to or lean anything against the dashboard, steering wheel pad or lower portion of the instrument panel, where the driver, front passenger and knee airbags deploy. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever; if it is locked, use the vehicle's key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2011 Sienna Owners Manual (OM45466U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM45466U/pdf/OM45466U.pdf",
+        "reference": "Glove boxes: Lower glove box, p. 532; SRS airbag precautions, p. 169",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 Sienna Owner's Manual (OM08001U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08001U/pdf/OM08001U.pdf",
+          "reference": "Glove boxes: Lower glove box, p. 423; SRS airbag precautions, p. 42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Sienna Owner's Manual (OM08019U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08019U/pdf/OM08019U.pdf",
+          "reference": "Glove boxes: Lower glove box, p. 351; SRS airbag precautions, p. 44",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Sienna Owner's Manual (OM08035U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08035U/pdf/OM08035U.pdf",
+          "reference": "Glove boxes: Lower glove box, p. 351; SRS airbag precautions, p. 44",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "sieg3-cabin-air-filter",
+      "title": "Air conditioning filter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box lowered",
+        "Air conditioning filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Air filter, glove box"
+      },
+      "brief": "Behind the glove box: open it, slide off the damper and release its claws.",
+      "summary": "The manuals reach the air conditioning filter through the glove box: slide off the damper, push in each side of the glove box to release the claws, and remove the filter cover.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to attach anything to or lean anything against the dashboard, steering wheel pad or lower portion of the instrument panel, where the driver, front passenger and knee airbags deploy. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box and slide off its damper.",
+        "Release the claws at the sides of the glove box and lower it.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "To see the filter, remove the filter cover.",
+        "Refit the cover, the glove box claws and the damper."
+      ],
+      "normalIndicators": [
+        "Filter cover seated; glove box held by its claws and damper"
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing or damaged",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2011 Sienna Owners Manual (OM45466U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM45466U/pdf/OM45466U.pdf",
+        "reference": "Air conditioning filter, p. 642; SRS airbag precautions, p. 169",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 Sienna Owner's Manual (OM08001U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08001U/pdf/OM08001U.pdf",
+          "reference": "Air conditioning filter, p. 501; SRS airbag precautions, p. 42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Sienna Owner's Manual (OM08019U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08019U/pdf/OM08019U.pdf",
+          "reference": "Air conditioning filter, p. 434; SRS airbag precautions, p. 44",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Sienna Owner's Manual (OM08035U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08035U/pdf/OM08035U.pdf",
+          "reference": "Air conditioning filter, p. 434; SRS airbag precautions, p. 44",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "sieg3-console-box",
+      "title": "Console box (if equipped)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Console",
+        "Console box under the lid"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Console box"
+      },
+      "brief": "Press the tab to open it. One type also slides.",
+      "summary": "If equipped, the console box opens by pressing its tab. The manuals show two types; type B also slides, released by a tab from the front or a lever from the rear.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the tab and open the lid.",
+        "Light the box and look before reaching in.",
+        "Type B: slide the box and light the floor it covered. Keep hands and feet clear as it moves."
+      ],
+      "normalIndicators": [
+        "Type B locks in position after sliding"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Non-factory fasteners, tape or adhesive in or under the box"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped; type B slides"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2011 Sienna Owners Manual (OM45466U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM45466U/pdf/OM45466U.pdf",
+        "reference": "Console box, pp. 534–535",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 Sienna Owner's Manual (OM08001U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08001U/pdf/OM08001U.pdf",
+          "reference": "Console box, p. 424",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Sienna Owner's Manual (OM08019U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08019U/pdf/OM08019U.pdf",
+          "reference": "Console box, p. 352",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Sienna Owner's Manual (OM08035U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08035U/pdf/OM08035U.pdf",
+          "reference": "Console box, p. 352",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "sieg3-center-seat-floor-box",
+      "title": "Storage tray under the second center seat (8-passenger)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Second row",
+        "Under the removable center seat"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "center",
+        "label": "Tray under center seat"
+      },
+      "brief": "Taking out the second center seat reveals it.",
+      "summary": "On eight-passenger models an auxiliary box and a cup holder sit between the two outer second-row seats, under the removable second center seat. Taking that seat out reveals them.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look around the base of the second center seat with a light.",
+        "If the seat is out or can be taken out as the owner's manual describes, light the tray before reaching in.",
+        "Check that the seat is locked in place when refitted."
+      ],
+      "normalIndicators": [
+        "Tray fixed and flush with the floor trim"
+      ],
+      "anomalyIndicators": [
+        "Tray loose, cut or re-glued",
+        "Items packed under the seat cushion"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Eight-passenger models with the removable second center seat"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2011 Sienna Owners Manual (OM45466U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM45466U/pdf/OM45466U.pdf",
+        "reference": "Auxiliary boxes (under the second center seat), p. 545; Removing the second center seat, p. 100",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 Sienna Owner's Manual (OM08001U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08001U/pdf/OM08001U.pdf",
+          "reference": "Auxiliary boxes (under the second center seat), p. 431; Removing the second center seat, p. 156",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Sienna Owner's Manual (OM08019U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08019U/pdf/OM08019U.pdf",
+          "reference": "Auxiliary boxes (under the second center seat), p. 359; Removing the second center seat, p. 157",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Sienna Owner's Manual (OM08035U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08035U/pdf/OM08035U.pdf",
+          "reference": "Auxiliary boxes (under the second center seat), p. 359; Removing the second center seat, p. 157",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-New Third-Generation Toyota Sienna Makes World Debut",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/all-new-third-generation-toyota-sienna-makes-world-debut/",
+          "reference": "Eight-passenger models: cupholder and storage tray revealed when the center seat is stowed",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2020 Toyota Sienna - All-New Nightshade Edition Added",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/2020-toyota-sienna-all-new-nightshade-edition-added/",
+          "reference": "Eight-passenger models: cup holder and storage tray between the two remaining second-row seats",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "sieg3-center-seat-stowage",
+      "title": "Left cargo storage box for the second center seat (8-passenger)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Left side",
+        "Storage box"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Center seat storage box"
+      },
+      "brief": "Left side of the cargo area. A buckle and strap hold the stowed seat.",
+      "summary": "On eight-passenger models the second center seat can be removed and stowed in a storage box in the left side of the rear storage area. It goes in cushion side first and is held by a latch buckle and strap. The manuals also list it as a storage box (if equipped) with a latch buckle.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the storage box from the cargo area and look before reaching in.",
+        "If the seat is stowed, check that the buckle and strap hold it.",
+        "To see behind a stowed seat, release the buckle and raise the seat above the outer trim to take it out."
+      ],
+      "normalIndicators": [
+        "Seat held by its buckle and strap, or box empty"
+      ],
+      "anomalyIndicators": [
+        "Items packed behind the stowed seat",
+        "Non-factory panel or fasteners in the box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Eight-passenger models; storage box if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2011 Sienna Owners Manual (OM45466U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM45466U/pdf/OM45466U.pdf",
+        "reference": "Removing the second center seat, p. 100; Seat precautions, p. 112; Storage box, p. 566",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 Sienna Owner's Manual (OM08001U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08001U/pdf/OM08001U.pdf",
+          "reference": "Removing the second center seat, p. 156; Seat precautions, p. 167; Storage box, p. 434",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Sienna Owner's Manual (OM08019U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08019U/pdf/OM08019U.pdf",
+          "reference": "Removing the second center seat, p. 157; Seat precautions, p. 168; Storage box, p. 362",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Sienna Owner's Manual (OM08035U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08035U/pdf/OM08035U.pdf",
+          "reference": "Removing the second center seat, p. 157; Seat precautions, p. 168; Storage box, p. 362",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-New Third-Generation Toyota Sienna Makes World Debut",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/all-new-third-generation-toyota-sienna-makes-world-debut/",
+          "reference": "Second-row center seat stows in the left side of the rear-storage area",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2020 Toyota Sienna - All-New Nightshade Edition Added",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/2020-toyota-sienna-all-new-nightshade-edition-added/",
+          "reference": "Second-row center seat stows in the left side of the rear-storage area",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "sieg3-third-seat-stow-space",
+      "title": "Cargo floor space where the third seats stow",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Floor",
+        "Third seat stowage space"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Third seat stow space"
+      },
+      "brief": "In the cargo floor, behind the third seats when they are up.",
+      "summary": "The split third-row seats move rearward, are pushed down and fold flat against the cargo floor; then their flaps are opened. The manuals' drawings show them dropping into a space in the floor that stays open when the seats are up. They say to remove any items from the floor area before stowing or returning the seats.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the third seats up, light the floor space behind them and look before reaching in.",
+        "With the seats stowed, look under the flaps and along the edges.",
+        "To see the whole space, return the seats as the owner's manual describes. Keep hands clear of moving parts."
+      ],
+      "normalIndicators": [
+        "Stowed seats sit flat with their flaps opened"
+      ],
+      "anomalyIndicators": [
+        "Stowed seats sit high",
+        "Items or added panels in the floor space"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2011 Sienna Owners Manual (OM45466U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM45466U/pdf/OM45466U.pdf",
+        "reference": "Stowing the third seats, pp. 105–106",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 Sienna Owner's Manual (OM08001U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08001U/pdf/OM08001U.pdf",
+          "reference": "Stowing the third seats, pp. 160–161",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Sienna Owner's Manual (OM08019U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08019U/pdf/OM08019U.pdf",
+          "reference": "Stowing the third seats, pp. 161–162",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Sienna Owner's Manual (OM08035U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08035U/pdf/OM08035U.pdf",
+          "reference": "Stowing the third seats, pp. 161–162",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "All-New Third-Generation Toyota Sienna Makes World Debut",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/all-new-third-generation-toyota-sienna-makes-world-debut/",
+          "reference": "60/40 Split and Stow third-row seating folds flat",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2020 Toyota Sienna - All-New Nightshade Edition Added",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/2020-toyota-sienna-all-new-nightshade-edition-added/",
+          "reference": "60/40 Split and Stow third-row seat folds flat",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "sieg3-jack-tools-cover",
+      "title": "Jack and tools behind a cargo area cover",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Removable cover",
+        "Jack and tools"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Jack and tools cover"
+      },
+      "brief": "Remove the cover. The jack and wrench are behind it.",
+      "summary": "On vehicles with a spare tire, the jack, wheel nut wrench and adapter socket are behind a removable cover; the manuals' drawings show it in the side trim of the luggage compartment and also show the jack handle, tire bag and tire strap there.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the cover and check the tools held on it.",
+        "Light the space and look before reaching in.",
+        "Check that the jack is in place and tight.",
+        "Refit the cover."
+      ],
+      "normalIndicators": [
+        "Jack and tools in their places",
+        "Cover seated in the trim"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing with the space filled",
+        "Broken or loose cover"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Vehicles with a compact spare tire"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2011 Sienna Owners Manual (OM45466U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM45466U/pdf/OM45466U.pdf",
+        "reference": "Location of the spare tire, jack and tools, p. 697; Taking out the jack and tools, pp. 698–699",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 Sienna Owner's Manual (OM08001U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08001U/pdf/OM08001U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 565; Taking out the jack and tools, p. 567",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Sienna Owner's Manual (OM08019U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08019U/pdf/OM08019U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 486; Taking out the jack and tools, p. 488",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Sienna Owner's Manual (OM08035U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08035U/pdf/OM08035U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 486; Taking out the jack and tools, p. 488",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "sieg3-spare-tire-under-floor",
+      "title": "Spare tire under the vehicle",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Spare tire on its carrier"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "Hangs under the vehicle; its bolt is under a floor flap inside the right door.",
+      "summary": "The compact spare tire is carried under the vehicle and is lowered to the ground by a clamp bolt. That bolt is under a flap in the floor, reached through the right side sliding door. The 2015, 2018 and 2020 manuals say vehicles with run-flat tires have no spare tire.",
+      "safetyHazards": [
+        "hot_components",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2020 manual says not to touch the exhaust components when taking out the spare tire, as they can become very hot. The earlier manuals say the exhaust system can be extremely hot.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look at the spare and its carrier from beside and beneath the vehicle with a light.",
+        "Open the right side sliding door, pull back the floor flap and look at the clamp bolt.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight against the underbody",
+        "Floor flap lies flat"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "trimNote": "Vehicles with a compact spare tire, not run-flat tires"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2011 Sienna Owners Manual (OM45466U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM45466U/pdf/OM45466U.pdf",
+        "reference": "Location of the spare tire, jack and tools, p. 697; Taking out the spare tire, pp. 699–700; Before driving: warning, exhaust system, p. 204",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 Sienna Owner's Manual (OM08001U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08001U/pdf/OM08001U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 565; Taking out the spare tire, p. 568; Run-flat tires, p. 562; Before driving: warning, exhaust system, p. 194",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Sienna Owner's Manual (OM08019U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08019U/pdf/OM08019U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 486; Taking out the spare tire, p. 489; Run-flat tires, p. 499; Before driving: warning, exhaust system, p. 196",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Sienna Owner's Manual (OM08035U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08035U/pdf/OM08035U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 486; Taking out the spare tire, p. 489; Run-flat tires, p. 499",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "sieg3-front-airbags-dash",
+      "title": "Dashboard and lower instrument panel: front and knee airbags (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Steering wheel pad, dashboard and lower portion"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "both",
+        "label": "Front and knee airbags"
+      },
+      "brief": "Driver, front passenger and driver knee airbags deploy from this area.",
+      "summary": "The manuals list an SRS driver airbag, a front passenger airbag and a driver knee airbag. They say not to attach anything to or lean anything against the dashboard, steering wheel pad and lower portion of the instrument panel, and to remove any vinyl cover from the area where the knee airbag deploys.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to strike or apply significant levels of force to the area of the SRS airbag components. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the steering wheel pad, dashboard and lower instrument panel with a light.",
+        "Note anything attached to these areas, or a cover over the knee airbag area.",
+        "Do not pry, strike or probe the panels."
+      ],
+      "normalIndicators": [
+        "Panels even, undamaged and with nothing attached"
+      ],
+      "anomalyIndicators": [
+        "Objects or covers attached over an airbag area",
+        "Scratched, cracked, gapped or re-glued panels"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2011 Sienna Owners Manual (OM45466U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM45466U/pdf/OM45466U.pdf",
+        "reference": "SRS airbags, p. 159; SRS airbag precautions, pp. 169–170",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 Sienna Owner's Manual (OM08001U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08001U/pdf/OM08001U.pdf",
+          "reference": "SRS airbags, pp. 36–37; SRS airbag precautions, pp. 42–43",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Sienna Owner's Manual (OM08019U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08019U/pdf/OM08019U.pdf",
+          "reference": "SRS airbags, pp. 38–39; SRS airbag precautions, pp. 44–45",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Sienna Owner's Manual (OM08035U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08035U/pdf/OM08035U.pdf",
+          "reference": "SRS airbags, pp. 38–39; SRS airbag precautions, pp. 44–45",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "sieg3-front-seats-airbags",
+      "title": "Front seats: side airbags and passenger cushion airbag (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Seat airbags"
+      },
+      "brief": "Side airbags for the front seats; later manuals add a passenger cushion airbag.",
+      "summary": "The manuals list SRS side airbags that help protect the torsos of the front seat occupants. The 2015, 2018 and 2020 manuals also list a front passenger's seat cushion airbag; the 2011 manual does not.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to use seat accessories that cover the parts where the side airbags (and, from the 2015 manual, the seat cushion airbag) inflate, and not to strike or apply significant levels of force to the SRS airbag components. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the surfaces of the front seats with a light.",
+        "Note any seat accessory or cover over an airbag area.",
+        "Do not strike, probe or open the seat covers."
+      ],
+      "normalIndicators": [
+        "Seat surfaces undamaged, with no accessory over an airbag area"
+      ],
+      "anomalyIndicators": [
+        "Scratched, cracked or re-stitched seat surface",
+        "Seat cover or accessory over an airbag area"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2011 Sienna Owners Manual (OM45466U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM45466U/pdf/OM45466U.pdf",
+        "reference": "SRS airbags, p. 159; SRS airbag precautions: seat accessories, force, p. 170",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 Sienna Owner's Manual (OM08001U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08001U/pdf/OM08001U.pdf",
+          "reference": "SRS airbags, pp. 36–37; SRS airbag precautions: seat accessories, force, p. 43",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Sienna Owner's Manual (OM08019U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08019U/pdf/OM08019U.pdf",
+          "reference": "SRS airbags, pp. 38–39; SRS airbag precautions: seat accessories, force, p. 45",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Sienna Owner's Manual (OM08035U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08035U/pdf/OM08035U.pdf",
+          "reference": "SRS airbags, pp. 38–39; SRS airbag precautions: seat accessories, force, p. 45",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "sieg3-srs-doors-pillars",
+      "title": "Doors, pillars and roof side rails: curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags, pillars"
+      },
+      "brief": "Look along the pillars, roof side rails and door trim.",
+      "summary": "The manuals list SRS curtain shield airbags for occupants in the outer seats. They say not to lean against the door, the roof side rail or the front, side and rear pillars, and not to attach anything to a door, the glass, a pillar, a roof side rail or an assist grip.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry door trim, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side rails and door trim with a light.",
+        "Check for anything attached to these areas or the assist grips.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Garnishes even and undamaged"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or grips",
+        "Damaged, cracked, gapped or re-glued garnishes"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2011 Sienna Owners Manual (OM45466U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM45466U/pdf/OM45466U.pdf",
+        "reference": "SRS airbags, p. 159; SRS airbag precautions: doors, pillars, roof side rails, pp. 168–169",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 Sienna Owner's Manual (OM08001U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08001U/pdf/OM08001U.pdf",
+          "reference": "SRS airbags, pp. 36–37; SRS airbag precautions: doors, pillars, roof side rails, pp. 41–42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 Sienna Owner's Manual (OM08019U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08019U/pdf/OM08019U.pdf",
+          "reference": "SRS airbags, pp. 38–39; SRS airbag precautions: doors, pillars, roof side rails, pp. 43–44",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2020 Sienna Owner's Manual (OM08035U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM08035U/pdf/OM08035U.pdf",
+          "reference": "SRS airbags, pp. 38–39; SRS airbag precautions: doors, pillars, roof side rails, pp. 43–44",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
