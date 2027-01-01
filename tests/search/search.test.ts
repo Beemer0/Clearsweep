@@ -251,6 +251,8 @@ describe("queries that reach a vehicle page", () => {
     ["2021 blazer", "vehicle:chevrolet/blazer/2019-present-my2019"],
     ["chevy trax", "vehicle:chevrolet/trax/2024-present-my2024"],
     ["2025 trax", "vehicle:chevrolet/trax/2024-present-my2024"],
+    ["gmc acadia", "vehicle:gmc/acadia/2024-present-my2024"],
+    ["2025 acadia denali", "vehicle:gmc/acadia/2024-present-my2024"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
