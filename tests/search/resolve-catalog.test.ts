@@ -233,3 +233,66 @@ describe("platformSiblings", () => {
     expect(profiles.filter((entry) => entry.platformSiblings.length > 0).length).toBeGreaterThan(0);
   });
 });
+
+describe("otherGenerations", () => {
+  const OLDEST = "example-make/example-model/2012-2018-gen2";
+  const MIDDLE = "example-make/example-model/2019-2024-gen3";
+  const NEWEST = "example-make/example-model/2025-present-gen4";
+  const NEIGHBOR = "example-make/other-model/2019-2024-gen1";
+
+  /** Placeholders only: three generations of one model, and another model of the same make and years. */
+  function generationsContent(): ContentSet {
+    const registry = makeRegistry({
+      makes: [
+        {
+          id: "example-make",
+          name: "Example Make",
+          models: [
+            { id: "example-model", name: "Example Model", bodyType: "suv" },
+            { id: "other-model", name: "Other Model", bodyType: "suv" },
+          ],
+        },
+      ],
+    });
+    const added = [
+      makeVehicle({ id: OLDEST, generation: { label: "2nd generation", yearStart: 2012, yearEnd: 2018 } }),
+      makeVehicle({ id: NEWEST, generation: { label: "4th generation", yearStart: 2025, yearEnd: null } }),
+      makeVehicle({ id: NEIGHBOR, model: "other-model", generation: { label: "1st generation", yearStart: 2019, yearEnd: 2024 } }),
+    ];
+    const start = withFile(makeValidTree(), "registry/makes.json", registry);
+    const { content, errors } = validateContent(added.reduce((tree, vehicle) => withFile(tree, `vehicles/${vehicle.id}.json`, vehicle), start));
+    if (content === null) throw new Error(`fixture invalid: ${JSON.stringify(errors)}`);
+    return content;
+  }
+
+  const othersOf = (id: string) => {
+    const entry = buildCatalog(generationsContent()).profiles.find(({ profile }) => profile.id === id);
+    if (entry === undefined) throw new Error(`no profile ${id}`);
+    return entry.otherGenerations;
+  };
+
+  it("lists the model's other generations, newest first, without the page's own", () => {
+    const oldest = { id: OLDEST, years: "2012–2018", yearsShort: "2012–2018" };
+    const middle = { id: MIDDLE, years: "2019–2024", yearsShort: "2019–2024" };
+    const newest = { id: NEWEST, years: "2025–present", yearsShort: "2025–now" };
+
+    expect(othersOf(MIDDLE)).toEqual([newest, oldest]);
+    expect(othersOf(OLDEST)).toEqual([newest, middle]);
+    expect(othersOf(NEWEST)).toEqual([middle, oldest]);
+  });
+
+  it("is empty for a model with one profile, even when its make has others", () => {
+    expect(othersOf(NEIGHBOR)).toEqual([]);
+  });
+
+  it("links every real profile to each other generation of its model, both ways", () => {
+    const { profiles } = getCatalog();
+    for (const entry of profiles) {
+      const expected = profiles
+        .filter(({ profile }) => profile.make === entry.profile.make && profile.model === entry.profile.model && profile.id !== entry.profile.id)
+        .map(({ profile }) => profile.id);
+      expect(entry.otherGenerations.map(({ id }) => id), entry.profile.id).toEqual(expected);
+    }
+    expect(profiles.some((entry) => entry.otherGenerations.length > 0)).toBe(true);
+  });
+});

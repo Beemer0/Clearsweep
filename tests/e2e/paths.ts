@@ -8,6 +8,9 @@ export const VEHICLE_PATH = "/vehicles/ford/maverick/2022-present-my2022/";
 export const VEHICLE_HEADING = "Ford Maverick 2022–now";
 export const PLATFORM_VEHICLE_PATH = "/vehicles/dodge/grand-caravan/2011-2020-gen5/";
 export const PLATFORM_VEHICLE_HEADING = "Dodge Grand Caravan 2011–2020";
+/** One model's two generations: each page links to the other. */
+export const NEWER_GENERATION_PATH = "/vehicles/honda/cr-v/2023-2027-gen6/";
+export const OLDER_GENERATION_PATH = "/vehicles/honda/cr-v/2017-2022-gen5/";
 /** The vehicle with the most spots of each body type: the fullest drawings. */
 export const FULLEST_VEHICLE_PATHS = [
   "/vehicles/honda/accord/2023-present-gen11/",

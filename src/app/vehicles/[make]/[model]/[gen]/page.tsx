@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { AboutPanel, PILL_LINK_CLASS } from "@/components/AboutPanel";
 import { GuideSheet } from "@/components/GuideSheet";
+import { OtherGenerations } from "@/components/OtherGenerations";
 import { PageTitle } from "@/components/PageTitle";
 import { ProfileFacts } from "@/components/ProfileFacts";
 import { SafetyChecklist } from "@/components/SafetyChecklist";
@@ -45,6 +46,7 @@ export default async function VehiclePage({ params }: { params: Promise<Params> 
   if (entry === undefined) notFound();
   const { profile } = entry;
   const { yearStart, yearEnd } = profile.generation;
+  const name = `${entry.makeName} ${entry.modelName}`;
   const highVoltage = hasHighVoltage(profile.powertrains);
 
   return (
@@ -57,7 +59,7 @@ export default async function VehiclePage({ params }: { params: Promise<Params> 
         powertrains={profile.powertrains}
         title={
           <PageTitle
-            name={`${entry.makeName} ${entry.modelName}`}
+            name={name}
             detail={formatYearsShort(yearStart, yearEnd)}
             printedDetail={`${formatYears(yearStart, yearEnd)} · ${BODY_TYPE_LABELS[profile.bodyType]} · ${profile.powertrains.join(" / ")}`}
           />
@@ -65,6 +67,7 @@ export default async function VehiclePage({ params }: { params: Promise<Params> 
         note="Not to scale. Dashed: the manual doesn't say which side."
       />
       <GuideSheet bodyType={profile.bodyType} powertrains={profile.powertrains} />
+      <OtherGenerations name={name} generations={entry.otherGenerations} />
       <nav aria-label="General guides" className="no-print flex flex-wrap gap-2">
         <Link href={baselineHref(profile.bodyType)} className={PILL_LINK_CLASS}>
           Typical {BODY_NAMES[profile.bodyType]} layout

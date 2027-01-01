@@ -1,5 +1,5 @@
-import { expect, test, type Page } from "@playwright/test";
-import { FULLEST_VEHICLE_PATHS, GUIDE_PATH, PICKUP_GUIDE_HEADING, VEHICLE_PATH, expectHeading } from "./paths";
+import { expect, test, type Locator, type Page } from "@playwright/test";
+import { FULLEST_VEHICLE_PATHS, GUIDE_PATH, NEWER_GENERATION_PATH, OLDER_GENERATION_PATH, PICKUP_GUIDE_HEADING, VEHICLE_PATH, endsWith, expectHeading } from "./paths";
 
 /** A vehicle or guide page: the drawing with every spot named, and one short card. */
 
@@ -11,6 +11,9 @@ const REFLOW_WIDTH_PX = 320;
 const WIDE_FONT = 'Verdana, "DejaVu Sans"';
 /** Text set a quarter larger, as a phone's or browser's text size setting does. */
 const LARGER_TEXT = "125%";
+/** The most words a card, and a whole page, show when they open. */
+const MAX_CARD_WORDS = 35;
+const MAX_PAGE_WORDS = 120;
 /** A spot every hybrid Maverick has, and no gas one. */
 const HYBRID_SPOT = "mav-hybrid-hv-battery-underbody";
 
@@ -18,6 +21,8 @@ const names = (page: Page) => page.getByRole("navigation", { name: "Spots on the
 const cards = (page: Page) => page.locator("article").filter({ visible: true });
 const nameOf = (page: Page, id: string) => page.locator(`[id="name-${id}"]`);
 const idsOf = (page: Page) => names(page).evaluateAll((links) => links.map((link) => link.getAttribute("href")?.slice(1) ?? ""));
+
+const wordsIn = async (part: Locator) => (await part.innerText()).split(/\s+/).filter(Boolean).length;
 
 /** Its page's script is running: from there on a press is answered by it. */
 const isLive = (page: Page) => expect(page.locator(".spot-explorer")).toHaveAttribute("data-live", "");
@@ -35,9 +40,8 @@ test("opens short: every spot named beside the drawing, one card, its details cl
   await expect(cards(page).locator("details")).not.toHaveAttribute("open");
   await expect(names(page).and(page.locator("[aria-current]"))).toHaveCount(1);
   // "Too much text": the whole card, and what a page says in all, stay this short.
-  const words = async (text: Promise<string>) => (await text).split(/\s+/).filter(Boolean).length;
-  expect(await words(cards(page).innerText())).toBeLessThanOrEqual(35);
-  expect(await words(page.locator("main").innerText())).toBeLessThanOrEqual(120);
+  expect(await wordsIn(cards(page))).toBeLessThanOrEqual(MAX_CARD_WORDS);
+  expect(await wordsIn(page.locator("main"))).toBeLessThanOrEqual(MAX_PAGE_WORDS);
 });
 
 test("the drawing and the whole card are on the first screen", async ({ page }) => {
@@ -347,6 +351,35 @@ test("a vehicle on a shared platform links to the other vehicle on it", async ({
   await expect(page).toHaveURL(/\/vehicles\/chevrolet\/suburban\/2021-present-my2021\/$/);
   await about.click();
   await expect(page.getByRole("link", { name: "Chevrolet Tahoe 2021–present" })).toBeVisible();
+});
+
+test("a model with two generations links to the other one, and back, and still opens short", async ({ page }) => {
+  const others = page.getByRole("navigation", { name: "Other generations" }).getByRole("link");
+  await page.goto(NEWER_GENERATION_PATH);
+  await expect(others).toHaveText(["2017–2022"]);
+  expect((await others.boundingBox())?.height ?? 0).toBeGreaterThanOrEqual(MIN_TARGET_PX);
+  await expect(page.locator("svg.spot-drawing")).toBeInViewport();
+  await expect(cards(page).getByText("Steps and source")).toBeInViewport({ ratio: 1 });
+  expect(await wordsIn(page.locator("main"))).toBeLessThanOrEqual(MAX_PAGE_WORDS);
+
+  await others.click();
+
+  await expect(page).toHaveURL(endsWith(OLDER_GENERATION_PATH));
+  await expectHeading(page, "Honda CR-V 2017–2022");
+  await expect(others).toHaveText(["2023–2027"]);
+  expect(await wordsIn(page.locator("main"))).toBeLessThanOrEqual(MAX_PAGE_WORDS);
+
+  await others.click();
+
+  await expect(page).toHaveURL(endsWith(NEWER_GENERATION_PATH));
+  await expectHeading(page, "Honda CR-V 2023–2027");
+});
+
+test("a model with one generation has no link to others", async ({ page }) => {
+  await page.goto(VEHICLE_PATH);
+
+  await expect(page.getByRole("navigation", { name: "General guides" })).toBeVisible();
+  await expect(page.getByRole("navigation", { name: "Other generations" })).toHaveCount(0);
 });
 
 test("the static HTML already holds every card, and the guide cards of its powertrains for paper", async ({ request }) => {

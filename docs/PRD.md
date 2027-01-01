@@ -132,11 +132,12 @@ Each requirement lists its acceptance criteria (AC).
 - AC: It is titled "Typical layout", and the line under the drawing says "Typical spots, not a specific model. Not to scale."
 
 ### FR-4 Vehicle page
-- AC: On screen, from the top: name and years, a print button and, when the vehicle comes with more than one powertrain, a choice of All, Gas, Hybrid or Electric; the drawing (FR-5) with the card of one spot (FR-6), beside it from `lg` up, otherwise at the bottom of the screen; links to the typical layouts; "About this page", closed.
+- AC: On screen, from the top: name and years, a print button and, when the vehicle comes with more than one powertrain, a choice of All, Gas, Hybrid or Electric; the drawing (FR-5) with the card of one spot (FR-6), beside it from `lg` up, otherwise at the bottom of the screen; links to the model's other generations, if it has any, and to the typical layouts; "About this page", closed.
 - AC: A card is open from the start: the glove compartment, else another spot in the dash, else the first from the front.
 - AC: Choosing a spot replaces the card, on screens of every size without losing the drawing. Its Previous and Next arrows go through the spots in order and wrap.
 - AC: The chosen spot is in the address (`#<void-id>`), so copying the address copies a link to it. The card's Copy link button (44 px, beside its arrows) does the same for the installed app, which shows no address; it confirms for two seconds, or says it could not. Following `#<void-id>` opens that card; `#zone-<zoneId>` opens the first spot in that zone. Nothing is stored.
 - AC: Choosing a powertrain takes the spots that do not apply off the screen. The printed sheet keeps them.
+- AC: When a model has more than one profile, "Other years" under the drawing links straight to each of the others, newest first: 44 px links that show only the years, and name the vehicle too for a screen reader. "About this page" lists them again ("Other generations"), and that list prints. Another generation's spots are never shown on this page (FR-8).
 - AC: "About this page" has the generation label, model-year range, powertrains, platform (if any), `lastReviewed` and identity sources. A profile on a shared platform links there to the other profiles on it ("Also on this platform", 44 px links).
 - AC: Every card is in the exported HTML, and names and warnings work as links before the page's script has loaded.
 

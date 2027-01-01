@@ -23,6 +23,15 @@ export interface PlatformSibling {
   readonly years: string;
 }
 
+/** Another generation of the same model, for the "Other years" links. */
+export interface OtherGeneration {
+  readonly id: string;
+  /** "2017–2022" or "2023–present": on paper and in the page's facts. */
+  readonly years: string;
+  /** "2017–2022" or "2023–now": on screen. */
+  readonly yearsShort: string;
+}
+
 export interface ProfileEntry {
   readonly profile: VehicleProfile;
   readonly makeName: string;
@@ -34,6 +43,8 @@ export interface ProfileEntry {
   readonly modelVoids: readonly ResolvedVoid[];
   /** The other profiles sharing this profile's platformId, by name; empty without a platform. */
   readonly platformSiblings: readonly PlatformSibling[];
+  /** The other profiles of this make and model, newest first; empty for a model with one profile. */
+  readonly otherGenerations: readonly OtherGeneration[];
 }
 
 export interface BaselineEntry {
@@ -74,6 +85,14 @@ function platformSiblings(content: ContentSet, profile: VehicleProfile): Platfor
     .sort((a, b) => a.name.localeCompare(b.name) || a.id.localeCompare(b.id));
 }
 
+function otherGenerations(content: ContentSet, profile: VehicleProfile): OtherGeneration[] {
+  return content.vehicles
+    .map((file) => file.data)
+    .filter((other) => other.make === profile.make && other.model === profile.model && other.id !== profile.id)
+    .sort((a, b) => b.generation.yearStart - a.generation.yearStart)
+    .map(({ id, generation: { yearStart, yearEnd } }) => ({ id, years: formatYears(yearStart, yearEnd), yearsShort: formatYearsShort(yearStart, yearEnd) }));
+}
+
 function profileEntry(content: ContentSet, profile: VehicleProfile): ProfileEntry {
   const { makeName, modelName } = names(content, profile);
   const platform = content.platforms.find((file) => file.data.id === profile.platformId)?.data;
@@ -85,6 +104,7 @@ function profileEntry(content: ContentSet, profile: VehicleProfile): ProfileEntr
     voids: resolveProfileVoids(profile, content, `${makeName} ${modelName}`),
     modelVoids: resolveModelVoids(profile, content, `${makeName} ${modelName}`),
     platformSiblings: platformSiblings(content, profile),
+    otherGenerations: otherGenerations(content, profile),
   };
 }
 

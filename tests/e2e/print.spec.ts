@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { dropDetailsContentRules } from "./older-engine";
-import { GUIDE_PATH, PLATFORM_VEHICLE_PATH, VEHICLE_PATH } from "./paths";
+import { GUIDE_PATH, NEWER_GENERATION_PATH, PLATFORM_VEHICLE_PATH, VEHICLE_PATH } from "./paths";
 
 /** The printed field sheet keeps the full detail: every card, every warning, every source. */
 
@@ -57,6 +57,14 @@ test("paper leaves out everything that is only for the screen", async ({ page })
   await expect(page.getByRole("navigation", { name: "General guides" })).toHaveCount(0);
   await expect(page.locator("summary").filter({ visible: true })).toHaveCount(0);
   await expect(page.locator("[data-hazard-strip]").filter({ visible: true })).toHaveCount(0);
+});
+
+test("paper names the model's other generation among its facts, without the screen's link to it", async ({ page }) => {
+  await page.goto(NEWER_GENERATION_PATH);
+  await page.emulateMedia({ media: "print" });
+
+  await expect(page.getByRole("navigation", { name: "Other generations" })).toHaveCount(0);
+  await expect(page.getByText("Other generations: Honda CR-V 2017–2022")).toBeVisible();
 });
 
 test("in print, tags do not rely on a background colour, and headings stay with what follows", async ({ page }) => {
