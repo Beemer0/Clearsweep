@@ -263,9 +263,17 @@
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/lyriq/27_CAD_LYRIQ_OM_en_US_U_20272697C_2026NOV25_3P.pdf",
           "reference": "Glove Box, p. 81; Where Are the Airbags?, p. 55",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cadillac LYRIQ Emergency Response Guide, version 4",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/EmergencyResponseGuide_Cadillac_Lyriq_2023-.pdf",
+          "reference": "Occupant Restraint Systems: front passenger and knee bolster airbags, p. 9",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "lyriq-center-console",
@@ -285,8 +293,10 @@
       "brief": "Lift the armrest.",
       "summary": "The storage area is under the center console armrest, which lifts up. The manuals list a USB port, an SD card reader and an auxiliary power outlet there.",
       "safetyHazards": [
+        "srs_airbag_wiring",
         "blind_reach_sharps"
       ],
+      "safetyNote": "GM's rescue sheet draws the airbag control unit in the center console, between the front seats. Leave the console trim in place. Follow the OEM emergency response guide.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "Lift the armrest.",
@@ -329,9 +339,17 @@
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/lyriq/27_CAD_LYRIQ_OM_en_US_U_20272697C_2026NOV25_3P.pdf",
           "reference": "Center Console Storage, p. 82",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cadillac LYRIQ Rescue Sheet, 2023 on, 1GY-22101, version 4",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/RescueSheet_Cadillac_Lyriq_2023-.pdf",
+          "reference": "p. 1 (drawing): SRS control unit in the center console",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "lyriq-dash-fuse-block",
@@ -398,9 +416,126 @@
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/lyriq/27_CAD_LYRIQ_OM_en_US_U_20272697C_2026NOV25_3P.pdf",
           "reference": "Instrument Panel Fuse Block, pp. 306–307; Where Are the Airbags?, p. 55",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cadillac LYRIQ Emergency Response Guide, version 4",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/EmergencyResponseGuide_Cadillac_Lyriq_2023-.pdf",
+          "reference": "Occupant Restraint Systems: front passenger and knee bolster airbags, p. 9",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "lyriq-roof-rail-airbags",
+      "title": "Roof rails (airbags and inflators)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Edge of the headliner",
+        "Both roof rails"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Roof rail airbags"
+      },
+      "brief": "Along both roof rails. Airbags sit behind the trim: look, do not touch.",
+      "summary": "The emergency response guide lists two roof rail airbags. The rescue sheet draws one along each side of the roof, with a stored gas inflator on both sides.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not lift the headliner or open trim along the roof rails. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner's edges with a light, front to rear.",
+        "Compare the left and right sides for gaps, sagging or loose trim.",
+        "Leave the headliner and the pillar trim closed."
+      ],
+      "anomalyIndicators": [
+        "Headliner edge loose, sagging or re-glued",
+        "Non-factory fasteners in the trim"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Cadillac LYRIQ Emergency Response Guide, version 4",
+        "publisher": "General Motors LLC (NHTSA copy)",
+        "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/EmergencyResponseGuide_Cadillac_Lyriq_2023-.pdf",
+        "reference": "Occupant Restraint Systems: two roof rail airbags, p. 9",
+        "accessedDate": "2027-01-01"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cadillac LYRIQ Rescue Sheet, 2023 on, 1GY-22101, version 4",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/RescueSheet_Cadillac_Lyriq_2023-.pdf",
+          "reference": "p. 1 (drawing): airbags and stored gas inflators along both roof rails",
+          "accessedDate": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "lyriq-front-seat-airbags",
+      "title": "Front seats: side airbags and belt pre-tensioners",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both front seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Seat airbags"
+      },
+      "brief": "In the outer side of both front seats, and at the seat base. Look only.",
+      "summary": "The emergency response guide lists two front seat outboard airbags. Each front seat belt has two pre-tensioners: one at the retractor and one at the belt anchor at the base of the seat. The outer rear seat belts have them at the retractors.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not cut, press or probe the seat covers, or touch wiring under the seats. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the sides of each seatback with a light.",
+        "Look under each seat from the footwell. Do not reach in.",
+        "Leave the seat covers and wiring alone."
+      ],
+      "anomalyIndicators": [
+        "Seat cover cut, re-stitched or loose at the side",
+        "Non-factory wiring under a seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Cadillac LYRIQ Emergency Response Guide, version 4",
+        "publisher": "General Motors LLC (NHTSA copy)",
+        "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/EmergencyResponseGuide_Cadillac_Lyriq_2023-.pdf",
+        "reference": "Occupant Restraint Systems: front seat outboard airbags and pre-tensioners, p. 9",
+        "accessedDate": "2027-01-01"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cadillac LYRIQ Rescue Sheet, 2023 on, 1GY-22101, version 4",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/RescueSheet_Cadillac_Lyriq_2023-.pdf",
+          "reference": "p. 1 (drawing): airbags on the outer sides of both front seats",
+          "accessedDate": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "lyriq-underhood",
@@ -418,12 +553,12 @@
         "label": "Under the hood"
       },
       "brief": "Below covers on some vehicles. Orange cables are high voltage. Look only.",
-      "summary": "In the 2023 manual a lid covers the underhood compartment and the fuse block is under a further cover and side shield. The 2025 and 2027 overviews point out the 12-volt positive terminal, the fuse block, the negative grounding point and the high-voltage battery coolant reservoir. The 2027 manual says vehicles come with or without the covers. The 12-volt terminal and grounding point are on the driver side.",
+      "summary": "In the 2023 manual a lid covers the underhood compartment and the fuse block is under a further cover and side shield. The 2025 and 2027 overviews point out the 12-volt positive terminal, the fuse block, the negative grounding point and the high-voltage battery coolant reservoir. The 2027 manual says vehicles come with or without the covers. The 12-volt terminal and grounding point are on the driver side. GM's emergency response guide places the first responder loop under an access cover here.",
       "safetyHazards": [
         "ev_high_voltage",
         "hot_components"
       ],
-      "safetyNote": "The manuals say high-voltage components carry labels and high-voltage cable has an orange covering. They say not to remove, open or take apart the components, nor probe, cut or tamper with the cable. Parts under the hood can get hot. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "The manuals say high-voltage components carry labels and high-voltage cable has an orange covering. They say not to remove, open or take apart the components, nor probe, cut or tamper with the cable. Parts under the hood can get hot. Follow the OEM emergency response guide; if unknown, treat as live. Leave the first responder loop alone.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Open the hood as the owner's manual describes.",
@@ -466,9 +601,17 @@
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/lyriq/27_CAD_LYRIQ_OM_en_US_U_20272697C_2026NOV25_3P.pdf",
           "reference": "Doing Your Own Service Work, p. 287; Hood, p. 287; Underhood Compartment Overview (drawing callouts), pp. 289–290; Jump Starting, p. 331",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cadillac LYRIQ Emergency Response Guide, version 4",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/EmergencyResponseGuide_Cadillac_Lyriq_2023-.pdf",
+          "reference": "Location only: First Responder Loop Access, p. 7. Do not cut orange cables, p. 7; cables and components may be energized, p. 10",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "lyriq-hv-cables-front-subframe",
@@ -490,7 +633,7 @@
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "Recall 25V-232 covers certain 2023–2025 vehicles: dealers inspect the front stabilizer bar bracket bolts. Do not touch, move or probe orange cables, and treat a worn or damaged cable as live. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "Recall 25V-232 covers certain 2023–2025 vehicles: dealers inspect the front stabilizer bar bracket bolts. Do not touch, move or probe orange cables, and treat a worn or damaged cable as live. Follow the OEM emergency response guide; if unknown, treat as live. The system can stay energized with the vehicle off.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Look at the front subframe area from outside with a light. Do not go under a vehicle that is not properly supported.",
@@ -540,9 +683,17 @@
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2023/23_CAD_LYRIQ_OM_en_US_U_15644413C_2024FEB28_3P.pdf",
           "reference": "Doing Your Own Service Work (orange covering, do not probe or cut), p. 252",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cadillac LYRIQ Emergency Response Guide, version 4",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/EmergencyResponseGuide_Cadillac_Lyriq_2023-.pdf",
+          "reference": "System can remain energized when OFF, p. 6; do not cut orange cables, p. 7; avoid touching cables and components, p. 10",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "lyriq-hv-battery",
@@ -560,11 +711,11 @@
         "label": "High-voltage battery"
       },
       "brief": "At the underbody, bolted to the interior floor. Look only.",
-      "summary": "GM's July 2025 recall report 25V-483 describes the bolts that attach the high-voltage battery to the interior floor and lists them as battery-to-underbody bolts. On certain 2025 vehicles they may be missing or loose. The 2023 manual says only a trained service technician should inspect, test or replace the high-voltage battery.",
+      "summary": "GM's July 2025 recall report 25V-483 describes the bolts that attach the high-voltage battery to the interior floor and lists them as battery-to-underbody bolts. On certain 2025 vehicles they may be missing or loose. The 2023 manual says only a trained service technician should inspect, test or replace the high-voltage battery. The emergency response guide calls the battery a structural part of the floor pan.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "GM says damage to the high-voltage battery or system can create a risk of electric shock, overheating or fire. On certain 2025 vehicles with loose or missing battery bolts (recall 25V-483), the battery may be more likely to be damaged in a crash. Do not contact, pry or cut the battery, its covers or orange cables. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "GM says damage to the high-voltage battery or system can create a risk of electric shock, overheating or fire. On certain 2025 vehicles with loose or missing battery bolts (recall 25V-483), the battery may be more likely to be damaged in a crash. Do not contact, pry or cut the battery, its covers or orange cables. Follow the OEM emergency response guide; if unknown, treat as live. Never lift the vehicle by the battery.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Treat the underbody below the cabin floor as high voltage.",
@@ -613,10 +764,72 @@
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/cadillac/lyriq/27_CAD_LYRIQ_OM_en_US_U_20272697C_2026NOV25_3P.pdf",
           "reference": "Doing Your Own Service Work, p. 287",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cadillac LYRIQ Emergency Response Guide, version 4",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/EmergencyResponseGuide_Cadillac_Lyriq_2023-.pdf",
+          "reference": "High Voltage Battery Information, p. 4; Lifting Points: do not lift on the battery, p. 6",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "lyriq-rear-hv-components",
+      "title": "High-voltage parts between the rear wheels",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Between the rear wheels"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "High-voltage parts, rear"
+      },
+      "brief": "Between the rear wheels. High-voltage parts: look only.",
+      "summary": "GM's rescue sheet draws orange high-voltage components between the rear wheels, behind the battery.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "GM says to avoid touching or cutting high-voltage cables and components, which can stay energized with the vehicle off. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from behind with a light. Do not go under a vehicle that is not properly supported.",
+        "Look for items or brackets that do not match the parts around them, without touching anything.",
+        "If an orange cable looks damaged, stop and keep clear."
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or attached items",
+        "Orange cable cut, spliced or re-routed"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Cadillac LYRIQ Rescue Sheet, 2023 on, 1GY-22101, version 4",
+        "publisher": "General Motors LLC (NHTSA copy)",
+        "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/RescueSheet_Cadillac_Lyriq_2023-.pdf",
+        "reference": "p. 1 (drawing): high-voltage components between the rear wheels",
+        "accessedDate": "2027-01-01"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Cadillac LYRIQ Emergency Response Guide, version 4",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/EmergencyResponseGuide_Cadillac_Lyriq_2023-.pdf",
+          "reference": "System can remain energized when OFF, p. 6; avoid touching cables and components, p. 10",
+          "accessedDate": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     }
   ],
-  "lastReviewed": "2026-12-31"
+  "lastReviewed": "2027-01-01"
 }
