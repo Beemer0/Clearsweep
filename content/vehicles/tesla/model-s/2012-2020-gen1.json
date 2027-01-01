@@ -4,7 +4,7 @@
   "powertrains": [
     "EV"
   ],
-  "lastReviewed": "2026-12-31",
+  "lastReviewed": "2027-01-01",
   "id": "tesla/model-s/2012-2020-gen1",
   "model": "model-s",
   "generation": {
@@ -69,7 +69,7 @@
         "ev_high_voltage",
         "blind_reach_sharps"
       ],
-      "safetyNote": "Tesla's list of high-voltage components includes an air conditioning compressor and, on All-Wheel Drive cars, a front motor. High-voltage cables are typically orange: treat every one as live.",
+      "safetyNote": "Tesla's list of high-voltage components includes an air conditioning compressor and, on All-Wheel Drive cars, a front motor. High-voltage cables are typically orange: treat every one as live. Tesla's guides place the high-voltage DC-DC converter and front junction box behind the front trunk on 2014 cars and 2014-2015 Dual Motor cars, and the converter in the front right wheel well on 2012 and 2013 cars.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "With the vehicle in Park and no one near the hood, open the front trunk from the touchscreen or key fob and raise the hood.",
@@ -113,9 +113,41 @@
           "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-1A3281E0-2B59-4890-948D-9B44B48D3A3C.html",
           "reference": "Removal",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "High-voltage components are not all labeled p. 7 (PDF p. 9); High Voltage Components p. 19 (PDF p. 21); DC-DC Converter and Front Junction Box p. 22 (PDF p. 24)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014-2015 All-Wheel Drive Dual Motor",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014-15_Dual_Motor_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "DC-DC Converter and Front Junction Box p. 5 (PDF p. 7)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "DC-DC Converter and Front Junction Box p. 5 (PDF p. 7)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2012-2013",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2012-13_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "DC-DC Converter p. 5 (PDF p. 7)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ms1-low-voltage-battery",
@@ -133,7 +165,7 @@
         "label": "12 V battery"
       },
       "brief": "Under the hood. The way to it depends on the build date.",
-      "summary": "A 12 V AGM battery is under the hood. The owner's manual takes off a maintenance panel to get to the jump posts. The service manual has three layouts: rear-wheel-drive cars and Dual Motor cars built through April 10, 2016, and all cars built after that date, where the underhood storage unit comes out before the battery. It opens the front trunk first for work on the battery and the first responder loop.",
+      "summary": "A 12 V AGM battery is under the hood. The owner's manual takes off a maintenance panel to get to the jump posts. The service manual has three layouts: rear-wheel-drive cars and Dual Motor cars built through April 10, 2016, and all cars built after that date, where the underhood storage unit comes out before the battery. It opens the front trunk first for work on the battery and the first responder loop. Tesla's emergency response guides place the main loop on the right (passenger) side.",
       "safetyHazards": [
         "ev_high_voltage",
         "blind_reach_sharps"
@@ -186,9 +218,41 @@
           "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251047-9999.pdf",
           "reference": "Jump Starting p. 294",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Location only: First Responder Loop p. 8 (PDF p. 10); Battery Low-Voltage p. 9 (PDF p. 11)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014-2015 All-Wheel Drive Dual Motor",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014-15_Dual_Motor_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Location only: 12V Battery p. 10 (PDF p. 12); front trunk cut loop p. 11 (PDF p. 13)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Location only: 12V Battery p. 9 (PDF p. 11); front trunk cut loop p. 10 (PDF p. 12)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2012-2013",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2012-13_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Location only: 12V Battery p. 9 (PDF p. 11); front trunk cut loop p. 10 (PDF p. 12)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ms1-glovebox",
@@ -252,9 +316,17 @@
           "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-45D22638-4E17-4E53-8ADD-FB532370CC95.html",
           "reference": "Components located near the SRS: Dash",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Airbags: passenger front and knee airbags p. 10 (PDF p. 12)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ms1-center-console",
@@ -273,8 +345,10 @@
       "brief": "The armrest slides back to show a front cup holder.",
       "summary": "The armrest slides back to show a front cup holder. Rear cup holders, if fitted, are behind a face plate at the back of the console. The service manual also lists a cubby under the screen, a storage center compartment with a clipped closing panel, and a drop-in console assembly on cars that have one.",
       "safetyHazards": [
+        "srs_airbag_wiring",
         "blind_reach_sharps"
       ],
+      "safetyNote": "The guide for 2016 and later cars draws the airbag control unit between the front seats. Leave the console trim in place. Follow the OEM emergency response guide.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "Slide the armrest back and light the space before reaching in.",
@@ -318,9 +392,61 @@
           "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-E9B9F5E0-E5B8-42DB-8130-23164D919EDB.html",
           "reference": "Removal",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Drawing (PDF p. 3): SRS control unit between the front seats",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "ms1-front-seat-airbags",
+      "title": "Front seats: side airbags",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both front seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Seat airbags"
+      },
+      "brief": "In the outer side of both front seats. Look only.",
+      "summary": "The guide for 2016 and later cars lists seat-mounted side airbags, drawn in the outer side of both front seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not cut, press or probe the seat covers, or touch wiring under the seats. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the sides of each seatback with a light.",
+        "Look under each seat from the footwell. Do not reach in.",
+        "Leave the seat covers and wiring alone."
+      ],
+      "anomalyIndicators": [
+        "Seat cover cut, re-stitched or loose at the side",
+        "Non-factory wiring under a seat"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model S Emergency Response Guide, 2016 to 2021, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_S_Emergency_Response_Guide_en.pdf",
+        "reference": "Airbags: seat-mounted side airbags (drawing) p. 10 (PDF p. 12)",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ms1-rear-trunk-lower",
@@ -382,6 +508,61 @@
       "lastVerified": "2026-12-31"
     },
     {
+      "id": "ms1-left-rear-quarter-hv",
+      "title": "Left rear quarter (charge port and high-voltage cables)",
+      "zone": "cargo_trunk_quarters",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Rear of the car",
+        "Left rear quarter",
+        "Charge port and high-voltage cables"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Charge port cables"
+      },
+      "brief": "Left rear quarter. High-voltage cables run to the charge port: look only.",
+      "summary": "The charge port is in the taillight on the left rear fender. The 2016 to 2021 guide draws high-voltage cables along the left rear of the car to it.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The charge port and its cables are high-voltage parts. Leave the trim closed and treat every orange cable as live. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the trunk and light its left side.",
+        "Check that the trim is seated and compare it with the right side.",
+        "Leave the trim closed."
+      ],
+      "anomalyIndicators": [
+        "Trim loose or with non-factory fasteners",
+        "Exposed orange cables: stop and keep clear"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model S Emergency Response Guide, 2016 to 2021, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_S_Emergency_Response_Guide_en.pdf",
+        "reference": "High Voltage Components: cabling and charge port (drawing) p. 19 (PDF p. 21)",
+        "accessedDate": "2027-01-01"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014-2015 All-Wheel Drive Dual Motor",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014-15_Dual_Motor_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Charge port in the taillight, rear left fender p. 2 (PDF p. 4)",
+          "accessedDate": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
       "id": "ms1-rear-seat-hv",
       "title": "High-voltage parts under the rear seat",
       "zone": "cabin_seats_floor",
@@ -397,7 +578,7 @@
         "label": "High-voltage parts"
       },
       "brief": "High-voltage junction box and chargers, below the second-row seat.",
-      "summary": "The service manual lifts the second-row seat cushion and its frame to get to a high-voltage junction box and the onboard chargers. It names the master charger on the right (RH) and the slave charger, optional equipment, on the left (LH).",
+      "summary": "The service manual lifts the second-row seat cushion and its frame to get to a high-voltage junction box and the onboard chargers. It names the master charger on the right (RH) and the slave charger, optional equipment, on the left (LH). The emergency response guides list one charger there from 2016, and one or two before.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
@@ -443,9 +624,41 @@
           "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251047-9999.pdf",
           "reference": "High Voltage Components pp. 217-218",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Charger p. 22 (PDF p. 24)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014-2015 All-Wheel Drive Dual Motor",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014-15_Dual_Motor_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "High Voltage Cabling p. 6 (PDF p. 8); Chargers p. 7 (PDF p. 9)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "High Voltage Cabling p. 6 (PDF p. 8); Chargers p. 7 (PDF p. 9)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2012-2013",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2012-13_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "High Voltage Cabling p. 6 (PDF p. 8); Chargers p. 7 (PDF p. 9)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ms1-headliner-edges",
@@ -463,7 +676,7 @@
         "label": "Curtain airbags"
       },
       "brief": "Along the headliner edges. Airbags sit behind them: look, do not touch.",
-      "summary": "Curtain airbags are on both sides of the car, behind the edge of the headliner. The service manual lowers the headlining trim to get to one, which is fixed to the cantrail.",
+      "summary": "Curtain airbags are on both sides of the car, behind the edge of the headliner. The service manual lowers the headlining trim to get to one, which is fixed to the cantrail. Stored gas inflators are toward the rear.",
       "safetyHazards": [
         "srs_airbag_wiring"
       ],
@@ -498,9 +711,189 @@
           "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-8BA888B0-82CD-427E-8A32-342AB6AE269D.html",
           "reference": "Removal",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Airbags: curtain airbags p. 10 (PDF p. 12); Stored Gas Inflator p. 11 (PDF p. 13)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014-2015 All-Wheel Drive Dual Motor",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014-15_Dual_Motor_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Airbag Inflation Cylinders p. 16 (PDF p. 18)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Airbag Inflation Cylinders p. 15 (PDF p. 17)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2012-2013",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2012-13_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Airbag Inflation Cylinders p. 15 (PDF p. 17)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "ms1-door-sill-hv-cables",
+      "title": "Door sills (high-voltage cables inside)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin sides",
+        "Door sills (rocker panels)"
+      ],
+      "pin": {
+        "area": "rockers",
+        "side": "not_stated",
+        "label": "Door sill cables"
+      },
+      "brief": "High-voltage cables run inside the door sill. Look only.",
+      "summary": "The guides run high-voltage cables inside the rocker panel: at the right front on 2012 to 2014 cars, and at the left and right front on 2014 and 2015 Dual Motor cars. From 2016 they run through the door sill.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Do not open, drill or press on the sill, and treat every orange cable as live. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the doors and look along the sill trim with a light.",
+        "Compare the left and right sides for gaps or marks.",
+        "Leave the sill trim closed."
+      ],
+      "anomalyIndicators": [
+        "Sill trim loose, gapped or re-glued",
+        "Non-factory fasteners or holes in the sill"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model S Emergency Response Guide, 2016 to 2021, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_S_Emergency_Response_Guide_en.pdf",
+        "reference": "High Voltage Power Cable: door sill p. 21 (PDF p. 23)",
+        "accessedDate": "2027-01-01"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014-2015 All-Wheel Drive Dual Motor",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014-15_Dual_Motor_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "High Voltage Cabling p. 6 (PDF p. 8)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "High Voltage Cabling p. 6 (PDF p. 8)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2012-2013",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2012-13_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "High Voltage Cabling p. 6 (PDF p. 8)",
+          "accessedDate": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "ms1-b-pillars",
+      "title": "B-pillars (seat belt pre-tensioners)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both B-pillars"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "B-pillars"
+      },
+      "brief": "Both B-pillars. Seat belt pre-tensioners: look, do not touch.",
+      "summary": "The emergency response guides put seat belt pre-tensioners by the B-pillars. The 2016 to 2021 guide places them at the bottom, with more outboard of the second-row seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Seat belt pre-tensioners are part of the airbag system. Do not open the pillar trim or disturb the belts. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the trim of both B-pillars, top to bottom, with a light.",
+        "Compare the left and right sides for gaps or loose trim.",
+        "Leave the trim closed."
+      ],
+      "anomalyIndicators": [
+        "Pillar trim loose, gapped or re-glued",
+        "Non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model S Emergency Response Guide, 2016 to 2021, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_S_Emergency_Response_Guide_en.pdf",
+        "reference": "Seat Belt Pre-Tensioners p. 11 (PDF p. 13)",
+        "accessedDate": "2027-01-01"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014-2015 All-Wheel Drive Dual Motor",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014-15_Dual_Motor_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Seat Belt Pre-Tensioners p. 17 (PDF p. 19)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Seat Belt Pre-Tensioners p. 16 (PDF p. 18)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2012-2013",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2012-13_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Seat Belt Pre-Tensioners p. 16 (PDF p. 18)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "2012-2020 Model S Service Manual: Air Bag and Supplementary Restraint System (SRS) Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-45D22638-4E17-4E53-8ADD-FB532370CC95.html",
+          "reference": "General Precautions: the SRS includes air bags and pre-tensioners",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "ms1-underbody-hv-battery",
@@ -522,7 +915,7 @@
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "Tesla: never cut into the battery enclosure, do not drill down from inside the vehicle near it, and do not lift from under the battery or side rails. Follow the OEM emergency response guide.",
+      "safetyNote": "Tesla: never cut into the battery enclosure, do not drill down from inside the vehicle near it, and do not lift from under the battery or side rails. Follow the OEM emergency response guide. Never push on the floor pan inside the car.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Look from the ground with a light and mirror.",
@@ -565,9 +958,111 @@
           "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251047-9999.pdf",
           "reference": "High Voltage Components pp. 217-218; Jacking and Lifting pp. 258-259",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2016 to 2021, version 001",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Stabilization / Lifting Points p. 6 (PDF p. 8); High Voltage Battery Pack; Pushing on the Floor Pan p. 20 (PDF p. 22)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014-2015 All-Wheel Drive Dual Motor",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014-15_Dual_Motor_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "High Voltage Battery p. 4 (PDF p. 6)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "High Voltage Battery p. 4 (PDF p. 6)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2012-2013",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2012-13_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "High Voltage Battery p. 4 (PDF p. 6)",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "ms1-rear-drive-unit",
+      "title": "Rear drive unit",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Between the rear wheels"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Rear drive unit"
+      },
+      "brief": "Between the rear wheels. A high-voltage part: look only.",
+      "summary": "The rear drive unit is between the rear wheels, under the floor pan. Cars with a front drive unit have it between the front wheels.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The drive unit is a high-voltage component. Do not touch it or any orange cable, and treat both as live. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from behind with a light. Do not go under a vehicle that is not properly supported.",
+        "Look for items or brackets that do not match the parts around them, without touching anything.",
+        "If an orange cable looks damaged, stop and keep clear."
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or attached items",
+        "Orange cable cut, spliced or re-routed"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Model S Emergency Response Guide, 2016 to 2021, version 001",
+        "publisher": "Tesla, Inc.",
+        "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2016_Model_S_Emergency_Response_Guide_en.pdf",
+        "reference": "High Voltage Components p. 19 (PDF p. 21); Drive Units p. 21 (PDF p. 23)",
+        "accessedDate": "2027-01-01"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014-2015 All-Wheel Drive Dual Motor",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014-15_Dual_Motor_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Rear Drive Unit p. 9 (PDF p. 11)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2014",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2014_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Drive Unit p. 8 (PDF p. 10)",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Model S Emergency Response Guide, 2012-2013",
+          "publisher": "Tesla, Inc.",
+          "url": "https://digitalassets.tesla.com/tesla-contents/image/upload/2012-13_Model_S_Emergency_Response_Guide_en.pdf",
+          "reference": "Drive Unit p. 8 (PDF p. 10)",
+          "accessedDate": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     }
   ]
 }
