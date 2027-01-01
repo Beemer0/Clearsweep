@@ -107,7 +107,117 @@
       "additionalSources": [],
       "verificationLevel": "oem_documented",
       "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "sie14-eassist-engine-bay-hv",
+      "title": "eAssist high-voltage parts in the engine compartment (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Right (passenger) side",
+        "Orange high-voltage cable and components"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "passenger",
+        "label": "eAssist high voltage"
+      },
+      "brief": "Passenger side of the engine compartment. Orange cables are high voltage. Look only.",
+      "summary": "GM's rescue sheet draws an orange high-voltage cable from the battery in the cabin to the right (passenger) side of the engine compartment. It draws two high-voltage components on that side, one behind the low-voltage battery and one farther forward.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "GM says not to cut any orange high-voltage cable. Do not touch the cables or components. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the hood as the owner's manual describes.",
+        "Look with a light along the passenger side. Keep hands and tools away from orange cables.",
+        "Leave every cover in place."
+      ],
+      "anomalyIndicators": [
+        "Orange cable cut, spliced or re-routed",
+        "Non-factory wiring or items near the orange cable"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2016,
+          "end": 2018
+        },
+        "trimNote": "eAssist trucks only"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "GMC Sierra eAssist 2016 First Responder Rescue Sheet, 1GT-201603 (V01)",
+        "publisher": "General Motors LLC (NHTSA copy)",
+        "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/RescueSheet-GMC-SierraHEV-2016-2018.pdf",
+        "reference": "4 Door Pick-up, 2016 (file named 2016-2018), p. 1 (drawing): high-voltage cable and components at the right side of the engine compartment; do not cut orange cables, p. 2",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "sie14-eassist-airbags",
+      "title": "eAssist trucks: roof and front seat airbags (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Both roof rails and both front seats"
+      ],
+      "pin": {
+        "area": "overhead",
+        "otherArea": "front_seats",
+        "side": "both",
+        "label": "Roof and seat airbags"
+      },
+      "brief": "Along both roof rails and in the front seats. Look only.",
+      "summary": "GM's rescue sheet for the four-door eAssist truck draws airbags along both roof rails and in the outer side of both front seats. Stored gas inflators are at the rear of the cab, at roof height, and belt pre-tensioners are at both B-pillars and between the front seats.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not lift the headliner, open the pillar trim or probe the seats. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner's edges and the rear of the cab with a light.",
+        "Compare the left and right sides for gaps, sagging or loose trim.",
+        "Leave the headliner, the pillar trim and the seat covers alone."
+      ],
+      "anomalyIndicators": [
+        "Headliner edge loose, sagging or re-glued",
+        "Non-factory fasteners in the trim"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2016,
+          "end": 2018
+        },
+        "trimNote": "Four-door eAssist trucks"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "GMC Sierra eAssist 2016 First Responder Rescue Sheet, 1GT-201603 (V01)",
+        "publisher": "General Motors LLC (NHTSA copy)",
+        "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/RescueSheet-GMC-SierraHEV-2016-2018.pdf",
+        "reference": "4 Door Pick-up, 2016 (file named 2016-2018), p. 1 (drawing): airbags, stored gas inflators and seat belt pretensioners",
+        "accessedDate": "2027-01-01"
+      },
+      "lastVerified": "2027-01-01"
     }
   ],
-  "lastReviewed": "2026-12-31"
+  "lastReviewed": "2027-01-01"
 }
