@@ -3,7 +3,7 @@ import { hazardLine, type HazardLine } from "@/lib/hazards";
 import type { Spot, SpotLayout } from "@/lib/spots";
 import { ZONE_IDS, type BaselineId, type BodyType } from "@/schemas/enums";
 import { CarDrawing } from "./CarDrawing";
-import { HazardMark } from "./HazardStrip";
+import { CardIcon } from "./card-icons";
 import { isKeyboardClick, isPlainClick } from "./plain-click";
 
 interface StageProps {
@@ -38,7 +38,7 @@ function SpotName({ spot, hazard, selected, onChoose }: { readonly spot: Spot; r
       </span>
       {hazard !== null && (
         <span className={`spot-mark mark-${hazard.kind}`}>
-          <HazardMark kind={hazard.kind} />
+          <CardIcon name={hazard.kind} className="block h-full w-full" />
           <span className="sr-only">, {hazard.names}</span>
         </span>
       )}

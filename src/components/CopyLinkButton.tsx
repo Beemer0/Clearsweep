@@ -1,4 +1,5 @@
-import { Icon, ICON_BUTTON_CLASS } from "./icons";
+import { BUTTON_ICON_CLASS, CardIcon } from "./card-icons";
+import { ICON_BUTTON_CLASS } from "./icons";
 import { COPY_MESSAGES, type CopyOutcome } from "./useLinkCopy";
 
 interface CopyLinkButtonProps {
@@ -18,7 +19,7 @@ export function CopyLinkButton({ outcome, onCopy }: CopyLinkButtonProps) {
         </span>
       )}
       <button type="button" aria-label={label} title={label} onClick={onCopy} className={ICON_BUTTON_CLASS}>
-        <Icon name={outcome === "copied" ? "check" : "link"} />
+        <CardIcon name={outcome === "copied" ? "check" : "link"} className={BUTTON_ICON_CLASS} />
       </button>
     </>
   );

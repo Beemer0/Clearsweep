@@ -7,7 +7,8 @@ import { CardBadges, CardFacts, Indicators, InspectionSteps, SourceList, type Ca
 import { CopyLinkButton } from "./CopyLinkButton";
 import { HazardBanner } from "./HazardBanner";
 import { HazardStrip } from "./HazardStrip";
-import { Icon, ICON_BUTTON_CLASS } from "./icons";
+import { BUTTON_ICON_CLASS, CardIcon } from "./card-icons";
+import { ICON_BUTTON_CLASS } from "./icons";
 import type { CopyOutcome } from "./useLinkCopy";
 
 export type StepDirection = "previous" | "next";
@@ -90,10 +91,10 @@ function CardButtons({ entry, onStep, copyOutcome, onCopyLink }: Pick<SpotCardPr
       {onStep !== undefined && (
         <>
           <button type="button" aria-label="Previous spot" data-step="previous" onClick={() => onStep("previous")} className={ICON_BUTTON_CLASS}>
-            <Icon name="up" />
+            <CardIcon name="up" className={BUTTON_ICON_CLASS} />
           </button>
           <button type="button" aria-label="Next spot" data-step="next" onClick={() => onStep("next")} className={ICON_BUTTON_CLASS}>
-            <Icon name="down" />
+            <CardIcon name="down" className={BUTTON_ICON_CLASS} />
           </button>
         </>
       )}

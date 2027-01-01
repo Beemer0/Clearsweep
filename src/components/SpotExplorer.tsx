@@ -5,6 +5,7 @@ import { POWERTRAIN_NAMES } from "@/lib/labels";
 import type { ResolvedVoid } from "@/lib/resolve";
 import { layOutSpots } from "@/lib/spots";
 import type { BaselineId, BodyType, Powertrain } from "@/schemas/enums";
+import { CardIconSymbols } from "./card-icons";
 import { PrintButton } from "./PrintButton";
 import { SpotCard } from "./SpotCard";
 import { SpotStage } from "./SpotStage";
@@ -59,6 +60,7 @@ export function SpotExplorer({ bodyType, paint, voids, powertrains, title, note 
 
   return (
     <div className="spot-explorer" data-live={isLive ? "" : undefined}>
+      <CardIconSymbols />
       <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1.5">
         <div className="min-w-0 flex-1">{title}</div>
         <PrintButton />
