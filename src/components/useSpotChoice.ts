@@ -42,14 +42,18 @@ function announcement({ entry }: Spot): string {
   return hazard === null ? entry.pin.label : `${entry.pin.label}. ${hazard.text}`;
 }
 
-/** Where the focus goes with a choice: to the same arrow on the new card, or to the card itself. */
-type FocusTarget = StepDirection | "card";
+/** Where the focus goes with a choice: to the same arrow on the new card, to the card itself, or to its name in the list. */
+type FocusTarget = StepDirection | "card" | "name";
 
-function moveFocus(id: string, target: FocusTarget): void {
+const nameOf = (id: string) => document.getElementById(`name-${id}`);
+
+function elementFor(id: string, target: FocusTarget): HTMLElement | null | undefined {
+  if (target === "name") return nameOf(id);
   const card = document.getElementById(id);
-  const element = target === "card" ? card : card?.querySelector<HTMLElement>(`[data-step="${target}"]`);
-  element?.focus({ preventScroll: true });
+  return target === "card" ? card : card?.querySelector<HTMLElement>(`[data-step="${target}"]`);
 }
+
+const moveFocus = (id: string, target: FocusTarget) => elementFor(id, target)?.focus({ preventScroll: true });
 
 /** Closes what was opened, so each spot starts with its short card. */
 function closeDetails(root: HTMLElement | null): void {
@@ -87,7 +91,7 @@ export function useSpotChoice(spots: readonly Spot[], cards: RefObject<HTMLEleme
   useEffect(() => {
     if (focusNext.current === null || selectedId === null) return;
     moveFocus(selectedId, focusNext.current);
-    if (focusNext.current !== "card") document.getElementById(`name-${selectedId}`)?.scrollIntoView?.({ block: "nearest" });
+    if (focusNext.current !== "card") nameOf(selectedId)?.scrollIntoView?.({ block: "nearest" });
     focusNext.current = null;
   }, [selectedId]);
 
@@ -110,12 +114,12 @@ export function useSpotChoice(spots: readonly Spot[], cards: RefObject<HTMLEleme
     show(spot);
   };
 
-  const step = (direction: StepDirection) => {
+  const step = (direction: StepDirection, focus: FocusTarget = direction) => {
     const current = shown.findIndex(({ entry }) => entry.id === selectedId);
     const index = stepIndex(current === -1 ? null : current, shown.length, direction === "next" ? 1 : -1);
     const next = index === null ? undefined : shown[index];
     if (next === undefined) return;
-    focusNext.current = direction;
+    focusNext.current = focus;
     show(next);
   };
 

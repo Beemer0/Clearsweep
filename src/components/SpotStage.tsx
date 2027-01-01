@@ -1,10 +1,11 @@
-import type { MouseEvent } from "react";
+import type { KeyboardEvent, MouseEvent } from "react";
 import { hazardLine, type HazardLine } from "@/lib/hazards";
 import type { Spot, SpotLayout } from "@/lib/spots";
 import { ZONE_IDS, type BaselineId, type BodyType } from "@/schemas/enums";
 import { CarDrawing } from "./CarDrawing";
 import { CardIcon } from "./card-icons";
 import { isKeyboardClick, isPlainClick } from "./plain-click";
+import type { StepDirection } from "./SpotCard";
 
 interface StageProps {
   readonly layout: SpotLayout;
@@ -15,9 +16,23 @@ interface StageProps {
   /** Spots the powertrain choice takes off the screen. Paper keeps them. */
   readonly hiddenIds: ReadonlySet<string>;
   readonly onChoose: (id: string, byKeyboard?: boolean) => void;
+  /** Goes to the spot before or after the chosen one. Absent when there is no other. */
+  readonly onStep: ((direction: StepDirection) => void) | undefined;
 }
 
 const LINE_DOT_RADIUS = 5;
+
+/** The keys that do what the arrows on a card do. */
+const STEP_KEYS: ReadonlyMap<string, StepDirection> = new Map([["[", "previous"], ["]", "next"]]);
+
+/** Listens on the list of names, never on the page: WCAG 2.1.4 allows such keys only where the focus is on what they work. */
+function stepOnKey(event: KeyboardEvent, onStep: (direction: StepDirection) => void): void {
+  const direction = STEP_KEYS.get(event.key);
+  if (direction === undefined || event.metaKey || event.ctrlKey || event.altKey) return;
+  event.preventDefault();
+  // Held down it would rewrite the address many times a second, which Safari stops with an error.
+  if (!event.repeat) onStep(direction);
+}
 
 const hazardOf = ({ entry }: Spot) => hazardLine(entry.safetyHazards, entry.accessLevel);
 const spotArea = ({ boxes }: Spot) => boxes.reduce((sum, { w, h }) => sum + w * h, 0);
@@ -66,7 +81,7 @@ function SpotShape({ spot, hazard, selected, isHidden, onChoose }: { readonly sp
 }
 
 /** The vehicle from above with its spots marked, and their names at both sides. */
-export function SpotStage({ layout: { spots, view }, bodyType, paint, selectedId, hiddenIds, onChoose }: StageProps) {
+export function SpotStage({ layout: { spots, view }, bodyType, paint, selectedId, hiddenIds, onChoose, onStep }: StageProps) {
   const names = (side: Spot["labelSide"]) => (
     // role="list": Safari drops list semantics when list-style is none.
     <ul role="list" data-side={side} className="spot-names">
@@ -80,7 +95,12 @@ export function SpotStage({ layout: { spots, view }, bodyType, paint, selectedId
     </ul>
   );
   return (
-    <nav aria-label="Spots on the drawing" className="spot-stage">
+    <nav
+      aria-label="Spots on the drawing"
+      aria-keyshortcuts={onStep && [...STEP_KEYS.keys()].join(" ")}
+      onKeyDown={onStep && ((event) => stepOnKey(event, onStep))}
+      className="spot-stage"
+    >
       {names("left")}
       <svg viewBox={`${view.x} ${view.y} ${view.w} ${view.h}`} aria-hidden="true" className={`spot-drawing paint-${paint}`}>
         <CarDrawing bodyType={bodyType} />

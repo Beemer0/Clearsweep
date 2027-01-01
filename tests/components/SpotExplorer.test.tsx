@@ -258,6 +258,86 @@ describe("the arrows on a card", () => {
   });
 });
 
+describe("the [ and ] keys", () => {
+  const press = (key: string, options = {}) => fireEvent.keyDown(document.activeElement ?? document.body, { key, ...options });
+
+  it("step back and forward from a name in the list, round the ends, and take the focus to the new name", () => {
+    renderPage();
+    name(/Glove box/).focus();
+    const seen = ["]", "]", "]", "[", "[", "["].map((key) => {
+      press(key);
+      expect(document.activeElement).toHaveAttribute("id", `name-${chosenCards().join()}`);
+      return chosenCards().join();
+    });
+
+    expect(seen).toEqual(["battery", "under-hood-box", "glove-box", "under-hood-box", "battery", "glove-box"]);
+    expect(window.location.hash).toBe("#glove-box");
+    expect(screen.getByRole("status")).toHaveTextContent("Glove box. Airbag here.");
+  });
+
+  // WCAG 2.1.4: a key that types a character may be a shortcut only where the focus is on what it works.
+  it.each([
+    ["nothing has the focus", () => document.body.focus()],
+    ["a button on the card has it", () => within(card("glove-box")).getByRole("button", { name: "Next spot" }).focus()],
+    ["the powertrain choice has it", () => screen.getByRole("button", { name: "Gas" }).focus()],
+  ])("do nothing when %s", (_where, focus) => {
+    renderPage();
+    focus();
+
+    expect(press("]")).toBe(true);
+
+    expect(chosenCards()).toEqual(["glove-box"]);
+  });
+
+  it.each(["metaKey", "ctrlKey", "altKey"])("do nothing with %s held", (modifier) => {
+    renderPage();
+    name(/Glove box/).focus();
+
+    expect(press("]", { [modifier]: true })).toBe(true);
+
+    expect(chosenCards()).toEqual(["glove-box"]);
+  });
+
+  it("do nothing when fewer than two spots are shown", async () => {
+    renderPage(VOIDS.filter(({ id }) => id !== "under-hood-box"));
+    await userEvent.setup().click(screen.getByRole("button", { name: "Gas" }));
+    name(/Glove box/).focus();
+
+    expect(press("]")).toBe(true);
+
+    expect(chosenCards()).toEqual(["glove-box"]);
+  });
+
+  it("go one spot for each press, however long the key is held", () => {
+    renderPage();
+    name(/Glove box/).focus();
+
+    press("]");
+    for (let repeats = 0; repeats < 2; repeats += 1) press("]", { repeat: true });
+
+    expect(chosenCards()).toEqual(["battery"]);
+  });
+
+  it("leave every other key to the browser", () => {
+    renderPage();
+    name(/Glove box/).focus();
+
+    for (const key of ["ArrowUp", "ArrowDown", "Tab", "a"]) expect(press(key), key).toBe(true);
+
+    expect(chosenCards()).toEqual(["glove-box"]);
+  });
+
+  it("are named on the list for a screen reader, when there is somewhere to go", () => {
+    const { unmount } = renderPage();
+    const list = () => screen.getByRole("navigation", { name: "Spots on the drawing" });
+    expect(list()).toHaveAttribute("aria-keyshortcuts", "[ ]");
+    unmount();
+
+    renderPage([model({ id: "only-bin" })]);
+    expect(list()).not.toHaveAttribute("aria-keyshortcuts");
+  });
+});
+
 describe("the Copy link button on a card", () => {
   const PAGE = "/Clearsweep/vehicles/example-make/example-model/2019-2024-gen1/";
   const button = (id: string, label = "Copy link") => within(card(id)).getByRole("button", { name: label });

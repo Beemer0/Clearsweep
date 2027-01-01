@@ -55,6 +55,7 @@ export function SpotExplorer({ bodyType, paint, voids, powertrains, title, note 
   const cards = useRef<HTMLDivElement>(null);
   const { selectedId, powertrain, isLive, announced, shown, choose, step, choosePowertrain } = useSpotChoice(layout.spots, cards);
   const { copyResult, copyLink } = useLinkCopy(selectedId);
+  const canStep = shown.length > 1;
   const shownIds = new Set(shown.map(({ entry }) => entry.id));
   const hiddenIds = new Set(voids.filter(({ id }) => !shownIds.has(id)).map(({ id }) => id));
 
@@ -68,7 +69,15 @@ export function SpotExplorer({ bodyType, paint, voids, powertrains, title, note 
       </div>
       <div className="gap-7 lg:grid lg:grid-cols-[minmax(0,1fr)_23.125rem] print:block">
         <div className="pb-4">
-          <SpotStage layout={layout} bodyType={bodyType} paint={paint} selectedId={selectedId} hiddenIds={hiddenIds} onChoose={choose} />
+          <SpotStage
+            layout={layout}
+            bodyType={bodyType}
+            paint={paint}
+            selectedId={selectedId}
+            hiddenIds={hiddenIds}
+            onChoose={choose}
+            onStep={canStep ? (direction) => step(direction, "name") : undefined}
+          />
           <p className="mt-2 text-center text-[0.8125rem] text-muted">{note}</p>
         </div>
         <div ref={cards} className="spot-cards -mx-3.5 sm:-mx-5 lg:mx-0 lg:mt-5 lg:self-start print:mx-0 print:space-y-4">
@@ -79,7 +88,7 @@ export function SpotExplorer({ bodyType, paint, voids, powertrains, title, note 
               number={number}
               selected={entry.id === selectedId}
               powertrains={powertrains}
-              onStep={shown.length > 1 ? step : undefined}
+              onStep={canStep ? step : undefined}
               copyOutcome={copyResult?.id === entry.id ? copyResult.outcome : null}
               onCopyLink={copyLink}
             />

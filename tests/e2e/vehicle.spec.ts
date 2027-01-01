@@ -44,6 +44,30 @@ test("opens short: every spot named beside the drawing, one card, its details cl
   expect(await wordsIn(page.locator("main"))).toBeLessThanOrEqual(MAX_PAGE_WORDS);
 });
 
+test("[ and ] step through the spots while a name in the list has the focus, and nowhere else", async ({ page }) => {
+  await page.goto(VEHICLE_PATH);
+  await isLive(page);
+  const chosen = () => cards(page).getAttribute("id");
+  const first = (await chosen()) ?? "";
+
+  await page.keyboard.press("]");
+  await cards(page).locator("summary").focus();
+  await page.keyboard.press("]");
+  expect(await chosen()).toBe(first);
+
+  await nameOf(page, first).focus();
+  await page.keyboard.press("]");
+  await expect.poll(chosen).not.toBe(first);
+  const second = (await chosen()) ?? "";
+  await expect(page).toHaveURL(new RegExp(`#${second}$`));
+  await expect(nameOf(page, second)).toBeFocused();
+  await expect(nameOf(page, second)).toBeInViewport();
+
+  await page.keyboard.press("[");
+  await expect.poll(chosen).toBe(first);
+  await expect(nameOf(page, first)).toBeFocused();
+});
+
 test("the drawing and the whole card are on the first screen", async ({ page }) => {
   await page.goto(VEHICLE_PATH);
 
