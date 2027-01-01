@@ -581,9 +581,10 @@
       "brief": "High-voltage battery under the center console. Air vents on its sides and rear.",
       "summary": "On eAssist trucks, GM's 2016–2017 bulletin puts the 86-volt battery pack under the center console. The 2016 and 2018 supplements put its cooling air intake on the sides of the console and the warm air exhaust at the rear.",
       "safetyHazards": [
-        "ev_high_voltage"
+        "ev_high_voltage",
+        "srs_airbag_wiring"
       ],
-      "safetyNote": "GM says not to open, take apart or modify high-voltage components, which carry labels, or their orange cables, and that only a trained technician should inspect or replace the battery. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "GM says not to open, take apart or modify high-voltage components, which carry labels, or their orange cables, and that only a trained technician should inspect or replace the battery. Follow the OEM emergency response guide; if unknown, treat as live. The rescue sheets also draw the airbag control unit just ahead of the battery.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Look at the sides and rear of the center console with a light; do not cover the air intake or exhaust.",
@@ -634,11 +635,27 @@
           "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_MUL_Silverado_Sierra_eAssist_SUP_U_en_US_84085480B_2017OCT26_2P.pdf",
           "reference": "eAssist Overview; High Voltage Safety Information, p. 5; High Voltage Battery, p. 31; High Voltage Devices and Wiring, p. 32",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Chevrolet Silverado eAssist 2016 First Responder Rescue Sheet, 1GC-201604 (V01)",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/RescueSheet-Chevrolet-Silverado_HEV-2016-2018.pdf",
+          "reference": "p. 1 (drawing): battery pack and SRS control unit between the front seats; do not cut orange cables, p. 2",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "GMC Sierra eAssist 2016 First Responder Rescue Sheet, 1GT-201603 (V01)",
+          "publisher": "General Motors LLC (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/GENERAL-MOTORS/RescueSheet-GMC-SierraHEV-2016-2018.pdf",
+          "reference": "p. 1 (drawing): battery pack and SRS control unit between the front seats; do not cut orange cables, p. 2",
+          "accessedDate": "2027-01-01"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     }
   ],
-  "lastReviewed": "2026-12-31"
+  "lastReviewed": "2027-01-01"
 }
