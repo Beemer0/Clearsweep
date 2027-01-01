@@ -1,0 +1,860 @@
+{
+  "schemaVersion": 3,
+  "id": "subaru/ascent/2019-present-my2019",
+  "make": "subaru",
+  "model": "ascent",
+  "generation": {
+    "label": "2019–present",
+    "yearStart": 2019,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Subaru of America, Inc. Presents All-New 2019 Ascent 3-Row SUV",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/1229/1/subaru-america-inc-presents-all-new-2019-ascent",
+      "reference": "Nov. 28, 2017: the all-new 2019 Ascent, a 3-row SUV; all-new 2.4-liter BOXER engine",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Subaru Announces Pricing on 2027 Ascent 3-Row SUV",
+      "publisher": "Subaru of America, Inc. (Subaru Media)",
+      "url": "https://media.subaru.com/pressrelease/2455/1/subaru-announces-pricing-2027-ascent-3-row-suv",
+      "reference": "June 11, 2026: for the new model year the 2027 Ascent adds in-vehicle technologies and a new exterior color; 2.4-liter turbocharged BOXER",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Ascent Owner's Manual (Subaru Canada online edition)",
+      "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+      "url": "https://viewer.joomag.com/subaru-ascent-manuals-2020-ascent-owners-manual/0074804001591646877",
+      "reference": "Cover: Ascent 2020",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Ascent Owner's Manual (Subaru Canada online edition)",
+      "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+      "url": "https://viewer.joomag.com/subaru-ascent-manuals-2023-ascent-owners-manual/0958358001669053861",
+      "reference": "Cover: Ascent 2023",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2025 Ascent Owner's Manual (Subaru Canada online edition)",
+      "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+      "url": "https://viewer.joomag.com/subaru-ascent-manuals-2025-ascent-owners-manual/0302159001730827211",
+      "reference": "Cover: Ascent 2025",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "asc-under-floor-storage",
+      "title": "Under-floor storage compartment",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the floor",
+        "Under-floor storage compartment"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Pull the tab to open the lid. A strap on the seatback holds it up.",
+      "summary": "A storage compartment for small items is under the floor of the cargo area. Its lid opens with a tab, and a strap on the seatback keeps it open.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the tab to open the lid and hold it with the strap on the seatback.",
+        "Light the compartment and look before reaching in.",
+        "Close the lid and check that the floor sits flat."
+      ],
+      "anomalyIndicators": [
+        "Compartment shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2023,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Ascent Owner's Manual (Subaru Canada online edition)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-ascent-manuals-2023-ascent-owners-manual/0958358001669053861",
+        "reference": "6-15. Under-floor storage compartment, p. 320",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2025-ascent-owners-manual/0302159001730827211",
+          "reference": "6-15. Under-floor storage compartment, p. 317",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "asc-jack-tools",
+      "title": "Jack and tools under the cargo floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the cargo floor",
+        "Jack and maintenance tools"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Jack and tools"
+      },
+      "brief": "Under the cargo floor, with the tools that release the spare tire.",
+      "summary": "The 2019 quick guide says the jack and other maintenance tools, which are used to release the spare tire, are stored under the cargo floor. The 2023 and 2025 manuals put the jack and jack handle under the cargo area; the jack is taken out once the storage lid in the cargo area is removed.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the storage lid in the cargo area.",
+        "Light the space and look before reaching in; check the jack, jack handle and tools.",
+        "Look at the floor and walls around them.",
+        "Refit the lid and check that the floor sits flat."
+      ],
+      "normalIndicators": [
+        "Jack, jack handle and wheel nut wrench in place"
+      ],
+      "anomalyIndicators": [
+        "Tools missing with the space filled",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Subaru Ascent Quick Guide (MSA5B1900A)",
+        "publisher": "Subaru of America, Inc.",
+        "url": "https://techinfo.subaru.com/stis/doc/ownerManual/MSA5B1900A_STIS.pdf",
+        "reference": "Location of Spare Tire and Jack, p. 25",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2023-ascent-owners-manual/0958358001669053861",
+          "reference": "9-2. Maintenance tools; 9-3. Spare tire: Jack and jack handle, Removing the spare tire, pp. 446–447",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2025-ascent-owners-manual/0302159001730827211",
+          "reference": "9-2. Maintenance tools; 9-3. Spare tire: Jack and jack handle, Removing the spare tire, pp. 442–443",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "asc-spare-tire-holder",
+      "title": "Spare tire holder under the rear of the vehicle",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Under the rear of the vehicle",
+        "Spare tire holder"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire holder"
+      },
+      "brief": "Under the rear of the vehicle. A hoist lowers and raises the tire.",
+      "summary": "The spare tire is in a holder under the rear of the vehicle, with a hoist that lowers and raises it. The 2023 and 2025 manuals work the hoist from inside, through a cover at the center of the luggage floor, and say the holder carries only the temporary spare or a full-size flat tire.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look at the spare tire and its holder from behind and below with a light and mirror.",
+        "Look at the space between the tire and the body without reaching in.",
+        "Inside, check that the cover at the center of the luggage floor is in place.",
+        "To see above the tire, lower it with the hoist as the owner's manual describes, and keep fingers out of its center hole."
+      ],
+      "normalIndicators": [
+        "Temporary spare tire, or a full-size flat tire, held up by the hoist"
+      ],
+      "anomalyIndicators": [
+        "Objects held between the tire and the body",
+        "Non-factory brackets, straps or containers at the holder"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Subaru Ascent Quick Guide (MSA5B1900A)",
+        "publisher": "Subaru of America, Inc.",
+        "url": "https://techinfo.subaru.com/stis/doc/ownerManual/MSA5B1900A_STIS.pdf",
+        "reference": "Location of Spare Tire and Jack, p. 25",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2023-ascent-owners-manual/0958358001669053861",
+          "reference": "9-3. Spare tire, pp. 447–448",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2025-ascent-owners-manual/0302159001730827211",
+          "reference": "9-3. Spare tire, pp. 443–444",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "asc-center-console",
+      "title": "Center console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Center console box"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Console box"
+      },
+      "brief": "Open the lid. Its top is also the armrest.",
+      "summary": "The center console box provides a storage space, and its top serves as an armrest. The manuals' drawing labels a coin tray and an accessory tray.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the center console box lid.",
+        "Light the box and look before reaching in; lift out any tray and check beneath it.",
+        "Compare the box's depth with the outside of the console."
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2023,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Ascent Owner's Manual (Subaru Canada online edition)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-ascent-manuals-2023-ascent-owners-manual/0958358001669053861",
+        "reference": "Center console box, p. 308",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2025-ascent-owners-manual/0302159001730827211",
+          "reference": "Center console box, p. 305",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "asc-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle. Locked? Use the emergency key.",
+      "summary": "The glove box opens with its handle and locks by turning the key clockwise. The 2023 manual uses the emergency key for this. An airbag tag is attached to the glove box lid.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2025 manual places the front passenger's SRS frontal airbag near the top of the dashboard, and the manuals say not to put objects over the dashboard. Do not pry the dashboard.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock with the emergency key if needed, then pull the handle to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard."
+      ],
+      "normalIndicators": [
+        "Airbag tag attached to the glove box lid (factory)"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2023,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Ascent Owner's Manual (Subaru Canada online edition)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-ascent-manuals-2023-ascent-owners-manual/0958358001669053861",
+        "reference": "Glove box, p. 307; objects over the dashboard, p. 86; airbag tag on the glove box lid, p. 92",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2025-ascent-owners-manual/0302159001730827211",
+          "reference": "Glove box, p. 305; objects over the dashboard, p. 89; airbag locations, p. 94; airbag tag on the glove box lid, p. 96",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "asc-overhead-console",
+      "title": "Overhead console",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead",
+        "Overhead console"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console"
+      },
+      "brief": "Push the lid lightly at its PUSH mark. It opens by itself.",
+      "summary": "The overhead console opens by itself after a light push on its lid at the PUSH mark. The manuals say not to store plastic or other items that heat can damage in it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push up lightly on the lid at the PUSH mark and let it open.",
+        "Light the console and look before reaching in.",
+        "Close the lid again."
+      ],
+      "normalIndicators": [
+        "Lid opens on a light push and closes"
+      ],
+      "anomalyIndicators": [
+        "Console loose in the headliner or cut through behind",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2023,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Ascent Owner's Manual (Subaru Canada online edition)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-ascent-manuals-2023-ascent-owners-manual/0958358001669053861",
+        "reference": "Overhead console, p. 306",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2025-ascent-owners-manual/0302159001730827211",
+          "reference": "Overhead console, p. 304",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "asc-cabin-air-filter",
+      "title": "Cabin air filter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box removed",
+        "Cabin air filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Air filter, glove box"
+      },
+      "brief": "Behind the glove box. Free its stoppers, then pull it down and out.",
+      "summary": "The glove box comes out to reach the cabin air filter: its damper shaft comes off, the stoppers on both sides are pushed in, and it is pulled down and then out horizontally. The filter cover comes off by pinching its two tabs. The manuals say to have the filter checked or replaced by a Subaru dealer.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The 2025 manual places the front passenger's SRS frontal airbag near the top of the dashboard. Do not probe or unplug anything behind the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box and take the damper shaft off it.",
+        "Push in the stoppers on both sides, pull the glove box down, then pull it out horizontally.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "Pinch both tabs and remove the filter cover to see the filter.",
+        "Refit the cover, the glove box and its damper shaft."
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing, loose or tool-marked",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2023,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Ascent Owner's Manual (Subaru Canada online edition)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-ascent-manuals-2023-ascent-owners-manual/0958358001669053861",
+        "reference": "Air filtration system: replacing an air filter, pp. 294–295",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2025-ascent-owners-manual/0302159001730827211",
+          "reference": "Air filtration system: replacing an air filter, pp. 292–293; airbag locations, p. 94",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "asc-driver-knee-airbag-area",
+      "title": "Under the driver's side of the instrument panel (knee airbag)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Driver's side",
+        "Under the steering column"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver knee airbag"
+      },
+      "brief": "Under the steering column, on the driver's side.",
+      "summary": "The driver's SRS knee airbag is under the steering column. The manuals say not to put any objects under the driver's side of the instrument panel. They list a knee airbag for the driver only.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. Do not reach behind, pry or probe the lower panel under the steering column. Follow the OEM emergency response guide; if unknown, treat the airbag as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the driver's side of the instrument panel from the footwell.",
+        "Check for objects placed or fixed under the panel; the manuals say none should be there.",
+        "Compare the lower panel's fit and fasteners with the passenger side."
+      ],
+      "anomalyIndicators": [
+        "Objects, brackets or wiring fixed under the panel",
+        "Lower panel loose, gapped or misaligned"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2020,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Ascent Owner's Manual (Subaru Canada online edition)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-ascent-manuals-2020-ascent-owners-manual/0074804001591646877",
+        "reference": "SRS airbag, p. 82; objects under the driver's side of the instrument panel, p. 85; airbag locations, p. 90",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2023-ascent-owners-manual/0958358001669053861",
+          "reference": "SRS airbag, p. 83; objects under the driver's side of the instrument panel, p. 86; airbag locations, p. 90",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2025-ascent-owners-manual/0302159001730827211",
+          "reference": "SRS airbag, p. 87; objects under the driver's side of the instrument panel, p. 89; airbag locations, p. 94",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "asc-interior-fuse-box",
+      "title": "Interior fuse box under the instrument panel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Driver's side",
+        "Under the panel, behind the fuse box cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Interior fuse box"
+      },
+      "brief": "Under the panel on the driver's side. Pull the cover out.",
+      "summary": "One of the two fuse boxes is under the instrument panel, behind the fuse box cover on the driver's seat side; the cover pulls out. The other, the main fuse box, is in the engine compartment.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The SRS knee airbag is under the steering column, on the same side. Do not pry or probe the lower panel, and leave the fuses in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the area under the instrument panel on the driver's side and find the fuse box cover.",
+        "Pull the cover out and look at the fuses and wiring without moving them.",
+        "Refit the cover and check that it sits flush."
+      ],
+      "normalIndicators": [
+        "Cover in place; no loose wiring around the box"
+      ],
+      "anomalyIndicators": [
+        "Cover missing, loose or with tool marks",
+        "Added or spliced wiring behind the cover"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2023,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Ascent Owner's Manual (Subaru Canada online edition)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-ascent-manuals-2023-ascent-owners-manual/0958358001669053861",
+        "reference": "Fuses, p. 510; knee airbag location, p. 90",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2025-ascent-owners-manual/0302159001730827211",
+          "reference": "Fuses, p. 506; knee airbag location, p. 94",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "asc-front-passenger-seat-underside",
+      "title": "Under the front passenger's seat (nothing should be placed here)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Under the seat"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Under passenger seat"
+      },
+      "brief": "Under the front passenger's seat. The manuals say to place nothing here.",
+      "summary": "The manuals say not to place anything, such as shoes or an umbrella, under the front passenger's seat. An SRS side airbag is in the door side of each front seatback.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Look only. Do not reach under the seat, and do not cut, pry or strike the seat. Follow the OEM emergency response guide; if unknown, treat the airbag as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the area under the front passenger's seat from the footwells and look without reaching in.",
+        "Check for any object under the seat; the manuals say none should be there."
+      ],
+      "normalIndicators": [
+        "Nothing under the seat"
+      ],
+      "anomalyIndicators": [
+        "Objects under the seat",
+        "Wiring under the seat taped, spliced or re-routed"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2023,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Ascent Owner's Manual (Subaru Canada online edition)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-ascent-manuals-2023-ascent-owners-manual/0958358001669053861",
+        "reference": "Front passenger's seat, objects under the seat, p. 93; side airbag location, p. 90",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2025-ascent-owners-manual/0302159001730827211",
+          "reference": "Front passenger's seat, objects under the seat, p. 97; side airbag location, p. 94",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "asc-side-curtain-airbags",
+      "title": "Doors, pillars and roof side: side and curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front seatbacks, door side; roof side on both sides of the cabin"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Side and curtain airbags"
+      },
+      "brief": "In the roof side on both sides, and in the door side of each front seatback.",
+      "summary": "Curtain airbags are in the roof side on both sides of the cabin: the 2020 and 2023 manuals say from the front pillar to behind the rear quarter glass, the 2025 manual to a point over the rear seat. Side airbags are in the door side of each front seatback. The manuals say not to attach accessories to the door trim, the pillars or the assist grips.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Look only. Do not pry pillar trim, door trim, seatbacks or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side and door trim on both sides with a light.",
+        "Check for anything attached to the pillars, assist grips or door trim; the manuals say nothing should be.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "\"SRS AIRBAG\" marks at the top of each center pillar (2020 manual)"
+      ],
+      "anomalyIndicators": [
+        "Objects or accessories attached to pillars, grips or door trim",
+        "Pried, gapped or re-glued trim seams"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2020,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2020 Ascent Owner's Manual (Subaru Canada online edition)",
+        "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+        "url": "https://viewer.joomag.com/subaru-ascent-manuals-2020-ascent-owners-manual/0074804001591646877",
+        "reference": "Curtain airbag, p. 84; accessories, p. 86; airbag locations, p. 90",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2023-ascent-owners-manual/0958358001669053861",
+          "reference": "Curtain airbags on both sides of the cabin, p. 84; accessories, pp. 86–87; airbag locations, p. 90",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2025-ascent-owners-manual/0302159001730827211",
+          "reference": "Curtain airbags on both sides of the cabin, p. 88; accessories, p. 90; airbag locations, p. 94",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "asc-engine-bay-battery",
+      "title": "Battery and main fuse box in the engine compartment",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Engine compartment",
+        "Battery and main fuse box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse box"
+      },
+      "brief": "In the engine compartment. The drawings label both.",
+      "summary": "The engine compartment drawing in the 2019 quick guide labels the battery and the main fuse box, and the 2023 and 2025 manuals label the battery and the fuse box. The main fuse box is one of two in the vehicle.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say batteries give off a gas that is highly flammable and explosive, and never to lean over one. They also say the oil filter becomes very hot when the engine is running.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Let the engine cool, then open the hood.",
+        "Light the battery and the main fuse box; do not lean over the battery.",
+        "Look for added wiring or devices around them without touching the terminals."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring or devices near the battery",
+        "Objects or containers fixed in the engine compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2019,
+          "end": 2025
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2019 Subaru Ascent Quick Guide (MSA5B1900A)",
+        "publisher": "Subaru of America, Inc.",
+        "url": "https://techinfo.subaru.com/stis/doc/ownerManual/MSA5B1900A_STIS.pdf",
+        "reference": "Engine Compartment, p. 28",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2023-ascent-owners-manual/0958358001669053861",
+          "reference": "Engine oil filter, p. 483; Engine compartment overview, p. 485; Battery, p. 509; Fuses, p. 510",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Ascent Owner's Manual (Subaru Canada online edition)",
+          "publisher": "Subaru of America, Inc. (published online by Subaru Canada)",
+          "url": "https://viewer.joomag.com/subaru-ascent-manuals-2025-ascent-owners-manual/0302159001730827211",
+          "reference": "Engine oil filter, p. 479; Engine compartment overview, p. 481; Battery, p. 505; Fuses, p. 506",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

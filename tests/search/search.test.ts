@@ -222,6 +222,8 @@ describe("queries that reach a vehicle page", () => {
     ["2022 kia soul", "vehicle:kia/soul/2020-2025-gen3"],
     ["kia seltos", "vehicle:kia/seltos/2021-2026-my2021"],
     ["2023 seltos", "vehicle:kia/seltos/2021-2026-my2021"],
+    ["subaru ascent", "vehicle:subaru/ascent/2019-present-my2019"],
+    ["2021 ascent", "vehicle:subaru/ascent/2019-present-my2019"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
