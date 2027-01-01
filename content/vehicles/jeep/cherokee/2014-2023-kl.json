@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 3,
+  "id": "jeep/cherokee/2014-2023-kl",
+  "make": "jeep",
+  "model": "cherokee",
+  "generation": {
+    "label": "KL, 2014–2023 (all-new for 2014)",
+    "code": "KL",
+    "yearStart": 2014,
+    "yearEnd": 2023
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Chrysler Group LLC 2013 annual report (Form 10-K)",
+      "publisher": "Chrysler Group LLC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1513153/000119312514086806/d648678d10k.htm",
+      "reference": "In October 2013, began shipping the all-new 2014 Jeep Cherokee",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Collision Service Bulletin 31-001-24: Aluminum Body Panel Corrosion Repair",
+      "publisher": "FCA US LLC",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11005320-0001.pdf",
+      "reference": "Models: 2014–2023 (KL) Jeep Cherokee, p. 1 (the 2024 bulletin keeps 2023 as the last KL year)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Collision Service Bulletin 31-001-23: Aluminum Body Panel Corrosion Repair",
+      "publisher": "FCA US LLC",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10247995-9999.pdf",
+      "reference": "Models: 2014–2023 (KL) Jeep Cherokee, p. 1",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Stellantis 2024 full year results news release",
+      "publisher": "Stellantis N.V.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "reference": "Jeep Cherokee listed among discontinued models",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Stellantis first half 2025 results news release",
+      "publisher": "Stellantis N.V.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000057/stellantisnvh12025pressrel.htm",
+      "reference": "Jeep Cherokee on production hiatus since 2023; it returns as a hybrid",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2014 Cherokee Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Cherokee/265.pdf",
+      "reference": "Cover: 2014 Owner's Manual, Cherokee; 2.4L and 3.2L engines, Fluid Capacities, p. 650",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Cherokee Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Cherokee/P133074_23_KL_OM_EN_USC_DIGITAL.pdf",
+      "reference": "Cover: 2023 Cherokee Owner's Manual; back cover code 23_KL_OM_EN_USC; 2.0L and 2.4L engines, trailer towing weights, p. 116",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "klc-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
+      "brief": "Pull the latch or release handle. Air bags sit above and below it.",
+      "summary": "Glove compartment on the passenger side of the instrument panel. The 2014 manual opens it with a latch, the later ones with a release handle. Air bags are mounted in the panel above it and below it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment, and a passenger knee air bag is mounted below it. The manual says not to drill, cut or tamper with the knee impact bolsters in any way.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the compartment with its latch or release handle.",
+        "Light the compartment and look at its back wall and floor before reaching in.",
+        "Do not pry the instrument panel above or below the compartment: both are air bag areas.",
+        "Close the compartment before the vehicle is driven."
+      ],
+      "normalIndicators": [
+        "Door opens and latches by hand"
+      ],
+      "anomalyIndicators": [
+        "Cut or re-glued compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Cherokee/P133074_23_KL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Storage: Glove Compartment, p. 49; Safety: Front Air Bags, p. 167; Knee Impact Bolsters, Knee Air Bags, p. 172",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Cherokee/265.pdf",
+          "reference": "Storage: Glove Compartment, p. 307; SRS – Air Bags, pp. 66–67",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Cherokee/9115.pdf",
+          "reference": "Storage: Glove Compartment, p. 111; Front Air Bags, p. 216; Supplemental Knee Air Bags, p. 226",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2019/Cherokee/9660.pdf",
+          "reference": "Storage: Glove Compartment, pp. 120–121; Front Air Bags, p. 210; Knee Air Bags, p. 220",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "klc-dash-top-bin",
+      "title": "Storage bin on top of the dash, center",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Top, center of the dash",
+        "Storage bin"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "center",
+        "label": "Dash-top bin"
+      },
+      "brief": "On top of the dash, in the center. On later models, pull the latch toward you.",
+      "summary": "An additional storage bin above the instrument panel in the center of the dash. The 2019 and 2023 manuals describe an instrument panel cubby above the radio (if equipped) whose door pops open when its latch is pulled.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the bin; where it has a door latch, pull the latch toward you.",
+        "Light the bin and look at its floor and walls before reaching in.",
+        "Do not pry the dash around the bin.",
+        "Push the door down until it latches."
+      ],
+      "normalIndicators": [
+        "Door pops open and latches by hand (2019 and 2023 manuals)"
+      ],
+      "anomalyIndicators": [
+        "Floor of the space higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (2019 and 2023 manuals)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Cherokee/P133074_23_KL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Storage: Glove Compartment, p. 49; Instrument Panel Cubby, p. 50",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Cherokee/265.pdf",
+          "reference": "Storage: Glove Compartment, p. 307",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Cherokee/9115.pdf",
+          "reference": "Storage: Glove Compartment, p. 111",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2019/Cherokee/9660.pdf",
+          "reference": "Storage: Glove Compartment, p. 120; Instrument Panel Cubby, p. 122",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "klc-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Lift the latch and the lid. Later models have an upper and a lower space.",
+      "summary": "The center console has a storage area under its lid. The 2019 and 2023 manuals describe an upper and a lower storage area: the top latch opens the upper one and the bottom latch the lower one. The 2014 and 2017 manuals say some vehicles have a wireless charging pad in the upper part.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the latch and open the lid; on later models the top latch opens the upper space.",
+        "On later models lift the bottom latch to open the lower space.",
+        "Light each space and look before reaching in.",
+        "Compare the depth inside with the outside of the console.",
+        "Close the lid before the vehicle is driven."
+      ],
+      "normalIndicators": [
+        "Lid opens and closes on its own latch"
+      ],
+      "anomalyIndicators": [
+        "Floor of the space higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Cherokee/P133074_23_KL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Console Storage Compartment, p. 50",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Cherokee/265.pdf",
+          "reference": "Console Storage Compartment, pp. 307–308",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Cherokee/9115.pdf",
+          "reference": "Console Storage Compartment, pp. 112–113",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2019/Cherokee/9660.pdf",
+          "reference": "Console Storage Compartment, pp. 121–122",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "klc-passenger-seat-cushion-storage",
+      "title": "Storage under the front passenger seat cushion",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Under the seat cushion"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Seat cushion storage"
+      },
+      "brief": "Pull up the seat cushion loop to open it. Push the cushion down to latch it.",
+      "summary": "Some models have a storage compartment under the front passenger seat cushion (Flip 'n Stow). Pulling up the seat cushion loop opens it, and the cushion is pushed down until it latches. It is in the 2014 and 2017 manuals; the 2019 and 2023 manuals do not describe it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "This seat holds parts of the air bag system: the occupant classification sensor is beneath the seat cushion foam and its module is underneath the seat. Do not disturb the seat trim, wiring or modules.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the seat cushion loop upward to open the compartment.",
+        "Light the compartment and look before reaching in.",
+        "Do not pull at the cushion foam, trim or wiring.",
+        "Make sure nothing blocks the latch, then push the cushion down until it latches."
+      ],
+      "normalIndicators": [
+        "Cushion latches to the seat base"
+      ],
+      "anomalyIndicators": [
+        "Cushion that will not latch",
+        "Non-factory wiring, tape or fasteners in the seat base"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2014,
+          "end": 2017
+        },
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Cherokee/9115.pdf",
+        "reference": "Flip 'n Stow Front Passenger Seat Storage, p. 113; Occupant Classification Module And Sensor, p. 219",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Cherokee/265.pdf",
+          "reference": "Flip 'n Stow Front Passenger Seat Storage, pp. 309–310",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "klc-under-passenger-seat-module",
+      "title": "Under the front passenger seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Underneath the seat"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Under passenger seat"
+      },
+      "brief": "Look only: a module of the air bag system is under this seat.",
+      "summary": "The Occupant Classification Module of the air bag system is located underneath the front passenger seat (2017, 2019 and 2023 manuals). The 2014 manual says not to place any objects on the floor under this seat, because they may stop the system from working properly.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The module helps decide how the passenger front air bag inflates. Seat-mounted side air bags are in the outboard side of the front seats. Do not touch modules, connectors or wiring under the seat.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the floor under the front passenger seat from the front and the rear footwell and look only.",
+        "Note any object, wiring or fastener that looks non-factory.",
+        "Do not reach in, pry or loosen anything under the seat."
+      ],
+      "anomalyIndicators": [
+        "Objects lodged under the front passenger seat",
+        "Non-factory wiring or tape around the seat base"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Cherokee/P133074_23_KL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Occupant Classification Module And Sensor, p. 169; Supplemental Side Air Bags, p. 172",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Cherokee/265.pdf",
+          "reference": "Occupant Classification System, p. 81",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Cherokee/9115.pdf",
+          "reference": "Occupant Classification Module And Sensor, p. 219",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2019/Cherokee/9660.pdf",
+          "reference": "Occupant Classification Module And Sensor, p. 213; Supplemental Side Air Bags, p. 220",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "klc-rear-side-bins",
+      "title": "Rear storage bins beside the load floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Both sides of the load floor",
+        "Rear storage bins"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "both",
+        "label": "Rear side bins"
+      },
+      "brief": "At the rear, on both sides of the load floor.",
+      "summary": "Storage bins at the rear of the vehicle, on the sides of the load floor.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light each bin and look before reaching in.",
+        "Compare the depth of the two bins.",
+        "Look at the cargo trim around each bin; do not pry it."
+      ],
+      "anomalyIndicators": [
+        "Floor of the space higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Cherokee/P133074_23_KL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Cargo Area Features: Rear Storage Bins, p. 60",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Cherokee/265.pdf",
+          "reference": "Cargo Area Features: Rear Storage Bins, p. 314",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Cherokee/9115.pdf",
+          "reference": "Cargo Area Features: Rear Storage Bins, p. 104",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2019/Cherokee/9660.pdf",
+          "reference": "Cargo Area Features: Rear Storage Bins, p. 114",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "klc-cargo-underfloor",
+      "title": "Under the load floor: spare tire, jack or tire kit",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear cargo area",
+        "Behind the rear seat",
+        "Underneath the load floor"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Lift the load floor handle. A hook on the floor holds it up on later models.",
+      "summary": "The jack, tools, wheel chocks and spare tire are stowed under the load floor behind the rear seat; a fastener secures the jack and spare. Models with a tire service kit keep it in the same place. From 2017 the manuals describe a hook on the back of the load floor that holds it up.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and lift the load floor by its handle.",
+        "If the floor has a hook on its back side, place it over the top body flange to hold the floor up.",
+        "Light the whole space and look before reaching in.",
+        "Check the spare tire, jack, chocks or tire kit, and look around and beneath them.",
+        "Refit everything and check that the load floor sits flat."
+      ],
+      "normalIndicators": [
+        "Spare tire, jack and chocks, or the tire kit, in place"
+      ],
+      "anomalyIndicators": [
+        "Load floor sitting higher than normal",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Cherokee/P133074_23_KL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Jack Location/Spare Tire Stowage, p. 192; Tire Service Kit Storage, p. 196",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Cherokee/265.pdf",
+          "reference": "TIREFIT Storage, p. 555; Jack Location/Spare Tire Stowage, pp. 565–566",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Cherokee/9115.pdf",
+          "reference": "Jack Location/Spare Tire Stowage, pp. 408–409",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2019/Cherokee/9660.pdf",
+          "reference": "Jack Location/Spare Tire Stowage, p. 412; Tire Service Kit Storage, p. 421",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "klc-engine-bay-battery",
+      "title": "Battery behind the left headlight (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Front, behind the left headlight",
+        "Battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "driver",
+        "label": "12V battery"
+      },
+      "brief": "At the front of the engine compartment, behind the left headlight.",
+      "summary": "The battery is in the front of the engine compartment, behind the left headlight assembly.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals warn that hot engine coolant or steam can burn badly, that the radiator cooling fan can start whenever the ignition is on, and that batteries contain sulfuric acid and generate explosive hydrogen gas. Look only: do not touch the battery posts or cables.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the engine cool and the ignition off, open the hood and find the battery behind the left headlight.",
+        "Light the area around the battery and look only.",
+        "Note any wiring, objects or fasteners that do not look factory."
+      ],
+      "normalIndicators": [
+        "Protective cap over the positive battery post (2014 and 2017 manuals)"
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring at the battery",
+        "Objects packed around the battery"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Cherokee Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2023/Cherokee/P133074_23_KL_OM_EN_USC_DIGITAL.pdf",
+        "reference": "Jump Starting: Preparations For Jump Start, pp. 200–201; hot coolant warning, p. 203",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2014/Cherokee/265.pdf",
+          "reference": "Preparations For Jump-Start, pp. 577–578; hot coolant warning, p. 552",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2017/Cherokee/9115.pdf",
+          "reference": "Preparations For Jump Start, p. 425",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Cherokee Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2019/Cherokee/9660.pdf",
+          "reference": "Preparations For Jump Start, p. 437",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

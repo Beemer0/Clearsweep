@@ -672,8 +672,8 @@ describe("vehicle profiles", () => {
   it("resolves Grand Cherokee years to the WK or the fifth generation and keeps the Cherokee apart", () => {
     expect(topId("jeep grand cherokee")).toBe(GRAND_CHEROKEE_GEN5);
     expect(topId("2023 grand cherokee 4xe")).toBe(GRAND_CHEROKEE_GEN5);
-    expect(topId("jeep cherokee")).toBe("model:jeep/cherokee");
-    expect(catalog.search("2019 jeep cherokee").hits[0]?.yearNote).toBe("No page yet.");
+    expect(topId("jeep cherokee")).toBe("vehicle:jeep/cherokee/2014-2023-kl");
+    expect(topId("2019 jeep cherokee")).toBe("vehicle:jeep/cherokee/2014-2023-kl");
     expect(topId("2020 grand cherokee")).toBe(GRAND_CHEROKEE_WK);
     const earlier = catalog.search("2010 grand cherokee");
     expect(earlier.hits[0]?.doc.id).toBe("model:jeep/grand-cherokee");
