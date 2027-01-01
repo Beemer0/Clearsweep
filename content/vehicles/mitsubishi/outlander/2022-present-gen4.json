@@ -707,6 +707,141 @@
       "lastVerified": "2026-12-29"
     },
     {
+      "id": "outl-phev-drive-battery",
+      "title": "PHEV drive battery under the floor (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the floor",
+        "Drive battery in a metal case"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "In a metal case under the floor.",
+      "summary": "Mitsubishi's emergency response guide says the lithium-ion drive battery is housed in a metal case placed under the floor. Its drawing shows orange high-voltage cables leaving the battery toward the front and the rear of the vehicle.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The emergency response guide says to always assume the high-voltage battery and its components are energized and fully charged. High-voltage cables are orange. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the underbody of every Outlander PHEV as high voltage.",
+        "Look at the battery case from the side with a light; do not touch the case, covers or orange cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Battery case and orange cables undamaged"
+      ],
+      "anomalyIndicators": [
+        "Battery case dented, opened or with tool marks",
+        "Orange cables cut, re-routed or spliced"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2023,
+          "end": 2026
+        },
+        "trimNote": "Outlander PHEV"
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide for Vehicle Outlander for PHEV",
+        "publisher": "Mitsubishi Motors Corporation",
+        "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/images/pages/pdfs/first-responder-guides/2023-2025-PHEV_Emergency-Response-Guide-EN.pdf",
+        "reference": "Listed for 2023-2026; High voltage wiring cable location (drawing), p. 6; cable color, p. 12; warning, p. 24; drive battery, p. 42",
+        "accessedDate": "2026-12-31"
+      },
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "outl-phev-second-seat-service-plug",
+      "title": "PHEV service plug cover at the second seat (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Second seat, low at the center",
+        "Service lid cover over the service plug"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "center",
+        "label": "Service plug cover"
+      },
+      "brief": "Low at the center of the second seat, behind a service lid cover.",
+      "summary": "Mitsubishi's emergency response guide says the high-voltage service plug is installed low at the middle of the second seat, behind a service lid and its cover. The owner's manuals describe the service plug as under the floor.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The owner's manuals say never to touch the service plug. The emergency response guide says to always assume the high-voltage battery and its components are energized and fully charged. High-voltage cables are orange. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the lower middle of the second seat and look only.",
+        "Check that the service lid cover is in place and undamaged; leave it closed.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Service lid cover in place and undamaged"
+      ],
+      "anomalyIndicators": [
+        "Service lid cover missing, loose or with tool marks",
+        "Non-factory fasteners or wiring at the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
+        "years": {
+          "start": 2023,
+          "end": 2026
+        },
+        "trimNote": "Outlander PHEV"
+      },
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Emergency Response Guide for Vehicle Outlander for PHEV",
+        "publisher": "Mitsubishi Motors Corporation",
+        "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/images/pages/pdfs/first-responder-guides/2023-2025-PHEV_Emergency-Response-Guide-EN.pdf",
+        "reference": "Listed for 2023-2026; service lid cover at the second seat, p. 18; cable color, p. 12; warning, p. 24; Service plug, p. 43",
+        "accessedDate": "2026-12-31"
+      },
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31",
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2023-2025 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/23_Outlander_PHEV_English.pdf",
+          "reference": "Inspection and maintenance, p. 1-9; high-voltage components, p. 1-10",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Outlander PHEV Owner's Manual",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
+          "reference": "Inspection and maintenance, p. 2-8; high-voltage components, p. 2-9",
+          "accessedDate": "2026-12-29"
+        }
+      ]
+    },
+    {
       "id": "outl-phev-service-plug",
       "title": "PHEV service plug and orange cables under the floor (look only)",
       "zone": "undercarriage_bumpers",
@@ -722,7 +857,7 @@
         "label": "High-voltage service plug"
       },
       "brief": "Under the floor. High-voltage cables are orange.",
-      "summary": "The PHEV manuals place the high-voltage service plug under the floor and say never to touch it. High-voltage cables are orange. The component list includes a drive battery and a rear motor, but only a drawing shows where they are.",
+      "summary": "The PHEV manuals place the high-voltage service plug under the floor and say never to touch it. Mitsubishi's emergency response guide places it low at the middle of the second seat, and the drive battery in a metal case under the floor. High-voltage cables are orange. The guide's drawing shows them running from the battery to the front and the rear.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
@@ -771,9 +906,17 @@
           "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
           "reference": "Inspection and maintenance, p. 2-8; high-voltage components, p. 2-9",
           "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide for Vehicle Outlander for PHEV",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/images/pages/pdfs/first-responder-guides/2023-2025-PHEV_Emergency-Response-Guide-EN.pdf",
+          "reference": "Listed for 2023-2026; high voltage wiring cable location (drawing), p. 6; High voltage component location and drive battery, p. 42; Service plug, p. 43",
+          "accessedDate": "2026-12-31"
         }
       ],
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2026-12-31"
     },
     {
       "id": "outl-phev-cargo-cover",
@@ -791,7 +934,7 @@
         "label": "High-voltage cover"
       },
       "brief": "Vehicle parts behind this cover carry a risk of electric shock.",
-      "summary": "The PHEV manuals say not to remove the cover inside the luggage compartment or touch the vehicle parts behind it, because of the risk of electric shock. They do not say where in the compartment the cover is.",
+      "summary": "The PHEV manuals say not to remove the cover inside the luggage compartment or touch the vehicle parts behind it, because of the risk of electric shock. They do not say where in the compartment the cover is. The drawing in Mitsubishi's emergency response guide shows the on-board charger/DC-DC converter and a junction box at the rear of the vehicle, without naming the cover.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
@@ -839,9 +982,17 @@
           "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
           "reference": "High-voltage components, p. 2-9",
           "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide for Vehicle Outlander for PHEV",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/images/pages/pdfs/first-responder-guides/2023-2025-PHEV_Emergency-Response-Guide-EN.pdf",
+          "reference": "Listed for 2023-2026; High voltage component location (drawing: on board charger/DC-DC converter, junction box), p. 42",
+          "accessedDate": "2026-12-31"
         }
       ],
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2026-12-31"
     },
     {
       "id": "outl-phev-engine-bay",
@@ -858,7 +1009,7 @@
         "label": "Engine bay high voltage"
       },
       "brief": "A buzzer with the hood open means high-voltage parts are running.",
-      "summary": "On the PHEV, a buzzer when the hood is opened means a high-voltage component is running and it is dangerous to put a hand in the engine compartment. High-voltage cables are orange.",
+      "summary": "On the PHEV, a buzzer when the hood is opened means a high-voltage component is running and it is dangerous to put a hand in the engine compartment. High-voltage cables are orange. Mitsubishi's emergency response guide places the power drive unit (PDU) cover there, and its drawings show the PDU, front motor and generator at the front.",
       "safetyHazards": [
         "ev_high_voltage",
         "hot_components"
@@ -907,9 +1058,17 @@
           "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/en/manuals/outlander-phev/26_Outlander_PHEV_T00UMW793P-A_English.pdf",
           "reference": "Inspection and maintenance, p. 2-8; high-voltage components, p. 2-9",
           "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Guide for Vehicle Outlander for PHEV",
+          "publisher": "Mitsubishi Motors Corporation",
+          "url": "https://www.mitsubishi-motors.ca/content/dam/mitsubishi-motors-ca/images/pages/pdfs/first-responder-guides/2023-2025-PHEV_Emergency-Response-Guide-EN.pdf",
+          "reference": "Listed for 2023-2026; PDU cover in the engine compartment, p. 5; High voltage wiring cable location (drawing), p. 6; High voltage component location (drawing), p. 42",
+          "accessedDate": "2026-12-31"
         }
       ],
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2026-12-31"
     },
     {
       "id": "outl-phev-charging-cable-bag",
@@ -978,5 +1137,5 @@
       "lastVerified": "2026-12-29"
     }
   ],
-  "lastReviewed": "2026-12-29"
+  "lastReviewed": "2026-12-31"
 }
