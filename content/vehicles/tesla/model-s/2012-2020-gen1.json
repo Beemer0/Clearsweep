@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 3,
+  "make": "tesla",
+  "powertrains": [
+    "EV"
+  ],
+  "lastReviewed": "2026-12-31",
+  "id": "tesla/model-s/2012-2020-gen1",
+  "model": "model-s",
+  "generation": {
+    "label": "2012–2020 Model S (before the Model S 2021+)",
+    "yearStart": 2012,
+    "yearEnd": 2020
+  },
+  "bodyType": "sedan",
+  "identitySources": [
+    {
+      "type": "oem_service_manual",
+      "title": "2012-2020 Model S Service Manual: Vehicle Identification Number (VIN)",
+      "publisher": "Tesla, Inc.",
+      "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-BED77626-E575-4DB7-8C1F-CFA600EAA082.html",
+      "reference": "Manual title: '2012-2020 Model S Service Manual'; VIN Decoders, model year digit: 2012 through 2020 (the same table also lists 2021)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "2012-2020 Model S Service Manual: Underhood Storage Unit (Remove and Install)",
+      "publisher": "Tesla, Inc.",
+      "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-BC90C906-3FC4-4373-8AE9-6C95059FC616.html",
+      "reference": "1st and 2nd Generation procedures, split at April 10, 2016, inside one 2012-2020 manual",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Tech Note TN-21-16-001 R3: Inspect the Model S and Model X (2021+) HV Battery for Underside Damage",
+      "publisher": "Tesla, Inc.",
+      "url": "https://service.tesla.com/docs/ServiceBulletins/External/TN/TN-21-16-001_Inspect_MSP2_and_MXP2_HV_Battery_for_Underside_Damage_R3.pdf",
+      "reference": "Note, page 1: applies to 2021+ Model S and Model X only; pre-2021 vehicles have another note",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "Model S Owners Manual, © 2012-2024 Tesla (NHTSA copy MC-10251047)",
+      "publisher": "Tesla, Inc.",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251047-9999.pdf",
+      "reference": "Vehicle Identification Number p. 261: 'vehicles manufactured before August 2015'; copyright 2012-2024. No model-year range on its cover",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "ms1-front-trunk",
+      "title": "Front trunk (underhood storage unit)",
+      "zone": "engine_bay_firewall",
+      "category": "oem_storage",
+      "locationPath": [
+        "Front of vehicle",
+        "Under the hood",
+        "Front trunk"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Front trunk"
+      },
+      "brief": "Under the hood, which opens from the touchscreen or the key fob.",
+      "summary": "Storage space under the hood. It opens from the touchscreen (Controls, then Front Trunk), with a double-click on the key fob or from the mobile app, and has an illuminated release button inside. Tesla's service manual calls the tub the underhood storage unit. On rear-wheel-drive cars built through April 10, 2016 it also lists an extension box, screwed to that unit under the storage carpet.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Tesla's list of high-voltage components includes an air conditioning compressor and, on All-Wheel Drive cars, a front motor. High-voltage cables are typically orange: treat every one as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the vehicle in Park and no one near the hood, open the front trunk from the touchscreen or key fob and raise the hood.",
+        "Light the whole compartment and look before reaching in.",
+        "Check that the storage unit and the panels around it are seated. Leave them in place.",
+        "Close the hood and check that it is latched."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Extension box: rear-wheel-drive cars built through April 10, 2016"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model S Owners Manual, © 2012-2024 Tesla (NHTSA copy MC-10251047)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251047-9999.pdf",
+        "reference": "Front Trunk: Opening p. 40; Interior Emergency Release p. 42; High Voltage Components pp. 217-218",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2012-2020 Model S Service Manual: Underhood Storage Unit (Remove and Install)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-BC90C906-3FC4-4373-8AE9-6C95059FC616.html",
+          "reference": "1st Generation RWD: Removal",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "2012-2020 Model S Service Manual: Underhood Storage Extension Box (Remove and Install)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-1A3281E0-2B59-4890-948D-9B44B48D3A3C.html",
+          "reference": "Removal",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ms1-low-voltage-battery",
+      "title": "12 V battery under the hood",
+      "zone": "engine_bay_firewall",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Under the hood",
+        "Behind the maintenance panel",
+        "12 V battery"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "12 V battery"
+      },
+      "brief": "Under the hood. The way to it depends on the build date.",
+      "summary": "A 12 V AGM battery is under the hood. The owner's manual takes off a maintenance panel to get to the jump posts. The service manual has three layouts: rear-wheel-drive cars and Dual Motor cars built through April 10, 2016, and all cars built after that date, where the underhood storage unit comes out before the battery. It opens the front trunk first for work on the battery and the first responder loop.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Tesla: the high-voltage system can be energized any time the 12 V battery and first responder loop are connected. Do not touch or cut the loop, the battery or any cable. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the front trunk (see the front trunk card).",
+        "Find the maintenance panel and check that it is seated.",
+        "Look around its edges with a light. Leave the panel, battery, loop and wiring alone."
+      ],
+      "anomalyIndicators": [
+        "Panel loose or with missing clips",
+        "Cut, spliced or re-routed wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "2012-2020 Model S Service Manual: Battery - Auxiliary - 12V (Remove and Replace)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-90D436B7-2591-4F02-8471-778928E71F30.html",
+        "reference": "1st Generation RWD; 1st Generation Dual Motor; 2nd Generation: Removal",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2012-2020 Model S Service Manual: Disconnect 12V Power",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-B4F072DA-3583-4456-BD00-07107B151FAD.html",
+          "reference": "1st Generation RWD: opening steps; location of the work only",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "2012-2020 Model S Service Manual: Electrical Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-9B893EF3-E076-4821-8890-60ECEEA88D14.html",
+          "reference": "Voltages; 12V battery",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model S Owners Manual, © 2012-2024 Tesla (NHTSA copy MC-10251047)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251047-9999.pdf",
+          "reference": "Jump Starting p. 294",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ms1-glovebox",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Press the switch on the side of the touchscreen.",
+      "summary": "The glove box is on the right (passenger) side of the instrument panel. A switch on the side of the touchscreen opens it, and it locks when the car is locked from outside. The service manual takes off the right lower instrument panel and a clipped lower panel to get behind it; three wiring connectors go to its back.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Tesla lists a passenger knee airbag and a passenger front airbag, and places the passenger's and knee airbags in the dash. Leave the panels around the glove box in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box with the switch on the side of the touchscreen.",
+        "Light the interior and look before reaching in; check the back wall and the wiring.",
+        "Leave the instrument panel and footwell trim around it closed.",
+        "Close the glove box until it latches."
+      ],
+      "anomalyIndicators": [
+        "Liner or back wall not seated",
+        "Non-factory screws, tape or wiring"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model S Owners Manual, © 2012-2024 Tesla (NHTSA copy MC-10251047)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251047-9999.pdf",
+        "reference": "Glovebox p. 43; Location of Airbags p. 73",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2012-2020 Model S Service Manual: Glove Box (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-379D715E-94E2-4F2C-8C6E-34AA71A50077.html",
+          "reference": "Removal: RH lower instrument panel",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "2012-2020 Model S Service Manual: Air Bag and Supplementary Restraint System (SRS) Precautions",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-45D22638-4E17-4E53-8ADD-FB532370CC95.html",
+          "reference": "Components located near the SRS: Dash",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ms1-center-console",
+      "title": "Center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "The armrest slides back to show a front cup holder.",
+      "summary": "The armrest slides back to show a front cup holder. Rear cup holders, if fitted, are behind a face plate at the back of the console. The service manual also lists a cubby under the screen, a storage center compartment with a clipped closing panel, and a drop-in console assembly on cars that have one.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Slide the armrest back and light the space before reaching in.",
+        "Look into the cubby under the screen.",
+        "If fitted, press the face plate at the back of the console and look behind it.",
+        "Leave the console, its side panels and the closing panel in place."
+      ],
+      "anomalyIndicators": [
+        "Console floor higher than expected",
+        "Loose, re-glued or screwed-down panels"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Rear cup holders and the drop-in console assembly only where fitted"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model S Owners Manual, © 2012-2024 Tesla (NHTSA copy MC-10251047)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251047-9999.pdf",
+        "reference": "Cup Holders p. 44",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2012-2020 Model S Service Manual: Center Console Assembly (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-451F1992-BA0B-4BA2-A51C-40F0870B8F3F.html",
+          "reference": "Removal",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_service_manual",
+          "title": "2012-2020 Model S Service Manual: Assembly - Bin - Storage Center Compartment (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-E9B9F5E0-E5B8-42DB-8130-23164D919EDB.html",
+          "reference": "Removal",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ms1-rear-trunk-lower",
+      "title": "Rear trunk lower compartment",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear trunk",
+        "Load floor",
+        "Lower compartment"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Lower trunk compartment"
+      },
+      "brief": "Under the trunk's load floor, which comes out by its handle.",
+      "summary": "The owner's manual splits the rear trunk into an upper and a lower compartment and puts heavy cargo in the lower one. The load floor has a handle and comes out. On cars with Tesla's optional built-in rear facing child seats, the seats fold into the trunk floor, under a cover with a pull strap.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the vehicle in Park, open the trunk from the touchscreen, the key fob or the switch under its exterior handle.",
+        "Pull up the strap at the rear of the cargo cover and fold the cover forward.",
+        "Take out the load floor by its handle, light the compartment and look before reaching in.",
+        "Refit the load floor and the cargo cover."
+      ],
+      "anomalyIndicators": [
+        "Compartment floor higher or shallower than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Built-in rear facing child seats are optional"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model S Owners Manual, © 2012-2024 Tesla (NHTSA copy MC-10251047)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251047-9999.pdf",
+        "reference": "Rear Trunk: Opening p. 36; Accessing the Cargo Area, Load Limits p. 38; Tesla Built-In Rear Facing Child Seats pp. 65, 68",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2012-2020 Model S Service Manual: Trim - Rear Trunk - Floor (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-80B3CA29-CCB5-49B9-8108-979A3AACA9CF.html",
+          "reference": "Removal",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ms1-rear-seat-hv",
+      "title": "High-voltage parts under the rear seat",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Second-row seat",
+        "Under the seat cushion and frame"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "both",
+        "label": "High-voltage parts"
+      },
+      "brief": "High-voltage junction box and chargers, below the second-row seat.",
+      "summary": "The service manual lifts the second-row seat cushion and its frame to get to a high-voltage junction box and the onboard chargers. It names the master charger on the right (RH) and the slave charger, optional equipment, on the left (LH).",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "High-voltage junction box, chargers and cables are here. Do not lift the seat cushion or touch anything below it; treat every orange cable as live. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the seat cushion and the trim around it from above, with a light.",
+        "Check that the cushion sits flush on both sides.",
+        "Leave the cushion and seat frame in place."
+      ],
+      "anomalyIndicators": [
+        "Seat cushion not seated or sitting high",
+        "Fresh adhesive, tape or non-factory wiring at the seat's edge"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Described for cars with second-generation chargers; the left charger is optional"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "2012-2020 Model S Service Manual: Master Charger - RH - 2nd Generation (Remove and Replace)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-53A07C91-FEF0-4888-9478-4D5BD66847AF.html",
+        "reference": "Procedure: 2nd row seat cushion, seat frame, HVJB cover",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2012-2020 Model S Service Manual: Slave Charger - LH - 2nd Generation (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-A120F08D-D7D9-404B-BE5C-69A3DBDC18A7.html",
+          "reference": "Removal: optional equipment; 2nd row seat frame; HVJB",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model S Owners Manual, © 2012-2024 Tesla (NHTSA copy MC-10251047)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251047-9999.pdf",
+          "reference": "High Voltage Components pp. 217-218",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ms1-headliner-edges",
+      "title": "Headliner edges (curtain airbags)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Edge of the headliner",
+        "Side of the vehicle, both sides"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Curtain airbags"
+      },
+      "brief": "Along the headliner edges. Airbags sit behind them: look, do not touch.",
+      "summary": "Curtain airbags are on both sides of the car, behind the edge of the headliner. The service manual lowers the headlining trim to get to one, which is fixed to the cantrail.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Tesla warns not to attach or place objects on the headliner at the side of the vehicle. Curtain airbags are behind it: do not lift the headliner or open trim. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner's edges with a light, front to rear.",
+        "Compare the left and right sides for gaps, sagging or loose trim.",
+        "Leave the headliner and the pillar trim closed."
+      ],
+      "anomalyIndicators": [
+        "Headliner edge loose, sagging or re-glued",
+        "Non-factory fasteners in the trim"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Model S Owners Manual, © 2012-2024 Tesla (NHTSA copy MC-10251047)",
+        "publisher": "Tesla, Inc.",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251047-9999.pdf",
+        "reference": "Location of Airbags p. 73; Types of Airbags: curtain airbags on both sides p. 74; airbag warnings p. 79",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2012-2020 Model S Service Manual: Curtain Air Bag - Driver's (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-8BA888B0-82CD-427E-8A32-342AB6AE269D.html",
+          "reference": "Removal",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ms1-underbody-hv-battery",
+      "title": "Underbody high-voltage battery pack",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Below the cabin",
+        "High-voltage battery pack"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "On the underside of the car, below the cabin.",
+      "summary": "The high-voltage battery is on the underside of the car, below the cabin. The service manual takes it out onto a table placed beneath the vehicle and describes the car's high-voltage circuits as 400 V. Tesla says high-voltage cables are typically orange.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "Tesla: never cut into the battery enclosure, do not drill down from inside the vehicle near it, and do not lift from under the battery or side rails. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from the ground with a light and mirror.",
+        "Look along the pack's underside for damage, leaks or attached items, without touching it.",
+        "Leave the pack, its covers and all orange cables alone.",
+        "If you see damage, a leak or smoke, stop and keep clear."
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or attached items",
+        "Missing or non-factory fasteners in the covers",
+        "Leak or pack damage: keep clear"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_service_manual",
+        "title": "2012-2020 Model S Service Manual: Electrical Precautions",
+        "publisher": "Tesla, Inc.",
+        "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-9B893EF3-E076-4821-8890-60ECEEA88D14.html",
+        "reference": "Voltages; HV Battery",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_service_manual",
+          "title": "2012-2020 Model S Service Manual: HV Battery (RWD/AWD) (Remove and Replace)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://service.tesla.com/docs/ModelS/ServiceManual/en-us/GUID-44C7D42A-95BA-407E-B1BF-16EDFD3A50DA.html",
+          "reference": "Battery table position only",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Model S Owners Manual, © 2012-2024 Tesla (NHTSA copy MC-10251047)",
+          "publisher": "Tesla, Inc.",
+          "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-10251047-9999.pdf",
+          "reference": "High Voltage Components pp. 217-218; Jacking and Lifting pp. 258-259",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ]
+}

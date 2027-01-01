@@ -178,7 +178,7 @@ describe("alias search", () => {
     ["gx550", LEXUS_GX_2024],
     ["promaster van", PROMASTER],
     ["model3", MODEL_3_2024],
-    ["models", "model:tesla/model-s"],
+    ["models", "vehicle:tesla/model-s/2021-2026-2021-plus"],
     ["modelx", "model:tesla/model-x"],
     ["modely", MODEL_Y_2025],
     ["escalade esv", ESCALADE_GEN5],
@@ -196,6 +196,8 @@ describe("queries that reach a vehicle page", () => {
     ["2019 escape", "vehicle:ford/escape/2013-2019-tm2"],
     ["fusion", "vehicle:ford/fusion/2013-2020-cc7"],
     ["2018 ford fusion hybrid", "vehicle:ford/fusion/2013-2020-cc7"],
+    ["tesla model s", "vehicle:tesla/model-s/2021-2026-2021-plus"],
+    ["2016 model s", "vehicle:tesla/model-s/2012-2020-gen1"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
@@ -206,7 +208,6 @@ describe("everyday queries", () => {
     ["2019 elantra", "model:hyundai/elantra", "sedan"],
     ["promaster city", "model:ram/promaster-city", "cargo_van"],
     ["jeep compass", "model:jeep/compass", "suv"],
-    ["tesla model s", "model:tesla/model-s", "sedan"],
     // Discontinued models still common on the road.
     ["impala", "model:chevrolet/impala", "sedan"],
     ["challenger", "model:dodge/challenger", "sedan"],
