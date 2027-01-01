@@ -211,6 +211,8 @@ describe("queries that reach a vehicle page", () => {
     ["2018 chrysler 300", "vehicle:chrysler/300/2011-2023-lx"],
     ["chrysler voyager", "vehicle:chrysler/voyager/2020-2026-ru"],
     ["2022 voyager", "vehicle:chrysler/voyager/2020-2026-ru"],
+    ["journey", "vehicle:dodge/journey/2009-2020-jc"],
+    ["2015 dodge journey", "vehicle:dodge/journey/2009-2020-jc"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
@@ -222,7 +224,6 @@ describe("everyday queries", () => {
     ["promaster city", "model:ram/promaster-city", "cargo_van"],
     // Discontinued models still common on the road.
     ["impala", "model:chevrolet/impala", "sedan"],
-    ["journey", "model:dodge/journey", "suv"],
     ["crown vic", "model:ford/crown-victoria", "sedan"],
     ["ford focus", "model:ford/focus", "sedan"],
     ["ford taurus", "model:ford/taurus", "sedan"],
@@ -279,7 +280,7 @@ describe("multi-word queries match every word", () => {
   it.each([
     ["2016 dodge challenger", "vehicle:dodge/challenger/2008-2023-lc-la"],
     ["dodge challenger", "vehicle:dodge/challenger/2008-2023-lc-la"],
-    ["dodge journey", "model:dodge/journey"],
+    ["dodge journey", "vehicle:dodge/journey/2009-2020-jc"],
   ])("%j → %s, without the Grand Caravan profile of the same make", (query, id) => {
     const response = catalog.search(query);
 

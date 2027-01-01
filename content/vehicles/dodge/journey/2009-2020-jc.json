@@ -1,0 +1,759 @@
+{
+  "schemaVersion": 3,
+  "id": "dodge/journey/2009-2020-jc",
+  "make": "dodge",
+  "model": "journey",
+  "generation": {
+    "label": "JC, 2009–2020",
+    "code": "JC",
+    "yearStart": 2009,
+    "yearEnd": 2020
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_owners_manual",
+      "title": "2001–2013 SUV Child Passenger Safety Supplement",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2007/Nitro/1534.pdf",
+      "reference": "Dodge Journey, 2009–2013, p. 33",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Collision Service Bulletin 31-001-23: Aluminum Body Panel Corrosion Repair",
+      "publisher": "FCA US LLC",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10247995-9999.pdf",
+      "reference": "Models: 2013–2020 (JC) Dodge Journey, p. 1",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2010 Journey User Guide",
+      "publisher": "Chrysler Group LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2010/Journey/910.pdf",
+      "reference": "Cover: 2010; back cover code 10JC49-926-AA; 2.4L and 3.5L engines, Trailer Towing Weights, p. 49",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 Journey User Guide",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2019/Journey/2019-Journey-UG-1st.pdf",
+      "reference": "Cover: 2019 Journey User Guide; 2.4L and 3.6L engines, contents",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Journey Quick Reference Guide",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2020/Journey/P110064_20_JC_QRG_EN_USC_DIGITAL.pdf",
+      "reference": "Cover: 2020 Journey Quick Reference Guide; back cover code 20_JC_QRG_EN_USC",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "jny-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
+      "brief": "Pull the release handle. It locks with the key fob's emergency key.",
+      "summary": "Glove compartment on the passenger side of the instrument panel, opened with its release handle. The key fob's emergency key also locks it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment. The manuals say not to drill, cut or tamper with the knee bolsters in any way.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the release handle to open the compartment; if it is locked, it uses the key fob's emergency key.",
+        "Light the compartment and look at its back wall and floor before reaching in.",
+        "Do not pry the instrument panel above the compartment: that is the passenger air bag area.",
+        "Close the compartment before the vehicle is driven."
+      ],
+      "normalIndicators": [
+        "Door opens and latches by hand"
+      ],
+      "anomalyIndicators": [
+        "Cut or re-glued compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2014,
+          "end": 2019
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Journey Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2018/Journey/9184.pdf",
+        "reference": "Key Fob, p. 17; Storage: Glove Compartment, p. 117; Front Air Bags, p. 183; Knee Impact Bolsters, p. 186",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Journey/277.pdf",
+          "reference": "Key Fob, p. 13; Advanced Front Air Bags, p. 64; Knee Bolsters, p. 67; Storage: Glove Compartment, p. 278",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2017/Journey/1942.pdf",
+          "reference": "Key Fob, p. 10; Knee Impact Bolsters, p. 52; Storage: Glove Compartment, p. 214",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Journey User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2019/Journey/2019-Journey-UG-1st.pdf",
+          "reference": "Key Fob, p. 9; Front Air Bags, p. 83",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "jny-center-console",
+      "title": "Center console armrest storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console armrest"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console armrest"
+      },
+      "brief": "Under the armrest: a sliding tray, with a compartment below it.",
+      "summary": "A storage tray and a storage compartment under the center console armrest. The tray slides forward and rearward or lifts out to reach the compartment below. A small access cover in the front lower right corner of the bin covers the gear selector override.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The small access cover is for moving a gear selector that is stuck in PARK. Leave the cover and the lever behind it alone.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the release handle on the front of the lid.",
+        "Slide the tray or lift it out.",
+        "Light the compartment and look before reaching in.",
+        "Check that the access cover in the front lower right corner is fitted; leave it in place.",
+        "Close the lid before the vehicle is driven."
+      ],
+      "normalIndicators": [
+        "Tray slides freely",
+        "Access cover fitted in the front lower right corner"
+      ],
+      "anomalyIndicators": [
+        "Floor of the space higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2014,
+          "end": 2019
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Journey Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2018/Journey/9184.pdf",
+        "reference": "Center Console Storage, pp. 118–119; Gear Selector Override, p. 293",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Journey/277.pdf",
+          "reference": "Center Console Storage, p. 279; Shift Lever Override, p. 536",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2017/Journey/1942.pdf",
+          "reference": "Center Console Storage, p. 215; Gear Selector Override, p. 434",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Journey User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2019/Journey/2019-Journey-UG-1st.pdf",
+          "reference": "Gear Selector Override, p. 137",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "jny-overhead-sunglasses-storage",
+      "title": "Overhead console sunglasses storage",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead console",
+        "Sunglasses storage"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Sunglasses storage"
+      },
+      "brief": "Press the raised bars on its door; the door swings down.",
+      "summary": "A sunglasses compartment in the overhead console. Press the raised bars on its door and release, and the door swings downward.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the raised bars on the door and release them.",
+        "Light the compartment and look before reaching in.",
+        "Close the door."
+      ],
+      "normalIndicators": [
+        "Door swings down and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Door that will not close flush",
+        "Overhead console loose, gapped or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2014,
+          "end": 2018
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Journey Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2018/Journey/9184.pdf",
+        "reference": "Sunglasses Storage, p. 128",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Journey/277.pdf",
+          "reference": "Overhead Console: Sunglasses Storage, pp. 253–254",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2017/Journey/1942.pdf",
+          "reference": "Sunglasses Storage, p. 197",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "jny-passenger-seat-cushion-storage",
+      "title": "Flip 'n Stow storage in the front passenger seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front passenger seat",
+        "Under the seat cushion"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "passenger",
+        "label": "Seat cushion storage"
+      },
+      "brief": "Pull the loop behind the seat cushion, then tip the cushion forward.",
+      "summary": "A storage bin under the cushion of the front passenger seat. A loop in the center, between the cushion and the seatback, releases the cushion, which then tips forward. It is in the 2010 to 2017 manuals checked (if equipped from 2014); the 2018 manual does not describe it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Side air bags are in the outboard side of the front seats (2014 manual). Do not cut or pull at the seat trim or any wiring.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the loop upward to release the latch, then forward to open the seat.",
+        "Light the bin and look before reaching in.",
+        "Check that nothing in the bin is in the way of the latch.",
+        "Close the cushion and push it down until it latches to the base."
+      ],
+      "normalIndicators": [
+        "Cushion latches to its base"
+      ],
+      "anomalyIndicators": [
+        "Floor of the space higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2010,
+          "end": 2017
+        },
+        "trimNote": "If equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2017 Journey Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2017/Journey/1942.pdf",
+        "reference": "Flip 'n Stow Front Passenger Seat Storage – If Equipped, p. 217",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Journey User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2010/Journey/910.pdf",
+          "reference": "Flip 'n Stow Front Passenger Seat Storage, p. 15",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Journey User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Journey/885.pdf",
+          "reference": "Flip 'n Stow Front Passenger Seat Storage, p. 18",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Journey User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2013/Journey/354.pdf",
+          "reference": "Flip 'n Stow Front Passenger Seat Storage, p. 19",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Journey/277.pdf",
+          "reference": "Side Air Bags, p. 66; Flip 'n Stow Front Passenger Seat Storage – If Equipped, p. 281",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "jny-in-floor-bins",
+      "title": "In-floor storage bins behind the front seats",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Floor behind each front seat",
+        "In-floor storage bin"
+      ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "both",
+        "label": "In-floor storage bins"
+      },
+      "brief": "One behind each front seat, under the floor mat. Pull the latch loop.",
+      "summary": "An in-floor storage bin behind each front seat, with a removable liner. Move any floor mat aside and slide the front seat to at least mid-track for easier access; a latch loop opens the bin door.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Move the front seat to at least mid-track and put the floor mat aside.",
+        "Pull the latch loop upward, then forward, to open the bin door.",
+        "Light the bin and look before reaching in.",
+        "Lift out the liner and look beneath it.",
+        "Refit the liner and close the door."
+      ],
+      "normalIndicators": [
+        "Removable liner in each bin"
+      ],
+      "anomalyIndicators": [
+        "Floor of the space higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2014,
+          "end": 2018
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Journey Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2018/Journey/9184.pdf",
+        "reference": "In-Floor Storage Bin With Removable Liner, pp. 120–121",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Journey/277.pdf",
+          "reference": "In-Floor Storage Bin With Removable Liner, pp. 282–283",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2017/Journey/1942.pdf",
+          "reference": "In-Floor Storage Bin With Removable Liner, p. 218",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "jny-cargo-floor-bin",
+      "title": "Cargo floor storage bin and jack",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the cargo floor",
+        "Storage bin and jack cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Cargo floor bin and jack"
+      },
+      "brief": "Under the cargo floor. The jack is beneath a cover in the bin.",
+      "summary": "A large built-in storage bin in the cargo floor. The jack and its handle are stowed underneath a cover in the bin; every manual checked from 2010 to 2019 says so. In the 2014 to 2018 manuals the five-passenger model has a raised load floor with a tri-fold door over the bin, and the seven-passenger model has a hinged hard cover behind the 3rd row.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the door or hard cover in the cargo floor.",
+        "Light the bin and look before reaching in.",
+        "Lift the cover in the bin to see the jack and its handle.",
+        "Restow the jack and refit the covers."
+      ],
+      "normalIndicators": [
+        "Jack and jack-handle under their cover"
+      ],
+      "anomalyIndicators": [
+        "Jack missing with the space filled",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Journey Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2018/Journey/9184.pdf",
+        "reference": "Cargo Management System, p. 108; Jack Location, p. 279",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Journey User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2010/Journey/910.pdf",
+          "reference": "Jack Location, p. 56",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Journey User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Journey/885.pdf",
+          "reference": "Jack Location, p. 70",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Journey User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2013/Journey/354.pdf",
+          "reference": "Jack Location, p. 74",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Journey/277.pdf",
+          "reference": "Cargo Management System, pp. 285–286; Jack Location, p. 517",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2017/Journey/1942.pdf",
+          "reference": "Cargo Management System, p. 219; Jack Location, p. 419",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Journey User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2019/Journey/2019-Journey-UG-1st.pdf",
+          "reference": "Jack Location, p. 128",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "jny-underbody-spare",
+      "title": "Spare tire carrier under the rear",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the vehicle",
+        "Rear",
+        "Spare tire carrier"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "Underneath the rear, held up by a cable winch. Look from outside.",
+      "summary": "The spare tire is stowed underneath the rear of the vehicle, held by a cable winch. The nut that lowers it is in the jack storage area inside the cargo floor bin.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "safetyNote": "Look from outside with the vehicle parked on firm, level ground. Never put any part of your body under a vehicle that is on a jack.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Park on firm, level ground and look under the rear from outside.",
+        "Light the spare tire, its cable and the space above it.",
+        "Note anything strapped, taped or wedged between the tire and the floor above it."
+      ],
+      "normalIndicators": [
+        "Spare tire held tight by the cable winch"
+      ],
+      "anomalyIndicators": [
+        "Objects or packages above the spare tire",
+        "Spare tire missing or hanging loose"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Journey Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2018/Journey/9184.pdf",
+        "reference": "Jacking warning, p. 278; Spare Tire Location And Removal, p. 279",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Journey User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2010/Journey/910.pdf",
+          "reference": "Spare Tire Stowage, p. 56",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Journey User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Journey/885.pdf",
+          "reference": "Spare Tire Stowage, p. 70",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Journey User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2013/Journey/354.pdf",
+          "reference": "Spare Tire Location, p. 74",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Journey/277.pdf",
+          "reference": "Spare Tire Location, p. 517",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2017/Journey/1942.pdf",
+          "reference": "Spare Tire Location, p. 419",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Journey User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2019/Journey/2019-Journey-UG-1st.pdf",
+          "reference": "Spare Tire Location And Removal, p. 128",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "jny-front-fender-battery",
+      "title": "12V battery behind the left front fender (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front left corner",
+        "Behind the left front fender",
+        "12V battery compartment"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "driver",
+        "label": "12V battery, left front"
+      },
+      "brief": "Behind the left front fender, reached through the wheel well. Look only.",
+      "summary": "The battery is in a compartment behind the left front fender, between the left headlight assembly and the left front wheel splash shield. It is reached through the wheel well. Remote posts for jump starting are on the left side of the engine compartment.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals warn that hot engine coolant or steam can burn badly, that the radiator cooling fan can start whenever the ignition is on, and that batteries contain sulfuric acid and generate explosive hydrogen gas. Look only: do not touch the battery posts or cables.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the engine cool and the ignition off, open the hood and look behind the left headlight.",
+        "Light the left front wheel well and check that the splash shield is complete and seated; leave it in place.",
+        "Note any wiring, objects or fasteners that do not look factory."
+      ],
+      "normalIndicators": [
+        "Splash shield complete and seated in the left front wheel well"
+      ],
+      "anomalyIndicators": [
+        "Splash shield loose or held with non-factory fasteners",
+        "Non-factory wiring at the remote posts"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2018 Journey Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2018/Journey/9184.pdf",
+        "reference": "Preparations For Jump Start, pp. 289–290; hot coolant warning, p. 292; Maintenance-Free Battery, p. 308",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Journey User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2010/Journey/910.pdf",
+          "reference": "Preparations For Jump-Start, p. 60",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2011 Journey User Guide",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2011/Journey/885.pdf",
+          "reference": "Preparations For Jump-Start, p. 74",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Journey User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2013/Journey/354.pdf",
+          "reference": "Preparations For Jump-Start, p. 82",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2014/Journey/277.pdf",
+          "reference": "Hot coolant warning, p. 514; Preparations For Jump-Start, pp. 530–531; Maintenance-Free Battery, p. 555",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Journey Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2017/Journey/1942.pdf",
+          "reference": "Preparations For Jump-Start, p. 430; Maintenance-Free Battery, p. 449",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Journey User Guide",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2019/Journey/2019-Journey-UG-1st.pdf",
+          "reference": "Preparations For Jump Start, pp. 134–135; hot coolant warning, p. 136",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
