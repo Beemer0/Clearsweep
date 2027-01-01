@@ -601,6 +601,9 @@
         "flashlight"
       ],
       "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ],
         "years": {
           "start": 2016,
           "end": 2018

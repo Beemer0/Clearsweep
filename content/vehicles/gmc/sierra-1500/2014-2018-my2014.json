@@ -10,7 +10,8 @@
   },
   "bodyType": "pickup",
   "powertrains": [
-    "ICE"
+    "ICE",
+    "Hybrid"
   ],
   "platformId": "gm-silverado-sierra-1500-2014",
   "identitySources": [
@@ -44,6 +45,14 @@
       "publisher": "General Motors LLC (NHTSA copy)",
       "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10083365-5448.pdf",
       "reference": "2016–2017 Sierra eAssist: 86-volt battery pack and belt-driven starter-generator, p. 1",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Bulletin PIP5432: eAssist (BAS3 Hybrid) Generator Control Module Part Restriction",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2016/MC-10119040-9999.pdf",
+      "reference": "Oct. 2016, p. 1: 2016–2017 Sierra eAssist, called BAS3 Hybrid",
       "accessedDate": "2026-12-31"
     }
   ],
