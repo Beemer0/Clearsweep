@@ -1,0 +1,540 @@
+{
+  "schemaVersion": 3,
+  "id": "buick/envista/2024-present-my2024",
+  "make": "buick",
+  "model": "envista",
+  "generation": {
+    "label": "2024–present (all-new model)",
+    "yearStart": 2024,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "General Motors 2024 Proxy Statement",
+      "publisher": "General Motors Company (SEC copy)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467858/000119312524108581/d648661ddef14a1.pdf",
+      "reference": "PDF p. 50, 2023 highlights: Buick began sales of the all-new Envista",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Service Bulletin PIP5569B",
+      "publisher": "General Motors (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2024/MC-11006293-0001.pdf",
+      "reference": "PDF p. 1, model table: Envista 2024 with the 1.2L LIH engine",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Buick Manuals and Guides (owner support page)",
+      "publisher": "General Motors (Buick)",
+      "url": "https://www.buick.com/support/vehicle/manuals-and-guides",
+      "reference": "Page read on the access date: Envista manuals for 2024, 2025 and 2026; no Envista in the 2023 or 2027 model lists",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2024 Buick Envista Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envista_OM_en_US_U_85522258D_2025NOV21_4P.pdf",
+      "reference": "2024 model; Storage, pp. 74–77; Engine Specifications (1.2L gas), p. 267",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Buick Envista Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/envista/26_BUI_Envista_OM_en_US_U_86527824A_2025MAY13.pdf",
+      "reference": "2026 model; Storage, pp. 73–75; Engine Specifications (1.2L gas), p. 266",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "envista-cargo-underfloor",
+      "title": "Cargo management space under the load floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Load floor",
+        "Cargo management system under the floor"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the load floor"
+      },
+      "brief": "Lift the load floor. It can be held open at an angle.",
+      "summary": "Lifting the load floor gives access to the cargo management system below it. The floor has an angle adjustment that holds it open while items are taken out.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and take any cargo off the load floor.",
+        "Lift the load floor and set it in its angled position so it stays open.",
+        "Light the space and look around its edges before reaching in.",
+        "Lower the floor and check that it is secure."
+      ],
+      "normalIndicators": [
+        "Load floor holds at an angle and sits flat when lowered"
+      ],
+      "anomalyIndicators": [
+        "Load floor that will not sit flat",
+        "Liner cut, re-glued or raised"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Buick Envista Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envista_OM_en_US_U_85522258D_2025NOV21_4P.pdf",
+        "reference": "Cargo Management System, pp. 76–77",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/buick/envista/25_BUI_Envista_OM_en_US_U_85602525C_2025NOV20_3P.pdf",
+          "reference": "Cargo Management System, p. 76",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/envista/26_BUI_Envista_OM_en_US_U_86527824A_2025MAY13.pdf",
+          "reference": "Cargo Management System, p. 75",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "envista-quarter-lower-panel",
+      "title": "Quarter lower storage panel, driver side of the cargo area",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the load floor",
+        "Driver side",
+        "Quarter lower storage panel"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Quarter storage panel"
+      },
+      "brief": "Driver side. Lift the load floor, then pull the panel to remove it.",
+      "summary": "In the rear compartment storage area, the quarter lower storage panel on the driver side can be removed. The load floor is lifted first, then the panel is pulled out. The manuals do not say what is behind it.",
+      "safetyHazards": [
+        "blind_reach_sharps",
+        "sharp_sheet_metal"
+      ],
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Lift the load floor and hold it open.",
+        "Check the edges of the panel for tool marks first.",
+        "Pull the panel to remove it.",
+        "Light the opening and use a mirror before reaching in. Body metal can have sharp edges.",
+        "Put the panel back and check that it sits flush."
+      ],
+      "normalIndicators": [
+        "Panel comes out by hand and sits flush when replaced"
+      ],
+      "anomalyIndicators": [
+        "Panel glued, screwed or taped in place",
+        "Items or non-factory wiring behind the panel"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Buick Envista Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envista_OM_en_US_U_85522258D_2025NOV21_4P.pdf",
+        "reference": "Rear Compartment/Storage Panel Cover (Quarter Lower Storage Panel), p. 75",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/buick/envista/25_BUI_Envista_OM_en_US_U_85602525C_2025NOV20_3P.pdf",
+          "reference": "Rear Compartment/Storage Panel Cover (Quarter Lower Storage Panel), p. 75",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/envista/26_BUI_Envista_OM_en_US_U_86527824A_2025MAY13.pdf",
+          "reference": "Rear Compartment/Storage Panel Cover (Quarter Lower Storage Panel), p. 74",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "envista-spare-tire-tools",
+      "title": "Spare tire well and tools under the load floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the load floor",
+        "Spare tire and tools"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire well"
+      },
+      "brief": "Under the load floor. A wing nut holds the spare tire.",
+      "summary": "On vehicles with a compact spare tire, the spare and its tools are in the rear of the vehicle under the load floor. A wing nut holds the spare. The tools are a tow eye, jack, wrench, strap and funnel. The load floor slides into holding slots and stays open.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and lift the load floor by its handle.",
+        "Hold the floor by its sides, pull it slightly rearward and slide it into the holding slots.",
+        "Loosen and remove the wing nut, then lift out the spare tire.",
+        "Light the well and look at the jack and tools before reaching around them.",
+        "Put the tools and spare back and tighten the wing nut."
+      ],
+      "normalIndicators": [
+        "Tow eye, jack, wrench, strap and funnel",
+        "One wing nut holding the spare"
+      ],
+      "anomalyIndicators": [
+        "Items in the well that are not part of the tire equipment",
+        "Well floor with fresh paint, sealer or a raised panel",
+        "Spare tire unusually heavy for its size"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped with a compact spare tire"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Buick Envista Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envista_OM_en_US_U_85522258D_2025NOV21_4P.pdf",
+        "reference": "Removing the Spare Tire and Tools, pp. 237–238; Compact Spare Tire, p. 241",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/buick/envista/25_BUI_Envista_OM_en_US_U_85602525C_2025NOV20_3P.pdf",
+          "reference": "Removing the Spare Tire and Tools, pp. 235–236",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/envista/26_BUI_Envista_OM_en_US_U_86527824A_2025MAY13.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 237",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "envista-dash-fuse-block",
+      "title": "Dash storage compartment with the fuse block behind it",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Underside, driver side",
+        "Storage compartment",
+        "Fuse block behind it"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Dash compartment"
+      },
+      "brief": "Driver side. Open the compartment and pull it out to reach the fuses.",
+      "summary": "The instrument panel fuse block is on the underside of the driver side instrument panel, behind a storage compartment. Opening the compartment and pulling it out gives access to the fuses.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the storage compartment and look inside with a light.",
+        "Pull the compartment out.",
+        "Light the opening and look around the fuse block. Do not reach in among the fuses and wires.",
+        "Put the compartment back and close it."
+      ],
+      "normalIndicators": [
+        "Compartment opens, pulls out and refits by hand",
+        "One fuse block behind it"
+      ],
+      "anomalyIndicators": [
+        "Compartment glued or screwed in place",
+        "Items or non-factory wiring around the fuse block"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Buick Envista Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envista_OM_en_US_U_85522258D_2025NOV21_4P.pdf",
+        "reference": "Instrument Panel Fuse Block, p. 217",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/buick/envista/25_BUI_Envista_OM_en_US_U_85602525C_2025NOV20_3P.pdf",
+          "reference": "Instrument Panel Fuse Block, pp. 215–216",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/envista/26_BUI_Envista_OM_en_US_U_86527824A_2025MAY13.pdf",
+          "reference": "Instrument Panel Fuse Block, p. 216",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "envista-center-console",
+      "title": "Center console storage under the armrest",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Under the armrest"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Push the latch and lift the armrest.",
+      "summary": "The center console has storage under the armrest. Pushing the latch lets the armrest lift.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the latch and lift the armrest.",
+        "Light the space and look before reaching in.",
+        "Check the floor and walls. Leave the console trim in place.",
+        "Lower the armrest until it latches."
+      ],
+      "normalIndicators": [
+        "Armrest latches when closed"
+      ],
+      "anomalyIndicators": [
+        "Floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Buick Envista Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envista_OM_en_US_U_85522258D_2025NOV21_4P.pdf",
+        "reference": "Center Console Storage, p. 75",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/buick/envista/25_BUI_Envista_OM_en_US_U_85602525C_2025NOV20_3P.pdf",
+          "reference": "Center Console Storage, p. 74",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/envista/26_BUI_Envista_OM_en_US_U_86527824A_2025MAY13.pdf",
+          "reference": "Center Console Storage, p. 73",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "envista-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "Lift up on the lever to open.",
+      "summary": "The glove box opens by lifting up on its lever. The manuals do not mention a lock. The front outboard passenger frontal airbag is in the passenger side instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger frontal airbag is in the passenger side instrument panel. Do not pry the instrument panel or probe behind the glove box. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift up on the lever and lower the door.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Close the door."
+      ],
+      "normalIndicators": [
+        "Door opens with the lever and closes flush"
+      ],
+      "anomalyIndicators": [
+        "Pry marks around the door or lever",
+        "Cut, re-glued or loose compartment walls"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Buick Envista Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envista_OM_en_US_U_85522258D_2025NOV21_4P.pdf",
+        "reference": "Glove Box, p. 74; Where Are the Airbags?, pp. 48–49",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/buick/envista/25_BUI_Envista_OM_en_US_U_85602525C_2025NOV20_3P.pdf",
+          "reference": "Glove Box, p. 74",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/envista/26_BUI_Envista_OM_en_US_U_86527824A_2025MAY13.pdf",
+          "reference": "Glove Box, p. 73; Where Are the Airbags?, p. 47",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "envista-underhood-fuse-block",
+      "title": "Engine compartment fuse block",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Fuse block",
+        "Under its clipped cover"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Underhood fuse block"
+      },
+      "brief": "In the engine compartment. Squeeze the clip and lift the cover.",
+      "summary": "The engine compartment fuse block has a cover held by a clip; squeezing the clip lets it lift off. The manuals say to keep the covers on electrical components, because spilled liquid may damage them.",
+      "safetyHazards": [
+        "hot_components",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that the engine oil dipstick handle may be hot and could burn. Let the engine compartment cool before reaching in.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Turn the vehicle off and let hot parts cool.",
+        "Look around the fuse block with a light before touching anything.",
+        "Squeeze the clip on the cover and lift it.",
+        "Look inside the cover and at the wiring, then put the cover back."
+      ],
+      "normalIndicators": [
+        "Cover clipped down"
+      ],
+      "anomalyIndicators": [
+        "Broken clip or a loose cover",
+        "Non-factory wiring leading away from the fuse block"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Buick Envista Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envista_OM_en_US_U_85522258D_2025NOV21_4P.pdf",
+        "reference": "Checking Engine Oil, p. 196; Engine Compartment Fuse Block, p. 215",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2025/buick/envista/25_BUI_Envista_OM_en_US_U_85602525C_2025NOV20_3P.pdf",
+          "reference": "Engine Compartment Fuse Block, p. 213",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Buick Envista Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2026/buick/envista/26_BUI_Envista_OM_en_US_U_86527824A_2025MAY13.pdf",
+          "reference": "Checking Engine Oil, p. 195; Engine Compartment Fuse Block, p. 214",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
