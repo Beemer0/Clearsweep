@@ -1,0 +1,892 @@
+{
+  "schemaVersion": 3,
+  "id": "hyundai/kona/2024-present-gen2",
+  "make": "hyundai",
+  "model": "kona",
+  "generation": {
+    "label": "2nd generation, 2024–present (gas and Kona Electric)",
+    "yearStart": 2024,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "EV"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2024 Hyundai Kona Revealed at New York International Auto Show (via PR Newswire)",
+      "publisher": "Hyundai Motor America",
+      "url": "https://www.prnewswire.com/news-releases/all-new-2024-hyundai-kona-revealed-at-new-york-international-auto-show-301790517.html",
+      "reference": "Apr. 5, 2023: the all-new 2024 Kona, the second-generation Kona; gas, N Line and Kona Electric; small SUV segment",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Hyundai Announces 2027 Model Year Changes (via PR Newswire)",
+      "publisher": "Hyundai Motor America",
+      "url": "https://www.prnewswire.com/news-releases/hyundai-announces-2027-model-year-changes-302935909.html",
+      "reference": "2027 Kona (ICE): carryover model, minor changes; no 2027 Kona Electric is listed",
+      "accessedDate": "2026-12-10"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2026 Hyundai Kona Electric Owner's Manual (SX2EV)",
+      "publisher": "Hyundai Motor America",
+      "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2026/en_US",
+      "reference": "Newest Kona Electric manual read: model year 2026 in the address of Hyundai's owner's manual site",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "ko2-cargo-tray",
+      "title": "Cargo tray under the luggage floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the luggage floor",
+        "Cargo tray"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Cargo tray"
+      },
+      "brief": "Lift the luggage floor by its handle. The tray is under it.",
+      "summary": "A tray for small items such as tools sits under the luggage floor, which the Kona Electric manuals call the top board. It lifts by its handle. The gas manuals list the tray as if equipped and say the floor also fits in a lower position once the tray is out. The 2024 Kona Electric manual says to keep the charging cable in the cargo storage compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the luggage floor (Kona Electric: the top board) by its handle.",
+        "Light the tray and look before reaching in.",
+        "Lower the floor and check that it sits flat."
+      ],
+      "anomalyIndicators": [
+        "Tray shallower than expected",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Hyundai Kona Owner's Manual (SX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2024/en_US",
+        "reference": "Cargo tray; Increasing cargo area volume, pp. 289–290",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Owner's Manual (SX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2026/en_US",
+          "reference": "Cargo tray; Increasing cargo area volume, pp. 301–302",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2024/en_US",
+          "reference": "Cargo Tray, p. 5-106; charging cable storage, p. 1-20",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2026/en_US",
+          "reference": "Cargo Tray, p. 335",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ko2-spare-jack",
+      "title": "Jack, tools and spare tire under the luggage box cover (gas)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the luggage box cover",
+        "Jack, tools and spare tire"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire and jack"
+      },
+      "brief": "Under the luggage box cover. A winged bolt holds the spare tire.",
+      "summary": "On gas models the jack, jack handle and wheel lug nut wrench are stored in the cargo area under the luggage box cover. The spare tire is stored in the same compartment, held by a winged hold-down bolt.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the cargo area and lift the luggage box cover.",
+        "Light the compartment and look before reaching in; check the jack, jack handle and wrench.",
+        "To look under the spare, turn its winged hold-down bolt counterclockwise and lift the tire out.",
+        "Put the spare and tools back and check that the cover sits flat."
+      ],
+      "normalIndicators": [
+        "Jack, jack handle and wrench in place; spare held by its winged bolt"
+      ],
+      "anomalyIndicators": [
+        "Spare or tools missing with the space filled",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Hyundai Kona Owner's Manual (SX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2024/en_US",
+        "reference": "If You Have A Flat Tire (With Spare Tire): Jack and tools, p. 598",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Owner's Manual (SX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2026/en_US",
+          "reference": "If you have a flat tire (with spare tire): Jack and tools, p. 620",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ko2-center-console",
+      "title": "Center console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Center console storage"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Press the button to open it. The partition inside comes out.",
+      "summary": "The center console storage opens with a button. Its removable partition can be taken out to expand the storage compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button to open the center console storage.",
+        "Light the compartment and look before reaching in.",
+        "Take out the removable partition and look at the floor and walls behind it."
+      ],
+      "anomalyIndicators": [
+        "Bin floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Hyundai Kona Owner's Manual (SX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2024/en_US",
+        "reference": "Center console storage; Removable partition, pp. 275–276",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Owner's Manual (SX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2026/en_US",
+          "reference": "Center console storage; Removable partition, pp. 286–287",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2024/en_US",
+          "reference": "Center Console Storage; Removable Partition, p. 5-97",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2026/en_US",
+          "reference": "Center Console Storage; Removable Partition, pp. 321–322",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ko2-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove box"
+      },
+      "brief": "Pull the lever.",
+      "summary": "The glove box opens with a lever. The passenger's front airbag is in the passenger's side front panel pad above it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals put the passenger's front airbag in the passenger's side front panel pad above the glove box. Do not pry or probe the panel above it.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the panel above the glove box."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Hyundai Kona Owner's Manual (SX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2024/en_US",
+        "reference": "Glove box, p. 276; Driver's and passenger's front airbags, p. 90",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Owner's Manual (SX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2026/en_US",
+          "reference": "Glove box, p. 287; Driver's and passenger's front airbags, p. 96",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2024/en_US",
+          "reference": "Glove Box, p. 5-98; Driver's and passenger's front airbags, p. 3-42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2026/en_US",
+          "reference": "Glove Box, p. 322; Driver's and passenger's front airbags, p. 142",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ko2-cabin-air-filter",
+      "title": "Cabin air filter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Behind the glove box",
+        "Cabin air filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Air filter, glove box"
+      },
+      "brief": "Behind the glove box. Remove the support rod, then release both sides of the box.",
+      "summary": "The cabin air filter is installed behind the glove box. The manuals open the glove box, remove its support rod, press both sides of the box inward to release it, then press and hold the lock on the right side of the filter cover and pull the cover out.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger's front airbag is in the panel pad above the glove box. Do not probe upward or move wiring behind the glove box.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Empty the glove box, open it and remove the support rod.",
+        "Press both sides of the glove box inward to release it.",
+        "Light the space behind it and look before reaching in. Do not touch wiring.",
+        "Press and hold the lock on the right side of the filter cover and pull the cover out to see the filter.",
+        "Refit everything in reverse order."
+      ],
+      "normalIndicators": [
+        "Filter cover locked in place"
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing, loose or tool-marked",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Hyundai Kona Owner's Manual (SX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2024/en_US",
+        "reference": "Climate control: cabin air filter, p. 252; Cabin Air Filter, pp. 647–648; passenger's front airbag, p. 90",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Owner's Manual (SX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2026/en_US",
+          "reference": "Climate control: cabin air filter, p. 263; Cabin air filter, pp. 677–678; passenger's front airbag, p. 96",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2024/en_US",
+          "reference": "Cabin Air Filter, pp. 9-16 to 9-17; passenger's front airbag, p. 3-42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2026/en_US",
+          "reference": "Climate control: cabin air filter, p. 310; Cabin Air Filter, pp. 643–644; passenger's front airbag, p. 142",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ko2-fuse-panel",
+      "title": "Fuse panel in the driver's side panel bolster",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Dash",
+        "Driver side",
+        "Side panel bolster",
+        "Fuse panel cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse panel, driver's side"
+      },
+      "brief": "In the driver's side panel bolster, behind a cover.",
+      "summary": "The manuals say the vehicle has two or three fuse panels, one of them in the driver's side panel bolster and the other in the engine compartment (Kona Electric: motor compartment). A label on the inside of the fuse panel cover locates the fuses.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to use a screwdriver or any other metal object to remove fuses.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look at the fuse panel cover and the trim around it with a light.",
+        "Open the cover and compare the fuses you can see with the label on its inside.",
+        "Look only: leave fuses and wiring in place, and put nothing metal into the panel.",
+        "Close the cover."
+      ],
+      "anomalyIndicators": [
+        "Cover missing, loose or with tool marks",
+        "Added or spliced wiring behind the cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Hyundai Kona Owner's Manual (SX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2024/en_US",
+        "reference": "Fuses, p. 670; fuse panel cover label, p. 671",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Owner's Manual (SX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2026/en_US",
+          "reference": "Fuses, pp. 702–703; fuse panel cover label, p. 704",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2024/en_US",
+          "reference": "Fuses, pp. 9-34 to 9-35",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2026/en_US",
+          "reference": "Fuses, p. 667; fuse panel cover label, p. 668",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ko2-seat-airbags",
+      "title": "Front seats: side airbags and the space underneath (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Seat sides and underneath"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Side airbags, seats"
+      },
+      "brief": "A side airbag in each front seat. Airbag sensing parts and wiring underneath.",
+      "summary": "The manuals put a side airbag in each front seat. They say not to place items under the front seats because that could interfere with airbag sensing parts and wiring harnesses, and that the seat mechanism has sharp edges.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "sharp_sheet_metal",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that the sharp edges of the seat mechanism can cut your hands. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look under each front seat from the front and the rear footwell with a light and mirror.",
+        "Keep hands out of the seat tracks and off the wiring.",
+        "Look at the sides of the seats for cut, re-sewn or loose covers. Do not press or probe them.",
+        "Note any object lodged under a seat."
+      ],
+      "anomalyIndicators": [
+        "Seat cover cut, re-sewn or loose on the side of the seat",
+        "Objects or added wiring under the seat"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Hyundai Kona Owner's Manual (SX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2024/en_US",
+        "reference": "Front seat warnings, p. 46; Side airbags, p. 91; items under the front seats, p. 110",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Owner's Manual (SX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2026/en_US",
+          "reference": "Front seat warnings, p. 50; Side airbags, p. 98; items under the front seats, p. 118",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2024/en_US",
+          "reference": "Front seat warnings, p. 3-6; Side airbags, p. 3-43; items under the front seats, p. 3-59",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2026/en_US",
+          "reference": "Front seat warnings, p. 96; Side airbags, p. 144; items under the front seats, p. 164",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ko2-roof-rail-airbags",
+      "title": "Curtain airbags along the roof rails (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Roof rails on both sides",
+        "Above the front and rear doors"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Curtain airbags"
+      },
+      "brief": "Along both roof rails, above the front and rear doors.",
+      "summary": "The manuals place curtain airbags along both sides of the roof rails, above the front and rear doors.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals leave work on the roof rails to an authorized dealer. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner edge above the doors on both sides with a light.",
+        "Compare the fit of the trim from side to side. Do not pull or probe it.",
+        "If trim is loose or damaged, treat the airbags as live and follow the OEM emergency response guide."
+      ],
+      "anomalyIndicators": [
+        "Headliner edge or pillar trim loose, bowed or tool-marked",
+        "Trim fit differs from one side to the other"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Hyundai Kona Owner's Manual (SX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2024/en_US",
+        "reference": "Curtain airbags, p. 93; SRS care, p. 109",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Owner's Manual (SX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2026/en_US",
+          "reference": "Curtain airbags, p. 99",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2024/en_US",
+          "reference": "Curtain airbags, p. 3-44",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2026/en_US",
+          "reference": "Curtain airbags, p. 145; SRS care, p. 163",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ko2-gas-engine-battery-fuse-box",
+      "title": "Battery and fuse box in the engine compartment (gas, look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Engine compartment",
+        "Battery and fuse box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse box"
+      },
+      "brief": "Gas models: under the hood. The engine compartment overview labels both.",
+      "summary": "The gas manuals' engine compartment overview labels the battery and the fuse box for both engines, and their fuse section puts a fuse panel in the engine compartment.",
+      "safetyHazards": [
+        "hot_components"
+      ],
+      "safetyNote": "The manuals say not to touch metal parts while the engine is operating or hot.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the hood with the engine off and cool.",
+        "Find the battery and the fuse box with a light and look at the gaps around them.",
+        "Look only: leave the fuse box cover, the battery and its cables in place."
+      ],
+      "anomalyIndicators": [
+        "Fuse box cover loose or not latched",
+        "Added cables or devices at the battery"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Hyundai Kona Owner's Manual (SX2)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2024/en_US",
+        "reference": "Engine Compartment Overview, pp. 22–23; Touching metal parts, p. 622; Fuses, p. 670",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Owner's Manual (SX2)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2/2026/en_US",
+          "reference": "Engine compartment overview, pp. 24–25; Touching metal parts, p. 649; Fuses, p. 702",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ko2-front-trunk",
+      "title": "Front trunk, with the 12-volt battery cover inside (Kona Electric)",
+      "zone": "engine_bay_firewall",
+      "category": "oem_storage",
+      "locationPath": [
+        "Under the hood",
+        "Center of the motor compartment",
+        "Front trunk"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "center",
+        "label": "Front trunk"
+      },
+      "brief": "Under the hood, at the center. Pull up the release lever to open the cover.",
+      "summary": "With the hood open, pulling up the release lever opens the front trunk cover. The manuals put the front trunk at the center of the motor compartment and a cover for the 12-volt battery inside it, and say never to try to get inside the front trunk. The high-voltage cut-off switch is in the same motor compartment.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say never to touch the high-voltage cut-off switch in the motor compartment. Leave the battery cover in place. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the hood, pull up the release lever and open the front trunk cover.",
+        "Light the front trunk and look before reaching in.",
+        "Check that the battery cover inside it sits flush. Leave it in place.",
+        "Leave orange wiring, labeled parts and the cut-off switch alone."
+      ],
+      "anomalyIndicators": [
+        "Trunk tub or covers with tool marks or non-factory fasteners",
+        "Non-factory wiring in the motor compartment"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ],
+        "years": {
+          "start": 2024,
+          "end": 2026
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2024 Hyundai Kona Electric Owner's Manual (SX2EV)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2024/en_US",
+        "reference": "Front Trunk, p. 5-54; High voltage cut-off switch, p. 1-15; Motor Compartment Overview, p. 2-8; battery cover, p. 8-5",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2026/en_US",
+          "reference": "Front Trunk, pp. 258–259; High voltage cut-off switch, p. 14; Motor Compartment Overview, p. 71; battery cover, p. 602",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ko2-hv-battery-underbody",
+      "title": "High-voltage battery under the chassis (Kona Electric; look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Under the floor",
+        "High-voltage battery"
+      ],
+      "pin": {
+        "area": "under_cabin",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Under the chassis. Orange high-voltage cables run under the floor.",
+      "summary": "Hyundai's emergency response guide says the high-voltage battery is under the Kona Electric chassis, with orange cables running under the floor to high-voltage parts toward the front and rear of the vehicle. The 2026 manual refers to the lower part of the vehicle where the high-voltage battery is located.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The guide says never to touch exposed wires, cables, connectors or electric components, and the 2024 manual says not to touch the orange high-voltage wire. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the whole underbody as high voltage.",
+        "Look at the underside from a distance with a light; do not touch or probe cables, shields or the battery case.",
+        "Note any orange cable that is cut, re-routed or spliced.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Orange cables cut, re-routed or spliced",
+        "Battery case or shields with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ],
+        "years": {
+          "start": 2024,
+          "end": 2026
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Hyundai Kona Electric Emergency Response Guide (2024MY-on)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://www.hyundaitechinfo.com/files/emergency_response_guide/10_Kona%20Electric%20(2024MY-on)/01_ERG/Emergency%20Response%20Guide%20Kona%20Electric%202024MY.pdf",
+        "reference": "Section 5.1, p. 13: battery under the chassis; Section 5.2, p. 14: orange cables under the floor, never touch",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2024/en_US",
+          "reference": "High voltage electric wire (orange) warning, p. 1-56",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2026/en_US",
+          "reference": "High voltage battery in the lower part of the vehicle, p. 62",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ko2-charging-port",
+      "title": "Charging port behind the charging door (Kona Electric; look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front of the vehicle",
+        "Charging door",
+        "Charging port"
+      ],
+      "pin": {
+        "area": "bumpers",
+        "side": "not_stated",
+        "label": "Charging port"
+      },
+      "brief": "On the front side of the vehicle, behind the charging door.",
+      "summary": "The emergency response guide puts the charging port on the front side of the vehicle. The manuals open the charging door, with the vehicle turned off and its doors unlocked, by pressing a symbol on it, and say not to pry it or use unauthorized tools.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say not to pry on the charging door. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the charging door and the panel around it with a light.",
+        "If the door is open, look at the charging inlet without touching it.",
+        "Do not pry the door or put anything into the inlet."
+      ],
+      "anomalyIndicators": [
+        "Charging door bent, gapped or tool-marked",
+        "Non-factory parts or wiring at the inlet"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "EV"
+        ],
+        "years": {
+          "start": 2024,
+          "end": 2026
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Hyundai Kona Electric Emergency Response Guide (2024MY-on)",
+        "publisher": "Hyundai Motor America",
+        "url": "https://www.hyundaitechinfo.com/files/emergency_response_guide/10_Kona%20Electric%20(2024MY-on)/01_ERG/Emergency%20Response%20Guide%20Kona%20Electric%202024MY.pdf",
+        "reference": "Section 1.1, Charging Port, p. 3",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2024/en_US",
+          "reference": "Electric Charging Door, p. 5-63",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Hyundai Kona Electric Owner's Manual (SX2EV)",
+          "publisher": "Hyundai Motor America",
+          "url": "https://ownersmanual.hyundai.com/full_pdf/SX2EV/2026/en_US",
+          "reference": "Electric Charging Door, p. 273",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

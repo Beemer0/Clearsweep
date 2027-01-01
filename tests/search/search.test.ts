@@ -216,6 +216,8 @@ describe("queries that reach a vehicle page", () => {
     ["ford focus", "vehicle:ford/focus/2012-2018-my2012"],
     ["2016 focus", "vehicle:ford/focus/2012-2018-my2012"],
     ["focus electric", "vehicle:ford/focus/2012-2018-my2012"],
+    ["hyundai kona", "vehicle:hyundai/kona/2024-present-gen2"],
+    ["2025 kona electric", "vehicle:hyundai/kona/2024-present-gen2"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
