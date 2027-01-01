@@ -16,6 +16,7 @@ const MODEL_Y_2025 = "vehicle:tesla/model-y/2025-present-2025-plus";
 const MODEL_3_GEN1 = "vehicle:tesla/model-3/2017-2023-gen1";
 const MODEL_3_2024 = "vehicle:tesla/model-3/2024-present-2024-plus";
 const CHARGER_GEN7 = "vehicle:dodge/charger/2011-2023-gen7";
+const RAV4_GEN4 = "vehicle:toyota/rav4/2013-2018-gen4";
 const RAV4_GEN5 = "vehicle:toyota/rav4/2019-2025-gen5";
 const F150_2021 = "vehicle:ford/f-150/2021-present-2021-platform";
 const F150_2015 = "vehicle:ford/f-150/2015-2020-tfc";
@@ -419,11 +420,12 @@ describe("vehicle profiles", () => {
     expect(later.hits[0]?.yearNote).toBe("No page for 2024. We have 2011–2023.");
   });
 
-  it("resolves a RAV4 year to the fifth-generation profile and explains a later year", () => {
+  it("resolves RAV4 years to the 4th or 5th generation and explains a later year", () => {
     expect(topId("2021 toyota rav4")).toBe(RAV4_GEN5);
+    expect(topId("2016 rav4 hybrid")).toBe(RAV4_GEN4);
     const later = catalog.search("2026 rav4");
     expect(later.hits[0]?.doc.id).toBe("model:toyota/rav4");
-    expect(later.hits[0]?.yearNote).toBe("No page for 2026. We have 2019–2025.");
+    expect(later.hits[0]?.yearNote).toBe("No page for 2026. We have 2013–2018, 2019–2025.");
   });
 
   it("resolves Civic years to the 10th or 11th generation and explains an earlier year", () => {

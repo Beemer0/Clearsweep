@@ -1,0 +1,1327 @@
+{
+  "schemaVersion": 3,
+  "id": "toyota/rav4/2013-2018-gen4",
+  "make": "toyota",
+  "model": "rav4",
+  "generation": {
+    "label": "4th generation, 2013–2018 (gas; Hybrid from 2016)",
+    "yearStart": 2013,
+    "yearEnd": 2018
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Toyota Launches Fourth-Generation of Original Crossover SUV – The 2013 RAV4",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/toyota-launches-2013-rav4-suv-dec18/",
+      "reference": "Dec. 18, 2012: fourth-generation RAV4 arrives in January; the 2013 RAV4; 2.5-liter four-cylinder",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Electrifying Development: Refreshed 2016 RAV4 Line Offers Toyota’s Eighth Hybrid",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/toyota-2016-rav4-hybrid-debut/",
+      "reference": "The 2016 RAV4 Hybrid joins the line",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2018 Toyota RAV4 Ready for More Action with New Adventure and LE Hybrid Grades",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2018-toyota-rav4-ready-more-action-new-adventure-le-hybrid-grade/",
+      "reference": "2018 model year: gas 2.5-liter four-cylinder; RAV4 Hybrid in four grades",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2019 Toyota RAV4 Breaks the Mold for the Segment It Created",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/all-new-2019-toyota-rav4-breaks-the-mold-for-the-segment-it-created/",
+      "reference": "The 2019 RAV4 starts the fifth generation, so 2018 is the last fourth-generation year",
+      "accessedDate": "2026-12-22"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Emergency Response Quick Reference: 2016-2018 RAV4 HV",
+      "publisher": "Toyota Motor Sales, USA",
+      "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-024-D/pdf/T-ERG-024-D.pdf?sisuffix=ff&locale=en",
+      "reference": "Page 1: RAV4 HV, MY 2016–2018",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "rav4g4-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "Pull up the lever to open it.",
+      "summary": "The glove box opens by pulling up its lever.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to attach anything to or lean anything against the dashboard, steering wheel pad or lower portion of the instrument panel, where the driver, front passenger and knee airbags deploy. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever to open the glove box.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2013 RAV4 Owners Manual (OM42809U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42809U/pdf/OM42809U.pdf",
+        "reference": "Glove box, p. 381; SRS airbag precautions, p. 43",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 RAV4 from Oct. 2014 prod. Owners Manual (OM42A78U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A78U/pdf/OM42A78U.pdf",
+          "reference": "Glove box, p. 490; SRS airbag precautions, p. 43",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 Owner's Manual (OM42A41U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A41U/pdf/OM42A41U.pdf",
+          "reference": "Glove box, p. 505; SRS airbag precautions, p. 41",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 Owners Manual (OM0R012U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R012U/pdf/OM0R012U.pdf",
+          "reference": "Glove box, p. 509; SRS airbag precautions, p. 41",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+          "reference": "Glove box, p. 428; SRS airbag precautions, p. 41",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "Glove box, p. 444; SRS airbag precautions, p. 43",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-cabin-air-filter",
+      "title": "Air conditioning filter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box lowered",
+        "Air conditioning filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Air filter, glove box"
+      },
+      "brief": "Behind the glove box: open it, slide off the damper and release its claws.",
+      "summary": "The manuals reach the air conditioning filter through the glove box: slide off the damper, push in each side of the glove box to release the claws, and remove the filter cover.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to attach anything to or lean anything against the dashboard, steering wheel pad or lower portion of the instrument panel, where the driver, front passenger and knee airbags deploy. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box and slide off its damper.",
+        "Release the claws at the sides of the glove box and lower it.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "To see the filter, remove the filter cover.",
+        "Refit the cover, the glove box claws and the damper."
+      ],
+      "normalIndicators": [
+        "Filter cover seated; glove box held by its claws and damper"
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing or damaged",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2013 RAV4 Owners Manual (OM42809U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42809U/pdf/OM42809U.pdf",
+        "reference": "Air conditioning filter, p. 460; SRS airbag precautions, p. 43",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 RAV4 from Oct. 2014 prod. Owners Manual (OM42A78U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A78U/pdf/OM42A78U.pdf",
+          "reference": "Air conditioning filter, p. 568; SRS airbag precautions, p. 43",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 Owner's Manual (OM42A41U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A41U/pdf/OM42A41U.pdf",
+          "reference": "Air conditioning filter, p. 583; SRS airbag precautions, p. 41",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 Owners Manual (OM0R012U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R012U/pdf/OM0R012U.pdf",
+          "reference": "Air conditioning filter, p. 587; SRS airbag precautions, p. 41",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+          "reference": "Air conditioning filter, p. 504; SRS airbag precautions, p. 41",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "Air conditioning filter, p. 520; SRS airbag precautions, p. 43",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-console-box",
+      "title": "Console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Console",
+        "Console box under the lid"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Console box"
+      },
+      "brief": "Release the lock, then lift the lid.",
+      "summary": "The console box lid lifts once its lock is released: with a lever in the 2013 and 2015 manuals, with a knob from the 2016 manuals on. From 2016 the manuals show an upper box and a lower box.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Release the lock with the lever or knob and lift the lid.",
+        "From 2016, open both the upper and the lower box.",
+        "Light each box and look before reaching in."
+      ],
+      "normalIndicators": [
+        "Lid locks closed"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2013 RAV4 Owners Manual (OM42809U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42809U/pdf/OM42809U.pdf",
+        "reference": "Console box, p. 382",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 RAV4 from Oct. 2014 prod. Owners Manual (OM42A78U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A78U/pdf/OM42A78U.pdf",
+          "reference": "Console box, p. 491",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 Owner's Manual (OM42A41U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A41U/pdf/OM42A41U.pdf",
+          "reference": "Console box, p. 505",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 Owners Manual (OM0R012U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R012U/pdf/OM0R012U.pdf",
+          "reference": "Console box, p. 509",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+          "reference": "Console box, p. 428",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "Console box, p. 444",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-overhead-auxiliary-box",
+      "title": "Overhead auxiliary box (2016–2018)",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead",
+        "Auxiliary box"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead box"
+      },
+      "brief": "Press in the lid to open it.",
+      "summary": "The 2016 and 2018 manuals list an auxiliary box that opens when its lid is pressed in; their drawing shows it overhead.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press in the lid and let the box open.",
+        "Light it and look before reaching in.",
+        "Press the lid closed again."
+      ],
+      "normalIndicators": [
+        "Lid latches closed"
+      ],
+      "anomalyIndicators": [
+        "Loose or re-glued lid or liner"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2016,
+          "end": 2018
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2016 RAV4 Owner's Manual (OM42A41U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A41U/pdf/OM42A41U.pdf",
+        "reference": "Auxiliary box, p. 507",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 Owners Manual (OM0R012U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R012U/pdf/OM0R012U.pdf",
+          "reference": "Auxiliary box, p. 511",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+          "reference": "Auxiliary box, p. 430",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "Auxiliary box, p. 446",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-cargo-front-storage-box",
+      "title": "Front storage box under the cargo deck board",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Front deck board",
+        "Storage box"
+      ],
+      "pin": {
+        "area": "cargo_front",
+        "side": "not_stated",
+        "label": "Front deck storage box"
+      },
+      "brief": "Pull up the strap to open the deck board over it.",
+      "summary": "A storage box sits under the front deck board, which opens by pulling up its strap. From 2015 the manuals say a warning reflector can be stowed there. The Hybrid manuals show this as the one deck storage box. All say not to drive with a deck board open.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the strap to open the deck board.",
+        "Light the box and look before reaching in.",
+        "Close the board and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Deck board sits flat over the box"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Non-factory fasteners, tape or adhesive under the board"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2013 RAV4 Owners Manual (OM42809U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42809U/pdf/OM42809U.pdf",
+        "reference": "Luggage compartment: Storage boxes, pp. 386–387",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 RAV4 from Oct. 2014 prod. Owners Manual (OM42A78U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A78U/pdf/OM42A78U.pdf",
+          "reference": "Luggage compartment: Storage boxes, pp. 495–496",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 Owner's Manual (OM42A41U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A41U/pdf/OM42A41U.pdf",
+          "reference": "Luggage compartment: Storage boxes, pp. 509–510",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 Owners Manual (OM0R012U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R012U/pdf/OM0R012U.pdf",
+          "reference": "Luggage compartment: Storage boxes, pp. 513–514",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+          "reference": "Luggage compartment: Storage boxes, p. 432",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "Luggage compartment: Storage boxes, p. 448",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-rear-deck-spare-tire",
+      "title": "Spare tire and storage under the rear deck board",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Rear deck board",
+        "Spare tire well"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Rear deck, spare tire"
+      },
+      "brief": "Under the rear deck board; a center fastener holds the spare tire.",
+      "summary": "The spare tire is stored under the cargo floor, below the rear deck board, and is held by a center fastener. On gas models the rear deck board opens by its strap and can fold up. With a full-size spare, clips on the board are turned first (2016 on). From 2016 the jack is also under this board, held by a hook.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn about catching fingers between the spare tire and the body of the vehicle.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Turn the clips, if fitted. On gas models pull up the strap and fold up the rear deck board; on the Hybrid take the board out.",
+        "Light the well and look before reaching in.",
+        "Check that the spare tire is held by its center fastener.",
+        "From 2016, check that the jack is held by its hook."
+      ],
+      "normalIndicators": [
+        "Spare held by its center fastener",
+        "From 2016, jack held by its hook"
+      ],
+      "anomalyIndicators": [
+        "Deck board sits higher than its normal position",
+        "Jack missing with the space filled",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2013 RAV4 Owners Manual (OM42809U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42809U/pdf/OM42809U.pdf",
+        "reference": "Storage boxes: Rear, p. 386; Location of the spare tire, jack and tools, p. 520; Taking out the spare tire, p. 523",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 RAV4 from Oct. 2014 prod. Owners Manual (OM42A78U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A78U/pdf/OM42A78U.pdf",
+          "reference": "Storage boxes: Rear, p. 495; Location of the spare tire, jack and tools, p. 628; Taking out the spare tire, p. 631",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 Owner's Manual (OM42A41U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A41U/pdf/OM42A41U.pdf",
+          "reference": "Storage boxes: Rear, p. 509; Location of the spare tire, jack and tools, p. 643; Taking out the jack, p. 645; Taking out the spare tire, p. 646",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 Owners Manual (OM0R012U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R012U/pdf/OM0R012U.pdf",
+          "reference": "Storage boxes: Rear, p. 513; Location of the spare tire, jack and tools, p. 646; Taking out the jack, p. 648; Taking out the spare tire, p. 649",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 565; Taking out the jack, p. 567; Taking out the spare tire, p. 568",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 582; Taking out the jack, p. 584; Taking out the spare tire, p. 585",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Toyota Launches Fourth-Generation of Original Crossover SUV – The 2013 RAV4",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/toyota-launches-2013-rav4-suv-dec18/",
+          "reference": "Dec. 18, 2012: space-saver spare tire stored under the cargo floor",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-jack-behind-cover",
+      "title": "Jack behind a cargo area cover (2013–2015)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Removable cover",
+        "Jack"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Jack behind cover"
+      },
+      "brief": "Remove the cover. The jack is behind it.",
+      "summary": "The 2013 and 2015 manuals take the jack out from behind a removable cover; their drawings show the cover in the side trim of the cargo area. In 2013 the tool bag is behind it too.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the cover.",
+        "Light the space and look before reaching in.",
+        "Check that the jack is in place and tight.",
+        "Refit the cover."
+      ],
+      "normalIndicators": [
+        "Jack held in place",
+        "Cover seated in the trim"
+      ],
+      "anomalyIndicators": [
+        "Jack missing with the space filled",
+        "Broken or loose cover"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2013,
+          "end": 2015
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2013 RAV4 Owners Manual (OM42809U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42809U/pdf/OM42809U.pdf",
+        "reference": "Location of the spare tire, jack and tools, p. 520; Taking out the jack, p. 522",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 RAV4 from Oct. 2014 prod. Owners Manual (OM42A78U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A78U/pdf/OM42A78U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 628; Taking out the jack, p. 630",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-luggage-cover-recesses",
+      "title": "Luggage cover storage under the side deck covers (if equipped)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Rear deck board open",
+        "Recesses under the side deck covers"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "both",
+        "label": "Luggage cover storage"
+      },
+      "brief": "Under the rear deck board and side deck covers, in a recess at each end.",
+      "summary": "The luggage cover (if equipped) stows under the rear deck board. With the board open and the side deck covers removed, its right end and its left end each fit into a recess. The later manuals limit this to vehicles with luggage cover holders, or to those without a full-size spare tire.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the rear deck board and remove the side deck covers.",
+        "Light the recess on each side and look before reaching in.",
+        "Refit the covers and close the board."
+      ],
+      "normalIndicators": [
+        "Side deck covers seated",
+        "Luggage cover held in both recesses"
+      ],
+      "anomalyIndicators": [
+        "Recess packed with other items",
+        "Non-factory fasteners, tape or adhesive under the covers"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Vehicles with a luggage cover and its holders; not with a full-size spare tire"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2013 RAV4 Owners Manual (OM42809U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42809U/pdf/OM42809U.pdf",
+        "reference": "Luggage cover: Stowing the luggage cover, pp. 388–389",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 RAV4 from Oct. 2014 prod. Owners Manual (OM42A78U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A78U/pdf/OM42A78U.pdf",
+          "reference": "Luggage cover: Stowing the luggage cover, pp. 496–498",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 Owner's Manual (OM42A41U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A41U/pdf/OM42A41U.pdf",
+          "reference": "Luggage cover: Stowing the luggage cover, pp. 510–511",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 Owners Manual (OM0R012U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R012U/pdf/OM0R012U.pdf",
+          "reference": "Luggage cover: Stowing the luggage cover, pp. 514–515",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+          "reference": "Luggage cover: Stowing the luggage cover, pp. 432, 434",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "Luggage cover: Stowing the luggage cover, pp. 448, 450",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-hybrid-12v-battery",
+      "title": "12-volt battery, left side of the luggage compartment (Hybrid; look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Luggage compartment",
+        "Left-hand side",
+        "Under the rear deck board and covers"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "12V battery, cargo area"
+      },
+      "brief": "Left-hand side of the luggage compartment, under covers.",
+      "summary": "On the RAV4 Hybrid the manuals state that the 12-volt battery is located in the left-hand side of the luggage compartment. It sits below the rear deck board, under the left side deck cover and a further cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the 12-volt battery contains poisonous and corrosive sulfuric acid and may produce hydrogen gas, which is flammable and explosive. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the left-hand side deck cover in the luggage compartment.",
+        "Look only: leave the battery cover in place.",
+        "Light around the cover and look for anything non-factory."
+      ],
+      "normalIndicators": [
+        "Covers seated and undamaged"
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery area",
+        "Broken, loose or tool-marked covers"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+        "reference": "12-volt battery: Location, covers, pp. 484–485; warning, p. 487",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "12-volt battery: Location, covers, pp. 500–501; warning, p. 503",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2016-2018 RAV4 HV",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-024-D/pdf/T-ERG-024-D.pdf?sisuffix=ff&locale=en",
+          "reference": "Page 1 drawing: 12V Battery",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-hybrid-rear-seat-hv",
+      "title": "Hybrid battery and air vents at the rear seats (Hybrid; look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seats",
+        "Underneath and behind, hybrid battery and air vents"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "At the rear seats, with air vents underneath and behind them.",
+      "summary": "On the RAV4 Hybrid the vents that cool the hybrid battery (traction battery) are under the rear seats (intake) and between the rear seats and deck board (discharge). The service plug access hole is under the rear seat. The manuals place the battery's relay sounds behind the rear seats, and Toyota's quick reference drawing marks the high-voltage battery at the rear seats.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals give the system as about 650 V at maximum, with parts that become extremely hot when it is operating, and say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. They say never to try to open the service plug access hole. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under and behind the rear seats of every RAV4 Hybrid as high voltage.",
+        "Light the vents and look only: do not put a hand, tool or probe into them, and do not remove covers.",
+        "Note anything blocking or packed against the vents.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vents unobstructed, covers in place"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside a vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+        "reference": "Hybrid system: sounds, p. 76; precautions, p. 77; air vents, p. 78; High voltage precautions, p. 79",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "Hybrid system: sounds, p. 78; precautions, p. 79; air vents, p. 80; High voltage precautions, p. 81",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2016-2018 RAV4 HV",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-024-D/pdf/T-ERG-024-D.pdf?sisuffix=ff&locale=en",
+          "reference": "Page 1 drawing (MY 2016–2018): High Voltage Battery",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-hybrid-engine-compartment",
+      "title": "Engine compartment: high-voltage parts and orange cables (Hybrid; look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Power control unit and orange high-voltage cables"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "Power control unit and orange high-voltage cables.",
+      "summary": "The Hybrid manuals list the power control unit and orange high-voltage cables among the system's components, and the power control unit's coolant reservoir in the engine compartment. They warn of high-voltage parts and wiring near the fuse box by the power control unit. Toyota's quick reference drawing marks high-voltage components in the same place.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manuals give the system as about 650 V at maximum, with parts that become extremely hot when it is operating, and say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. They also say the engine and power control unit may be hot right after driving. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from above with a light. Do not touch orange cables, their connectors or labeled high-voltage parts.",
+        "Keep hands clear of parts that may be hot.",
+        "Note anything attached to, or packed against, the orange cables or labeled covers.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "High-voltage warning labels in place",
+        "Orange cables undisturbed"
+      ],
+      "anomalyIndicators": [
+        "Missing or disturbed high-voltage warning labels",
+        "Objects or added wiring attached to orange cables"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+        "reference": "Hybrid system precautions, p. 77; High voltage precautions, p. 79; Engine compartment, pp. 472, 476; Fuses: warning, p. 510",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "Hybrid system precautions, p. 79; High voltage precautions, p. 81; Engine compartment, pp. 488, 492; Fuses: warning, p. 526",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2016-2018 RAV4 HV",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-024-D/pdf/T-ERG-024-D.pdf?sisuffix=ff&locale=en",
+          "reference": "Page 1 drawing: High Voltage Components in the engine compartment",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-hybrid-rear-motor",
+      "title": "Rear electric motor (Hybrid; look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Rear electric motor (traction motor)"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Rear electric motor"
+      },
+      "brief": "Underneath at the rear. It is part of the high-voltage system.",
+      "summary": "The Hybrid manuals list a rear electric motor (traction motor) among the hybrid system components; Toyota describes it as a second, independent motor that drives the rear wheels. Toyota's quick reference drawing marks high-voltage components between the rear wheels.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals give the system as about 650 V at maximum, with parts that become extremely hot when it is operating, and say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "View the rear underside from beside the vehicle with a light and an inspection mirror.",
+        "Do not touch the motor, orange cables or connectors.",
+        "Note anything attached near the motor or its cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Objects or added wiring near the motor or its cables",
+        "Damaged or disturbed orange cable covering"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+        "reference": "Hybrid system precautions: components, p. 77; High voltage precautions, p. 79",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "Hybrid system precautions: components, p. 79; High voltage precautions, p. 81",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2016-2018 RAV4 HV",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-024-D/pdf/T-ERG-024-D.pdf?sisuffix=ff&locale=en",
+          "reference": "Page 1 drawing: High Voltage Components between the rear wheels",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2018 Toyota RAV4 Ready for More Action with New Adventure and LE Hybrid Grades",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/2018-toyota-rav4-ready-more-action-new-adventure-le-hybrid-grade/",
+          "reference": "RAV4 Hybrid: a second, independent electric motor drives the rear wheels when needed",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-front-airbags-dash",
+      "title": "Dashboard and lower instrument panel: front and knee airbags (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Steering wheel pad, dashboard and lower portion"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "both",
+        "label": "Front and knee airbags"
+      },
+      "brief": "Driver, front passenger and driver knee airbags deploy from this area.",
+      "summary": "The manuals list an SRS driver airbag, a front passenger airbag and a driver knee airbag. They say not to attach anything to or lean anything against the dashboard, steering wheel pad and lower portion of the instrument panel, and to remove any vinyl cover from the area where the knee airbag deploys.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to strike or apply significant levels of force to the area of the SRS airbag components. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the steering wheel pad, dashboard and lower instrument panel with a light.",
+        "Note anything attached to these areas, or a cover over the knee airbag area.",
+        "Do not pry, strike or probe the panels."
+      ],
+      "normalIndicators": [
+        "Panels even, undamaged and with nothing attached"
+      ],
+      "anomalyIndicators": [
+        "Objects or covers attached over an airbag area",
+        "Scratched, cracked, gapped or re-glued panels"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2013 RAV4 Owners Manual (OM42809U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42809U/pdf/OM42809U.pdf",
+        "reference": "SRS airbags, p. 39; SRS airbag precautions, pp. 43–44",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 RAV4 from Oct. 2014 prod. Owners Manual (OM42A78U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A78U/pdf/OM42A78U.pdf",
+          "reference": "SRS airbags, p. 39; SRS airbag precautions, pp. 43–44",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 Owner's Manual (OM42A41U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A41U/pdf/OM42A41U.pdf",
+          "reference": "SRS airbags, p. 37; SRS airbag precautions, pp. 41–42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 Owners Manual (OM0R012U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R012U/pdf/OM0R012U.pdf",
+          "reference": "SRS airbags, p. 37; SRS airbag precautions, pp. 41–42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+          "reference": "SRS airbags, p. 37; SRS airbag precautions, pp. 41–42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "SRS airbags, p. 39; SRS airbag precautions, pp. 43–44",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-front-seats-airbags",
+      "title": "Front seats: side airbags and passenger seat cushion airbag (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Seat airbags"
+      },
+      "brief": "Side airbags for the front seats, plus a cushion airbag for the front passenger.",
+      "summary": "The manuals list SRS side airbags that help protect the torso of the front seat occupants, and an SRS seat cushion airbag that helps restrain the front passenger.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to use seat accessories that cover the parts where the side airbags and the seat cushion airbag inflate, and not to strike or apply significant levels of force to the SRS airbag components. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the surfaces of the front seats with a light.",
+        "Note any seat accessory or cover over an airbag area.",
+        "Do not strike, probe or open the seat covers."
+      ],
+      "normalIndicators": [
+        "Seat surfaces undamaged, with no accessory over an airbag area"
+      ],
+      "anomalyIndicators": [
+        "Scratched, cracked or re-stitched seat surface",
+        "Seat cover or accessory over an airbag area"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2013 RAV4 Owners Manual (OM42809U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42809U/pdf/OM42809U.pdf",
+        "reference": "SRS airbags, p. 39; SRS airbag precautions: seat accessories, force, p. 44",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 RAV4 from Oct. 2014 prod. Owners Manual (OM42A78U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A78U/pdf/OM42A78U.pdf",
+          "reference": "SRS airbags, p. 39; SRS airbag precautions: seat accessories, force, p. 44",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 Owner's Manual (OM42A41U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A41U/pdf/OM42A41U.pdf",
+          "reference": "SRS airbags, p. 37; SRS airbag precautions: seat accessories, force, p. 42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 Owners Manual (OM0R012U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R012U/pdf/OM0R012U.pdf",
+          "reference": "SRS airbags, p. 37; SRS airbag precautions: seat accessories, force, p. 42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+          "reference": "SRS airbags, p. 37; SRS airbag precautions: seat accessories, force, p. 42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "SRS airbags, p. 39; SRS airbag precautions: seat accessories, force, p. 44",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "rav4g4-srs-doors-pillars",
+      "title": "Doors, pillars and roof side rails: curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags, pillars"
+      },
+      "brief": "Look along the pillars, roof side rails and door trim.",
+      "summary": "The manuals list SRS curtain shield airbags for occupants in the outer seats. They say not to lean against the door, the roof side rail or the front, side and rear pillars, and not to attach anything to a door, the glass, a pillar, a roof side rail or an assist grip. They name the front and rear pillar garnishes among the places where SRS airbags are stored.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry door trim, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side rails and door trim with a light.",
+        "Check for anything attached to these areas or the assist grips.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Garnishes even and undamaged"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or grips",
+        "Damaged, cracked, gapped or re-glued garnishes"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2013 RAV4 Owners Manual (OM42809U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42809U/pdf/OM42809U.pdf",
+        "reference": "SRS airbags, p. 39; SRS airbag precautions: doors, pillars, roof side rails, pp. 43–44",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2015 RAV4 from Oct. 2014 prod. Owners Manual (OM42A78U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A78U/pdf/OM42A78U.pdf",
+          "reference": "SRS airbags, p. 39; SRS airbag precautions: doors, pillars, roof side rails, pp. 43–44",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 Owner's Manual (OM42A41U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A41U/pdf/OM42A41U.pdf",
+          "reference": "SRS airbags, p. 37; SRS airbag precautions: doors, pillars, roof side rails, pp. 41–42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 Owners Manual (OM0R012U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0R012U/pdf/OM0R012U.pdf",
+          "reference": "SRS airbags, p. 37; SRS airbag precautions: doors, pillars, roof side rails, pp. 41–42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2016 RAV4 HV Owners Manual (OM42A56U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42A56U/pdf/OM42A56U.pdf",
+          "reference": "SRS airbags, p. 37; SRS airbag precautions: doors, pillars, roof side rails, pp. 41–42",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2018 RAV4 HV Owner's Manual (OM42B81U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM42B81U/pdf/OM42B81U.pdf",
+          "reference": "SRS airbags, p. 39; SRS airbag precautions: doors, pillars, roof side rails, pp. 43–44",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
