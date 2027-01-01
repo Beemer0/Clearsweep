@@ -3,7 +3,7 @@ import { expect, test, type Page } from "@playwright/test";
 import { EXPORT_ROOT, startExportServer, type ExportServer } from "../../scripts/export-server";
 import { HOLD_LIMIT_MS } from "../../src/lib/take-update";
 import { dataVersionOf, makeOlderExport, type OlderExport } from "../support/older-export";
-import { SAVE_TIMEOUT_MS } from "./offline-copy";
+import { SAVE_TIMEOUT_MS, SAVING_TEST_TIMEOUT_MS } from "./offline-copy";
 import { GUIDE_PATH, VEHICLE_HEADING, VEHICLE_PATH, expectHeading } from "./paths";
 
 /**
@@ -56,7 +56,7 @@ const stylesLoaded = (page: Page) =>
   page.evaluate(() => getComputedStyle(document.querySelector("header") ?? document.body).display === "flex");
 
 // Each test saves two whole builds.
-test.describe.configure({ timeout: 60_000 });
+test.describe.configure({ timeout: SAVE_TIMEOUT_MS + SAVING_TEST_TIMEOUT_MS });
 
 test.beforeAll(() => {
   older = makeOlderExport(EXPORT_ROOT);

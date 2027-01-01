@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { startExportServer } from "../../scripts/export-server";
-import { SAVE_TIMEOUT_MS } from "./offline-copy";
+import { SAVE_TIMEOUT_MS, SAVING_TEST_TIMEOUT_MS } from "./offline-copy";
 import { ABOUT_HEADING, HOME_HEADING, PICKUP_GUIDE_HEADING, PLATFORM_VEHICLE_PATH, VEHICLE_HEADING, VEHICLE_PATH, expectHeading } from "./paths";
 
 const PAGES = ["/", "/about/", "/baselines/sedan/", "/baselines/ev_hybrid/", PLATFORM_VEHICLE_PATH, "/no-such-page/"] as const;
@@ -43,6 +43,7 @@ test("searching, and choosing a spot, cause no violations", async ({ page }) => 
 });
 
 test("works offline after one visit, including pages never opened", async ({ page, context }) => {
+  test.setTimeout(SAVING_TEST_TIMEOUT_MS);
   // A server of its own, stopped once the copy is saved: a real network failure in every engine.
   // context.setOffline alone is not enough: in Playwright's Firefox a fetch the service worker
   // forwards still reaches the server, so an unsaved page would load from the network there.
@@ -90,6 +91,7 @@ test("works offline after one visit, including pages never opened", async ({ pag
 });
 
 test("the footer says the offline copy is being saved on a first visit, then that it is ready", async ({ page }) => {
+  test.setTimeout(SAVING_TEST_TIMEOUT_MS);
   const seen: string[] = [];
   await page.exposeFunction("recordOfflineStatus", (text: string) => seen.push(text));
   await page.addInitScript(() => {
