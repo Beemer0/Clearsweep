@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 3,
+  "id": "chevrolet/tahoe/2015-2020-my2015",
+  "make": "chevrolet",
+  "model": "tahoe",
+  "generation": {
+    "label": "2015–2020 Tahoe (redesigned for 2015)",
+    "yearStart": 2015,
+    "yearEnd": 2020
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "platformId": "gm-tahoe-suburban-2015",
+  "identitySources": [
+    {
+      "type": "oem_service_manual",
+      "title": "Service Bulletin PI1298: New Model Features and Service Guide",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2014/MC-10138690-9999.pdf",
+      "reference": "2015 Chevrolet Suburban and Tahoe; 5.3L (L83) and 6.2L (L86) V8; redesigned from the ground up, p. 1",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2015 Chevrolet Tahoe/Suburban Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2015/2k15i_tahoesub3rdPrint.pdf",
+      "reference": "One manual for the 2015 Tahoe and Suburban",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Tahoe/Suburban Owner's Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_CHEV_Tahoe_Suburban_OM_en_US_U_84367240B_2019AUG05_2P.pdf",
+      "reference": "One manual for the 2020 Tahoe and Suburban; Engine Specifications (5.3L and 6.2L V8), p. 398",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Service Bulletin 20-NA-137: 2021 Chevrolet Suburban, Tahoe, GMC Yukon and Yukon XL New Model Features",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2020/MC-10178287-9999.pdf",
+      "reference": "The redesigned 2021 Chevrolet Suburban and Tahoe, p. 2 (ends this range at 2020)",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [],
+  "lastReviewed": "2026-12-31"
+}

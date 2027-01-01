@@ -29,6 +29,8 @@ const SPRINTER_GEN3 = "vehicle:mercedes-benz/sprinter/2019-2025-gen3";
 const CAMRY_GEN8 = "vehicle:toyota/camry/2018-2024-gen8";
 const CAMRY_GEN9 = "vehicle:toyota/camry/2025-present-gen9";
 const PROMASTER = "vehicle:ram/promaster/2014-present-gen1";
+const TAHOE_2015 = "vehicle:chevrolet/tahoe/2015-2020-my2015";
+const SUBURBAN_2015 = "vehicle:chevrolet/suburban/2015-2020-my2015";
 const TAHOE_2021 = "vehicle:chevrolet/tahoe/2021-present-my2021";
 const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
@@ -521,12 +523,14 @@ describe("vehicle profiles", () => {
     expect(earlier.hits[0]?.yearNote).toBe("No page for 2013. We have 2014–now.");
   });
 
-  it("resolves Tahoe and Suburban years to their 2021–present profiles, each to its own model", () => {
+  it("resolves Tahoe and Suburban years to their profiles, each to its own model", () => {
     expect(topId("chevy tahoe")).toBe(TAHOE_2021);
     expect(topId("2023 chevrolet suburban")).toBe(SUBURBAN_2021);
-    const earlier = catalog.search("2020 tahoe");
+    expect(topId("2020 tahoe")).toBe(TAHOE_2015);
+    expect(topId("2016 suburban")).toBe(SUBURBAN_2015);
+    const earlier = catalog.search("2014 tahoe");
     expect(earlier.hits[0]?.doc.id).toBe("model:chevrolet/tahoe");
-    expect(earlier.hits[0]?.yearNote).toBe("No page for 2020. We have 2021–now.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2014. We have 2015–2020, 2021–now.");
   });
 
   it("resolves Yukon and Yukon XL years to their 2021–present profiles, each to its own model", () => {
