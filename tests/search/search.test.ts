@@ -58,6 +58,7 @@ const HIGHLANDER_GEN4 = "vehicle:toyota/highlander/2020-2026-gen4";
 const ROGUE_GEN3 = "vehicle:nissan/rogue/2021-present-gen3";
 const SIENNA_GEN3 = "vehicle:toyota/sienna/2011-2020-gen3";
 const SIENNA_GEN4 = "vehicle:toyota/sienna/2021-present-gen4";
+const ODYSSEY_GEN4 = "vehicle:honda/odyssey/2011-2017-gen4";
 const ODYSSEY_GEN5 = "vehicle:honda/odyssey/2018-present-gen5";
 const TACOMA_GEN3 = "vehicle:toyota/tacoma/2016-2023-gen3";
 const TACOMA_GEN4 = "vehicle:toyota/tacoma/2024-present-gen4";
@@ -540,12 +541,13 @@ describe("vehicle profiles", () => {
   });
 
 
-  it("resolves Odyssey years to the fifth-generation profile", () => {
+  it("resolves Odyssey years to the 4th or 5th generation", () => {
     expect(topId("honda odyssey")).toBe(ODYSSEY_GEN5);
     expect(topId("2021 odyssey")).toBe(ODYSSEY_GEN5);
-    const earlier = catalog.search("2017 odyssey");
+    expect(topId("2017 odyssey")).toBe(ODYSSEY_GEN4);
+    const earlier = catalog.search("2010 odyssey");
     expect(earlier.hits[0]?.doc.id).toBe("model:honda/odyssey");
-    expect(earlier.hits[0]?.yearNote).toBe("No page for 2017. We have 2018–now.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2010. We have 2011–2017, 2018–now.");
   });
 
 

@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 3,
+  "id": "honda/odyssey/2011-2017-gen4",
+  "make": "honda",
+  "model": "odyssey",
+  "generation": {
+    "label": "4th generation, 2011–2017",
+    "yearStart": 2011,
+    "yearEnd": 2017
+  },
+  "bodyType": "minivan",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "2011 Honda Odyssey Press Kit",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-39ea457927744650b4ae2f39934ae503-2011-honda-odyssey-overview",
+      "reference": "Sept. 9, 2010: completely redesigned 2011 Odyssey, the fourth generation; 3.5-liter V-6 gasoline engine",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Returning for 2017, Odyssey Set to Continue Success of Current 4th Generation Honda Minivan",
+      "publisher": "American Honda Motor Co., Inc. (Honda News)",
+      "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-f57a748993db4d0d847006bd24ab2d13-returning-for-2017-odyssey-set-to-continue-success-of-current-4th-generation-honda-minivan",
+      "reference": "Dec. 16, 2016: 2017 Odyssey, the current 4th generation; 3.5-liter V-6",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "ody4-spare-tire-well",
+      "title": "Spare tire, jack and tools in a well under the cabin floor",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Under the second-row floor mat and carpet",
+        "Spare tire well"
+      ],
+      "pin": {
+        "area": "behind_front_seats",
+        "side": "not_stated",
+        "label": "Spare tire, under the floor"
+      },
+      "brief": "Under the second-row floor mat and carpet. Lift the floor lid by its handle.",
+      "summary": "The manuals reach the spare tire by removing the floor mat under the second-row seats, pulling up the floor carpet and lifting out the floor lid by its handle. The tool case with the jack sits in the same well. Honda's 2011 press kit says the spare moved from the side wall to under the floor, between the front seats.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Remove the floor mat under the second-row seats and pull up the floor carpet.",
+        "Lift the floor lid by its handle and remove it.",
+        "Light the well and look before reaching in; check that the tool case holds only the jack and tools.",
+        "Refit the floor lid and check that it latches."
+      ],
+      "normalIndicators": [
+        "Spare held by its wing bolt, tool case in the well",
+        "Floor lid latches over the well"
+      ],
+      "anomalyIndicators": [
+        "Spare or tool case missing with the space filled",
+        "Floor lid that does not latch, or non-factory fasteners in the well"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Honda Odyssey Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AK81111OM/enu/K81111OM.pdf",
+        "reference": "Changing a Flat Tire, pp. 656–657, 661",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Honda Odyssey Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AK81313OM/enu/K81313OM.pdf",
+          "reference": "Getting Ready to Replace the Flat Tire, p. 384",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Odyssey Owner's Guide",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/ATK81717OG/enu/ATK81717OG.PDF",
+          "reference": "Getting Ready to Change the Tire, p. 112",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2011 Honda Odyssey Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-39ea457927744650b4ae2f39934ae503-2011-honda-odyssey-overview",
+          "reference": "Sept. 9, 2010: spare tire now under the floor between the front seats",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ody4-third-row-recess",
+      "title": "Third-row seat recess in the cargo floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Cargo floor",
+        "Third-row seat recess"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "3rd-row seat recess"
+      },
+      "brief": "The third row folds into this recess. The cargo floor has a flap on the left side.",
+      "summary": "The third-row Magic Seat folds into a recess in the cargo area floor, and its right and left halves fold separately. The manuals also describe a flap on the left side of the cargo area floor, and a U-shaped carpet piece behind the third-row seat bottom, over the attachment point for a stored flat tire. Honda's 2017 features list names a Rear Storage Well.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the third row up, light the recess and look before reaching in.",
+        "Turn over the flap on the left side of the cargo floor and look beneath it.",
+        "Look at the U-shaped carpet piece and check that it lies flat.",
+        "Check that the recess floor and lining sit at the same depth on both halves."
+      ],
+      "normalIndicators": [
+        "Both seat halves fold fully into the recess"
+      ],
+      "anomalyIndicators": [
+        "A seat half that no longer folds flat",
+        "Recess lining raised, cut or glued down"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Honda Odyssey Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AK81111OM/enu/K81111OM.pdf",
+        "reference": "Folding the One-Motion Third Row Magic Seat, pp. 185–186; Storing a Flat Tire on the Folded Third Row Seat, p. 661",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Honda Odyssey Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AK81313OM/enu/K81313OM.pdf",
+          "reference": "Tucking away the One-Motion Third row magic Seat, p. 165; Storing a flat tire on the folded third row seat, p. 390",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Odyssey Owner's Guide",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/ATK81717OG/enu/ATK81717OG.PDF",
+          "reference": "Storing a flat tire on the folded third-row seat, p. 115",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2017 Odyssey Specifications & Features",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-2d8e759f2fa44e748d4b937e140ea905-2017-odyssey-specifications-features",
+          "reference": "Dec. 16, 2016: Rear Storage Well",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ody4-hondavac",
+      "title": "HondaVAC built-in vacuum compartment (2014–2017, if equipped)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Driver's side",
+        "Vacuum storage lid"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "Built-in vacuum"
+      },
+      "brief": "Driver's side of the rear cargo area. Open the vacuum storage lid.",
+      "summary": "HondaVAC is an in-car vacuum behind a storage lid in the driver's side rear cargo area. The compartment holds the hose; Honda also describes two attachments, a removable debris canister and a replaceable filter bag.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the vacuum storage lid.",
+        "Light the compartment and look around the hose and attachments before reaching in.",
+        "Close the lid and check that it sits flush."
+      ],
+      "normalIndicators": [
+        "Hose and attachments stowed, lid closed flush"
+      ],
+      "anomalyIndicators": [
+        "Hose missing with the space filled",
+        "Lid or side trim with tool marks or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2014,
+          "end": 2017
+        },
+        "trimNote": "If equipped (2014: Touring Elite; 2017: SE and Touring Elite)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Honda Odyssey Touring and Touring Elite Technology Reference Guide",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/qs/k814d0/k814d0qs.pdf",
+        "reference": "HondaVAC, p. 15",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Honda Odyssey Owner's Guide",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/AK81616OG/enu/AK81616OG.pdf",
+          "reference": "HondaVAC, p. 50",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Odyssey Owner's Guide",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/ATK81717OG/enu/ATK81717OG.PDF",
+          "reference": "HondaVAC, p. 50",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Returning for 2017, Odyssey Set to Continue Success of Current 4th Generation Honda Minivan",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-f57a748993db4d0d847006bd24ab2d13-returning-for-2017-odyssey-set-to-continue-success-of-current-4th-generation-honda-minivan",
+          "reference": "Dec. 16, 2016: HondaVAC on the SE and Touring Elite, integrated in the rear cargo area",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ody4-removable-console",
+      "title": "Removable center console and the tray under it",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Removable center console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Removable console"
+      },
+      "brief": "Pull up the lever and lift the lid. The console also lifts out, with a tray under it.",
+      "summary": "The console lid opens with a lever. A handle on the lower front edge unlocks the whole console from the floor so that it can be raised forward and out; its rear edge sits in a floor recess. Honda's 2011 press kit says there is an additional tray underneath the console.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull up the lever, lift the lid and light the compartment before reaching in.",
+        "Pull up the handle on the lower front edge, raise the console forward and lift it out.",
+        "Look at the tray and the floor recess under the console, and at the underside of the console.",
+        "Set the rear edge in the recess, line up the marks and push the front down until it latches."
+      ],
+      "normalIndicators": [
+        "Marks on the console line up with the marks on the floor",
+        "Console latches to the floor"
+      ],
+      "anomalyIndicators": [
+        "Console that no longer unlatches or sits loose",
+        "Compartment floor higher than expected, or non-factory screws underneath"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "All models except LX (2011 manual)"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Honda Odyssey Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AK81111OM/enu/K81111OM.pdf",
+        "reference": "Removable Center Console, p. 202",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Honda Odyssey Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AK81313OM/enu/K81313OM.pdf",
+          "reference": "Removable Center Console, p. 170",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2011 Honda Odyssey Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-39ea457927744650b4ae2f39934ae503-2011-honda-odyssey-overview",
+          "reference": "Sept. 9, 2010: removable front center console (EX and above), additional tray underneath",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2017 Odyssey Specifications & Features",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-2d8e759f2fa44e748d4b937e140ea905-2017-odyssey-specifications-features",
+          "reference": "Dec. 16, 2016: removable front center console with storage",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ody4-center-pocket",
+      "title": "Center pocket, also a cool box on some trims",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Lower center stack",
+        "Center pocket"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "center",
+        "label": "Center pocket, cool box"
+      },
+      "brief": "Low on the center stack. Press the button to open it.",
+      "summary": "The center pocket opens with a button and closes with a firm push. On some trims it is also the Cool Box: cool air from the air conditioning system is sent into the pocket. The 2017 guide says the box cannot be removed for cleaning. Honda's 2017 features list names it the Center Stack Lower Storage Bin.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button to open the center pocket.",
+        "Light the pocket and look at its floor, walls and air opening before reaching in.",
+        "Close it with a firm push and check that it stays shut."
+      ],
+      "normalIndicators": [
+        "Pocket opens on its button and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Pocket liner loose, cut or glued",
+        "Air opening blocked"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Cool Box on EX-L and above"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Honda Odyssey Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AK81111OM/enu/K81111OM.pdf",
+        "reference": "Center Pocket, p. 209; Cool Box, pp. 209–210",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Honda Odyssey Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AK81313OM/enu/K81313OM.pdf",
+          "reference": "Center Pocket, p. 172",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Odyssey Owner's Guide",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/ATK81717OG/enu/ATK81717OG.PDF",
+          "reference": "Cool Box, p. 51",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2017 Odyssey Specifications & Features",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-2d8e759f2fa44e748d4b937e140ea905-2017-odyssey-specifications-features",
+          "reference": "Dec. 16, 2016: Center Stack Lower Storage Bin, with Cool Box on some trims",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2011 Honda Odyssey Press Kit",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-39ea457927744650b4ae2f39934ae503-2011-honda-odyssey-overview",
+          "reference": "Sept. 9, 2010: Cool Box on EX-L and above, in the lower area of the center stack",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ody4-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "Pull the handle. It can be locked with the master key.",
+      "summary": "Pull the handle to open the glove box and close it with a firm push. The 2011 and 2013 manuals lock it with the master key, and Honda's 2017 features list still calls it lockable.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the front passenger's airbag is stored in the dashboard, and not to attach or place objects on the front airbag covers. Do not pry the dashboard.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the handle; if it is locked, use the vehicle's own key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard around or above the glove box."
+      ],
+      "normalIndicators": [
+        "Lid opens on its handle and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Compartment walls cut, loose or re-glued",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Honda Odyssey Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AK81111OM/enu/K81111OM.pdf",
+        "reference": "Glove Box, p. 208; airbag system parts, p. 25",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Honda Odyssey Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AK81313OM/enu/K81313OM.pdf",
+          "reference": "Glove Box, p. 170; Airbag System Components, p. 40; Important facts about your airbags, p. 41",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Odyssey Owner's Guide",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/ATK81717OG/enu/ATK81717OG.PDF",
+          "reference": "Important Facts About Your Airbags, p. 11; Airbag System Components, p. 13",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2017 Odyssey Specifications & Features",
+          "publisher": "American Honda Motor Co., Inc. (Honda News)",
+          "url": "https://hondanews.com/en-US/honda-automobiles/releases/release-2d8e759f2fa44e748d4b937e140ea905-2017-odyssey-specifications-features",
+          "reference": "Dec. 16, 2016: lockable glove compartment",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "ody4-side-curtain-airbags",
+      "title": "Roof edge and pillars: side curtain airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front and rear pillars",
+        "Ceiling above the side windows"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "both",
+        "label": "Side curtain airbags"
+      },
+      "brief": "In the ceiling above the side windows, on both sides.",
+      "summary": "The manuals say the side curtain airbags are stored in the ceiling, above the side windows on both sides of the vehicle. The front and rear pillars are marked SIDE CURTAIN AIRBAG.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to attach any objects to the side windows or roof pillars, because they can interfere with the side curtain airbags. Do not pry or pull the pillar trim or the edge of the headliner. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Light the front and rear pillars and the ceiling above the side windows and look only.",
+        "Compare the fit of the trim on the two sides.",
+        "Do not pry or pull the trim."
+      ],
+      "normalIndicators": [
+        "Front and rear pillars marked SIDE CURTAIN AIRBAG"
+      ],
+      "anomalyIndicators": [
+        "Pillar trim or headliner edge loose, cut or glued",
+        "Objects attached to a pillar or side window"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Honda Odyssey Owner's Manual",
+        "publisher": "American Honda Motor Co., Inc.",
+        "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AK81111OM/enu/K81111OM.pdf",
+        "reference": "Airbag system parts (marked pillars), p. 25",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Honda Odyssey Owner's Manual",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/OM/AH/AK81313OM/enu/K81313OM.pdf",
+          "reference": "Airbag System Components (marked pillars), p. 40; Side Curtain Airbags, p. 49",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2017 Honda Odyssey Owner's Guide",
+          "publisher": "American Honda Motor Co., Inc.",
+          "url": "https://techinfo.honda.com/rjanisis/pubs/QS/AH/ATK81717OG/enu/ATK81717OG.PDF",
+          "reference": "Side Curtain Airbags, p. 10; Airbag System Components (marked pillars), p. 13",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
