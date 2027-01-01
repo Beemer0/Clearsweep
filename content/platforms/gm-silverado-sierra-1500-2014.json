@@ -655,6 +655,100 @@
       ],
       "verificationLevel": "oem_documented",
       "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "gmpu14-roof-rail-airbags",
+      "title": "Roof-rail airbags above the headliner (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Left and right roof rails",
+        "Above the headliner"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "both",
+        "label": "Roof-rail airbags"
+      },
+      "brief": "Recall: on some 2015-2018, these can burst even when parked. Both roof rails.",
+      "summary": "GM's recall reports place the roof-rail airbag inflators on the left- and right-side roof rails, above the headliner. On some 2015-2018 trucks an inflator can split or lose its end cap.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Burst risk (recalls 21V-504, 24V-756, 25V-432, 26V-166, 26V-325 and 26V-611, certain 2015-2018): an inflator can rupture and throw parts into the cabin. GM's reports describe ruptures in parked, unoccupied trucks. GM's repair replaces the roof-rail airbags. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the headliner edge at both roof rails with a light.",
+        "Compare the fit of the trim from side to side. Do not pull or probe it.",
+        "If trim is loose or damaged, treat the airbags as live and follow the OEM emergency response guide."
+      ],
+      "anomalyIndicators": [
+        "Headliner or roof damaged from inside along a roof rail",
+        "Headliner edge loose, cut or refitted on one side"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2015,
+          "end": 2018
+        },
+        "trimNote": "Trucks with roof-rail airbags"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_press_material",
+        "title": "Part 573 Safety Recall Report 26V325",
+        "publisher": "General Motors, LLC",
+        "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V325-1775.pdf",
+        "reference": "2018 Silverado and Sierra 1500: location and risk, p. 4; rupture while parked, p. 5; repair, p. 6",
+        "accessedDate": "2027-01-01"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 26V611",
+          "publisher": "General Motors, LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V611-3336.pdf",
+          "reference": "2016-2017 Silverado and Sierra 1500: location and risk, p. 4; repair, p. 5",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 24V-756",
+          "publisher": "General Motors, LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2024/RCLRPT-24V756-4569.PDF",
+          "reference": "2018 Silverado and Sierra 1500, p. 1; location, p. 2; rupture of a parked 2500, p. 3",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 26V166",
+          "publisher": "General Motors, LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V166-6823.pdf",
+          "reference": "2018 Silverado and Sierra 1500, pp. 2-3; location and risk, p. 3; rupture while parked, p. 4; repair, p. 5",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 25V432",
+          "publisher": "General Motors, LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V432-8136.pdf",
+          "reference": "2018 Silverado and Sierra 1500, p. 1; location and risk, p. 3; rupture while parked, p. 4; repair, p. 5",
+          "accessedDate": "2027-01-01"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 21V-504",
+          "publisher": "General Motors, LLC",
+          "url": "https://static.nhtsa.gov/odi/rcl/2021/RCLRPT-21V504-4981.PDF",
+          "reference": "2015-2016 Silverado and Sierra 1500: vehicles, pp. 1-2; location and risk, p. 2; ruptures while not in use, p. 3",
+          "accessedDate": "2027-01-01"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     }
   ],
   "lastReviewed": "2027-01-01"
