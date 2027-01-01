@@ -456,7 +456,7 @@
         "side": "both",
         "label": "Rear side bins"
       },
-      "brief": "At the rear, on both sides of the load floor.",
+      "brief": "On both sides of the load floor. Fire recall, some 2014-2016: until fixed, park outside.",
       "summary": "Storage bins at the rear of the vehicle, on the sides of the load floor.",
       "safetyHazards": [
         "blind_reach_sharps"
@@ -508,9 +508,18 @@
           "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2019/Cherokee/9660.pdf",
           "reference": "Cargo Area Features: Rear Storage Bins, p. 114",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 23V-338",
+          "publisher": "Chrysler (FCA US, LLC)",
+          "url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V338-3356.PDF",
+          "reference": "2014-2016 Cherokee, fire risk, also after earlier recall repairs, p. 1; cargo compartment fires, p. 2; parking advice, p. 3",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01",
+      "safetyNote": "Fire risk (recall 23V-338, certain 2014-2016 with a power liftgate): the liftgate module can short-circuit and start a fire in the cargo area, with the ignition on or off. This can happen after the 2015 recall repairs too. Until the final repair, the maker says not to park inside buildings or near other vehicles."
     },
     {
       "id": "klc-cargo-underfloor",
@@ -608,7 +617,7 @@
       "safetyHazards": [
         "hot_components"
       ],
-      "safetyNote": "The manuals warn that hot engine coolant or steam can burn badly, that the radiator cooling fan can start whenever the ignition is on, and that batteries contain sulfuric acid and generate explosive hydrogen gas. Look only: do not touch the battery posts or cables.",
+      "safetyNote": "Fuel leak risk (recall 18V-282, certain 2018 with the 2.4L engine): a fuel tube along the bulkhead can leak and cause an engine compartment fire. The manuals warn that hot engine coolant or steam can burn badly, that the radiator cooling fan can start whenever the ignition is on, and that batteries contain sulfuric acid and generate explosive hydrogen gas. Look only: do not touch the battery posts or cables.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "With the engine cool and the ignition off, open the hood and find the battery behind the left headlight.",
@@ -659,10 +668,18 @@
           "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2019/Cherokee/9660.pdf",
           "reference": "Preparations For Jump Start, p. 437",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 18V-282",
+          "publisher": "Chrysler (FCA US LLC)",
+          "url": "https://static.nhtsa.gov/odi/rcl/2018/RCLRPT-18V282-6511.pdf",
+          "reference": "2018 Cherokee 2.4L and fuel tube, p. 1; tube route and fire risk, p. 2",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     }
   ],
-  "lastReviewed": "2026-12-31"
+  "lastReviewed": "2027-01-01"
 }
