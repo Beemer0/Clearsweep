@@ -234,6 +234,9 @@ describe("queries that reach a vehicle page", () => {
     ["2023 envision", "vehicle:buick/envision/2021-present-my2021"],
     ["buick envista", "vehicle:buick/envista/2024-present-my2024"],
     ["2025 envista", "vehicle:buick/envista/2024-present-my2024"],
+    ["2016 silverado", "vehicle:chevrolet/silverado/2014-2018-my2014"],
+    ["2018 chevy silverado 1500", "vehicle:chevrolet/silverado/2014-2018-my2014"],
+    ["2014 gmc sierra", "vehicle:gmc/sierra-1500/2014-2018-my2014"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
@@ -749,7 +752,7 @@ describe("vehicle profiles", () => {
   });
 
 
-  it("resolves Silverado 1500 and Sierra 1500 years to their 2019–2026 profiles, keeping the HD trucks apart", () => {
+  it("resolves Silverado 1500 and Sierra 1500 years to their profiles, keeping the HD trucks apart", () => {
     expect(topId("2021 chevy silverado")).toBe(SILVERADO_2019);
     expect(topId("2024 gmc sierra 1500")).toBe(SIERRA_2019);
     expect(topId("silverado 2500")).toBe(SILVERADO_HD_2020);
@@ -758,7 +761,7 @@ describe("vehicle profiles", () => {
     // The HD profile covers 2027 and may rank first; the 1500 model still explains its gap.
     const later = catalog.search("2027 silverado");
     const silverado = later.hits.find((hit) => hit.doc.id === "model:chevrolet/silverado");
-    expect(silverado?.yearNote).toBe("No page for 2027. We have 2019–2026.");
+    expect(silverado?.yearNote).toBe("No page for 2027. We have 2014–2018, 2019–2026.");
     expect(later.hits.map((hit) => hit.doc.id)).not.toContain(SILVERADO_2019);
   });
 

@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 3,
+  "id": "chevrolet/silverado/2014-2018-my2014",
+  "make": "chevrolet",
+  "model": "silverado",
+  "generation": {
+    "label": "2014–2018 Silverado 1500 (redesigned for 2014)",
+    "yearStart": 2014,
+    "yearEnd": 2018
+  },
+  "bodyType": "pickup",
+  "powertrains": [
+    "ICE"
+  ],
+  "platformId": "gm-silverado-sierra-1500-2014",
+  "identitySources": [
+    {
+      "type": "oem_service_manual",
+      "title": "Service Bulletin PI1001: 2014 Silverado and Sierra New Model Features and Service Guide",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2013/SB-10071670-5448.pdf",
+      "reference": "2014 Chevrolet Silverado 1500 Series, p. 1; redesigned from the ground up, p. 2; 4.3L, 5.3L and 6.2L engines, p. 1",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2018 Chevrolet Silverado Owner's Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Silverado_OM_en_US_U_84016520C_2018MAR05_3P.pdf",
+      "reference": "2018 manual; Capacities, 1500 Series, p. 458; Engine Specifications: 4.3L V6, 5.3L V8, 6.2L V8, p. 459",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Service Update N192267870: Battery Saving Notification",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2019/MC-10167474-9999.pdf",
+      "reference": "2019 Silverado 1500 (New Model), p. 1",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Bulletin PIT5517: 2016-2017 Silverado and Sierra BAS3 New Model Features",
+      "publisher": "General Motors LLC (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10083365-5448.pdf",
+      "reference": "2016–2017 Silverado eAssist: 86-volt battery pack and belt-driven starter-generator, p. 1",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "sil14-climate-storage",
+      "title": "Storage under the climate controls",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Below the climate control system",
+        "Storage compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Storage below climate"
+      },
+      "brief": "Below the climate controls. Pull down on the handle.",
+      "summary": "If equipped, there is a storage compartment in the instrument panel under the climate control system, opened by pulling down on its handle.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull down on the handle below the climate controls.",
+        "Light the compartment and look before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Compartment shallower than expected"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Silverado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14silverado3rdPrint.pdf",
+        "reference": "Instrument Panel Storage, p. 4-1",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Chevrolet Silverado Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16silverado3rdPrint.pdf",
+          "reference": "Instrument Panel Storage, p. 119",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Chevrolet Silverado Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Silverado_OM_en_US_U_84016520C_2018MAR05_3P.pdf",
+          "reference": "Instrument Panel Storage, p. 124",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

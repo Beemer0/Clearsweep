@@ -1,0 +1,641 @@
+{
+  "schemaVersion": 3,
+  "id": "gm-silverado-sierra-1500-2014",
+  "name": "Chevrolet Silverado 1500 and GMC Sierra 1500 (2014–2018)",
+  "description": "Voids documented in the same way in the Chevrolet Silverado and GMC Sierra owner manuals for the 1500 trucks redesigned for 2014, through 2018. Each void cites both brands' 2014 and 2018 manuals, or the eAssist supplement both brands share. GM's 2019 service update N192267870 names the 2019 trucks as the new model; 2019 is not covered here.",
+  "bodyTypes": [
+    "pickup"
+  ],
+  "voids": [
+    {
+      "id": "gmpu14-glove-boxes",
+      "title": "Upper and lower glove boxes (upper one locks)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Upper and lower glove boxes"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove boxes"
+      },
+      "brief": "Upper: unlock with the key and pull up. Lower: pull down on the handle.",
+      "summary": "There are two glove boxes, one above the other. The upper one unlocks with the key and opens by pulling up on its handle; the lower one opens by pulling down on its handle.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger frontal airbag is in the passenger side instrument panel. Do not pry the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock the upper glove box with the key and pull up on its handle; light it and look before reaching in.",
+        "Pull down on the lower glove box handle; light it and look before reaching in.",
+        "Do not pry the instrument panel."
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Silverado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14silverado3rdPrint.pdf",
+        "reference": "Glove Box, p. 4-2; Where Are the Airbags?, p. 3-23",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 GMC Sierra Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14sierra_23188200C-2.pdf",
+          "reference": "Glove Box, p. 4-2; Where Are the Airbags?, p. 3-23",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Chevrolet Silverado Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16silverado3rdPrint.pdf",
+          "reference": "Glove Box, p. 119",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Chevrolet Silverado Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Silverado_OM_en_US_U_84016520C_2018MAR05_3P.pdf",
+          "reference": "Glove Box, p. 124; Where Are the Airbags?, p. 79",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 GMC Sierra/Sierra Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_GMC_Sierra_OM_U_en_US_84016542B_2017OCT18_2P.pdf",
+          "reference": "Glove Box, p. 124; Where Are the Airbags?, p. 79",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "gmpu14-center-console",
+      "title": "Center console or center seat armrest storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Center console or center seat armrest"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console or armrest"
+      },
+      "brief": "Console: press the latch and lift. Center seat: fold the armrest down.",
+      "summary": "With a center console, press the latch and lift to reach the main storage compartment; some have a tote compartment inside. With a front center seat, its seatback folds down as an armrest with a storage area and cupholders.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Center console: press the latch and lift.",
+        "Front center seat: pull the armrest down, then press the button and lift if it has one.",
+        "Light the space and look before reaching in; lift out a tote or divider if fitted."
+      ],
+      "anomalyIndicators": [
+        "Storage floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "trimNote": "Console or center seat, as equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Silverado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14silverado3rdPrint.pdf",
+        "reference": "Center Console Storage, pp. 4-3 and 4-4",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 GMC Sierra Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14sierra_23188200C-2.pdf",
+          "reference": "Center Console Storage, pp. 4-3 and 4-4",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Chevrolet Silverado Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16silverado3rdPrint.pdf",
+          "reference": "Center Console Storage, Bucket Seat, p. 121",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Chevrolet Silverado Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Silverado_OM_en_US_U_84016520C_2018MAR05_3P.pdf",
+          "reference": "Center Console Storage, pp. 125–126",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 GMC Sierra/Sierra Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_GMC_Sierra_OM_U_en_US_84016542B_2017OCT18_2P.pdf",
+          "reference": "Center Console Storage, p. 125; Center Seat, p. 59",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "gmpu14-floor-console",
+      "title": "Lockable front seat floor console storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front seats, center",
+        "Floor console storage"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Floor console storage"
+      },
+      "brief": "Unlock with the ignition key, press the button and lift.",
+      "summary": "Trucks equipped with front seat floor console storage have a lockable compartment: unlock it with the ignition key, press the button and lift to open.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unlock with the ignition key, press the button and lift.",
+        "Light the compartment and look before reaching in."
+      ],
+      "anomalyIndicators": [
+        "Lock or button replaced or damaged",
+        "Compartment floor higher than expected"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Silverado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14silverado3rdPrint.pdf",
+        "reference": "Floor Console Storage, p. 4-4",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 GMC Sierra Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14sierra_23188200C-2.pdf",
+          "reference": "Floor Console Storage, p. 4-4",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Chevrolet Silverado Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16silverado3rdPrint.pdf",
+          "reference": "Floor Console Storage, p. 121",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Chevrolet Silverado Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Silverado_OM_en_US_U_84016520C_2018MAR05_3P.pdf",
+          "reference": "Floor Console Storage, p. 126",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 GMC Sierra/Sierra Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_GMC_Sierra_OM_U_en_US_84016542B_2017OCT18_2P.pdf",
+          "reference": "Floor Console Storage, p. 126",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "gmpu14-fuse-doors",
+      "title": "Fuse block doors at both ends of the instrument panel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side edge and passenger side edge",
+        "Fuse block access doors"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "both",
+        "label": "Fuse block doors"
+      },
+      "brief": "One at each end of the instrument panel. Pull off the cover.",
+      "summary": "The left fuse block access door is on the driver side edge of the instrument panel and the right one is on the passenger side edge. Each cover pulls off to reach the fuse block.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger frontal airbag is in the passenger side instrument panel. Do not pry the instrument panel.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull off the cover at each end of the instrument panel.",
+        "Look around the fuse block with a light; leave fuses, relays and wiring alone.",
+        "Refit the cover."
+      ],
+      "normalIndicators": [
+        "Fuse block with its fuses and relays behind each cover"
+      ],
+      "anomalyIndicators": [
+        "Cover loose, broken or taped",
+        "Non-factory wiring or items beside the fuse block"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Silverado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14silverado3rdPrint.pdf",
+        "reference": "Instrument Panel Fuse Block (Left), p. 10-47; (Right), p. 10-50; Where Are the Airbags?, p. 3-23",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 GMC Sierra Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14sierra_23188200C-2.pdf",
+          "reference": "Instrument Panel Fuse Block (Left), p. 10-47; (Right), p. 10-49; Where Are the Airbags?, p. 3-23",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Chevrolet Silverado Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16silverado3rdPrint.pdf",
+          "reference": "Instrument Panel Fuse Block (Right), p. 403",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Chevrolet Silverado Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Silverado_OM_en_US_U_84016520C_2018MAR05_3P.pdf",
+          "reference": "Instrument Panel Fuse Block (Right), p. 380; (Left), p. 381; Where Are the Airbags?, p. 79",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 GMC Sierra/Sierra Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_GMC_Sierra_OM_U_en_US_84016542B_2017OCT18_2P.pdf",
+          "reference": "Instrument Panel Fuse Block (Right), p. 385; (Left), p. 386; Where Are the Airbags?, p. 79",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "gmpu14-rear-seat-cushions",
+      "title": "Under the fold-up rear seat cushions",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Under the seat cushions"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Under rear seat cushions"
+      },
+      "brief": "The cushions fold up for cargo space. Look underneath.",
+      "summary": "On a split bench, either side of the rear seat folds for added cargo space by slowly pulling its cushion up. The double cab full bench (extended cab in the 2014 Sierra manual) folds up with a release strap loop under the cushion.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Unbuckle the rear seat belts and clear the cushion.",
+        "Split bench: slowly pull the seat cushion up. Full bench: pull down on the strap loop while lifting the front of the cushion.",
+        "Light the space and look before reaching in.",
+        "Pull the cushion down until it is back in place and check that the belts are not caught."
+      ],
+      "anomalyIndicators": [
+        "Floor covering cut, raised or re-glued",
+        "Non-factory boxes, fasteners or wiring under the cushion"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Trucks with a rear seat"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Silverado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14silverado3rdPrint.pdf",
+        "reference": "Rear Seats, pp. 3-10 and 3-11",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 GMC Sierra Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14sierra_23188200C-2.pdf",
+          "reference": "Rear Seats, pp. 3-10 and 3-11",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Chevrolet Silverado Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Silverado_OM_en_US_U_84016520C_2018MAR05_3P.pdf",
+          "reference": "Rear Seats, pp. 67–68",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 GMC Sierra/Sierra Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_GMC_Sierra_OM_U_en_US_84016542B_2017OCT18_2P.pdf",
+          "reference": "Rear Seats, pp. 67–68",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "gmpu14-jack-tools",
+      "title": "Jack and tools behind the passenger side seat",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Behind the passenger side second-row seat",
+        "Jack and tool shelf"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "passenger",
+        "label": "Jack and tools"
+      },
+      "brief": "On a shelf behind the passenger side rear seat. Regular cab: behind the passenger seat.",
+      "summary": "On double and crew cabs, the jack, tool kit and wheel blocks are on the shelf behind the passenger side second-row seat. On regular cabs they are behind the passenger seat.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Look behind the passenger side second-row seat, or behind the passenger seat on a regular cab.",
+        "Light the shelf and look before reaching in.",
+        "Check that only the jack, tool kit and wheel blocks are stowed."
+      ],
+      "normalIndicators": [
+        "Jack, tool kit and wheel blocks held by the jack knob and wing nuts"
+      ],
+      "anomalyIndicators": [
+        "Jack or tools missing with the space filled",
+        "Non-factory fasteners or tape at the mounts"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "Location differs on regular cab models"
+      },
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Silverado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14silverado3rdPrint.pdf",
+        "reference": "Removing the Spare Tire and Tools, pp. 10-78 and 10-79",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 GMC Sierra Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14sierra_23188200C-2.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 10-79",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Chevrolet Silverado Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16silverado3rdPrint.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 433",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Chevrolet Silverado Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Silverado_OM_en_US_U_84016520C_2018MAR05_3P.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 411",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 GMC Sierra/Sierra Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_GMC_Sierra_OM_U_en_US_84016542B_2017OCT18_2P.pdf",
+          "reference": "Removing the Spare Tire and Tools, pp. 415–416",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "gmpu14-underbody-spare",
+      "title": "Spare tire in the underbody carrier",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire carrier"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "In a carrier under the rear of the truck. Look from behind.",
+      "summary": "The spare tire is stored under the rear of the truck in the spare tire carrier and hangs from a hoist cable; the jack handle extensions and wheel wrench lower it. Some trucks have a spare tire lock behind a cover on the bumper.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and carrier from behind the truck with a light.",
+        "A securely stored spare does not move when pushed, pulled or turned.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held against the underside with its valve stem pointed down"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the carrier"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2014 Chevrolet Silverado Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14silverado3rdPrint.pdf",
+        "reference": "Removing the Spare Tire and Tools, p. 10-79; Storing a Flat or Spare Tire and Tools, pp. 10-86 and 10-87",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2014 GMC Sierra Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2014/2k14sierra_23188200C-2.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 10-79; Storing a Flat or Spare Tire and Tools, p. 10-86",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Chevrolet Silverado Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_CHEV_Silverado_OM_en_US_U_84016520C_2018MAR05_3P.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 411; Storing a Flat or Spare Tire and Tools, p. 418",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 GMC Sierra/Sierra Denali Owner's Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_GMC_Sierra_OM_U_en_US_84016542B_2017OCT18_2P.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 416; Storing a Flat or Spare Tire and Tools, p. 423",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "gmpu14-eassist-battery",
+      "title": "eAssist high-voltage battery under the center console",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats",
+        "Under the center console"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "eAssist battery"
+      },
+      "brief": "High-voltage battery under the center console. Air vents on its sides and rear.",
+      "summary": "On eAssist trucks, GM's 2016–2017 bulletin puts the 86-volt battery pack under the center console. The 2016 and 2018 supplements put its cooling air intake on the sides of the console and the warm air exhaust at the rear.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "GM says not to open, take apart or modify high-voltage components, which carry labels, or their orange cables, and that only a trained technician should inspect or replace the battery. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the sides and rear of the center console with a light; do not cover the air intake or exhaust.",
+        "Leave the console, its trim and any orange cable in place.",
+        "Follow the OEM emergency response guide; if unknown, treat the system as live."
+      ],
+      "normalIndicators": [
+        "Air intake on the console sides and exhaust at the rear, both uncovered"
+      ],
+      "anomalyIndicators": [
+        "Air intake or exhaust covered or blocked",
+        "Console trim cut, loose or refitted"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2016,
+          "end": 2018
+        },
+        "trimNote": "eAssist trucks only"
+      },
+      "source": {
+        "type": "oem_service_manual",
+        "title": "Bulletin PIT5517: 2016-2017 Silverado and Sierra BAS3 New Model Features",
+        "publisher": "General Motors LLC (NHTSA copy)",
+        "url": "https://static.nhtsa.gov/odi/tsbs/2016/SB-10083365-5448.pdf",
+        "reference": "Models 2016–2017 Silverado and Sierra; battery pack under the center console, p. 1",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Silverado/Sierra eAssist Supplement",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2016/2k16silveradosierraeassist1stPrint.pdf",
+          "reference": "eAssist Overview; High Voltage Safety Information, p. 5",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2018 Chevrolet Silverado and GMC Sierra eAssist Supplemental Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2018/18_MUL_Silverado_Sierra_eAssist_SUP_U_en_US_84085480B_2017OCT26_2P.pdf",
+          "reference": "eAssist Overview; High Voltage Safety Information, p. 5; High Voltage Battery, p. 31; High Voltage Devices and Wiring, p. 32",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "verificationLevel": "oem_documented",
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
