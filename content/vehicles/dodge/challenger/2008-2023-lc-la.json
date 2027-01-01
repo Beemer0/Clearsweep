@@ -1,0 +1,624 @@
+{
+  "schemaVersion": 3,
+  "id": "dodge/challenger/2008-2023-lc-la",
+  "make": "dodge",
+  "model": "challenger",
+  "generation": {
+    "label": "LC (2008–2014) and LA (2015–2023)",
+    "code": "LC/LA",
+    "yearStart": 2008,
+    "yearEnd": 2023
+  },
+  "bodyType": "sedan",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Part 573 Safety Recall Report 15V-444",
+      "publisher": "FCA US LLC",
+      "url": "https://static.nhtsa.gov/odi/rcl/2015/RCLRPT-15V444-7148.PDF",
+      "reference": "2008–2010 Dodge Challenger (\"LC\"); production dates from September 19, 2007, p. 1",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Collision Service Bulletin 31-001-23: Aluminum Body Panel Corrosion Repair",
+      "publisher": "FCA US LLC",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2023/MC-10247995-9999.pdf",
+      "reference": "Models: 2013–2014 (LC) and 2015–2023 (LA) Dodge Challenger, p. 1",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Stellantis 2024 full year results news release",
+      "publisher": "Stellantis N.V.",
+      "url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548425000010/stellantisnvfy2024pressrel.htm",
+      "reference": "Dodge Challenger listed among discontinued models",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2008 Challenger SRT8 Owner's Manual",
+      "publisher": "Chrysler LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2008/Challenger_SRT/788.pdf",
+      "reference": "Cover: 2008 Challenger SRT8 Owner's Manual; 6.1L engine, Fuel Requirements, p. 270",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2023 Dodge Challenger Owner's Manual",
+      "publisher": "FCA US LLC",
+      "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Challenger/5548538_23_LA_OM_EN_USC_DIGITAL_E2.pdf",
+      "reference": "Cover: 2023 Dodge Challenger Owner's Manual; back cover code 23_LA_OM_EN_USC; 3.6L, 5.7L and 6.4L engines, Engine Break-In, contents",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "chl-glove-compartment",
+      "title": "Glove compartment",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Passenger side",
+        "Glove compartment"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Glove compartment"
+      },
+      "brief": "The passenger air bag is in the panel above it. Some lock with a key.",
+      "summary": "Glove compartment on the passenger side of the instrument panel, opened with its release handle (2023 manual). The 2008 and 2009 manuals say the valet key in the fob also locks it; the 2010 and 2016 manuals say the emergency key does.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The passenger front air bag is mounted in the instrument panel above the glove compartment. The manuals say not to drill, cut or tamper with the knee bolsters in any way.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the compartment; if it is locked, it uses the key stored in the key fob.",
+        "Light the compartment and look at its back wall and floor before reaching in.",
+        "Do not pry the instrument panel above the compartment: that is the passenger air bag area.",
+        "Close the compartment before the vehicle is driven."
+      ],
+      "normalIndicators": [
+        "Door opens and latches by hand"
+      ],
+      "anomalyIndicators": [
+        "Cut or re-glued compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Dodge Challenger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Challenger/5548538_23_LA_OM_EN_USC_DIGITAL_E2.pdf",
+        "reference": "Storage: Glove Compartment, p. 45; Front Air Bags, p. 157; Knee Impact Bolsters, p. 158",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2008 Challenger SRT8 Owner's Manual",
+          "publisher": "Chrysler LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2008/Challenger_SRT/788.pdf",
+          "reference": "Fob With Integrated Key, p. 13; SRS – Airbag, pp. 46–47",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2009 Challenger SRT8 Owner's Manual",
+          "publisher": "Chrysler LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2009/Challenger_SRT/756.pdf",
+          "reference": "Fob With Integrated Key, p. 13; SRS – Airbag, p. 44",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Challenger Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2010/Challenger/727.pdf",
+          "reference": "Key Fob, p. 13; Supplemental Restraint System (SRS) – Airbags, p. 47",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Challenger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2016/Challenger/44.pdf",
+          "reference": "Key Fob, p. 13; Advanced Front Air Bags, p. 57; Storage: Glove Compartment, p. 219",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "chl-center-console",
+      "title": "Center console armrest storage",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Between the front seats",
+        "Center console armrest"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console armrest"
+      },
+      "brief": "Underneath the center console armrest.",
+      "summary": "The center console has a storage compartment underneath its armrest, with a 12V power outlet inside. The manuals up to 2016 also describe a molded-in coin holder.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the armrest.",
+        "Light the compartment and look before reaching in.",
+        "Compare the depth inside with the outside of the console.",
+        "Put nothing but an accessory plug into the power outlet."
+      ],
+      "normalIndicators": [
+        "12V power outlet inside the compartment"
+      ],
+      "anomalyIndicators": [
+        "Floor of the space higher than expected",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Dodge Challenger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Challenger/5548538_23_LA_OM_EN_USC_DIGITAL_E2.pdf",
+        "reference": "Storage: Console Storage, p. 45",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2008 Challenger SRT8 Owner's Manual",
+          "publisher": "Chrysler LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2008/Challenger_SRT/788.pdf",
+          "reference": "Console Features: Console Storage, p. 143",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2009 Challenger SRT8 Owner's Manual",
+          "publisher": "Chrysler LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2009/Challenger_SRT/756.pdf",
+          "reference": "Console Features: Console Storage, p. 147",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Challenger Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2010/Challenger/727.pdf",
+          "reference": "Console Features: Console Storage, p. 157",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Challenger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2016/Challenger/44.pdf",
+          "reference": "Storage: Console Storage, p. 219",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "chl-console-bin-park-release",
+      "title": "Console storage bin over the Manual Park Release",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Under the storage bin"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Bin over park release"
+      },
+      "brief": "Apply the parking brake, then lift out the console storage bin.",
+      "summary": "A removable storage bin in the center console. Taking it out gives access to the Manual Park Release lever in the console base (2016 manual: 8-speed transmission).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that activating the Manual Park Release lets the vehicle roll away unless the parking brake is fully applied or the vehicle is connected to a tow vehicle.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Make sure the parking brake is fully applied.",
+        "Lift out the console storage bin.",
+        "Light the space beneath and look before reaching in.",
+        "Do not touch the Manual Park Release lever or its tether strap.",
+        "Refit the bin."
+      ],
+      "normalIndicators": [
+        "Manual Park Release lever and its tether strap under the bin"
+      ],
+      "anomalyIndicators": [
+        "Bin that will not seat",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2016,
+          "end": 2023
+        },
+        "trimNote": "Automatic transmission (2016 manual: 8-speed)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Dodge Challenger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Challenger/5548538_23_LA_OM_EN_USC_DIGITAL_E2.pdf",
+        "reference": "In Case Of Emergency: Manual Park Release, p. 191",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Challenger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2016/Challenger/44.pdf",
+          "reference": "Manual Park Release – 8 Speed Transmission, p. 520",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "chl-overhead-sunglasses-bin",
+      "title": "Overhead console sunglasses storage",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead console",
+        "Rear of the console"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Sunglasses storage"
+      },
+      "brief": "At the rear of the overhead console. Push the raised bar to open.",
+      "summary": "A compartment for a pair of sunglasses at the rear of the overhead console. Push the raised bar on its door to open it and again to close it. It is in the 2008, 2009, 2010 and 2016 manuals; the 2023 manual does not describe it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the raised bar on the door to open the compartment.",
+        "Light it and look before reaching in.",
+        "Push the raised bar again to close it."
+      ],
+      "normalIndicators": [
+        "Door opens and closes with a push"
+      ],
+      "anomalyIndicators": [
+        "Door that will not close flush",
+        "Overhead console loose, gapped or with tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2008,
+          "end": 2016
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2016 Challenger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2016/Challenger/44.pdf",
+        "reference": "Overhead Console: Sunglasses Storage, p. 201",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2008 Challenger SRT8 Owner's Manual",
+          "publisher": "Chrysler LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2008/Challenger_SRT/788.pdf",
+          "reference": "Overhead Console: Sunglasses Storage, p. 130",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2009 Challenger SRT8 Owner's Manual",
+          "publisher": "Chrysler LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2009/Challenger_SRT/756.pdf",
+          "reference": "Overhead Console: Sunglasses Storage, p. 133",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Challenger Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2010/Challenger/727.pdf",
+          "reference": "Overhead Console: Sunglasses Storage, p. 141",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "chl-rear-seatback-fold",
+      "title": "Behind the folding rear seatbacks",
+      "zone": "cabin_seats_floor",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cabin",
+        "Rear seat",
+        "Behind the seatbacks"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "Fold-down rear seatback"
+      },
+      "brief": "Pull the loops on the rear seatback, then fold it forward.",
+      "summary": "The rear seatbacks fold forward, one or both, for more storage area. Each is released with a loop that can be tucked away. The 2008 manual says if equipped.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the loops to release one or both seatbacks and fold them forward.",
+        "Light the space behind the seatbacks and look before reaching in.",
+        "Check the back of each seatback for fit and fasteners.",
+        "Raise each seatback and check that it has latched."
+      ],
+      "normalIndicators": [
+        "Release loops present; they can be tucked away"
+      ],
+      "anomalyIndicators": [
+        "Seatback that will not latch",
+        "Seatback rear panel loose or with non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped (2008 manual)"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Dodge Challenger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Challenger/5548538_23_LA_OM_EN_USC_DIGITAL_E2.pdf",
+        "reference": "Seats: Folding Rear Seat, p. 27",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2008 Challenger SRT8 Owner's Manual",
+          "publisher": "Chrysler LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2008/Challenger_SRT/788.pdf",
+          "reference": "Folding Rear Seat – If Equipped, p. 113",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2009 Challenger SRT8 Owner's Manual",
+          "publisher": "Chrysler LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2009/Challenger_SRT/756.pdf",
+          "reference": "Folding Rear Seat, p. 117",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Challenger Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2010/Challenger/727.pdf",
+          "reference": "Folding Rear Seat, p. 124",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Challenger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2016/Challenger/44.pdf",
+          "reference": "Folding Rear Seat, p. 136",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "chl-trunk-underfloor",
+      "title": "Trunk under-floor: spare tire area and rear fuse center",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Trunk",
+        "Under the access cover",
+        "Spare tire area"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the trunk floor"
+      },
+      "brief": "Lift the trunk access cover with its pull strap (2010 and later manuals).",
+      "summary": "Under an access cover in the trunk. From 2010 the manuals put the spare tire there, with the jack beneath it. The 2008 and 2009 SRT8 manuals put the TIREFIT kit under a trunk access panel, and later manuals list a tire service kit in the trunk. A rear power distribution center (fuses and relays) is under the spare tire access panel.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manual warns that a loose tire or jack can be thrown forward in a collision or hard stop. The power distribution center is electrical equipment: leave its cover, fuses and relays in place.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the trunk and lift the access cover with its pull strap.",
+        "Light the space and look before reaching in.",
+        "If a spare is fitted, the jack is underneath it.",
+        "Look at the cover of the rear power distribution center; do not remove fuses or relays.",
+        "Restow the spare, jack and tools, then lower the cover."
+      ],
+      "normalIndicators": [
+        "Spare tire held by its fastener with the jack beneath it, or a tire kit",
+        "Power distribution center cover fully latched"
+      ],
+      "anomalyIndicators": [
+        "Spare, jack or kit missing with the space filled",
+        "Non-factory fasteners, adhesive or tool marks"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Dodge Challenger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Challenger/5548538_23_LA_OM_EN_USC_DIGITAL_E2.pdf",
+        "reference": "Jack Location/Spare Tire Stowage, pp. 177–178; Tire Service Kit Storage, p. 185; Rear Fuses, p. 214",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2008 Challenger SRT8 Owner's Manual",
+          "publisher": "Chrysler LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2008/Challenger_SRT/788.pdf",
+          "reference": "TIREFIT, p. 282; Rear Power Distribution Center, p. 331",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2009 Challenger SRT8 Owner's Manual",
+          "publisher": "Chrysler LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2009/Challenger_SRT/756.pdf",
+          "reference": "TIREFIT, p. 322; Rear Power Distribution Center, p. 369",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Challenger Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2010/Challenger/727.pdf",
+          "reference": "TIREFIT Storage, p. 341; Jack Location/Spare Tire Stowage, pp. 351–352; Rear Power Distribution Center, p. 409",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Challenger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2016/Challenger/44.pdf",
+          "reference": "Tire Service Kit Storage, p. 493; Jack Location/Spare Tire Stowage, pp. 505–506; Rear Power Distribution Center, p. 579",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "chl-trunk-battery",
+      "title": "12V battery under a trunk access cover",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Trunk",
+        "Access cover",
+        "12V battery"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "12V battery, trunk"
+      },
+      "brief": "Under an access cover. Leave it closed.",
+      "summary": "The battery is stored under an access cover in the trunk. The remote posts used for jump starting are in the engine compartment instead.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that batteries contain sulfuric acid and generate hydrogen gas, which is flammable and explosive: keep flames and sparks away. Look only.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the trunk and find the battery access cover.",
+        "Look only: do not open or force the cover.",
+        "Light the area around the cover and look for anything non-factory."
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the access cover",
+        "Tool marks or fresh adhesive on the access cover"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2023 Dodge Challenger Owner's Manual",
+        "publisher": "FCA US LLC",
+        "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2023/Challenger/5548538_23_LA_OM_EN_USC_DIGITAL_E2.pdf",
+        "reference": "Preparations For Jump Start, p. 189; battery location note, p. 199",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2008 Challenger SRT8 Owner's Manual",
+          "publisher": "Chrysler LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2008/Challenger_SRT/788.pdf",
+          "reference": "Jump-Starting, p. 287; Maintenance-Free Battery, p. 307",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2009 Challenger SRT8 Owner's Manual",
+          "publisher": "Chrysler LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2009/Challenger_SRT/756.pdf",
+          "reference": "Jump-Starting, p. 328; Maintenance-Free Battery, p. 346",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2010 Challenger Owner's Manual",
+          "publisher": "Chrysler Group LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2010/Challenger/727.pdf",
+          "reference": "Preparations For Jump-Start, p. 362; Maintenance-Free Battery, p. 382",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Challenger Owner's Manual",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Dodge/2016/Challenger/44.pdf",
+          "reference": "Preparations For Jump-Start, p. 514; Maintenance-Free Battery, p. 545",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}

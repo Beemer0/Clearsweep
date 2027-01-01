@@ -205,6 +205,8 @@ describe("queries that reach a vehicle page", () => {
     ["2026 tesla cybertruck", "vehicle:tesla/cybertruck/2024-present-my2024"],
     ["jeep compass", "vehicle:jeep/compass/2017-present-mp"],
     ["2019 jeep compass", "vehicle:jeep/compass/2017-present-mp"],
+    ["challenger", "vehicle:dodge/challenger/2008-2023-lc-la"],
+    ["2012 dodge challenger", "vehicle:dodge/challenger/2008-2023-lc-la"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
@@ -216,7 +218,6 @@ describe("everyday queries", () => {
     ["promaster city", "model:ram/promaster-city", "cargo_van"],
     // Discontinued models still common on the road.
     ["impala", "model:chevrolet/impala", "sedan"],
-    ["challenger", "model:dodge/challenger", "sedan"],
     ["journey", "model:dodge/journey", "suv"],
     ["crown vic", "model:ford/crown-victoria", "sedan"],
     ["ford focus", "model:ford/focus", "sedan"],
@@ -273,15 +274,14 @@ describe("multi-word queries match every word", () => {
   const ids = (query: string) => catalog.search(query).hits.map((hit) => hit.doc.id);
 
   it.each([
-    ["2016 dodge challenger", "model:dodge/challenger"],
-    ["dodge challenger", "model:dodge/challenger"],
+    ["2016 dodge challenger", "vehicle:dodge/challenger/2008-2023-lc-la"],
+    ["dodge challenger", "vehicle:dodge/challenger/2008-2023-lc-la"],
     ["dodge journey", "model:dodge/journey"],
   ])("%j → %s, without the Grand Caravan profile of the same make", (query, id) => {
     const response = catalog.search(query);
 
     expect(response.hits[0]?.doc.id).toBe(id);
     expect(ids(query).filter((hit) => GRAND_CARAVAN_IDS.includes(hit))).toEqual([]);
-    expect(response.hasProfileMatch).toBe(false);
   });
 
   it("finds the Durango profile, not the Grand Caravan, for \"2016 dodge durango\"", () => {
