@@ -47,6 +47,7 @@ const MACH_E_2021 = "vehicle:ford/mustang-mach-e/2021-present-my2021";
 const PRIUS_2023 = "vehicle:toyota/prius/2023-present-my2023";
 const GRAND_CHEROKEE_GEN5 = "vehicle:jeep/grand-cherokee/2021-present-gen5";
 const MAVERICK_2022 = "vehicle:ford/maverick/2022-present-my2022";
+const EXPLORER_2011 = "vehicle:ford/explorer/2011-2019-my2011";
 const EXPLORER_2020 = "vehicle:ford/explorer/2020-present-my2020";
 const BRONCO_GEN6 = "vehicle:ford/bronco/2021-present-gen6";
 const SUPER_DUTY_2023 = "vehicle:ford/super-duty/2023-present-my2023";
@@ -633,12 +634,13 @@ describe("vehicle profiles", () => {
   });
 
 
-  it("resolves Explorer years to the 2020–present profile", () => {
+  it("resolves Explorer years to the 2011–2019 or 2020–present profile", () => {
     expect(topId("ford explorer")).toBe(EXPLORER_2020);
     expect(topId("2021 explorer hybrid")).toBe(EXPLORER_2020);
-    const earlier = catalog.search("2019 explorer");
+    expect(topId("2019 explorer")).toBe(EXPLORER_2011);
+    const earlier = catalog.search("2010 explorer");
     expect(earlier.hits[0]?.doc.id).toBe("model:ford/explorer");
-    expect(earlier.hits[0]?.yearNote).toBe("No page for 2019. We have 2020–now.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2010. We have 2011–2019, 2020–now.");
   });
 
 

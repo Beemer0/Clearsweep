@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 3,
+  "id": "ford/explorer/2011-2019-my2011",
+  "make": "ford",
+  "model": "explorer",
+  "generation": {
+    "label": "2011–2019 (all-new, uni-body Explorer)",
+    "yearStart": 2011,
+    "yearEnd": 2019
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Ford Form 10-K for 2011",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.sec.gov/Archives/edgar/data/37996/000003799612000007/f12312011-10k.htm",
+      "reference": "Identity: the all-new 2011 Explorer; all-new uni-body Explorer",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2011 Explorer Owner's Guide (Fourth Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/11expog4e.pdf",
+      "reference": "Footer: 2011 Explorer (exp); 3.5L V6 engine compartment, p. 372",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2012 Explorer Owner's Guide (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12expog2e.pdf",
+      "reference": "Footer: 2012 Explorer (exp)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2013 Explorer Owner's Manual (Fourth Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/ford_content/catalog/owner_guides/13expom4e.pdf",
+      "reference": "Footer: 2013 Explorer (exp)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2015 Explorer Owner's Manual (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Explorer-Owners-Manual-version-2_om_EN-US_09_2014.pdf",
+      "reference": "Footer: 2015 Explorer (exp), September 2014",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2016 Explorer Owner's Manual (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2016-Explorer-Owners-Manual-version-2_om_EN-US_09_2015.pdf",
+      "reference": "Footer: Explorer (TUB), edition 03/2015; Engine Specifications 2.3L EcoBoost, p. 333",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2019 Explorer Owner's Manual (Second Printing)",
+      "publisher": "Ford Motor Company",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Explorer-Owners-Manual-version-2_om-EN-US_09_2018.pdf",
+      "reference": "Footer: Explorer (TUB), edition 201807; the 2020 manual shows a different code (CTW)",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "expl11-third-row-tub",
+      "title": "Third-row seat tub in the floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Cargo area",
+        "Behind and under the third-row seat",
+        "Tub in the floor"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Third-row seat tub"
+      },
+      "brief": "Deep tub behind the third row. The seat tumbles into it.",
+      "summary": "The third-row seat folds and tumbles into a tub in the floor. With the seat up, the tub is an open well behind it. The manuals say to remove all objects from the stowage tub before stowing the seat. Some vehicles have power third-row seats with buttons behind the seats on the left-hand quarter trim panel.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "Keep hands and arms clear of the seat and its latches: a power third-row seat moves into the tub.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "With the third-row seat up, light the whole tub and look before reaching in.",
+        "If the seat is stowed, look around its edges first, then raise it and check the tub.",
+        "Check that the tub carpet lies flat and is even on both sides."
+      ],
+      "normalIndicators": [
+        "Carpeted tub, empty or with cargo",
+        "Seat anchors and straps"
+      ],
+      "anomalyIndicators": [
+        "Tub floor higher or carpet newer on one side",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Explorer Owner's Guide (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/11expog4e.pdf",
+        "reference": "Rear seats, p. 174",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2012 Explorer Owner's Guide (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/12expog2e.pdf",
+          "reference": "Rear seats, p. 170",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Explorer-Owners-Manual-version-2_om_EN-US_09_2014.pdf",
+          "reference": "Rear Seats, p. 173",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2016-Explorer-Owners-Manual-version-2_om_EN-US_09_2015.pdf",
+          "reference": "Rear Seats, pp. 149–151",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Explorer-Owners-Manual-version-2_om-EN-US_09_2018.pdf",
+          "reference": "Rear Seats, pp. 151–153",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "expl11-cargo-underfloor",
+      "title": "Spare tire well, jack and under-floor storage",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cargo area",
+        "Under the carpeted floor panel",
+        "Spare tire well and jack"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the cargo floor"
+      },
+      "brief": "Raise the third row, then remove the floor panel. Spare and jack below.",
+      "summary": "A floor filler and a carpeted floor panel at the rear cover the spare tire well. The jack kit sits under the spare. If the third-row seat is stowed, it has to be raised first. The fuel filler funnel is kept in the same place (2015 and 2019 manuals). The 2016 and 2019 manuals also show a cargo management system in the cargo floor, if equipped, that opens by lifting a handle.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Raise the third-row seat if it is stowed.",
+        "Turn the floor filler knobs or lift the handle, then lift out the filler and carpeted panel.",
+        "Light the well and look before reaching in; check around and under the spare and the jack kit.",
+        "Refit the panel and check that it sits level."
+      ],
+      "normalIndicators": [
+        "Spare tire held by a wing nut",
+        "Jack kit under the spare",
+        "White plastic fuel filler funnel"
+      ],
+      "anomalyIndicators": [
+        "Floor panel sits high or uneven",
+        "Spare that is loose or not seated in the well",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "Cargo management system, if equipped"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Explorer Owner's Guide (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/11expog4e.pdf",
+        "reference": "Changing the tires, p. 335; Fuel funnel, p. 392",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Explorer-Owners-Manual-version-2_om_EN-US_09_2014.pdf",
+          "reference": "Fuel funnel, p. 197; Changing a tire, p. 378",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2016-Explorer-Owners-Manual-version-2_om_EN-US_09_2015.pdf",
+          "reference": "Rear Under Floor Storage, p. 232",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Explorer-Owners-Manual-version-2_om-EN-US_09_2018.pdf",
+          "reference": "Fuel Filler Funnel Location, p. 174; Rear Under Floor Storage, p. 239; Changing a Road Wheel, p. 336",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "expl11-center-console",
+      "title": "Center console",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Between the front seats",
+        "Center console",
+        "Utility storage compartment"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Large bin between the front seats. Open the lid.",
+      "summary": "The manuals describe a center console with a large utility storage compartment with a 12V power point. On vehicles with a push-button start, a key backup slot is inside the console compartment (2015 and 2019 manuals).",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the console lid.",
+        "Light the bin and look before reaching in.",
+        "Check that the liner and the bin walls are firm and sit flush."
+      ],
+      "normalIndicators": [
+        "Power point, USB ports or a key backup slot"
+      ],
+      "anomalyIndicators": [
+        "Panel or trim sits high, loose or uneven",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Explorer Owner's Guide (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/11expog4e.pdf",
+        "reference": "Center console, p. 93",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Explorer-Owners-Manual-version-2_om_EN-US_09_2014.pdf",
+          "reference": "Center Console, p. 185; Keyless starting, p. 190",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Explorer-Owners-Manual-version-2_om-EN-US_09_2018.pdf",
+          "reference": "Center Console, p. 164; Keyless Starting, p. 168",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "expl11-rear-console",
+      "title": "Second-row center console",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Second row",
+        "Center console between the seats",
+        "Utility compartment under the armrest"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "center",
+        "label": "Second-row console"
+      },
+      "brief": "Flip the armrest forward. Utility compartment in the second-row console.",
+      "summary": "Vehicles with the rear center console have a flip-forward armrest that makes a flat load floor, and a utility compartment.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Flip the armrest forward.",
+        "Light the utility compartment and look before reaching in.",
+        "Check that the console is firmly fixed to the floor."
+      ],
+      "normalIndicators": [
+        "Cup holders and a utility compartment"
+      ],
+      "anomalyIndicators": [
+        "Panel or trim sits high, loose or uneven",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped with the rear (second-row) center console"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Explorer Owner's Guide (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/11expog4e.pdf",
+        "reference": "Rear center console features, p. 93",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Explorer-Owners-Manual-version-2_om_EN-US_09_2014.pdf",
+          "reference": "Rear Center Console, p. 185",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Explorer-Owners-Manual-version-2_om-EN-US_09_2018.pdf",
+          "reference": "Second Row Center Console, p. 164",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "expl11-glove-box",
+      "title": "Glove box and cabin air filter",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box",
+        "Cabin air filter behind it"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "The cabin air filter sits behind the glove box.",
+      "summary": "The glove box is in the instrument panel. The cabin air filter and its access door are behind it.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "From 2013 the manuals put a passenger knee airbag under the instrument panel. Do not probe the panel below the glove box. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box, light it and look before reaching in.",
+        "Check that the bin and its door sit square and close fully.",
+        "Look at the gap around the bin; leave the area behind it to a trained technician."
+      ],
+      "normalIndicators": [
+        "Owner's manual portfolio",
+        "Glove box lamp"
+      ],
+      "anomalyIndicators": [
+        "Bin loose, cut or refitted unevenly",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Explorer Owner's Guide (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/11expog4e.pdf",
+        "reference": "Cabin air filter, p. 73",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2013 Explorer Owner's Manual (Fourth Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/ford_content/catalog/owner_guides/13expom4e.pdf",
+          "reference": "Knee Airbag System, p. 52; Roadside Assistance, p. 309; Fuses, p. 328",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Explorer-Owners-Manual-version-2_om_EN-US_09_2014.pdf",
+          "reference": "Cabin air filter, p. 153",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Explorer-Owners-Manual-version-2_om-EN-US_09_2018.pdf",
+          "reference": "Cabin Air Filter, p. 138",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "expl11-overhead-console",
+      "title": "Overhead console bin",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Headliner, at the front",
+        "Overhead console",
+        "Storage compartment"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead console bin"
+      },
+      "brief": "Press the rear edge of the bin door to open it.",
+      "summary": "The overhead console has a storage compartment that can hold sunglasses. Press near the rear edge of the door to open it. Its look varies with the option package.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press near the rear edge of the door and let it open fully.",
+        "Light the bin and look before reaching in.",
+        "Check that the console sits flush with the headliner."
+      ],
+      "normalIndicators": [
+        "Small bin for sunglasses"
+      ],
+      "anomalyIndicators": [
+        "Panel or trim sits high, loose or uneven",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Explorer Owner's Guide (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/11expog4e.pdf",
+        "reference": "Overhead console, p. 92",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Explorer-Owners-Manual-version-2_om_EN-US_09_2014.pdf",
+          "reference": "Overhead Console, p. 186",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Explorer-Owners-Manual-version-2_om-EN-US_09_2018.pdf",
+          "reference": "Overhead Console, p. 165",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "expl11-passenger-knee-airbag",
+      "title": "Passenger knee airbag (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Front passenger side",
+        "Under the instrument panel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "passenger",
+        "label": "Passenger knee airbag"
+      },
+      "brief": "Airbag under the instrument panel on the passenger side. Look only.",
+      "summary": "From 2013 the manuals list a knee airbag for the front passenger only, located under the instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The passenger knee airbag deploys from under the instrument panel. Do not probe, press or remove panels there. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the lower panel from the open passenger door.",
+        "Check that the panel is even, uncut and seated on all edges."
+      ],
+      "normalIndicators": [
+        "Smooth, unbroken panel"
+      ],
+      "anomalyIndicators": [
+        "Panel cut, loose or newer than the rest",
+        "Non-factory fasteners, tape or adhesive"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "years": {
+          "start": 2013,
+          "end": 2019
+        }
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2013 Explorer Owner's Manual (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/ford_content/catalog/owner_guides/13expom4e.pdf",
+        "reference": "Knee Airbag System, p. 52",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Explorer-Owners-Manual-version-2_om_EN-US_09_2014.pdf",
+          "reference": "Knee Airbag System, p. 53",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Explorer-Owners-Manual-version-2_om-EN-US_09_2018.pdf",
+          "reference": "Passenger Knee Airbag, p. 49",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "expl11-side-airbags",
+      "title": "Front seat and roof-rail airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Outboard side of both front seatbacks",
+        "Roof side rails behind the headliner",
+        "Above each row of seats"
+      ],
+      "pin": {
+        "area": "pillars",
+        "side": "not_stated",
+        "label": "Side and curtain airbags"
+      },
+      "brief": "Airbags in the front seatbacks and behind the headliner. Look only.",
+      "summary": "Side airbags are on the outboard side of the front seatbacks. The Safety Canopy curtain airbags are mounted to the roof side-rail sheet metal, behind the headliner, above each row of seats. Rear inflatable safety belts, if equipped, are in the shoulder portion of the second-row outboard belts.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals warn against placing objects or equipment on or near the seatback airbag covers and the headliner at the side rail. Do not probe seat bolsters, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the outboard side of each front seatback for cuts, new stitching or covers.",
+        "Look along the headliner edge and pillar trim on both sides."
+      ],
+      "normalIndicators": [
+        "Even stitching and airbag labels on the seats",
+        "Headliner edge tight to the rail"
+      ],
+      "anomalyIndicators": [
+        "Cut, restitched or covered seat side",
+        "Headliner edge or pillar trim loose or uneven"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Explorer Owner's Guide (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/11expog4e.pdf",
+        "reference": "Side airbag system, p. 205; Rear Inflatable Safety Belt, p. 186",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Explorer-Owners-Manual-version-2_om_EN-US_09_2014.pdf",
+          "reference": "Side Airbags, p. 57; Curtain Airbags, p. 58",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Explorer-Owners-Manual-version-2_om-EN-US_09_2018.pdf",
+          "reference": "Side Airbags, p. 48; Safety Canopy, p. 50",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "expl11-fuse-panel",
+      "title": "Passenger compartment fuse panel (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Driver footwell",
+        "Under the instrument panel",
+        "Left of the steering column"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Fuse panel"
+      },
+      "brief": "Under the dash, left of the steering column. Look only.",
+      "summary": "The passenger compartment fuse panel is under the instrument panel, to the left of the steering column and by the brake pedal. A cover closes it.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "From the open driver door, light the area left of the steering column.",
+        "Check that the fuse panel cover is in place and no added wires run from it."
+      ],
+      "normalIndicators": [
+        "Fuse panel cover in place"
+      ],
+      "anomalyIndicators": [
+        "Cover missing or loose",
+        "Added wires, splices or taped bundles"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Explorer Owner's Guide (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/11expog4e.pdf",
+        "reference": "Fuses and relays, p. 323",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2015 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2015-Explorer-Owners-Manual-version-2_om_EN-US_09_2014.pdf",
+          "reference": "Passenger Compartment Fuse Panel, p. 306",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2016-Explorer-Owners-Manual-version-2_om_EN-US_09_2015.pdf",
+          "reference": "Passenger Compartment Fuse Panel, p. 271",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Explorer-Owners-Manual-version-2_om-EN-US_09_2018.pdf",
+          "reference": "Passenger Compartment Fuse Panel, p. 276",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "expl11-under-hood",
+      "title": "Engine compartment: 12-volt battery and power distribution box (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Under the hood",
+        "Engine compartment",
+        "Battery and power distribution box"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Battery and fuse box"
+      },
+      "brief": "Under the hood: 12-volt battery and power distribution box. Look only.",
+      "summary": "The under-hood overview lists the battery, the power distribution box (or engine compartment fuse box) and the air filter assembly. The manuals locate the power distribution box in the engine compartment.",
+      "safetyHazards": [
+        "hot_components",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to work on a hot engine, and warn that batteries produce explosive gases. Look only, with the engine off and cool; keep hands, tools and flames away from the battery.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "With the engine off and cool, look around the battery, the fuse box and the air filter housing.",
+        "Check that covers are closed and nothing is packed between the parts."
+      ],
+      "normalIndicators": [
+        "Battery, fuse box and air filter housing with covers in place"
+      ],
+      "anomalyIndicators": [
+        "Covers loose or missing",
+        "Objects, added wiring or tape between the parts"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2011 Explorer Owner's Guide (Fourth Printing)",
+        "publisher": "Ford Motor Company",
+        "url": "https://www.fordservicecontent.com/Ford_Content/catalog/owner_guides/11expog4e.pdf",
+        "reference": "Identifying components in the engine compartment, p. 372; Precautions when servicing, p. 370",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2016 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2016-Explorer-Owners-Manual-version-2_om_EN-US_09_2015.pdf",
+          "reference": "Under Hood Overview, p. 279",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2019 Explorer Owner's Manual (Second Printing)",
+          "publisher": "Ford Motor Company",
+          "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/2019-Ford-Explorer-Owners-Manual-version-2_om-EN-US_09_2018.pdf",
+          "reference": "Fuses, p. 271; General Information, p. 282; Under Hood Overview, p. 284; Changing the 12V Battery, p. 296",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
