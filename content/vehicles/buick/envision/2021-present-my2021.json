@@ -1,0 +1,563 @@
+{
+  "schemaVersion": 3,
+  "id": "buick/envision/2021-present-my2021",
+  "make": "buick",
+  "model": "envision",
+  "generation": {
+    "label": "2021–present (all-new for 2021)",
+    "yearStart": 2021,
+    "yearEnd": null
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "Buick 2021 Envision Media Presentation",
+      "publisher": "General Motors",
+      "url": "https://media.buick.com/content/dam/Media/images/US/Vehicles/Buick/Envision/2021/Product/2021-Buick-Envision-Briefing-Deck-021821.pdf",
+      "reference": "PDF p. 5: All-new 2021 Buick Envision",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "GM TechLink, December 2022: New Models Using VIP Require the MDI 2",
+      "publisher": "General Motors (GM TechLink)",
+      "url": "https://gm-techlink.com/wp-content/uploads/2023/01/GM_TechLink_23_December_2022.pdf",
+      "reference": "PDF p. 7: GM models using the VIP electrical architecture include the 2021–2023 Envision (no earlier Envision listed)",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Service Bulletin 21-NA-074 (March 2021)",
+      "publisher": "General Motors (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2021/MC-10192039-9999.pdf",
+      "reference": "PDF p. 1, United States and Canada: Envision 2016 to 2020 with the 2.0L engine, RPO LTG",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_service_manual",
+      "title": "Service Bulletin PIT5832V (June 2025)",
+      "publisher": "General Motors (NHTSA copy)",
+      "url": "https://static.nhtsa.gov/odi/tsbs/2025/MC-11019872-0001.pdf",
+      "reference": "PDF p. 1, model table: Envision 2021–2026",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2020 Buick Envision Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2020/20_BUI_Envision_OM_en_US_U_84354528A_2019APR05.pdf",
+      "reference": "Compared only: Storage, pp. 87–88; Engine Specifications (2.0L and 2.5L), p. 325",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2021 Buick Envision Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_BUI_Envision_OM_en_US_U_84299675C_2021MAR10_3P_INS1.pdf",
+      "reference": "2021 model; Storage, pp. 76–79; Engine Specifications (2.0L LSY), p. 327",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_owners_manual",
+      "title": "2027 Buick Envision Owner Manual",
+      "publisher": "General Motors LLC",
+      "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/buick/envision/27_BUI_Envision_OM_en_US_U_86499179B_2026DEC07.pdf",
+      "reference": "2027 model; Storage, pp. 78–81; Engine Specifications (2.0L LSY), p. 300",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Buick Manuals and Guides (owner support page)",
+      "publisher": "General Motors (Buick)",
+      "url": "https://www.buick.com/support/vehicle/manuals-and-guides",
+      "reference": "Page read on the access date: Envision manuals for 2020, 2021, 2024 and 2027",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "envision-cargo-underfloor",
+      "title": "Storage under the cargo load floor",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Rear cargo area",
+        "Load floor",
+        "Storage under the load floor"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Under the load floor"
+      },
+      "brief": "Press the handle, pull the load floor up and fold it forward.",
+      "summary": "There is storage under the load floor in the rear of the vehicle. Pressing the handle releases the floor, which pulls up and folds forward.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate and take any cargo off the load floor.",
+        "Press the handle, pull up the load floor and fold it forward.",
+        "Light the space and look around its edges before reaching in.",
+        "Fold the floor back and check that it sits flat."
+      ],
+      "normalIndicators": [
+        "Load floor handle moves freely and the floor sits flat"
+      ],
+      "anomalyIndicators": [
+        "Load floor that will not sit flat",
+        "Liner cut, re-glued or raised"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Buick Envision Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_BUI_Envision_OM_en_US_U_84299675C_2021MAR10_3P_INS1.pdf",
+        "reference": "Cargo Management System, pp. 78–79",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envision_OM_en_US_U_85525481B_2024JUN06_2P.pdf",
+          "reference": "Cargo Management System, p. 82",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/buick/envision/27_BUI_Envision_OM_en_US_U_86499179B_2026DEC07.pdf",
+          "reference": "Cargo Management System, p. 81",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "envision-spare-tire-tools",
+      "title": "Spare tire well, with the jack and tools below the spare",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Rear cargo area",
+        "Under the load floor",
+        "Spare tire",
+        "Jack and tools below the spare"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Spare tire well"
+      },
+      "brief": "Under the load floor. The jack and tools are below the spare tire.",
+      "summary": "On vehicles with a compact spare tire, the spare is under the load floor, held by a retainer nut. The jack, wrench and strap are stored below the spare in their own container; a tow hook is there if equipped. The load floor comes out for access.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the liftgate. Lift the rear part of the load floor and fold it to the front.",
+        "Pull the floor rearward to free its clips, then lift it out.",
+        "Turn the retainer nut counterclockwise and lift out the spare tire.",
+        "Look at the tool container below the spare, then lift it out.",
+        "Light the well and look before reaching around it.",
+        "Put the tools, spare and load floor back and tighten the nut."
+      ],
+      "normalIndicators": [
+        "Wrench, jack and strap in one container below the spare",
+        "One retainer nut holding the spare"
+      ],
+      "anomalyIndicators": [
+        "Items in the container that are not tire tools",
+        "Well floor with fresh paint, sealer or a raised panel",
+        "Spare tire unusually heavy for its size"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "appliesTo": {
+        "trimNote": "If equipped with a compact spare tire"
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Buick Envision Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_BUI_Envision_OM_en_US_U_84299675C_2021MAR10_3P_INS1.pdf",
+        "reference": "Removing the Spare Tire and Tools, pp. 296–297; Compact Spare Tire, p. 301",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envision_OM_en_US_U_85525481B_2024JUN06_2P.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 285",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/buick/envision/27_BUI_Envision_OM_en_US_U_86499179B_2026DEC07.pdf",
+          "reference": "Removing the Spare Tire and Tools, p. 271; Compact Spare Tire, p. 276",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "envision-front-storage",
+      "title": "Front storage compartment under a sliding cover",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Front storage compartment",
+        "Under the sliding cover"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "not_stated",
+        "label": "Front storage"
+      },
+      "brief": "Slide the cover forward to open. Push it forward and let go to close.",
+      "summary": "The front storage compartment has a cover that slides forward to open. The manuals' drawings show it ahead of the front cup holders. In the 2021 manual it holds two USB ports, an SD card slot and a power outlet; the 2024 and 2027 manuals do not list what is inside.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Slide the cover forward.",
+        "Light the compartment and look before reaching in.",
+        "Check the floor, the walls and the gap where the cover slides away.",
+        "Push the cover forward and let go to close it."
+      ],
+      "normalIndicators": [
+        "Cover slides and closes freely",
+        "2021: USB ports, SD card slot and power outlet inside"
+      ],
+      "anomalyIndicators": [
+        "Cover that jams or sits unevenly",
+        "Floor or wall panel loose, cut or re-glued"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Buick Envision Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_BUI_Envision_OM_en_US_U_84299675C_2021MAR10_3P_INS1.pdf",
+        "reference": "Front Storage, p. 77",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envision_OM_en_US_U_85525481B_2024JUN06_2P.pdf",
+          "reference": "Front Storage, p. 80",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/buick/envision/27_BUI_Envision_OM_en_US_U_86499179B_2026DEC07.pdf",
+          "reference": "Front Storage, p. 79",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "envision-center-console",
+      "title": "Center console storage under the armrest",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Center console",
+        "Under the two-part armrest"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Center console"
+      },
+      "brief": "Press the button to open the armrest.",
+      "summary": "A button opens the storage in the center console. The armrest closes in two parts: each side is pushed down until it locks.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the button and open both sides of the armrest.",
+        "Light the space and look before reaching in.",
+        "Check the floor and walls. Leave the console trim in place.",
+        "Push each side of the armrest down until it locks."
+      ],
+      "normalIndicators": [
+        "Both sides of the armrest lock when closed"
+      ],
+      "anomalyIndicators": [
+        "Floor higher than expected",
+        "Fresh adhesive, tape or non-factory fasteners"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Buick Envision Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_BUI_Envision_OM_en_US_U_84299675C_2021MAR10_3P_INS1.pdf",
+        "reference": "Center Console Storage, p. 77",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envision_OM_en_US_U_85525481B_2024JUN06_2P.pdf",
+          "reference": "Center Console Storage, p. 80",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/buick/envision/27_BUI_Envision_OM_en_US_U_86499179B_2026DEC07.pdf",
+          "reference": "Center Console Storage, p. 79",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "envision-glove-box",
+      "title": "Glove box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "Lift the handle to open.",
+      "summary": "The glove box opens by lifting its handle and closes until it latches. The manuals do not mention a lock. The front outboard passenger frontal airbag is in the passenger side instrument panel.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The front outboard passenger frontal airbag is in the passenger side instrument panel. Do not pry the instrument panel or probe behind the glove box. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Lift the handle and lower the door.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Close the door until it latches."
+      ],
+      "normalIndicators": [
+        "Door closes and latches"
+      ],
+      "anomalyIndicators": [
+        "Pry marks around the door or handle",
+        "Cut, re-glued or loose compartment walls"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Buick Envision Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_BUI_Envision_OM_en_US_U_84299675C_2021MAR10_3P_INS1.pdf",
+        "reference": "Glove Box, p. 76; Where Are the Airbags?, p. 50",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envision_OM_en_US_U_85525481B_2024JUN06_2P.pdf",
+          "reference": "Glove Box, p. 79; Where Are the Airbags?, p. 53",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/buick/envision/27_BUI_Envision_OM_en_US_U_86499179B_2026DEC07.pdf",
+          "reference": "Glove Box, p. 78; Where Are the Airbags?, p. 52",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "envision-dash-fuse-block",
+      "title": "Instrument panel fuse block behind the lower dash panel",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Driver side, between the steering wheel and the door",
+        "Behind the removable panel"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Dash fuse block panel"
+      },
+      "brief": "Driver side, between the steering wheel and the door. Airbag nearby.",
+      "summary": "The instrument panel fuse block is on the driver side of the instrument panel, between the steering wheel and the door. The panel over it comes off from the top: its clips release first, then the tabs along the bottom. The driver knee airbag is below the steering column.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The driver knee airbag is below the steering column, close to this panel. Take off only the fuse panel and do not probe toward the steering column. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "accessLevel": "trim_removal",
+      "inspectionSteps": [
+        "Check the panel edges for tool marks first.",
+        "Release the clips at the top of the panel, then free the tabs along the bottom.",
+        "Light the opening and look around the fuse block. Do not reach in among the fuses and wires.",
+        "Set the bottom tabs in their slots and rotate the panel up until the clips hold."
+      ],
+      "normalIndicators": [
+        "Panel sits flush with its clips and bottom tabs engaged"
+      ],
+      "anomalyIndicators": [
+        "Clips broken or panel edges marked by repeated opening",
+        "Items or non-factory wiring beside the fuse block"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Buick Envision Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_BUI_Envision_OM_en_US_U_84299675C_2021MAR10_3P_INS1.pdf",
+        "reference": "Instrument Panel Fuse Block, p. 276; Where Are the Airbags?, p. 50",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envision_OM_en_US_U_85525481B_2024JUN06_2P.pdf",
+          "reference": "Instrument Panel Fuse Block, p. 263; Where Are the Airbags?, p. 53",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/buick/envision/27_BUI_Envision_OM_en_US_U_86499179B_2026DEC07.pdf",
+          "reference": "Instrument Panel Fuse Block, p. 249; Where Are the Airbags?, p. 52",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "envision-underhood-fuse-block",
+      "title": "Engine compartment fuse block",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Fuse block",
+        "Under its clipped cover"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Underhood fuse block"
+      },
+      "brief": "In the engine compartment. Squeeze the clips and lift the cover straight up.",
+      "summary": "The engine compartment fuse block has a cover held by clips; squeezing them lets it lift straight up. The manuals say to keep the covers on electrical components, because spilled liquid may damage them.",
+      "safetyHazards": [
+        "hot_components",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals warn that the engine oil dipstick handle may be hot and could burn. Let the engine compartment cool before reaching in.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Turn the vehicle off and let hot parts cool.",
+        "Look around the fuse block with a light before touching anything.",
+        "Squeeze the clips on the cover and lift it straight up.",
+        "Look inside the cover and at the wiring, then put the cover back."
+      ],
+      "normalIndicators": [
+        "Cover clipped down on all sides"
+      ],
+      "anomalyIndicators": [
+        "Broken clips or a loose cover",
+        "Non-factory wiring leading away from the fuse block"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "2021 Buick Envision Owner Manual",
+        "publisher": "General Motors LLC",
+        "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2021/21_BUI_Envision_OM_en_US_U_84299675C_2021MAR10_3P_INS1.pdf",
+        "reference": "Checking Engine Oil, p. 258; Engine Compartment Fuse Block, p. 273",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2024 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2024/24_BUI_Envision_OM_en_US_U_85525481B_2024JUN06_2P.pdf",
+          "reference": "Engine Compartment Fuse Block, p. 259",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2027 Buick Envision Owner Manual",
+          "publisher": "General Motors LLC",
+          "url": "https://contentdelivery.ext.gm.com/content/dam/cope/en_us/public/pdf_assets/active/owners_manuals_browse/2027/buick/envision/27_BUI_Envision_OM_en_US_U_86499179B_2026DEC07.pdf",
+          "reference": "Checking Engine Oil, p. 228; Engine Compartment Fuse Block, p. 245",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
