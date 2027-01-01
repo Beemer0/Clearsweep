@@ -13,8 +13,8 @@ export const NEWER_GENERATION_PATH = "/vehicles/honda/cr-v/2023-2027-gen6/";
 export const OLDER_GENERATION_PATH = "/vehicles/honda/cr-v/2017-2022-gen5/";
 /** The vehicle with the most spots of each body type: the fullest drawings. */
 export const FULLEST_VEHICLE_PATHS = [
-  "/vehicles/honda/accord/2023-present-gen11/",
-  "/vehicles/toyota/rav4/2019-2025-gen5/",
+  "/vehicles/lexus/es/2019-2025-gen7/",
+  "/vehicles/toyota/highlander/2014-2019-gen3/",
   "/vehicles/rivian/r1t/2025-present-my2025/",
   "/vehicles/chrysler/pacifica/2017-present-gen2/",
   "/vehicles/ram/promaster/2014-present-gen1/",
