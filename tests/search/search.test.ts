@@ -53,6 +53,7 @@ const SUPER_DUTY_2023 = "vehicle:ford/super-duty/2023-present-my2023";
 const COROLLA_GEN12 = "vehicle:toyota/corolla/2020-present-gen12";
 const ACCORD_GEN10 = "vehicle:honda/accord/2018-2022-gen10";
 const ACCORD_GEN11 = "vehicle:honda/accord/2023-present-gen11";
+const HIGHLANDER_GEN3 = "vehicle:toyota/highlander/2014-2019-gen3";
 const HIGHLANDER_GEN4 = "vehicle:toyota/highlander/2020-2026-gen4";
 const ROGUE_GEN3 = "vehicle:nissan/rogue/2021-present-gen3";
 const SIENNA_GEN4 = "vehicle:toyota/sienna/2021-present-gen4";
@@ -565,13 +566,14 @@ describe("vehicle profiles", () => {
   });
 
 
-  it("resolves Highlander years to the fourth-generation profile and keeps the Grand Highlander apart", () => {
+  it("resolves Highlander years to the 3rd or 4th generation and keeps the Grand Highlander apart", () => {
     expect(topId("toyota highlander")).toBe(HIGHLANDER_GEN4);
     expect(topId("2022 highlander hybrid")).toBe(HIGHLANDER_GEN4);
+    expect(topId("2019 highlander")).toBe(HIGHLANDER_GEN3);
     expect(topId("grand highlander")).toBe(GRAND_HIGHLANDER_2024);
-    const earlier = catalog.search("2019 highlander");
+    const earlier = catalog.search("2013 highlander");
     expect(earlier.hits[0]?.doc.id).toBe("model:toyota/highlander");
-    expect(earlier.hits[0]?.yearNote).toBe("No page for 2019. We have 2020–2026.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2013. We have 2014–2019, 2020–2026.");
   });
 
 

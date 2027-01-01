@@ -1,0 +1,1465 @@
+{
+  "schemaVersion": 3,
+  "id": "toyota/highlander/2014-2019-gen3",
+  "make": "toyota",
+  "model": "highlander",
+  "generation": {
+    "label": "3rd generation, 2014–2019 (gas and Hybrid)",
+    "yearStart": 2014,
+    "yearEnd": 2019
+  },
+  "bodyType": "suv",
+  "powertrains": [
+    "ICE",
+    "Hybrid"
+  ],
+  "identitySources": [
+    {
+      "type": "oem_press_material",
+      "title": "All-New 2014 Toyota Highlander SUV Makes World Debut At 2013 New York Auto Show",
+      "publisher": "Toyota Canada",
+      "url": "https://media.toyota.ca/en/releases/2013/all-new-2014-toyota-highlander-suv-makes-world-debut-at-2013-new-york-auto-show.html",
+      "reference": "March 27, 2013: all-new third-generation 2014 Highlander; 3.5-litre V6 gas engine and Highlander Hybrid",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "2013 New York Auto Show - 2014 Toyota Highlander World Debut",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/2013-ny-auto-show-2014-toyota-highlander-reveal/",
+      "reference": "Third-generation Highlander: 2.7-liter four-cylinder, 3.5-liter V6, and a Hybrid option",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "Exterior Upgrades Aplenty for 2019 Toyota Highlander",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/exterior-upgrades-aplenty-for-2019-toyota-highlander/",
+      "reference": "All 2019 Highlander and Highlander Hybrid models",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_press_material",
+      "title": "World Premiere of All-New 2020 Highlander at New York International Auto Show",
+      "publisher": "Toyota Motor North America",
+      "url": "https://pressroom.toyota.com/world-premiere-of-all-new-2020-highlander-at-new-york-international-auto-show/",
+      "reference": "The 2020 Highlander is the fourth generation, so 2019 is the last third-generation year",
+      "accessedDate": "2026-12-31"
+    },
+    {
+      "type": "oem_emergency_response_guide",
+      "title": "Emergency Response Quick Reference: 2014-2019 Highlander HV",
+      "publisher": "Toyota Motor Sales, USA",
+      "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-017-D/pdf/T-ERG-017-D.pdf?sisuffix=ff&locale=en",
+      "reference": "Page 1: HIGHLANDER HYBRID, MY 2014–2019",
+      "accessedDate": "2026-12-31"
+    }
+  ],
+  "voids": [
+    {
+      "id": "hlg3-dash-open-tray",
+      "title": "Dash shelf (open tray)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Open tray"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Dash shelf"
+      },
+      "brief": "Open shelf in the dash. A covered hole lets cables through.",
+      "summary": "An open tray runs along the dash; Toyota's release calls it an in-dash shelf for both driver and passenger. It has a hole, under a cover, that passes cables through from the USB/AUX port or power outlet.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to attach anything to or lean anything against the dashboard, steering wheel pad or lower portion of the instrument panel, where the driver, front passenger and knee airbags deploy. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Light the tray and look at its floor and edges.",
+        "Remove the cable hole cover and light the hole; look before reaching in.",
+        "Do not pry the instrument panel around the tray."
+      ],
+      "normalIndicators": [
+        "Tray floor fixed, cable hole cover in place"
+      ],
+      "anomalyIndicators": [
+        "Tray floor loose, cut or re-glued",
+        "Non-factory wiring through the cable hole"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander Owners Manual (OM48A12U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48A12U/pdf/OM48A12U.pdf",
+        "reference": "Open tray, p. 452; SRS airbag precautions, p. 45",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander Owners Manual (OM0E017U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E017U/pdf/OM0E017U.pdf",
+          "reference": "Open tray, p. 466; SRS airbag precautions, p. 45",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "TOYOTA 2019 Highlander Owner's Manual (OM0E047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E047U/pdf/OM0E047U.pdf",
+          "reference": "Open tray, p. 472; SRS airbag precautions, p. 45",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+          "reference": "Open tray, p. 348; SRS airbag precautions, p. 46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "Open tray, p. 456; SRS airbag precautions, p. 46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "Open tray, p. 461; SRS airbag precautions, p. 46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2013 New York Auto Show - 2014 Toyota Highlander World Debut",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/2013-ny-auto-show-2014-toyota-highlander-reveal/",
+          "reference": "Interior: in-dash shelf for both driver and passenger",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-glove-box",
+      "title": "Glove box (lockable)",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Glove box"
+      },
+      "brief": "Pull the lever. Locked? Use the vehicle's key.",
+      "summary": "The glove box opens by pulling its lever. It locks and unlocks with the mechanical key, or with the ordinary key on gas vehicles without a smart key system.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to attach anything to or lean anything against the dashboard, steering wheel pad or lower portion of the instrument panel, where the driver, front passenger and knee airbags deploy. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the lever; if it is locked, use the vehicle's key.",
+        "Light the compartment and look at its floor, sides and back wall before reaching in.",
+        "Do not pry the dashboard or the lower instrument panel."
+      ],
+      "normalIndicators": [
+        "Door opens on its lever and latches closed"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander Owners Manual (OM48A12U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48A12U/pdf/OM48A12U.pdf",
+        "reference": "Glove box, p. 447; SRS airbag precautions, p. 45",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander Owners Manual (OM0E017U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E017U/pdf/OM0E017U.pdf",
+          "reference": "Glove box, p. 461; SRS airbag precautions, p. 45",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "TOYOTA 2019 Highlander Owner's Manual (OM0E047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E047U/pdf/OM0E047U.pdf",
+          "reference": "Glove box, p. 467; SRS airbag precautions, p. 45",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+          "reference": "Glove box, p. 343; SRS airbag precautions, p. 46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "Glove box, p. 451; SRS airbag precautions, p. 46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "Glove box, p. 456; SRS airbag precautions, p. 46",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-cabin-air-filter",
+      "title": "Air conditioning filter behind the glove box",
+      "zone": "dash_console",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Instrument panel",
+        "Glove box lowered",
+        "Air conditioning filter cover"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "not_stated",
+        "label": "Air filter, glove box"
+      },
+      "brief": "Behind the glove box: open it, slide off the damper and release its claws.",
+      "summary": "The manuals reach the air conditioning filter through the glove box: slide off the damper, push in the glove box to release its claws, pull it out to free the lower claws, and pull down the filter cover. The gas manuals push in the vehicle's outer side of the glove box, the Hybrid manuals each side.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to attach anything to or lean anything against the dashboard, steering wheel pad or lower portion of the instrument panel, where the driver, front passenger and knee airbags deploy. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Open the glove box and slide off its damper.",
+        "Release the claws at the sides of the glove box and lower it.",
+        "Light the opening and look before reaching in; do not probe or unplug any wiring.",
+        "To see the filter, pull down its cover.",
+        "Refit the cover, the glove box claws and the damper."
+      ],
+      "normalIndicators": [
+        "Filter cover seated; glove box held by its claws and damper"
+      ],
+      "anomalyIndicators": [
+        "Filter cover missing or damaged",
+        "Objects in the filter housing or behind the glove box"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander Owners Manual (OM48A12U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48A12U/pdf/OM48A12U.pdf",
+        "reference": "Air conditioning filter, p. 530; SRS airbag precautions, p. 45",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander Owners Manual (OM0E017U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E017U/pdf/OM0E017U.pdf",
+          "reference": "Air conditioning filter, p. 547; SRS airbag precautions, p. 45",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "TOYOTA 2019 Highlander Owner's Manual (OM0E047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E047U/pdf/OM0E047U.pdf",
+          "reference": "Air conditioning filter, p. 549; SRS airbag precautions, p. 45",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+          "reference": "Air conditioning filter, p. 426; SRS airbag precautions, p. 46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "Air conditioning filter, p. 537; SRS airbag precautions, p. 46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "Air conditioning filter, p. 537; SRS airbag precautions, p. 46",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-driver-side-auxiliary-box",
+      "title": "Driver's side instrument panel box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Instrument panel",
+        "Driver's side",
+        "Auxiliary box"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "driver",
+        "label": "Driver's side dash box"
+      },
+      "brief": "Pull the tab to open it.",
+      "summary": "An auxiliary box in the driver's side instrument panel opens by pulling its tab.",
+      "safetyHazards": [
+        "srs_airbag_wiring",
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say not to attach anything to or lean anything against the dashboard, steering wheel pad or lower portion of the instrument panel, where the driver, front passenger and knee airbags deploy. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the tab to open the box.",
+        "Light it and look before reaching in.",
+        "Close it, and do not pry the panel around it."
+      ],
+      "normalIndicators": [
+        "Box closes flush"
+      ],
+      "anomalyIndicators": [
+        "Cut, re-glued or loose compartment walls",
+        "Non-factory screws or tool marks"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander Owners Manual (OM48A12U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48A12U/pdf/OM48A12U.pdf",
+        "reference": "Auxiliary boxes, p. 451; SRS airbag precautions, p. 45",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander Owners Manual (OM0E017U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E017U/pdf/OM0E017U.pdf",
+          "reference": "Auxiliary boxes, p. 465; SRS airbag precautions, p. 45",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "TOYOTA 2019 Highlander Owner's Manual (OM0E047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E047U/pdf/OM0E047U.pdf",
+          "reference": "Auxiliary boxes, p. 471; SRS airbag precautions, p. 45",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+          "reference": "Auxiliary boxes, p. 347; SRS airbag precautions, p. 46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "Auxiliary boxes, p. 455; SRS airbag precautions, p. 46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "Auxiliary boxes, p. 460; SRS airbag precautions, p. 46",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-overhead-auxiliary-box",
+      "title": "Overhead auxiliary box",
+      "zone": "cabin_seats_floor",
+      "category": "oem_storage",
+      "locationPath": [
+        "Cabin",
+        "Overhead",
+        "Auxiliary box"
+      ],
+      "pin": {
+        "area": "overhead",
+        "side": "not_stated",
+        "label": "Overhead box"
+      },
+      "brief": "Push the lid to open it.",
+      "summary": "An overhead auxiliary box opens by pushing its lid.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Push the lid and let the box open.",
+        "Light it and look before reaching in.",
+        "Push the lid closed again."
+      ],
+      "normalIndicators": [
+        "Lid latches closed"
+      ],
+      "anomalyIndicators": [
+        "Loose or re-glued lid or liner"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander Owners Manual (OM48A12U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48A12U/pdf/OM48A12U.pdf",
+        "reference": "Auxiliary boxes: Overhead, p. 451",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander Owners Manual (OM0E017U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E017U/pdf/OM0E017U.pdf",
+          "reference": "Auxiliary boxes: Overhead, p. 465",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "TOYOTA 2019 Highlander Owner's Manual (OM0E047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E047U/pdf/OM0E047U.pdf",
+          "reference": "Auxiliary boxes: Overhead, p. 471",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+          "reference": "Auxiliary boxes: Overhead, p. 347",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "Auxiliary boxes: Overhead, p. 455",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "Auxiliary boxes: Overhead, p. 460",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-console-box",
+      "title": "Roll-top center console box",
+      "zone": "dash_console",
+      "category": "oem_storage",
+      "locationPath": [
+        "Center console",
+        "Console box",
+        "Under the sliding lids"
+      ],
+      "pin": {
+        "area": "front_console",
+        "side": "center",
+        "label": "Roll-top console box"
+      },
+      "brief": "Press the knob and slide both lids.",
+      "summary": "The roll-top center console box opens by pressing on the knob and sliding both lids. In the Hybrid manuals a tray inside slides forward and backward and can be removed.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Press the knob and slide both lids open.",
+        "Take out the tray, if fitted, and light the box before reaching in.",
+        "Compare the depth inside with the outside of the console."
+      ],
+      "normalIndicators": [
+        "Both lids slide freely and close"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Non-factory fasteners, tape or adhesive in the box"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander Owners Manual (OM48A12U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48A12U/pdf/OM48A12U.pdf",
+        "reference": "Console box, p. 447",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander Owners Manual (OM0E017U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E017U/pdf/OM0E017U.pdf",
+          "reference": "Console box, p. 461",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "TOYOTA 2019 Highlander Owner's Manual (OM0E047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E047U/pdf/OM0E047U.pdf",
+          "reference": "Console box, p. 467",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+          "reference": "Console box, p. 343",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "Console box, p. 451",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "Console box, p. 456",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "2013 New York Auto Show - 2014 Toyota Highlander World Debut",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/2013-ny-auto-show-2014-toyota-highlander-reveal/",
+          "reference": "Interior: roll-top center console",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-center-deck-under-tray",
+      "title": "Center deck under tray and jack",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Floor",
+        "Under the center deck board"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "center",
+        "label": "Center deck board"
+      },
+      "brief": "Pull the strap up. The jack is under the board, behind its cover.",
+      "summary": "Pulling the strap upwards opens the center deck board over the center deck under tray. The jack is stored there behind a jack cover and held by a hook. Under a mat and a further cover is the opening to the spare tire's clamp bolt. The manuals say not to drive with a deck board open.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the strap up and open the center deck board.",
+        "Light the tray and look before reaching in.",
+        "Remove the jack cover and check that the jack is held by its hook.",
+        "Lift the mat and check the cover over the spare tire clamp bolt.",
+        "Close the deck board and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Jack held by its hook behind its cover"
+      ],
+      "anomalyIndicators": [
+        "Tray shallower than expected",
+        "Jack missing with the space filled",
+        "Non-factory fasteners, tape or adhesive under the deck board"
+      ],
+      "tools": [
+        "flashlight",
+        "cut_resistant_gloves"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander Owners Manual (OM48A12U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48A12U/pdf/OM48A12U.pdf",
+        "reference": "Center deck under tray, p. 454; Location of the spare tire, jack and tools, p. 591; Taking out the jack, p. 593; Taking out the spare tire, pp. 594–595",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander Owners Manual (OM0E017U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E017U/pdf/OM0E017U.pdf",
+          "reference": "Center deck under tray, p. 468; Location of the spare tire, jack and tools, p. 609; Taking out the jack, p. 611; Taking out the spare tire, pp. 612–613",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "TOYOTA 2019 Highlander Owner's Manual (OM0E047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E047U/pdf/OM0E047U.pdf",
+          "reference": "Center deck under tray, p. 474; Location of the spare tire, jack and tools, p. 611; Taking out the jack, p. 613; Taking out the spare tire, pp. 614–615",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+          "reference": "Center deck under tray, p. 350; Location of the spare tire, jack and tools, p. 487; Taking out the jack, p. 489; Taking out the spare tire, pp. 490–491",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "Center deck under tray, p. 458; Location of the spare tire, jack and tools, p. 598; Taking out the jack, p. 600; Taking out the spare tire, pp. 601–602",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "Center deck under tray, p. 463; Location of the spare tire, jack and tools, p. 597; Taking out the jack, p. 599; Taking out the spare tire, pp. 600–601",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-deck-side-box",
+      "title": "Deck side box (gas models)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_storage",
+      "locationPath": [
+        "Luggage compartment",
+        "Side",
+        "Under the side deck board"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "not_stated",
+        "label": "Deck side box"
+      },
+      "brief": "Pull the strap up on the side deck board.",
+      "summary": "On gas models a deck side box opens by pulling the strap upwards on the side deck board.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "accessLevel": "no_tools",
+      "inspectionSteps": [
+        "Pull the strap up and open the side deck board.",
+        "Light the box and look before reaching in.",
+        "Close the board and check it sits flat."
+      ],
+      "normalIndicators": [
+        "Side deck board sits flat"
+      ],
+      "anomalyIndicators": [
+        "Box floor higher than expected",
+        "Non-factory wiring or fasteners in the box"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "ICE"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander Owners Manual (OM48A12U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48A12U/pdf/OM48A12U.pdf",
+        "reference": "Auxiliary boxes: Deck side box, p. 454",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander Owners Manual (OM0E017U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E017U/pdf/OM0E017U.pdf",
+          "reference": "Auxiliary boxes: Deck side box, p. 468",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "TOYOTA 2019 Highlander Owner's Manual (OM0E047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E047U/pdf/OM0E047U.pdf",
+          "reference": "Auxiliary boxes: Deck side box, p. 474",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-hybrid-12v-battery",
+      "title": "12-volt battery, left side of the luggage compartment (Hybrid; look only)",
+      "zone": "cargo_trunk_quarters",
+      "category": "oem_cavity",
+      "locationPath": [
+        "Luggage compartment",
+        "Left-hand side",
+        "Under the side deck board and cover"
+      ],
+      "pin": {
+        "area": "cargo_area",
+        "side": "driver",
+        "label": "12V battery, cargo area"
+      },
+      "brief": "Left-hand side, under the side deck board and a cover.",
+      "summary": "On the Highlander Hybrid the manuals state that the 12-volt battery is located in the left-hand side of the luggage compartment, under the side deck board and a battery cover.",
+      "safetyHazards": [
+        "blind_reach_sharps"
+      ],
+      "safetyNote": "The manuals say the 12-volt battery contains poisonous and corrosive sulfuric acid and may produce hydrogen gas, which is flammable and explosive. Follow the OEM emergency response guide.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Find the left-hand side deck board in the luggage compartment.",
+        "Look only: leave the battery cover in place.",
+        "Light around the board and look for anything non-factory."
+      ],
+      "normalIndicators": [
+        "Covers seated and undamaged"
+      ],
+      "anomalyIndicators": [
+        "Non-factory wiring running to the battery area",
+        "Broken, loose or tool-marked covers"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+        "reference": "12-volt battery: Location, covers, p. 407; warning, p. 410",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "12-volt battery: Location, covers, p. 517; warning, p. 520",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "12-volt battery: Location, covers, p. 517; warning, p. 520",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2014-2019 Highlander HV",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-017-D/pdf/T-ERG-017-D.pdf?sisuffix=ff&locale=en",
+          "reference": "Page 1 drawing: 12V Battery",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-spare-tire-hoist",
+      "title": "Spare tire on its hoist",
+      "zone": "undercarriage_bumpers",
+      "category": "oem_storage",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Spare tire"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Spare tire, underneath"
+      },
+      "brief": "Under the vehicle, held by a wire cable. Look from behind and beneath.",
+      "summary": "The spare tire is stored under the vehicle on a hoist, held by a wire cable. It is lowered to the ground by turning a clamp bolt reached from under the center deck board, and the manuals say to lower it completely before removing it from under the vehicle.",
+      "safetyHazards": [
+        "none_noted"
+      ],
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look at the spare and its hoist from behind and beneath the vehicle with a light.",
+        "Lowering the spare follows the owner's manual procedure."
+      ],
+      "normalIndicators": [
+        "Spare held tight against the underbody"
+      ],
+      "anomalyIndicators": [
+        "Spare hanging low, loose or tilted",
+        "Non-factory straps, brackets or fasteners at the hoist"
+      ],
+      "tools": [
+        "flashlight",
+        "creeper_or_mat"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander Owners Manual (OM48A12U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48A12U/pdf/OM48A12U.pdf",
+        "reference": "Location of the spare tire, jack and tools, p. 591; Tires: spare tire storage, p. 518; Taking out the spare tire, p. 595; Replacing a flat tire: warning, p. 603",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander Owners Manual (OM0E017U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E017U/pdf/OM0E017U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 609; Tires: spare tire storage, p. 535; Taking out the spare tire, p. 613; Replacing a flat tire: warning, p. 621",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "TOYOTA 2019 Highlander Owner's Manual (OM0E047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E047U/pdf/OM0E047U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 611; Tires: spare tire storage, p. 537; Taking out the spare tire, p. 615; Replacing a flat tire: warning, p. 623",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 487; Tires: spare tire storage, p. 415; Taking out the spare tire, p. 491; Replacing a flat tire: warning, p. 499",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 598; Tires: spare tire storage, p. 526; Taking out the spare tire, p. 602; Replacing a flat tire: warning, p. 610",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "Location of the spare tire, jack and tools, p. 597; Tires: spare tire storage, p. 526; Taking out the spare tire, p. 601; Replacing a flat tire: warning, p. 609",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-hybrid-second-row-hv",
+      "title": "Hybrid battery and air vents under the second-row seats (Hybrid; look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Second-row seats",
+        "Underneath, hybrid battery and air intake vents"
+      ],
+      "pin": {
+        "area": "rear_seat",
+        "side": "not_stated",
+        "label": "High-voltage battery"
+      },
+      "brief": "Under the second-row seats, with its air intake vents.",
+      "summary": "On the Highlander Hybrid the manuals place the hybrid battery (traction battery) under the rear seats, with air intake vents under the second seats that cool it. The service plug access hole is on the left-hand side of the second seat base. Toyota's quick reference drawing marks the high-voltage battery in the same place.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals give the system as about 650 V at maximum, with parts that become extremely hot when it is operating, and say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. They say never to try to open the service plug access hole. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Treat the area under the second-row seats of every Highlander Hybrid as high voltage.",
+        "Light the air intake vents and look only: do not put a hand, tool or probe into them, and do not remove covers.",
+        "Note anything blocking or packed against the vents.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "Vents unobstructed, covers in place"
+      ],
+      "anomalyIndicators": [
+        "Vent cover missing, loose or with tool marks",
+        "Objects or material packed against or inside a vent"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+        "reference": "Hybrid system: sounds, p. 84; precautions, p. 85; air intake vents, p. 86; High voltage precautions, p. 88",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "Hybrid system: sounds, p. 84; precautions, p. 85; air intake vents, p. 86; High voltage precautions, p. 88",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "Hybrid system: sounds, p. 90; precautions, p. 91; air intake vents, p. 92; High voltage precautions, p. 94",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2014-2019 Highlander HV",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-017-D/pdf/T-ERG-017-D.pdf?sisuffix=ff&locale=en",
+          "reference": "Page 1 drawing (MY 2014–2019): High Voltage Battery",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-hybrid-engine-compartment",
+      "title": "Engine compartment: high-voltage parts and orange cables (Hybrid; look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "Power control unit and orange high-voltage cables"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "Engine bay high voltage"
+      },
+      "brief": "Power control unit and orange high-voltage cables.",
+      "summary": "The Hybrid manuals list the power control unit and orange high-voltage cables among the system's components, and the power control unit's coolant reservoir in the engine compartment. They warn of high-voltage parts and wiring near the fuse box by the power control unit. Toyota's quick reference drawing marks high-voltage components in the same place.",
+      "safetyHazards": [
+        "ev_high_voltage",
+        "hot_components"
+      ],
+      "safetyNote": "The manuals give the system as about 650 V at maximum, with parts that become extremely hot when it is operating, and say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. They also say the engine and power control unit may be hot right after driving. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from above with a light. Do not touch orange cables, their connectors or labeled high-voltage parts.",
+        "Keep hands clear of parts that may be hot.",
+        "Note anything attached to, or packed against, the orange cables or labeled covers.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "normalIndicators": [
+        "High-voltage warning labels in place",
+        "Orange cables undisturbed"
+      ],
+      "anomalyIndicators": [
+        "Missing or disturbed high-voltage warning labels",
+        "Objects or added wiring attached to orange cables"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+        "reference": "Hybrid system precautions, p. 85; High voltage precautions, p. 88; Engine compartment, pp. 395, 399; Fuses: warning, p. 433",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "Hybrid system precautions, p. 85; High voltage precautions, p. 88; Engine compartment, pp. 505, 509; Fuses: warning, p. 544",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "Hybrid system precautions, p. 91; High voltage precautions, p. 94; Engine compartment, pp. 505, 509; Fuses: warning, p. 544",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2014-2019 Highlander HV",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-017-D/pdf/T-ERG-017-D.pdf?sisuffix=ff&locale=en",
+          "reference": "Page 1 drawing: High Voltage Components in the engine compartment",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-hybrid-rear-motor",
+      "title": "Rear electric motor (Hybrid; look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Rear",
+        "Rear electric motor (traction motor)"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Rear electric motor"
+      },
+      "brief": "Underneath at the rear. It is part of the high-voltage system.",
+      "summary": "The Hybrid manuals list a rear electric motor (traction motor) among the hybrid system components; Toyota describes it as a second, independent motor that drives the rear wheels. Toyota's quick reference drawing marks high-voltage components between the rear wheels.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals give the system as about 650 V at maximum, with parts that become extremely hot when it is operating, and say never to touch, disassemble, remove or replace high-voltage parts, cables or connectors. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "View the rear underside from beside the vehicle with a light and an inspection mirror.",
+        "Do not touch the motor, orange cables or connectors.",
+        "Note anything attached near the motor or its cables.",
+        "Follow the OEM emergency response guide; if unknown, treat as live."
+      ],
+      "anomalyIndicators": [
+        "Objects or added wiring near the motor or its cables",
+        "Damaged or disturbed orange cable covering"
+      ],
+      "tools": [
+        "flashlight",
+        "inspection_mirror"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+        "reference": "Hybrid system precautions: components, p. 85; High voltage precautions, p. 88",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "Hybrid system precautions: components, p. 85; High voltage precautions, p. 88",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "Hybrid system precautions: components, p. 91; High voltage precautions, p. 94",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Emergency Response Quick Reference: 2014-2019 Highlander HV",
+          "publisher": "Toyota Motor Sales, USA",
+          "url": "https://techinfo.toyota.com/t3Portal/document/erg/T-ERG-017-D/pdf/T-ERG-017-D.pdf?sisuffix=ff&locale=en",
+          "reference": "Page 1 drawing: High Voltage Components between the rear wheels",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Exterior Upgrades Aplenty for 2019 Toyota Highlander",
+          "publisher": "Toyota Motor North America",
+          "url": "https://pressroom.toyota.com/exterior-upgrades-aplenty-for-2019-toyota-highlander/",
+          "reference": "Highlander Hybrid: a second, independent electric motor drives the rear wheels when needed",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-front-airbags-dash",
+      "title": "Dashboard and lower instrument panel: front and knee airbags (look only)",
+      "zone": "dash_console",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Instrument panel",
+        "Steering wheel pad, dashboard and lower portion"
+      ],
+      "pin": {
+        "area": "instrument_panel",
+        "side": "both",
+        "label": "Front and knee airbags"
+      },
+      "brief": "Driver, front passenger and driver knee airbags deploy from this area.",
+      "summary": "The manuals list an SRS driver airbag, a front passenger airbag and a driver knee airbag. They say not to attach anything to or lean anything against the dashboard, steering wheel pad and lower portion of the instrument panel, and to remove any vinyl cover from the area where the knee airbag deploys.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to strike or apply significant levels of force to the area of the SRS airbag components. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the steering wheel pad, dashboard and lower instrument panel with a light.",
+        "Note anything attached to these areas, or a cover over the knee airbag area.",
+        "Do not pry, strike or probe the panels."
+      ],
+      "normalIndicators": [
+        "Panels even, undamaged and with nothing attached"
+      ],
+      "anomalyIndicators": [
+        "Objects or covers attached over an airbag area",
+        "Scratched, cracked, gapped or re-glued panels"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander Owners Manual (OM48A12U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48A12U/pdf/OM48A12U.pdf",
+        "reference": "SRS airbags, p. 41; SRS airbag precautions, pp. 45–46",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander Owners Manual (OM0E017U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E017U/pdf/OM0E017U.pdf",
+          "reference": "SRS airbags, p. 41; SRS airbag precautions, pp. 45–46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "TOYOTA 2019 Highlander Owner's Manual (OM0E047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E047U/pdf/OM0E047U.pdf",
+          "reference": "SRS airbags, p. 41; SRS airbag precautions, pp. 45–46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+          "reference": "SRS airbags, pp. 41–42; SRS airbag precautions, pp. 46–47",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "SRS airbags, pp. 41–42; SRS airbag precautions, pp. 46–47",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "SRS airbags, pp. 41–42; SRS airbag precautions, pp. 46–47",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-front-seats-airbags",
+      "title": "Front seats: side airbags and passenger seat cushion airbag (look only)",
+      "zone": "cabin_seats_floor",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Cabin",
+        "Front seats"
+      ],
+      "pin": {
+        "area": "front_seats",
+        "side": "both",
+        "label": "Seat airbags"
+      },
+      "brief": "Side airbags for the front seats, plus a cushion airbag for the front passenger.",
+      "summary": "The manuals list SRS side airbags that help protect the torso of the front seat occupants, and an SRS seat cushion airbag that helps restrain the front passenger.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "The manuals say not to use seat accessories that cover the parts where the side airbags and the seat cushion airbag inflate, and not to strike or apply significant levels of force to the SRS airbag components. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look over the surfaces of the front seats with a light.",
+        "Note any seat accessory or cover over an airbag area.",
+        "Do not strike, probe or open the seat covers."
+      ],
+      "normalIndicators": [
+        "Seat surfaces undamaged, with no accessory over an airbag area"
+      ],
+      "anomalyIndicators": [
+        "Scratched, cracked or re-stitched seat surface",
+        "Seat cover or accessory over an airbag area"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander Owners Manual (OM48A12U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48A12U/pdf/OM48A12U.pdf",
+        "reference": "SRS airbags, p. 41; SRS airbag precautions: seat accessories, force, p. 46",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander Owners Manual (OM0E017U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E017U/pdf/OM0E017U.pdf",
+          "reference": "SRS airbags, p. 41; SRS airbag precautions: seat accessories, force, p. 46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "TOYOTA 2019 Highlander Owner's Manual (OM0E047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E047U/pdf/OM0E047U.pdf",
+          "reference": "SRS airbags, p. 41; SRS airbag precautions: seat accessories, force, p. 46",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+          "reference": "SRS airbags, pp. 41–42; SRS airbag precautions: seat accessories, force, p. 47",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "SRS airbags, pp. 41–42; SRS airbag precautions: seat accessories, force, p. 47",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "SRS airbags, pp. 41–42; SRS airbag precautions: seat accessories, force, p. 47",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    },
+    {
+      "id": "hlg3-srs-doors-pillars",
+      "title": "Doors, pillars and roof side rails: curtain shield airbags (look only)",
+      "zone": "doors_pillars_rockers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Doors and pillars",
+        "Front and rear pillars, roof side rails"
+      ],
+      "pin": {
+        "area": "front_doors",
+        "otherArea": "rear_doors",
+        "side": "both",
+        "label": "Curtain airbags, pillars"
+      },
+      "brief": "Look along the pillars, roof side rails and door trim.",
+      "summary": "The manuals list SRS curtain shield airbags for occupants in the outer seats. They say not to lean against the door, the roof side rail or the front, side and rear pillars, and not to attach anything to a door, the glass, a pillar, a roof side rail or an assist grip. They name the front and rear pillar garnishes among the places where SRS airbags are stored.",
+      "safetyHazards": [
+        "srs_airbag_wiring"
+      ],
+      "safetyNote": "Do not pry door trim, pillar trim or the headliner edge. Follow the OEM emergency response guide; if unknown, treat airbag components as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look along the pillars, roof side rails and door trim with a light.",
+        "Check for anything attached to these areas or the assist grips.",
+        "Do not pry, strike or probe the trim."
+      ],
+      "normalIndicators": [
+        "Garnishes even and undamaged"
+      ],
+      "anomalyIndicators": [
+        "Objects attached to pillars, roof side rails or grips",
+        "Damaged, cracked, gapped or re-glued garnishes"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_owners_manual",
+        "title": "Toyota 2014 Highlander Owners Manual (OM48A12U)",
+        "publisher": "Toyota",
+        "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48A12U/pdf/OM48A12U.pdf",
+        "reference": "SRS airbags, p. 41; SRS airbag precautions: doors, pillars, roof side rails, pp. 45–47",
+        "accessedDate": "2026-12-31"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander Owners Manual (OM0E017U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E017U/pdf/OM0E017U.pdf",
+          "reference": "SRS airbags, p. 41; SRS airbag precautions: doors, pillars, roof side rails, pp. 45–47",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "TOYOTA 2019 Highlander Owner's Manual (OM0E047U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E047U/pdf/OM0E047U.pdf",
+          "reference": "SRS airbags, p. 41; SRS airbag precautions: doors, pillars, roof side rails, pp. 45–47",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2014 Highlander HV Owners Manual (OM48D74U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM48D74U/pdf/OM48D74U.pdf",
+          "reference": "SRS airbags, pp. 41–42; SRS airbag precautions: doors, pillars, roof side rails, pp. 46–47",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2017 Highlander HV Owners Manual (OM0E018U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E018U/pdf/OM0E018U.pdf",
+          "reference": "SRS airbags, pp. 41–42; SRS airbag precautions: doors, pillars, roof side rails, pp. 46–47",
+          "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "Toyota 2019 Highlander HV Owner's Manual (OM0E048U)",
+          "publisher": "Toyota",
+          "url": "https://assets.sipb.toyota.com/publications/en/om-s/OM0E048U/pdf/OM0E048U.pdf",
+          "reference": "SRS airbags, pp. 41–42; SRS airbag precautions: doors, pillars, roof side rails, pp. 46–47",
+          "accessedDate": "2026-12-31"
+        }
+      ],
+      "lastVerified": "2026-12-31"
+    }
+  ],
+  "lastReviewed": "2026-12-31"
+}
