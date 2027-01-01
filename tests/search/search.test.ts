@@ -33,6 +33,8 @@ const TAHOE_2015 = "vehicle:chevrolet/tahoe/2015-2020-my2015";
 const SUBURBAN_2015 = "vehicle:chevrolet/suburban/2015-2020-my2015";
 const TAHOE_2021 = "vehicle:chevrolet/tahoe/2021-present-my2021";
 const SUBURBAN_2021 = "vehicle:chevrolet/suburban/2021-present-my2021";
+const YUKON_2015 = "vehicle:gmc/yukon/2015-2020-my2015";
+const YUKON_XL_2015 = "vehicle:gmc/yukon-xl/2015-2020-my2015";
 const YUKON_2021 = "vehicle:gmc/yukon/2021-present-my2021";
 const YUKON_XL_2021 = "vehicle:gmc/yukon-xl/2021-present-my2021";
 const ESCALADE_GEN5 = "vehicle:cadillac/escalade/2021-present-gen5";
@@ -533,13 +535,15 @@ describe("vehicle profiles", () => {
     expect(earlier.hits[0]?.yearNote).toBe("No page for 2014. We have 2015–2020, 2021–now.");
   });
 
-  it("resolves Yukon and Yukon XL years to their 2021–present profiles, each to its own model", () => {
+  it("resolves Yukon and Yukon XL years to their profiles, each to its own model", () => {
     expect(topId("gmc yukon")).toBe(YUKON_2021);
     expect(topId("2024 yukon xl")).toBe(YUKON_XL_2021);
     expect(topId("2027 gmc yukon xl denali")).toBe(YUKON_XL_2021);
-    const earlier = catalog.search("2019 yukon");
+    expect(topId("2019 yukon")).toBe(YUKON_2015);
+    expect(topId("2017 yukon xl")).toBe(YUKON_XL_2015);
+    const earlier = catalog.search("2014 yukon");
     expect(earlier.hits[0]?.doc.id).toBe("model:gmc/yukon");
-    expect(earlier.hits[0]?.yearNote).toBe("No page for 2019. We have 2021–now.");
+    expect(earlier.hits[0]?.yearNote).toBe("No page for 2014. We have 2015–2020, 2021–now.");
   });
 
   it("resolves Escalade and Escalade ESV years to the fifth-generation profile", () => {
