@@ -82,8 +82,17 @@ function along({ side }: Place, offset: number, y: number, w: number, h: number)
 }
 
 const door = (place: Place, y: number): Rect[] => along(place, place.spec.halfWidth - 8, y, 16, 92);
-/** Across the vehicle at one end. */
-const end = ({ half }: Place, y: number, h: number): Rect[] => [rect(CENTER_X - half * 0.7, y, half * 1.4, h)];
+/** At one end: the half on the stated side, or `whole` when the source gives no side. */
+function endHalf({ half, side }: Place, whole: Rect): Rect[] {
+  const driver = { ...whole, x: CENTER_X - half * 0.7, w: half * 0.62, rx: SHAPE_RADIUS };
+  const passenger = { ...driver, x: CENTER_X + half * 0.08 };
+  if (side === "driver") return [driver];
+  if (side === "passenger") return [passenger];
+  return side === "both" ? [driver, passenger] : [whole];
+}
+
+/** Across the vehicle at one end, or on its stated side. */
+const end = (place: Place, y: number, h: number): Rect[] => endHalf(place, rect(CENTER_X - place.half * 0.7, y, place.half * 1.4, h));
 
 function instrumentPanel(place: Place): Rect[] {
   const { half, side, spec } = place;
@@ -138,7 +147,7 @@ const AREA_BOXES: Readonly<Record<PinArea, (place: Place) => Rect[]>> = {
   bumpers: (place) => [...end(place, 18, 22), ...end(place, place.spec.length - 32, 22)],
   under_front: (place) => end(place, 22, 26),
   under_cabin: underCabin,
-  under_rear: ({ spec }) => [rect(CENTER_X - 46, spec.length - (spec.bed === undefined ? 130 : 150), 92, 80, 40)],
+  under_rear: (place) => endHalf(place, rect(CENTER_X - 46, place.spec.length - (place.spec.bed === undefined ? 130 : 150), 92, 80, 40)),
 };
 
 function boxesFor(bodyType: BodyType, area: PinArea, side: PinSide): Rect[] {

@@ -51,6 +51,16 @@ describe("layOutSpots", () => {
     expect(only(layOutSpots([entry("bin", "rear_seat", "driver")], "sedan").spots).sideStated).toBe(true);
   });
 
+  it.each(["under_front", "under_rear", "tailgate", "bumpers"] as const)("draws a spot in %s on its stated side, and in the middle without one", (area) => {
+    const drawn = (side: PinSide) => only(layOutSpots([entry("valve", area, side)], "sedan").spots);
+
+    expect(middle(drawn("not_stated"))).toBeCloseTo(CENTER_X, 0);
+    expect(middle(drawn("center"))).toBeCloseTo(CENTER_X, 0);
+    for (const { x, w } of drawn("driver").boxes) expect(x + w).toBeLessThanOrEqual(CENTER_X);
+    for (const { x } of drawn("passenger").boxes) expect(x).toBeGreaterThanOrEqual(CENTER_X);
+    expect(drawn("both").boxes).toHaveLength(2 * drawn("center").boxes.length);
+  });
+
   it("draws one shape per side when the source names both, and one at each place a card covers", () => {
     expect(only(layOutSpots([entry("bins", "cargo_area", "both")], "suv").spots).boxes).toHaveLength(2);
     expect(only(layOutSpots([entry("tow", "under_front", "not_stated", "under_rear")], "suv").spots).boxes).toHaveLength(2);
