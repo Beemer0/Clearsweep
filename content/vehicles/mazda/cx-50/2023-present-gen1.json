@@ -115,7 +115,7 @@
     },
     {
       "id": "cx50-hybrid-cargo-underfloor",
-      "title": "Hybrid cargo floor: spare tire, rear fuse block and hybrid battery (look only)",
+      "title": "Hybrid cargo floor: spare tire and rear fuse block (look only)",
       "zone": "cargo_trunk_quarters",
       "category": "common_inspection_area",
       "locationPath": [
@@ -128,8 +128,8 @@
         "side": "not_stated",
         "label": "Hybrid cargo floor"
       },
-      "brief": "Spare tire and fuse block under the luggage board; hybrid battery in the rear floor.",
-      "summary": "On the CX-50 Hybrid the jack, the temporary spare tire (with a subwoofer on some vehicles) and a rear fuse block are under the luggage board. The rear fuse block carries a fuse for the EV control system. Mazda's 2025 release says the cargo area is arranged around the hybrid battery in the rear section of the floor.",
+      "brief": "Spare tire and a fuse block under the luggage board. Look only.",
+      "summary": "On the CX-50 Hybrid the jack, the temporary spare tire (with a subwoofer on some vehicles) and a rear fuse block are under the luggage board. The rear fuse block carries a fuse for the EV control system. Mazda's 2025 release puts the hybrid battery in the rear section of the floor; its rescue sheet draws it under the rear seat, with a high-voltage cable and component behind it.",
       "safetyHazards": [
         "ev_high_voltage",
         "blind_reach_sharps"
@@ -184,9 +184,17 @@
           "url": "https://news.mazdausa.com/2024-07-09-2025-CX-50-Pricing-and-Packaging",
           "reference": "CX-50 Hybrid",
           "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Mazda CX-50 Hybrid Rescue Sheet, RSEN-VAUHW-A, version 1.0",
+          "publisher": "Mazda North American Operations (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/MAZDA-NORTH-AMERICAN-OPERATIONS/RescueSheet_MAZDA_CX-50_HEV_1.pdf",
+          "reference": "p. 1 (drawing): battery under the rear seat; high-voltage cable and component behind it",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "cx50-center-console",
@@ -205,8 +213,10 @@
       "brief": "Opens with a button (2023 manual).",
       "summary": "The 2023 manual opens the center console by pushing a button. The 2025 and 2026 gas and Hybrid manuals show opening and closing it in drawings.",
       "safetyHazards": [
+        "srs_airbag_wiring",
         "blind_reach_sharps"
       ],
+      "safetyNote": "On the Hybrid, Mazda's rescue sheet draws the airbag control unit at the center console, by the front seats. Leave the console trim in place. Follow the OEM emergency response guide.",
       "accessLevel": "no_tools",
       "inspectionSteps": [
         "Push the button to open the console.",
@@ -261,9 +271,17 @@
           "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
           "reference": "Center Console, p. 7-32",
           "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Mazda CX-50 Hybrid Rescue Sheet, RSEN-VAUHW-A, version 1.0",
+          "publisher": "Mazda North American Operations (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/MAZDA-NORTH-AMERICAN-OPERATIONS/RescueSheet_MAZDA_CX-50_HEV_1.pdf",
+          "reference": "Hybrid, p. 1 (drawing): SRS control unit between the front seats",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "cx50-glove-compartment",
@@ -340,9 +358,17 @@
           "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
           "reference": "Glove Compartment, p. 7-31; SRS Air Bags, p. 3-5",
           "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Mazda CX-50 Hybrid Rescue Sheet, RSEN-VAUHW-A, version 1.0",
+          "publisher": "Mazda North American Operations (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/MAZDA-NORTH-AMERICAN-OPERATIONS/RescueSheet_MAZDA_CX-50_HEV_1.pdf",
+          "reference": "Hybrid, p. 1 (drawing): passenger airbag in the dashboard",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "cx50-overhead-console",
@@ -504,9 +530,17 @@
           "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
           "reference": "SRS Air Bags, p. 3-5",
           "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Mazda CX-50 Hybrid Rescue Sheet, RSEN-VAUHW-A, version 1.0",
+          "publisher": "Mazda North American Operations (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/MAZDA-NORTH-AMERICAN-OPERATIONS/RescueSheet_MAZDA_CX-50_HEV_1.pdf",
+          "reference": "Hybrid, p. 1 (drawing): airbags at the dashboard",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "cx50-front-seat-side-airbags",
@@ -584,9 +618,17 @@
           "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
           "reference": "SRS Air Bags, pp. 3-4, 3-5, 3-9",
           "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Mazda CX-50 Hybrid Rescue Sheet, RSEN-VAUHW-A, version 1.0",
+          "publisher": "Mazda North American Operations (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/MAZDA-NORTH-AMERICAN-OPERATIONS/RescueSheet_MAZDA_CX-50_HEV_1.pdf",
+          "reference": "Hybrid, p. 1 (drawing): airbags on the outer sides of the front seats; SRS control unit between them",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "cx50-pillar-airbags",
@@ -604,7 +646,7 @@
         "label": "Airbags, pillars and roof"
       },
       "brief": "In the front and rear pillars and along the roof edge, on both sides.",
-      "summary": "The curtain airbags are in the front and rear pillars and in the roof edge along both sides. The rear seat side airbags are installed in the rear pillars; the gas manuals mark them as fitted to some models.",
+      "summary": "The curtain airbags are in the front and rear pillars and in the roof edge along both sides. The rear seat side airbags are installed in the rear pillars; the gas manuals mark them as fitted to some models. On the Hybrid, the rescue sheet also marks stored gas inflators along both roof edges and seat belt pre-tensioners at the pillars.",
       "safetyHazards": [
         "srs_airbag_wiring"
       ],
@@ -666,9 +708,17 @@
           "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
           "reference": "SRS Air Bags, p. 3-6",
           "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Mazda CX-50 Hybrid Rescue Sheet, RSEN-VAUHW-A, version 1.0",
+          "publisher": "Mazda North American Operations (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/MAZDA-NORTH-AMERICAN-OPERATIONS/RescueSheet_MAZDA_CX-50_HEV_1.pdf",
+          "reference": "Hybrid, p. 1 (drawing): curtain and rear side airbags, stored gas inflators, seat belt pretensioners",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "cx50-gas-12v-battery",
@@ -756,8 +806,10 @@
       "brief": "Right side of the luggage compartment, behind the trunk side lid. Leave it closed.",
       "summary": "The CX-50 Hybrid manuals place the 12-volt lead-acid battery on the right side of the luggage compartment, behind the trunk side lid and a battery cover.",
       "safetyHazards": [
+        "ev_high_voltage",
         "blind_reach_sharps"
       ],
+      "safetyNote": "Mazda's rescue sheet draws a high-voltage cable ending close to this battery. Do not touch the battery or any orange cable. Follow the OEM emergency response guide; if unknown, treat as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Find the trunk side lid on the right side of the luggage compartment.",
@@ -793,9 +845,17 @@
           "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
           "reference": "Vehicle Interior Inspection, p. 9-35; Specifications, p. 10-63",
           "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Mazda CX-50 Hybrid Rescue Sheet, RSEN-VAUHW-A, version 1.0",
+          "publisher": "Mazda North American Operations (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/MAZDA-NORTH-AMERICAN-OPERATIONS/RescueSheet_MAZDA_CX-50_HEV_1.pdf",
+          "reference": "p. 1 (drawing): low-voltage battery at the right rear, high-voltage cable beside it",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "cx50-hybrid-hv-battery-air-intake",
@@ -813,11 +873,11 @@
         "label": "HV battery air intake"
       },
       "brief": "Under the rear seat. The service plug is near the intake port.",
-      "summary": "An air intake port under the rear seat cools the high-voltage battery, and a service plug for that battery is near the port. The manuals say not to touch the service plug, not to put a hand or foot into the port, not to block it with a seat cover, luggage or carpet, and to keep water and foreign matter out.",
+      "summary": "An air intake port under the rear seat cools the high-voltage battery, and a service plug for that battery is near the port. The manuals say not to touch the service plug, not to put a hand or foot into the port, not to block it with a seat cover, luggage or carpet, and to keep water and foreign matter out. Mazda's rescue sheet draws the battery across the vehicle under that seat.",
       "safetyHazards": [
         "ev_high_voltage"
       ],
-      "safetyNote": "The manuals warn that high-voltage parts can cause electrical shock if touched, and say never to touch the service plug or put a hand or foot into the air intake port. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "safetyNote": "The manuals warn that high-voltage parts can cause electrical shock if touched, and say never to touch the service plug or put a hand or foot into the air intake port. Follow the OEM emergency response guide; if unknown, treat as live. Mazda's rescue sheet says the battery cover should never be breached or removed.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Treat the area under the rear seat of every CX-50 Hybrid as high voltage.",
@@ -856,10 +916,152 @@
           "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
           "reference": "Hybrid System, pp. 5-19, 5-20, 5-24",
           "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_emergency_response_guide",
+          "title": "Mazda CX-50 Hybrid Rescue Sheet, RSEN-VAUHW-A, version 1.0",
+          "publisher": "Mazda North American Operations (NHTSA copy)",
+          "url": "https://static.nhtsa.gov/erg/MAZDA-NORTH-AMERICAN-OPERATIONS/RescueSheet_MAZDA_CX-50_HEV_1.pdf",
+          "reference": "p. 1 (drawing): high-voltage battery under the rear seat; never breach or remove the battery cover, p. 3",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-29"
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "cx50-hybrid-engine-bay-hv",
+      "title": "Hybrid high-voltage parts under the hood (look only)",
+      "zone": "engine_bay_firewall",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Engine compartment",
+        "High-voltage components and cable"
+      ],
+      "pin": {
+        "area": "engine_bay",
+        "side": "not_stated",
+        "label": "High-voltage parts"
+      },
+      "brief": "High-voltage parts and a cable under the hood. Look only.",
+      "summary": "Mazda's rescue sheet draws a high-voltage component in the engine compartment, with a cable running back to the battery. The manuals list an electric compressor, a power control unit and a front motor among the high-voltage parts.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say not to disassemble, modify or remove any high-voltage parts, which can cause electrical shock if touched. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Open the hood as the owner's manual describes.",
+        "Look with a light. Keep hands and tools away from orange cables and labeled parts.",
+        "Leave every cover in place."
+      ],
+      "anomalyIndicators": [
+        "Orange cable cut, spliced or re-routed",
+        "Non-factory wiring or items near the orange cable"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Mazda CX-50 Hybrid Rescue Sheet, RSEN-VAUHW-A, version 1.0",
+        "publisher": "Mazda North American Operations (NHTSA copy)",
+        "url": "https://static.nhtsa.gov/erg/MAZDA-NORTH-AMERICAN-OPERATIONS/RescueSheet_MAZDA_CX-50_HEV_1.pdf",
+        "reference": "p. 1 (drawing): high-voltage component in the engine compartment, cable to the battery",
+        "accessedDate": "2027-01-01"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50-hybrid/2025-cx-50-hev-owners-manual.pdf",
+          "reference": "Hybrid System: high-voltage parts, p. 5-19",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
+          "reference": "Hybrid System: high-voltage parts, p. 5-19",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2027-01-01"
+    },
+    {
+      "id": "cx50-hybrid-rear-motor-hv",
+      "title": "Hybrid rear motor and high-voltage cable (look only)",
+      "zone": "undercarriage_bumpers",
+      "category": "common_inspection_area",
+      "locationPath": [
+        "Underbody",
+        "Between the rear wheels"
+      ],
+      "pin": {
+        "area": "under_rear",
+        "side": "not_stated",
+        "label": "Rear motor, high voltage"
+      },
+      "brief": "Between the rear wheels, with a high-voltage cable. Look only.",
+      "summary": "Mazda's rescue sheet draws a high-voltage component between the rear wheels, joined to the battery by a cable. The manuals list a rear motor among the high-voltage parts.",
+      "safetyHazards": [
+        "ev_high_voltage"
+      ],
+      "safetyNote": "The manuals say not to disassemble, modify or remove any high-voltage parts, which can cause electrical shock if touched. Follow the OEM emergency response guide; if unknown, treat as live.",
+      "accessLevel": "visual_only",
+      "inspectionSteps": [
+        "Look from behind with a light. Do not go under a vehicle that is not properly supported.",
+        "Look for items or brackets that do not match the parts around them, without touching anything.",
+        "If an orange cable looks damaged, stop and keep clear."
+      ],
+      "anomalyIndicators": [
+        "Non-factory brackets, straps or attached items",
+        "Orange cable cut, spliced or re-routed"
+      ],
+      "tools": [
+        "flashlight"
+      ],
+      "appliesTo": {
+        "powertrains": [
+          "Hybrid"
+        ]
+      },
+      "verificationLevel": "oem_documented",
+      "source": {
+        "type": "oem_emergency_response_guide",
+        "title": "Mazda CX-50 Hybrid Rescue Sheet, RSEN-VAUHW-A, version 1.0",
+        "publisher": "Mazda North American Operations (NHTSA copy)",
+        "url": "https://static.nhtsa.gov/erg/MAZDA-NORTH-AMERICAN-OPERATIONS/RescueSheet_MAZDA_CX-50_HEV_1.pdf",
+        "reference": "p. 1 (drawing): high-voltage component between the rear wheels, cable to the battery",
+        "accessedDate": "2027-01-01"
+      },
+      "additionalSources": [
+        {
+          "type": "oem_owners_manual",
+          "title": "2025 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2025/cx-50-hybrid/2025-cx-50-hev-owners-manual.pdf",
+          "reference": "Hybrid System: high-voltage parts, p. 5-19",
+          "accessedDate": "2026-12-29"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2026 Mazda CX-50 Hybrid Owner's Manual",
+          "publisher": "Mazda Motor Corporation",
+          "url": "https://www.mazdausa.com/siteassets/global-resources/vehicle-resources/owner-manuals/2026/cx-50-hybrid/2026-cx-50-hev-owners-manual.pdf",
+          "reference": "Hybrid System: high-voltage parts, p. 5-19",
+          "accessedDate": "2026-12-29"
+        }
+      ],
+      "lastVerified": "2027-01-01"
     }
   ],
-  "lastReviewed": "2026-12-29"
+  "lastReviewed": "2027-01-01"
 }
