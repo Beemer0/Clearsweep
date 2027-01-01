@@ -591,12 +591,12 @@
         "side": "both",
         "label": "Curtain airbags"
       },
-      "brief": "Along both roof rails, above the front and rear doors.",
+      "brief": "Both roof rails, above the doors. Recall: some 2023 can inflate by themselves.",
       "summary": "The manuals place curtain airbags along both sides of the roof rails, above the front and rear doors.",
       "safetyHazards": [
         "srs_airbag_wiring"
       ],
-      "safetyNote": "The manuals say never to open or repair any part of the side and curtain airbag system. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
+      "safetyNote": "Recall 23V-830 (certain 2023): a weld fault can release the stored gas and inflate a side curtain airbag without a deployment command. The manuals say never to open or repair any part of the side and curtain airbag system. Follow the OEM emergency response guide; if unknown, treat the airbags as live.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Look along the headliner edge above the doors on both sides with a light.",
@@ -636,9 +636,17 @@
           "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter3_5_8.html",
           "reference": "Curtain air bag (web topic)",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 23V-830",
+          "publisher": "Kia America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V830-3081.PDF",
+          "reference": "2023 Soul, p. 1; airbag inflating without a command, and cause, p. 2",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "so3-engine-battery-fuse-box",
@@ -655,12 +663,12 @@
         "side": "not_stated",
         "label": "Battery and fuse box"
       },
-      "brief": "Under the hood. The engine compartment drawing labels both.",
+      "brief": "Under the hood. Fire recall on some 2023: until fixed, park outside.",
       "summary": "The manuals' engine compartment drawing labels the fuse box and both battery terminals, and their fuse section keeps the spare fuses in the engine compartment fuse panel.",
       "safetyHazards": [
         "hot_components"
       ],
-      "safetyNote": "The manuals warn of scalding hot coolant and steam when the engine is hot. Look only.",
+      "safetyNote": "Fire risk (recall 23V-531, certain 2023 with the IVT automatic transmission): the electric oil pump can short-circuit while driving and overheat. Until repaired, Kia says to park outdoors, away from other vehicles and structures. The manuals warn of scalding hot coolant and steam when the engine is hot. Look only.",
       "accessLevel": "visual_only",
       "inspectionSteps": [
         "Open the hood with the engine off and cool.",
@@ -733,9 +741,17 @@
           "url": "https://ownersmanual.kia.com/full_webhelp/SK3/2025/en_US/topics/chapter8_7.html",
           "reference": "Engine coolant: hot coolant warning (web topic)",
           "accessedDate": "2026-12-31"
+        },
+        {
+          "type": "oem_press_material",
+          "title": "Part 573 Safety Recall Report 23V-531",
+          "publisher": "Kia America, Inc.",
+          "url": "https://static.nhtsa.gov/odi/rcl/2023/RCLRPT-23V531-3358.PDF",
+          "reference": "2023 Soul, p. 1; short circuit and fire risk, p. 2; parking advice, p. 4",
+          "accessedDate": "2027-01-01"
         }
       ],
-      "lastVerified": "2026-12-31"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "so3-ev-hv-battery",
@@ -931,5 +947,5 @@
       "lastVerified": "2026-12-31"
     }
   ],
-  "lastReviewed": "2026-12-31"
+  "lastReviewed": "2027-01-01"
 }
