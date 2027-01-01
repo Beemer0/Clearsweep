@@ -220,6 +220,8 @@ describe("queries that reach a vehicle page", () => {
     ["2025 kona electric", "vehicle:hyundai/kona/2024-present-gen2"],
     ["kia soul", "vehicle:kia/soul/2020-2025-gen3"],
     ["2022 kia soul", "vehicle:kia/soul/2020-2025-gen3"],
+    ["kia seltos", "vehicle:kia/seltos/2021-2026-my2021"],
+    ["2023 seltos", "vehicle:kia/seltos/2021-2026-my2021"],
   ])("%j opens %s", (query, id) => {
     expect(topId(query)).toBe(id);
   });
