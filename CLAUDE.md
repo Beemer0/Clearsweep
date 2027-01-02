@@ -96,6 +96,7 @@ src/
 public/sw.js, manifest.webmanifest   # hand-written service worker (precaches the whole export, never caches on view) + PWA manifest
 public/.nojekyll                 # keeps GitHub Pages from dropping _next/
 public/_headers, robots.txt      # edge security headers (Cloudflare Pages, Netlify); crawler rules. Never precached
+public/vehicles/, forward.js     # forwarding pages: a moved vehicle page's old address leads to its new one (docs/SCHEMA.md §9)
 public/icon-*.png, apple-touch-icon.png   # rendered from icon.svg by scripts/render-icons.ts (one-off)
 scripts/                         # validate-content (prebuild); flatten-export-segments, inject-csp, write-precache (postbuild); serve-export + export-server (E2E);
                                  # fetch-source, check-quotes (dev-only research); check-recalls (dev-only); check-sources (weekly)

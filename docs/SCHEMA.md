@@ -492,11 +492,14 @@ The dataset is plain JSON built at build time and passed as props to the home pa
 | `/about/` | all content (counts) | About and sources (PRD FR-9): disclaimer, then closed sections: knowledge model, where a card comes from, verification levels, sourcing policy, data version and coverage counts, scope, privacy, licenses |
 | `/baselines/[bodyType]/` | the 6 baselines | Body-type guide: drawing and cards |
 | `/vehicles/[make]/[model]/[gen]/` | vehicle profiles | Vehicle page: drawing and cards; `[gen]` = file basename, e.g. `2011-2020-gen5` |
+| a vehicle page's old address | `public/vehicles/…/index.html` | Forwarding page: leads to the page that replaced it |
 | `/manifest.webmanifest`, `/sw.js`, `/icon.svg`, `/icon-192.png`, `/icon-512.png`, `/apple-touch-icon.png` | — | PWA |
 | `/sitemap.xml` | `src/app/sitemap.ts` (`force-static`) | Home, About, the 6 guides and every profile, under `NEXT_PUBLIC_SITE_URL`; empty when that is unset |
 | `/robots.txt`, `/_headers` | `public/` | Crawler rules (allow all); edge security headers for Cloudflare Pages and Netlify |
 
 The home page covers what per-make and per-model pages would show. Unknown paths get the app's own 404 page.
+
+A profile's address is its file path. When a published profile is renamed or moves to another model, leave a forwarding page at the old address: a small static file with one relative link to the new page, a `<noscript>` refresh, and `/forward.js`, which keeps the `#<void-id>`. So keep the void ids too. `tests/build/forwarding-pages.test.ts` checks that each one leads to a page that exists.
 
 Deep links: `#<void-id>` for a card and `#zone-<zoneId>` for a zone's first card, on guide and vehicle pages.
 

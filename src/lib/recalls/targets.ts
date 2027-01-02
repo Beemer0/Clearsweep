@@ -60,6 +60,7 @@ const NHTSA_MODELS: Readonly<Record<string, readonly string[]>> = {
   "hyundai/elantra": ["ELANTRA", "ELANTRA HYBRID", "ELANTRA HEV", "ELANTRA N"],
   "hyundai/kona": ["KONA", "KONA ELECTRIC"],
   "jeep/grand-cherokee": ["GRAND CHEROKEE", "GRAND CHEROKEE L", "GRAND CHEROKEE 4XE"],
+  "jeep/grand-cherokee-wk": ["GRAND CHEROKEE", "GRAND CHEROKEE WK"],
   "jeep/wrangler": ["WRANGLER", "WRANGLER 4XE"],
   "jeep/wrangler-jk": ["WRANGLER"],
   "kia/sorento": ["SORENTO", "SORENTO HYBRID", "SORENTO PHEV"],

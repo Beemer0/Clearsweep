@@ -11,6 +11,10 @@ export const PLATFORM_VEHICLE_HEADING = "Dodge Grand Caravan 2011–2020";
 /** One model's two generations: each page links to the other. */
 export const NEWER_GENERATION_PATH = "/vehicles/honda/cr-v/2023-2027-gen6/";
 export const OLDER_GENERATION_PATH = "/vehicles/honda/cr-v/2017-2022-gen5/";
+/** A page that moved: its old address leads to the new one. */
+export const MOVED_FROM_PATH = "/vehicles/jeep/grand-cherokee/2011-2020-wk/";
+export const MOVED_TO_PATH = "/vehicles/jeep/grand-cherokee-wk/2011-2022-wk/";
+export const MOVED_HEADING = "Jeep Grand Cherokee WK 2011–2022";
 /** The vehicle with the most spots of each body type: the fullest drawings. */
 export const FULLEST_VEHICLE_PATHS = [
   "/vehicles/lexus/es/2019-2025-gen7/",

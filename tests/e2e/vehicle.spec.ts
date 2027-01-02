@@ -1,5 +1,5 @@
 import { expect, test, type Locator, type Page } from "@playwright/test";
-import { FULLEST_VEHICLE_PATHS, GUIDE_PATH, NEWER_GENERATION_PATH, OLDER_GENERATION_PATH, PICKUP_GUIDE_HEADING, VEHICLE_PATH, endsWith, expectHeading } from "./paths";
+import { FULLEST_VEHICLE_PATHS, GUIDE_PATH, HOME_HEADING, MOVED_FROM_PATH, MOVED_HEADING, MOVED_TO_PATH, NEWER_GENERATION_PATH, OLDER_GENERATION_PATH, PICKUP_GUIDE_HEADING, VEHICLE_PATH, endsWith, expectHeading } from "./paths";
 
 /** A vehicle or guide page: the drawing with every spot named, and one short card. */
 
@@ -16,6 +16,8 @@ const MAX_CARD_WORDS = 35;
 const MAX_PAGE_WORDS = 120;
 /** A spot every hybrid Maverick has, and no gas one. */
 const HYBRID_SPOT = "mav-hybrid-hv-battery-underbody";
+/** A spot of the page that moved, other than the one it opens with. */
+const MOVED_SPOT = "gcw-cargo-underfloor";
 
 const names = (page: Page) => page.getByRole("navigation", { name: "Spots on the drawing" }).getByRole("link");
 const cards = (page: Page) => page.locator("article").filter({ visible: true });
@@ -404,6 +406,30 @@ test("a model with one generation has no link to others", async ({ page }) => {
 
   await expect(page.getByRole("navigation", { name: "General guides" })).toBeVisible();
   await expect(page.getByRole("navigation", { name: "Other generations" })).toHaveCount(0);
+});
+
+test("a page's old address leads to the new page, keeps the card in the link, and Back skips it", async ({ page }) => {
+  await page.goto("/");
+  await expectHeading(page, HOME_HEADING);
+  await page.goto(`${MOVED_FROM_PATH}#${MOVED_SPOT}`);
+
+  await expect(page).toHaveURL(endsWith(`${MOVED_TO_PATH}#${MOVED_SPOT}`));
+  await expectHeading(page, MOVED_HEADING);
+  await isLive(page);
+  await expect(cards(page)).toHaveAttribute("id", MOVED_SPOT);
+
+  await page.goBack();
+  await expectHeading(page, HOME_HEADING);
+});
+
+test("a page's old address leads to the new page where no script runs", async ({ browser, baseURL }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false, ...(baseURL === undefined ? {} : { baseURL }) });
+  const page = await context.newPage();
+  await page.goto(MOVED_FROM_PATH);
+
+  await expect(page).toHaveURL(endsWith(MOVED_TO_PATH));
+  await expectHeading(page, MOVED_HEADING);
+  await context.close();
 });
 
 test("the static HTML already holds every card, and the guide cards of its powertrains for paper", async ({ request }) => {

@@ -228,10 +228,18 @@
           "url": "https://static.nhtsa.gov/odi/rcl/2022/RCRIT-22V180-8685.pdf",
           "reference": "Service Procedure, note on vehicles with the stop-start system, p. 12",
           "accessedDate": "2026-12-23"
+        },
+        {
+          "type": "oem_owners_manual",
+          "title": "2022 Jeep Grand Cherokee Hybrid Supplement",
+          "publisher": "FCA US LLC",
+          "url": "https://vehicleinfo.mopar.com/assets/publications/en-us/Jeep/2022/Grand_Cherokee_4xe/P137968_22_WL_H_SU_EN_USC_DIGITAL.pdf",
+          "reference": "Rear Power Distribution Center (4xe), p. 57",
+          "accessedDate": "2026-12-22"
         }
       ],
       "verificationLevel": "oem_documented",
-      "lastVerified": "2026-12-23"
+      "lastVerified": "2027-01-01"
     },
     {
       "id": "gch-cargo-storage",
